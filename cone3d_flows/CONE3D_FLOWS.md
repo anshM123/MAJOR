@@ -291,9 +291,10 @@ for small ε.
 **C3 (GHH-maj footnote 8).** At a time-symmetric (or common-maximin-slice)
 nondegenerate configuration, every saturation of every RT inequality is
 robust, including configurations exactly at phase transitions. GHH-maj's
-"type 2" saturations (different surfaces with equal total area), which can
-seed violations, cannot occur at such points in a way that survives
-perturbation. Their light-cone configurations have a null common "slice",
+"type 2" saturations (different surfaces with equal total area) are the ones
+that can seed violations. Even if such equal-area coincidences occur at these
+points (ties), no small perturbation breaks them, because (3.1) is a graph
+min-cut formula. Their light-cone configurations have a null common "slice",
 where the induced metric degenerates and step 5 fails. This is consistent:
 those are exactly the points where NEC becomes decisive (their Sec. 4.3).
 

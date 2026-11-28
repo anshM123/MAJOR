@@ -1,0 +1,16 @@
+L=0.5:  predicted T_2/delta^2 = nan
+    delta=0.04: [S_HRT - RT_slice]/delta^2 = 0.00033414
+    delta=0.02: [S_HRT - RT_slice]/delta^2 = 0.00033414
+    delta=0.01: [S_HRT - RT_slice]/delta^2 = 0.00033409
+L=1.0:  predicted T_2/delta^2 = nan
+    delta=0.04: [S_HRT - RT_slice]/delta^2 = 0.00478451
+    delta=0.02: [S_HRT - RT_slice]/delta^2 = 0.00478523
+    delta=0.01: [S_HRT - RT_slice]/delta^2 = 0.00478539
+L=2.0:  predicted T_2/delta^2 = nan
+    delta=0.04: [S_HRT - RT_slice]/delta^2 = 0.05163496
+    delta=0.02: [S_HRT - RT_slice]/delta^2 = 0.05165292
+    delta=0.01: [S_HRT - RT_slice]/delta^2 = 0.05165740
+L=4.0:  predicted T_2/delta^2 = nan
+    delta=0.04: [S_HRT - RT_slice]/delta^2 = 0.26911652
+    delta=0.02: [S_HRT - RT_slice]/delta^2 = 0.26917901
+    delta=0.01: [S_HRT - RT_slice]/delta^2 = 0.26919462
