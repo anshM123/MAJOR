@@ -1,0 +1,5 @@
+superbalanced facets: 357 of 372
+1. max |Q(S_gadget) - Q_downA(S_G0)| over 21420 (graph, central, facet) triples: 4.84e-12
+2. min Q_downA(S_G0): -3.553e-15  (claim: >= 0)
+3. control: 36/40 random superbalanced non-inequalities Q_i - Q_j have a graph with Q_downA < 0; in each case the gadget graph itself violates Q (identity holds)
+4. majorization test (RHS majorizes LHS), 53550 random checks: failures = 0
