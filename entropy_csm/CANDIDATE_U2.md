@@ -1,5 +1,8 @@
 # Audit: U(2), N_f=8, W = V₊ + V₋ as a counterexample to c_S/C_T ≤ 16πζ(3)
 
+> **SUPERSEDED (REALMASS_CHECK.md):** T_M(U(2), N_f=8) fails the F-theorem along BBP's own real-mass flow to the one-monopole theory: F(T_M) = 11.545 < F(OS[2,7]) = 11.927. The counterexample is withdrawn. The likely IR is plain SQCD, with C_T = 127.3 and no violation.
+
+
 Scripts:
 - `u2_ct.py` builds the squashed-sphere matrix model.
 - `candidate_u2.py` runs the audit. Its output is in `candidate_u2_output.txt` (about 10 minutes to run).

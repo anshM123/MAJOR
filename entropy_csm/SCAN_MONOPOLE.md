@@ -1,5 +1,8 @@
 # Scan: U(N_c), N_f with W = V₊ + V₋ (BBP 1703.08460) against c_S/C_T ≤ 16πζ(3)
 
+> **SUPERSEDED (REALMASS_CHECK.md):** every violating T_M point listed below fails the real-mass F-theorem chain T_M → one-monopole → SQCD. The points that survive the chain all have ratio ≥ 0.915, so none violates the bound. The counterexample candidates are withdrawn.
+
+
 ## Files
 
 Scripts:
