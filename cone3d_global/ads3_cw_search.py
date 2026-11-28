@@ -165,3 +165,7 @@ for s in (0.0, 0.5, 0.9, 0.99):
     print(f'    tie-proximity: of {len(rat)} hill-climbed configs, {len(small)} reach a non-CW facet value Q<1e-2; '
           f'for these, (Q, smallest tie-tolerance t* exposing a CW-saturating branch, max slope):',
           [(f'{Q:.1e}', None if t is None else f'{t:.1e}', f'{sl:.3f}') for Q, t, sl in sorted(small)[:8]])
+    withcw = [(Q, t) for Q, t, sl in small if t is not None]
+    print(f'    summary: {len(withcw)}/{len(small)} have a CW-saturating branch within t*;'
+          f' Q/t* range = {min([Q / t for Q, t in withcw], default=0):.2f}..{max([Q / t for Q, t in withcw], default=0):.2f};'
+          f' without CW branch: {[(f"{Q:.1e}", f"{sl:.3f}") for Q, t, sl in small if t is None]}')
