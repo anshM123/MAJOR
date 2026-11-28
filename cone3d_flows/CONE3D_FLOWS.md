@@ -1,7 +1,7 @@
 # CONE3D_FLOWS: flows, covariant bit threads, and the HRT cone for d >= 3
 
 Started 2026-11-28. All work is in this directory; nothing outside it was edited
-and nothing was committed. Primary sources were downloaded to the session
+and I made no commits (the parent session snapshots this directory). Primary sources were downloaded to the session
 scratchpad and read in full text where quoted: Headrick-Hubeny 2208.10507
 (HH), Cui-Hayden-He-Headrick-Stoica-Walter 1808.05234 (CHHHSW), Rota-Weinberg
 1712.10004 (RW), Wall 1211.3494, Grado-White-Grimaldi-Headrick-Hubeny

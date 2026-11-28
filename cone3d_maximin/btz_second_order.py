@@ -38,7 +38,7 @@ def T2(L):
     ds = lambda u: r(u)/np.sqrt(r(u)**2-1)
     wT = lambda u: -rs/r(u)**2          # per unit delta
     invN2 = lambda u: 1/(r(u)**2-1)
-    I = lambda fn: 2*quad(lambda u: fn(u)*ds(u), 0, np.inf, limit=400, epsabs=1e-14)[0]
+    I = lambda fn: 2*quad(lambda u: fn(u)*ds(u), 0, 40.0, limit=400, epsabs=1e-15)[0]
     # tau' is even in s here only if w(T)+k ... by (t,x)->(-t,-x) symmetry tau is odd: Int tau' = 0 automatically?
     # tau' = (wT + k)/N^2 is even in s, so Int tau' ds = 0 fixes k:
     k = -I(lambda u: wT(u)*invN2(u))/I(invN2)

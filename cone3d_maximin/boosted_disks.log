@@ -1,0 +1,9 @@
+solve_bvp: The algorithm converged to the desired accuracy.
+F/u^3 near boundary (-> A): {np.float64(0.02): np.float64(0.2499499949610676), np.float64(0.01): np.float64(0.24998749935245243), np.float64(0.005): np.float64(0.24999687233642934), np.float64(0.002): np.float64(0.24999945875110868)}
+A = 0.249999   =>  tau = 0.249999 c R z^3 cos(phi) + O(z^5)
+T_2(disk) = 0.067320 c^2 R^6 ;  linear term Int<h,grad tau> = 0.134639 c^2 R^6 (should equal 2 T_2 = 0.134639)
+equal disks R=1, centres 0 and 0.5: z^3 time coefficients at the crossing point: +0.06250 c, -0.06250 c
+equal disks R=1, centres 0 and 1.0: z^3 time coefficients at the crossing point: +0.12500 c, -0.12500 c
+equal disks R=1, centres 0 and 1.5: z^3 time coefficients at the crossing point: +0.18750 c, -0.18750 c
+sympy residual of F = sin cos^3/4: 0
+exact T_2(disk) / (c^2 R^6) = 3*pi/140 = 0.06731984257692414
