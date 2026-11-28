@@ -1,0 +1,12 @@
+trial 0 slope 0.3: 30 linked ordered pairs; naive C0 -0.0538 C1 -0.0570; coherent LP shadow-restricted t* = -0.000000, free t* = -0.000000
+trial 1 slope 0.6: 30 linked ordered pairs; naive C0 -0.0114 C1 -0.0174; coherent LP shadow-restricted t* = -0.000000, free t* = -0.000000
+trial 2 slope 0.9: 30 linked ordered pairs; naive C0 -0.2308 C1 -0.2787; coherent LP shadow-restricted t* = -0.000000, free t* = -0.000000
+trial 3 slope 0.3: 30 linked ordered pairs; naive C0 -0.1385 C1 -0.0793; coherent LP shadow-restricted t* = -0.000000, free t* = -0.000000
+trial 4 slope 0.6: 30 linked ordered pairs; naive C0 -0.0967 C1 -0.2438; coherent LP shadow-restricted t* = -0.000000, free t* = -0.000000
+trial 5 slope 0.9: 30 linked ordered pairs; naive C0 -0.2864 C1 -0.3031; coherent LP shadow-restricted t* = -0.000000, free t* = -0.000000
+trial 6 slope 0.3: 30 linked ordered pairs; naive C0 -0.0504 C1 -0.0551; coherent LP shadow-restricted t* = -0.000000, free t* = -0.000000
+trial 7 slope 0.6: 30 linked ordered pairs; naive C0 -0.2199 C1 -0.2371; coherent LP shadow-restricted t* = -0.000000, free t* = -0.000000
+trial 8 slope 0.9: 30 linked ordered pairs; naive C0 -0.2631 C1 -0.6198; coherent LP shadow-restricted t* = -0.000000, free t* = -0.000000
+trial 9 slope 0.3: 30 linked ordered pairs; naive C0 -0.0000 C1 -0.0533; coherent LP shadow-restricted t* = -0.000000, free t* = -0.000000
+trial 10 slope 0.6: 30 linked ordered pairs; naive C0 -0.1023 C1 -0.2321; coherent LP shadow-restricted t* = -0.000000, free t* = -0.000000
+trial 11 slope 0.9: 30 linked ordered pairs; naive C0 -0.1790 C1 -0.1888; coherent LP shadow-restricted t* = -0.000000, free t* = -0.000000

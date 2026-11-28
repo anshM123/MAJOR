@@ -1,0 +1,5 @@
+(1) chiral identity on 200 random configs: max deviation 2.00e-09
+(2) rule (B,A)=('u', 'u'): configs 40, min(mincut-S) = -0.676734, fraction failing 0.33
+(2) rule (B,A)=('u', 'v'): configs 40, min(mincut-S) = -1.264529, fraction failing 0.42
+(2) rule (B,A)=('v', 'u'): configs 40, min(mincut-S) = -0.875637, fraction failing 0.33
+(2) rule (B,A)=('v', 'v'): configs 40, min(mincut-S) = -1.258873, fraction failing 0.45

@@ -1,0 +1,15 @@
+AdS3 trial 0 naive C0 worst -0.8324  min facet value of HRT vector -0.0
+AdS3 trial 1 naive C0 worst -0.3839  min facet value of HRT vector -0.0
+AdS3 trial 2 naive C0 worst -1.9384  min facet value of HRT vector -0.0
+AdS3 trial 3 naive C0 worst -3.2654  min facet value of HRT vector -0.0
+strips trial 0 naive C0 worst -0.126  min facet value of HRT vector -0.0
+strips trial 1 naive C0 worst -0.34  min facet value of HRT vector -0.0
+strips trial 2 naive C0 worst -0.3179  min facet value of HRT vector -0.0
+--- CWM check of saturated facets (Q(chi_C)=0 for every HRT component C) ---
+AdS3 trial 0 saturated facets 27, max |Q(chi_C)| over them 0.0e+00, min nonzero facet value 0.0333
+AdS3 trial 1 saturated facets 41, max |Q(chi_C)| over them 0.0e+00, min nonzero facet value 0.0649
+AdS3 trial 2 saturated facets 27, max |Q(chi_C)| over them 0.0e+00, min nonzero facet value 0.2412
+AdS3 trial 3 saturated facets 23, max |Q(chi_C)| over them 0.0e+00, min nonzero facet value 0.2268
+strips trial 0 saturated facets 18, max |Q(chi_C)| over them 0.0e+00, min nonzero facet value 0.0646
+strips trial 1 saturated facets 34, max |Q(chi_C)| over them 0.0e+00, min nonzero facet value 0.0978
+strips trial 2 saturated facets 34, max |Q(chi_C)| over them 0.0e+00, min nonzero facet value 0.0272
