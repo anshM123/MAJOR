@@ -1,0 +1,4 @@
+A,B,C=1,1,1  AC phase=disc:  -I3(delta=0)=0.437835  -I3(delta=0.02)=0.437822  [delta^2 coeff total=-0.031185, time-odd part sum t(C)Q(chi_C)=-0.054931]
+A,B,C=1,0.3,1  AC phase=conn:  -I3(delta=0)=1.161961  -I3(delta=0.02)=1.162001  [delta^2 coeff total=+0.100719, time-odd part sum t(C)Q(chi_C)=+0.015236]
+A,B,C=2,0.5,2  AC phase=conn:  -I3(delta=0)=1.239052  -I3(delta=0.02)=1.239144  [delta^2 coeff total=+0.230344, time-odd part sum t(C)Q(chi_C)=+0.092111]
+A,B,C=0.5,2,0.5  AC phase=disc:  -I3(delta=0)=0.050363  -I3(delta=0.02)=0.050364  [delta^2 coeff total=+0.002548, time-odd part sum t(C)Q(chi_C)=-0.009693]
