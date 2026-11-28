@@ -5,7 +5,7 @@ in an exactly solvable case: planar rotating BTZ with r_+ = 1, r_- = delta (time
    beta_pm = 2 pi/(r_+ -+ r_-);
  * RT on the t=0 slice, metric dr^2/f + r^2 dx^2, f=(r^2-1)(r^2-delta^2)/r^2, by quadrature;
  * T_2 = (1/2) Int ds (w(T)+k)^2/N^2 on the STATIC geodesic, w = g_tx dx = -delta dx, N^2 = r^2-1,
-   k fixed by Int tau' ds = 0 (anchored ends).  Derived in CONE3D_MAXIMIN.md section 4.
+   k fixed by Int tau' ds = 0 (anchored ends).  Derived in CONE3D_MAXIMIN.md section 3.1.
 Prediction: [S_HRT - RT_slice]/delta^2 -> T_2/delta^2 as delta -> 0.
 Run: python3 -I btz_second_order.py
 """

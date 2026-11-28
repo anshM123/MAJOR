@@ -3,7 +3,7 @@
 Background: Poincare AdS4.  Time-odd perturbation: the momentum mode of the (boosted) black brane,
 delta g_tx = c z  (i.e. z^{-2} * c z^3), an exact solution of the linearised vacuum Einstein equations
 (first order in the boost of a boosted black brane), so NEC holds.
-The HRT surface of a disk of radius R on t=0 is the hemisphere displaced in time by tau, where (CONE3D_MAXIMIN.md sec. 4)
+The HRT surface of a disk of radius R on t=0 is the hemisphere displaced in time by tau, where (CONE3D_MAXIMIN.md sec. 3.1)
       div_gamma( z^{-2} grad tau ) = div_gamma( h_t^T ),   h_t = c z dx,   tau -> 0 at the boundary,
 and the time-odd second-order area gain is T_2 = (1/2) Int z^{-2}|grad tau|^2.
 With hemisphere angles (theta, phi), z = R cos(theta):  tau = c R^4 F(theta) cos(phi),
@@ -11,7 +11,7 @@ With hemisphere angles (theta, phi), z = R cos(theta):  tau = c R^4 F(theta) cos
 Near the boundary F = A u^3 + O(u^5), u = cos th, so tau = c R A z^3 cos(phi) + O(z^5).
 Two equal disks centred at x=0 and x=a (0<a<2R) cross at boundary points p with cos(phi_1) = a/2R = -cos(phi_2),
 so their z^3 time coefficients at p are  +-c A a/2 : a common achronal slice containing both HRT surfaces would
-need them equal (sec. 3, Lemma G).  Hence A != 0  =>  no common slice, at first order in c.
+need them equal (CONE3D_MAXIMIN.md sec. 2.3, Lemma G).  Hence A != 0  =>  no common slice, at first order in c.
 Exact solution (checked with sympy below): F = sin(th) cos(th)^3 / 4, so A = 1/4.
 Run: python3 -I boosted_disks.py
 """
