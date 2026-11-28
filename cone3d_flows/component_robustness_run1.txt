@@ -1,0 +1,15 @@
+random
+   saturated_facet_instances                     45864
+   tied_regions                                  0
+   min_dir_derivative_on_saturated               -1.1102230246251565e-15
+   min_margin_over_eta_componentwise_small       -5.6843418860808015e-08
+   min_margin_componentwise_eta3                 -26.36171324912376
+   min_margin_over_eta_regionwise                -15.445015549936471
+regular
+   saturated_facet_instances                     46639
+   tied_regions                                  565
+   min_dir_derivative_on_saturated               -8.881784197001252e-16
+   min_margin_over_eta_componentwise_small       -4.263256414560601e-08
+   min_margin_componentwise_eta3                 -23.988087566923216
+   min_margin_over_eta_regionwise                -18.55264039718918
+adversarial {'configs_with_saturated_balanced_facets': 46, 'min_adversarial_dir_derivative': -2.7755575615628914e-15}
