@@ -1,0 +1,3 @@
+E_Q range on (W)+(L) data, by orbit (0,1 = MMI): {0: (-3.58, 3.39), 1: (-3.48, 3.45), 3: (-5.91, 6.19), 4: (-5.58, 5.6), 5: (-13.73, 13.67), 6: (-6.89, 8.54), 7: (-5.44, 6.1)}
+light-cone (modular) data: max |E_Q| = 2.220446049250313e-15
+CW identity: E_Q = sum_C a^C_n * Q(chi_C) = 0 whenever every Q(chi_C) = 0 (algebraic).

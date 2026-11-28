@@ -93,7 +93,7 @@ def random_cfg(rng, m, s):
         if slice_ok(th, ta, s): return th, ta
 
 def search(s, rng, ncfg=25, iters=400):
-    best_nonCW = float('inf'); best_genuine = float('inf'); best_rec = None; ncw_sat = 0; e_max = 0.0
+    ratios = []; best_nonCW = float('inf'); best_genuine = float('inf'); best_rec = None; ncw_sat = 0; e_max = 0.0
     for c in range(ncfg):
         m = rng.choice([7, 8, 9])
         labels = [rng.choice('ABCDEO') for _ in range(m)]
@@ -107,7 +107,8 @@ def search(s, rng, ncfg=25, iters=400):
         for it in range(iters):
             k = rng.randrange(m)
             th2, ta2 = th[:], ta[:]
-            th2[k] += rng.gauss(0, 0.05); ta2[k] += rng.gauss(0, 0.05)
+            th2[k] += rng.gauss(0, 0.05)
+            if s > 0: ta2[k] += rng.gauss(0, 0.05)
             th2 = [x % (2 * math.pi) for x in th2]
             # keep cyclic order of points
             if sorted(range(m), key=lambda q: th2[q]) != sorted(range(m), key=lambda q: th[q]): continue
@@ -123,7 +124,17 @@ def search(s, rng, ncfg=25, iters=400):
         for fi, Q, D, qC, Dm in r:
             if D == 0 and abs(Q) < 1e-9: ncw_sat += 1
         if cur < best_nonCW: best_nonCW, best_rec = cur, (labels, th, ta)
-    return best_nonCW, best_genuine, ncw_sat, best_rec
+        cand = [(Q / D, fi, Q) for fi, Q, D, qC, Dm in r if D > 0]
+        if cand:
+            qd, fi, Q = min(cand)
+            tstar = None
+            for t in [10 ** (-k / 4) for k in range(40, -1, -1)]:
+                rr, _ = evaluate(th, ta, labels, [fi], tie_tol=t)
+                if rr and rr[0][4] == 0: tstar = t; break
+            mm = len(th); od = sorted(range(mm), key=lambda q: th[q])
+            slope = max(abs(ta[od[(a + 1) % mm]] - ta[od[a]]) / ((th[od[(a + 1) % mm]] - th[od[a]]) % (2 * math.pi)) for a in range(mm))
+            ratios.append((Q, tstar, slope))
+    return best_nonCW, best_genuine, ncw_sat, (best_rec, ratios)
 
 def endpoint_derivative_check(rng, s, trials=200):
     """E_Q(k) = dQ/dtheta_k along the slice (tau follows the piecewise slice) at saturated facets."""
@@ -149,3 +160,8 @@ for s in (0.0, 0.5, 0.9, 0.99):
     b, bg, ncw, rec = search(s, rng)
     print(f'(2) slope bound s={s}: CW-saturated facet instances seen {ncw}; min over non-CW facets of Q/D '
           f'after hill-climb = {b:.2e}; same, excluding facets with a CW branch within 1e-3 (near-ties) = {bg:.2e}')
+    rat = rec[1]
+    small = [(Q, t, sl) for Q, t, sl in rat if Q < 1e-2]
+    print(f'    tie-proximity: of {len(rat)} hill-climbed configs, {len(small)} reach a non-CW facet value Q<1e-2; '
+          f'for these, (Q, smallest tie-tolerance t* exposing a CW-saturating branch, max slope):',
+          [(f'{Q:.1e}', None if t is None else f'{t:.1e}', f'{sl:.3f}') for Q, t, sl in sorted(small)[:8]])

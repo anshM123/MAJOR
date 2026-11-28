@@ -1,0 +1,9 @@
+d=3 z*=0.7: dS_ren/dl = 2.040816; from z^d coefficient -d*a_n = 2.040816; 1/z*^(d-1) = 2.040816
+d=3 z*=1.0: dS_ren/dl = 1.000000; from z^d coefficient -d*a_n = 1.000000; 1/z*^(d-1) = 1.000000
+d=3 z*=1.6: dS_ren/dl = 0.390625; from z^d coefficient -d*a_n = 0.390625; 1/z*^(d-1) = 0.390625
+d=4 z*=0.7: dS_ren/dl = 2.915452; from z^d coefficient -d*a_n = 2.915452; 1/z*^(d-1) = 2.915452
+d=4 z*=1.0: dS_ren/dl = 1.000000; from z^d coefficient -d*a_n = 1.000000; 1/z*^(d-1) = 1.000000
+d=4 z*=1.6: dS_ren/dl = 0.244141; from z^d coefficient -d*a_n = 0.244141; 1/z*^(d-1) = 0.244141
+d=5 z*=0.7: dS_ren/dl = 4.164931; from z^d coefficient -d*a_n = 4.164931; 1/z*^(d-1) = 4.164931
+d=5 z*=1.0: dS_ren/dl = 1.000000; from z^d coefficient -d*a_n = 1.000000; 1/z*^(d-1) = 1.000000
+d=5 z*=1.6: dS_ren/dl = 0.152588; from z^d coefficient -d*a_n = 0.152588; 1/z*^(d-1) = 0.152588

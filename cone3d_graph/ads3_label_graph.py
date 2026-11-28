@@ -124,6 +124,7 @@ def run(P, n, conv='C0', verbose=False, report_shadow=False):
     used = sorted(set().union(*gam.values()))
     # per geodesic sample labels
     edges = {}
+    ebyg = {}
     vid = {}
 
     def V(lab):
@@ -181,6 +182,8 @@ def run(P, n, conv='C0', verbose=False, report_shadow=False):
             e = (V(tuple(li)), V(tuple(lo)))
             e = tuple(sorted(e))
             edges[e] = edges.get(e, 0.0) + w[k]
+            comp = ebyg.setdefault(e, {})
+            comp[gij] = comp.get(gij, 0.0) + w[k]
         shadow_len += 0.0
     party = [V(tuple(int(i in U) for U in UN)) for i in range(n)]
     Ov = V(tuple(0 for U in UN))
@@ -191,6 +194,15 @@ def run(P, n, conv='C0', verbose=False, report_shadow=False):
         Tset = [party[i] for i in range(n) if i not in U] + [Ov]
         val, side = mincut(len(vid), edges, Sset, Tset)
         res[U] = (S[U], val)
+        if verbose and val < S[U] - 1e-6:
+            used_g = {}
+            for e, c in edges.items():
+                if (e[0] in side) != (e[1] in side):
+                    for gg, ww in ebyg[e].items():
+                        used_g[gg] = used_g.get(gg, 0.0) + ww
+            print('  U =', ''.join('ABCDE'[i] for i in sorted(U)), 'S =', round(S[U], 4), 'mincut =', round(val, 4),
+                  'gamma_U =', sorted(gam[U]), ' cut uses', {g: round(v, 3) for g, v in sorted(used_g.items())},
+                  ' full lengths', {g: round(L[g], 3) for g in used_g})
         worst = min(worst, val - S[U])
     return S, res, worst, shadow_info, gam
 
