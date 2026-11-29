@@ -40,7 +40,7 @@ def gstar_bisect(NN,DD,lo=0.5,hi=10):
     return lo,hi
 if __name__=='__main__':
     v=np.array([1,1j,0])/np.sqrt(2)
-    for n in range(2,int(sys.argv[1])+1):
+    for n in range(int(sys.argv[2]) if len(sys.argv)>2 else 2,int(sys.argv[1])+1):
         k=n-1; ghz=np.zeros(2**k); ghz[0]=ghz[-1]=1/np.sqrt(2)
         a=np.kron(v,ghz); dims=[3]+[2]*k
         NN,DD,first=forms(dims,a)
