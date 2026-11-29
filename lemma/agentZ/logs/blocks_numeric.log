@@ -1,0 +1,10 @@
+N=2 m=1 dim P_m=9: lambda_min(A_N|H_m) = 6.0000000000; asym(G A)=0.0e+00; |K v|=0.0e+00; coherent upper m[(5/2)^N-2^-N] = 6.0000; pair lower H(iv) = 6.0000
+N=2 m=2 dim P_m=45: lambda_min(A_N|H_m) = 12.0000000000; asym(G A)=0.0e+00; |K v|=6.7e-16; coherent upper m[(5/2)^N-2^-N] = 12.0000; pair lower H(iv) = 12.0000
+N=2 m=3 dim P_m=165: lambda_min(A_N|H_m) = 18.0000000000; asym(G A)=1.3e-15; |K v|=4.4e-15; coherent upper m[(5/2)^N-2^-N] = 18.0000; pair lower H(iv) = 18.0000
+N=2 m=4 dim P_m=495: lambda_min(A_N|H_m) = 24.0000000000; asym(G A)=1.3e-15; |K v|=6.4e-15; coherent upper m[(5/2)^N-2^-N] = 24.0000; pair lower H(iv) = 24.0000
+N=2 m=5 dim P_m=1287: lambda_min(A_N|H_m) = 30.0000000000; asym(G A)=2.7e-15; |K v|=1.7e-14; coherent upper m[(5/2)^N-2^-N] = 30.0000; pair lower H(iv) = 30.0000
+N=2 m=6 dim P_m=3003: lambda_min(A_N|H_m) = 36.0000000000; asym(G A)=2.7e-15; |K v|=2.1e-14; coherent upper m[(5/2)^N-2^-N] = 36.0000; pair lower H(iv) = 36.0000
+N=3 m=1 dim P_m=27: lambda_min(A_N|H_m) = 15.5000000000; asym(G A)=0.0e+00; |K v|=0.0e+00; coherent upper m[(5/2)^N-2^-N] = 15.5000; pair lower H(iv) = 15.5000
+N=3 m=2 dim P_m=378: lambda_min(A_N|H_m) = 30.0000000000; asym(G A)=0.0e+00; |K v|=1.4e-14; coherent upper m[(5/2)^N-2^-N] = 31.0000; pair lower H(iv) = 30.0000
+N=3 m=3 dim P_m=3654: lambda_min(A_N|H_m) = 45.5000000000; asym(G A)=1.3e-15; |K v|=3.3e-15; coherent upper m[(5/2)^N-2^-N] = 46.5000; pair lower H(iv) = 43.5000
+N=3 m=4 dim P_m=27405: lambda_min(A_N|H_m) = 60.0000000000; asym(G A)=1.3e-15; |K v|=1.1e-14; coherent upper m[(5/2)^N-2^-N] = 62.0000; pair lower H(iv) = 56.0000

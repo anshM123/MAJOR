@@ -1,1 +1,3 @@
 haar 0 raw margins [ 0.04813  0.01257 -0.     ]
+   beta=100  it=133  f=-0.021813  best lmin=0.016848  margins=[0.028162 0.054632 0.016848]  (1351s)
+haar 0 FINAL t3 >= 0.016848 margins [0.028162 0.054632 0.016848] nfev 142 time 1380s

@@ -1,0 +1,6 @@
+N=1: numerical min q_N(J)/||J||^2 = 1.000000e+00  (padding bound 2^(1-N) = 1.000000e+00, padded value 1.000000e+00, ratio min/2^(1-N) = 1.0000)
+N=2: numerical min q_N(J)/||J||^2 = -1.971241e-16  (padding bound 2^(1-N) = 5.000000e-01, padded value 5.000000e-01, ratio min/2^(1-N) = -0.0000)
+N=3: numerical min q_N(J)/||J||^2 = -5.226564e-17  (padding bound 2^(1-N) = 2.500000e-01, padded value 2.500000e-01, ratio min/2^(1-N) = -0.0000)
+N=4: numerical min q_N(J)/||J||^2 = -1.067874e-16  (padding bound 2^(1-N) = 1.250000e-01, padded value 1.250000e-01, ratio min/2^(1-N) = -0.0000)
+N=5: numerical min q_N(J)/||J||^2 = -1.232324e-16  (padding bound 2^(1-N) = 6.250000e-02, padded value 6.250000e-02, ratio min/2^(1-N) = -0.0000)
+N=6: numerical min q_N(J)/||J||^2 = 5.134415e-16  (padding bound 2^(1-N) = 3.125000e-02, padded value 3.125000e-02, ratio min/2^(1-N) = 0.0000)

@@ -1,0 +1,13 @@
+N=1 m=1: harmonic f=True, A f harmonic=True, R=2, formula=2, q_N(u^v)/|w|^4=1/2  PASS; control FAIL (as it should)
+N=1 m=2: harmonic f=True, A f harmonic=True, R=6, formula=6, q_N(u^v)/|w|^4=1/2  PASS; control FAIL (as it should)
+N=1 m=3: harmonic f=True, A f harmonic=True, R=12, formula=12, q_N(u^v)/|w|^4=1/2  PASS; control FAIL (as it should)
+N=1 m=4: harmonic f=True, A f harmonic=True, R=20, formula=20, q_N(u^v)/|w|^4=1/2  PASS; control FAIL (as it should)
+N=1 m=5: harmonic f=True, A f harmonic=True, R=30, formula=30, q_N(u^v)/|w|^4=1/2  PASS; control FAIL (as it should)
+N=2 m=1: harmonic f=True, A f harmonic=True, R=6, formula=6, q_N(u^v)/|w|^4=279/578  PASS; control FAIL (as it should)
+N=2 m=2: harmonic f=True, A f harmonic=True, R=53/4, formula=53/4, q_N(u^v)/|w|^4=5/16  PASS; control FAIL (as it should)
+N=2 m=3: harmonic f=True, A f harmonic=True, R=277/12, formula=277/12, q_N(u^v)/|w|^4=61/144  PASS; control FAIL (as it should)
+N=2 m=4: harmonic f=True, A f harmonic=True, R=12528/361, formula=12528/361, q_N(u^v)/|w|^4=161/361  PASS; control FAIL (as it should)
+N=3 m=1: harmonic f=True, A f harmonic=True, R=31/2, formula=31/2, q_N(u^v)/|w|^4=2689/8712  PASS; control FAIL (as it should)
+N=3 m=2: harmonic f=True, A f harmonic=True, R=1572/49, formula=1572/49, q_N(u^v)/|w|^4=53/196  PASS; control FAIL (as it should)
+N=3 m=3: harmonic f=True, A f harmonic=True, R=119153/2400, formula=119153/2400, q_N(u^v)/|w|^4=7553/28800  PASS; control FAIL (as it should)
+ALL PASS
