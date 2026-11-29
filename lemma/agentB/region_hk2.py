@@ -11,13 +11,13 @@ def step(d,n,restarts):
     h0=np.array([1.,0,0]); k0=np.zeros(3)
     lo,hi=0.,8.
     if ok(h0+hi*d[:3],k0+hi*d[3:],n,restarts): return hi
-    for _ in range(16):
+    for _ in range(10):
         mid=(lo+hi)/2
         if ok(h0+mid*d[:3],k0+mid*d[3:],n,restarts): lo=mid
         else: hi=mid
     return lo
-dirs=[rng.standard_normal(6) for _ in range(10)]
+dirs=[rng.standard_normal(6) for _ in range(6)]
 dirs=[d/np.linalg.norm(d) for d in dirs]
 for j,d in enumerate(dirs):
-    row=[step(d,n,[6,6,5,2][n]) for n in [0,1,2,3]]
+    row=[step(d,n,[6,6,4][n]) for n in [0,1,2]]
     print(j,np.round(d,3),np.round(row,4),flush=True)
