@@ -38,8 +38,17 @@ Target: q_k(½,C) = Σ_J (−½)^{|J|}‖Tr_J C‖² ≥ 0 for every rank-≤2 C
 - The optimised compression lemma survives every sharp test, but its margin at k = 4 is only 0.992. The adapted (top-2 eigenvector) choice is false.
 - Positivity region for per-copy weights: exactly the box [0,½]^k, so there is no weight trading between copies.
 
+## Agent X (finished): single-product certificates in 3⊗3
+- **Search:** non-covariant, D = 3, 4, 6, real and complex.
+- **Result:** it never reached Tr(Fσ) < 0. The infimum is 0, approached only at degenerate, nearly separable limits, with Tr F ≈ 0.25·√δ at margin δ.
+- **Proved:**
+  - Only condition (2c) can fail.
+  - Both maps must break transpose-CP.
+  - Twirl reduction: an NPT certificate exists iff a Clifford-covariant product certificates a Werner state with α < −1/3.
+  - No one-copy convex dual can prove the obstruction.
+- **Conjecture:** every single-product-certified 3⊗3 state is PPT.
+
 ## Running now
-- **X:** a non-covariant single-product Faisal certificate for some NPT state in 3⊗3. If found, that is NPT bound entanglement in the smallest dimension.
 - **Y:** Xiong's anchor-completion program at d = 3. If every anchor completes, EP_k follows; the question (Open Problem 1) is open even at k = 3.
 
 ## Ready for the GT cluster
