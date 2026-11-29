@@ -18,3 +18,4 @@ n=4 starts=8 seed=4 lam=2.0
   sign +1 thick: max s*r = 1.000000000000  (penalty at best 4.33e-17); spread of run values: min 1.000000, median 1.000000   [2s]
   sign -1 free : max s*r = 1.000000000000  (penalty at best 1.07e+00); spread of run values: min 1.000000, median 1.000000   [2s]
   sign -1 near : max s*r = 1.000000000000  (penalty at best 1.10e+00); spread of run values: min 1.000000, median 1.000000   [3s]
+  sign -1 thick: max s*r = 0.496363076226  (penalty at best 1.31e-02); spread of run values: min 0.475228, median 0.475348   [13s]

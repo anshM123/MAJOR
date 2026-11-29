@@ -1,3 +1,4 @@
 setup 1s
 wt_0.1 k=4 torus dim 7; 357 rep1 sectors (max 152), 419 rep2 sectors (max 203)  (setup 9s)
 wt_0.1 raw margins [-0.01239 -0.09121 -0.     ]
+   beta=100 best=-0.012071 margins=[-0.002237  0.011763 -0.012071] (108s)
