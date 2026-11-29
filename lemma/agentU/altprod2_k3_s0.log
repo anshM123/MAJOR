@@ -1,0 +1,5 @@
+k3 s0 eps0.0 it 0 lmin(rho^G)=0.055578 Tr(F rho)=0.16673 t=353s
+k3 s0 eps0.0 it 1 lmin(rho^G)=0.055578 Tr(F rho)=0.16673 t=538s
+k3 s0 eps0.0 best 0.055578
+
+[exited with code 0]

@@ -69,8 +69,10 @@ Exact verification (`make_twirl_cert.py d α out.json`, then `verify_sum.py out.
 Controls:
 - `verify_sum.py` rejects a copy with one Q entry perturbed, failing (2b) and (2d).
 - It rejects a copy with the wrong α, failing P0.
-- `check_omega_twirl.py` **[num]**: at α = −1, G₁(z) has λ_min ≈ −3e−15 for 50 random complex z, and the witness
-  gives ⟨ψ|ρ^Γ|ψ⟩ = −2 < 0.
+- `check_omega_twirl.py` **[num]** (`omega_twirl.log`), at α = −1:
+  - G₁(z) has λ_min ≈ −3e−15 for 50 random complex z, and G₂(z) has λ_min ≈ −1e−14 for 2 random z.
+  - So Lemma 4's conclusion holds, at round-off level.
+  - The witness gives ⟨ψ|ρ^Γ|ψ⟩ = −2 < 0.
 
 **Verifier format.** `../verifier/verify.py` accepts only a single product (L, M), so it cannot hold a sum.
 `verify_sum.py` adds a `"terms": [{"weight", "L", "M"}]` field. It checks separability by construction: every weight
@@ -170,7 +172,15 @@ Known facts:
 
 ## 4. Single-product non-covariant search (heuristic)
 
-See the run log at the end of this file (filled in after the runs).
+`alt_prod2.py 3 0 0 2` **[num, heuristic; one start only]**:
+- Setup: middle dimension k = 3; start at the covariant point (b, e) = (−0.5, 1).
+- Each SDP block step takes about 3–5 min on this machine.
+- Result: the alternation is stationary at once. λ_min(ρ^Γ) = +0.0556 and Tr(Fρ) = +0.167, with no decrease after
+  2 sweeps (`altprod2_k3_s0.log`).
+- `alt_prod.py`, the slower first implementation, gives the same value at iteration 0.
+- This matches agentL's `alt.py` finding: the covariant optimum is a stationary point of the bilinear problem.
+- Not done: random or perturbed starts (eps > 0), and middle dimension k = 4.
+- This is **not** evidence either way about non-covariant single products. It is the obvious next computation.
 
 ## Scripts
 
@@ -181,4 +191,4 @@ See the run log at the end of this file (filled in after the runs).
 | `certs/*.json` | the d = 3 certificates at α = −17/50, −1/2 and −1 |
 | `check_omega_twirl.py` | numerical check of Lemma 4's G(z) ⪰ 0 for the counterexample, plus the distillability witness |
 | `stmtA.py` | SDP: maximal Bell fidelity of C(uu†) on 2⊗2 output, over certified C (none / PPT relaxation). The value is 1, consistent with §1 |
-| `alt_prod.py` | alternating search for a single-product NPT 3⊗3 certificate |
+| `alt_prod.py`, `alt_prod2.py` | alternating search for a single-product NPT 3⊗3 certificate (`alt_prod2.py` uses sparse index maps); log in `altprod2_k3_s0.log` |
