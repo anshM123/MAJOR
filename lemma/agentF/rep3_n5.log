@@ -1,0 +1,34 @@
+n=5: 269 orbits (5 isotropy-zero), 3.0s
+  built 112 PSD blocks (max size 243) in 12.4s
+===============================================================================
+                                     CVXPY                                     
+                                     v1.9.3                                    
+===============================================================================
+(CVXPY) Nov 29 08:26:37 AM: Your problem has 269 variables, 266136 constraints, and 0 parameters.
+(CVXPY) Nov 29 08:26:37 AM: It is compliant with the following grammars: DCP, DQCP
+(CVXPY) Nov 29 08:26:37 AM: DCP verification time: 0.0081 seconds.
+(CVXPY) Nov 29 08:26:37 AM: Expression tree has 9 nodes.
+(CVXPY) Nov 29 08:26:37 AM: (If you need to solve this problem multiple times, but with different data, consider using parameters.)
+(CVXPY) Nov 29 08:26:37 AM: CVXPY will first compile your problem; then, it will invoke a numerical solver to obtain a solution.
+(CVXPY) Nov 29 08:26:37 AM: Your problem is compiled with the CPP canonicalization backend.
+-------------------------------------------------------------------------------
+                                  Compilation                                  
+-------------------------------------------------------------------------------
+(CVXPY) Nov 29 08:26:37 AM: Compiling problem (target solver=CLARABEL).
+(CVXPY) Nov 29 08:26:37 AM: Reduction chain: Dcp2Cone -> CvxAttr2Constr -> ExactCone2Cone -> EliminateZeroSized -> ConeMatrixStuffing -> CLARABEL
+(CVXPY) Nov 29 08:26:37 AM: Applying reduction Dcp2Cone
+(CVXPY) Nov 29 08:26:37 AM: Applying reduction CvxAttr2Constr
+(CVXPY) Nov 29 08:26:37 AM: Applying reduction ExactCone2Cone
+(CVXPY) Nov 29 08:26:37 AM: Applying reduction EliminateZeroSized
+(CVXPY) Nov 29 08:26:37 AM: Applying reduction ConeMatrixStuffing
+(CVXPY) Nov 29 08:27:27 AM: Applying reduction CLARABEL
+(CVXPY) Nov 29 08:27:36 AM: Finished problem compilation (took 5.966e+01 seconds).
+-------------------------------------------------------------------------------
+                                Numerical solver                               
+-------------------------------------------------------------------------------
+(CVXPY) Nov 29 08:27:36 AM: Invoking solver CLARABEL  to obtain a solution.
+/bin/bash: line 20:  5570 Killed                  python3 rep3.py 5 -v
+
+real	1m29.366s
+user	0m49.105s
+sys	0m43.391s

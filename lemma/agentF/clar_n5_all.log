@@ -1,0 +1,7 @@
+n=5: 269 orbits (5 isotropy-zero), 3.2s
+  built 112 PSD blocks (max size 243) in 11.6s
+/bin/bash: line 1:  6368 Killed                  python3 rep3_clar.py 5 all
+
+real	0m30.688s
+user	0m24.570s
+sys	0m11.980s

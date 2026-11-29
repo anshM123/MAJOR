@@ -1,0 +1,6 @@
+n=4: 89 orbits (4 isotropy-zero), 0.2s
+  built 70 PSD blocks (max size 81) in 0.5s
+witness Q = -127/1264; 9 pinned degree-4 orbits; Q recomputed from pins = -0.100475
+all blocks          : (-0.0019162557411653283, 'AlmostSolved')
+charge-1 (z z zbar) : (-0.0017094322342953619, 'AlmostSolved')
+charge-3 (z z z)    : (-0.0, 'NumericalError')
