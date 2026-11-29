@@ -1,0 +1,304 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{25}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Van~Raamsdonk}(2010)}]{VanRaamsdonk:2010pw}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Van~Raamsdonk}},\ }\bibfield  {title} {\bibinfo {title} {Building up
+  spacetime with quantum entanglement},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {Gen. Relativ. Gravit.}\ }\textbf {\bibinfo {volume}
+  {42}},\ \bibinfo {pages} {2323} (\bibinfo {year} {2010})},\ \Eprint
+  {https://arxiv.org/abs/1005.3035} {1005.3035} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Maldacena}\ and\ \citenamefont
+  {Susskind}(2013)}]{Maldacena:2013xja}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Maldacena}}\ and\ \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Susskind}},\ }\bibfield  {title} {\bibinfo {title} {Cool horizons for
+  entangled black holes},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Fortschr. Phys.}\ }\textbf {\bibinfo {volume} {61}},\ \bibinfo
+  {pages} {781} (\bibinfo {year} {2013})},\ \Eprint
+  {https://arxiv.org/abs/1306.0533} {1306.0533} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ryu}\ and\ \citenamefont
+  {Takayanagi}(2006)}]{Ryu:2006bv}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Ryu}}\ and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Takayanagi}},\ }\bibfield  {title} {\bibinfo {title} {Holographic derivation
+  of entanglement entropy from {AdS/CFT}},\ }\href@noop {} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo
+  {volume} {96}},\ \bibinfo {pages} {181602} (\bibinfo {year} {2006})},\
+  \Eprint {https://arxiv.org/abs/hep-th/0603001} {hep-th/0603001} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Hubeny}\ \emph {et~al.}(2007)\citenamefont {Hubeny},
+  \citenamefont {Rangamani},\ and\ \citenamefont {Takayanagi}}]{Hubeny:2007xt}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.~E.}\ \bibnamefont
+  {Hubeny}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Rangamani}},\
+  and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Takayanagi}},\
+  }\bibfield  {title} {\bibinfo {title} {A covariant holographic entanglement
+  entropy proposal},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal}
+  {J. High Energy Phys.}\ }\textbf {\bibinfo {volume} {07}},\ \bibinfo {pages}
+  {062}},\ \Eprint {https://arxiv.org/abs/0705.0016} {0705.0016} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Bao}\ \emph {et~al.}(2015)\citenamefont {Bao},
+  \citenamefont {Nezami}, \citenamefont {Ooguri}, \citenamefont {Stoica},
+  \citenamefont {Sully},\ and\ \citenamefont {Walter}}]{Bao:2015bfa}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Bao}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Nezami}},
+  \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Ooguri}}, \bibinfo
+  {author} {\bibfnamefont {B.}~\bibnamefont {Stoica}}, \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Sully}},\ and\ \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Walter}},\ }\bibfield  {title} {\bibinfo
+  {title} {The holographic entropy cone},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo {volume}
+  {09}},\ \bibinfo {pages} {130}},\ \Eprint {https://arxiv.org/abs/1505.07839}
+  {1505.07839} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Brill}(1996)}]{Brill:1995jv}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~R.}\ \bibnamefont
+  {Brill}},\ }\bibfield  {title} {\bibinfo {title} {Multi-black-hole geometries
+  in (2+1)-dimensional gravity},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {53}},\
+  \bibinfo {pages} {4133} (\bibinfo {year} {1996})},\ \Eprint
+  {https://arxiv.org/abs/gr-qc/9511022} {gr-qc/9511022} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Krasnov}(2000)}]{Krasnov:2000zq}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Krasnov}},\ }\bibfield  {title} {\bibinfo {title} {Holography and {R}iemann
+  surfaces},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Adv.
+  Theor. Math. Phys.}\ }\textbf {\bibinfo {volume} {4}},\ \bibinfo {pages}
+  {929} (\bibinfo {year} {2000})},\ \Eprint
+  {https://arxiv.org/abs/hep-th/0005106} {hep-th/0005106} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Skenderis}\ and\ \citenamefont {van
+  Rees}(2011)}]{Skenderis:2009ju}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Skenderis}}\ and\ \bibinfo {author} {\bibfnamefont {B.~C.}\ \bibnamefont
+  {van Rees}},\ }\bibfield  {title} {\bibinfo {title} {Holography and wormholes
+  in 2+1 dimensions},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Commun. Math. Phys.}\ }\textbf {\bibinfo {volume} {301}},\
+  \bibinfo {pages} {583} (\bibinfo {year} {2011})},\ \Eprint
+  {https://arxiv.org/abs/0912.2090} {0912.2090} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Balasubramanian}\ \emph {et~al.}(2014)\citenamefont
+  {Balasubramanian}, \citenamefont {Hayden}, \citenamefont {Maloney},
+  \citenamefont {Marolf},\ and\ \citenamefont
+  {Ross}}]{Balasubramanian:2014hda}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Balasubramanian}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Hayden}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Maloney}},
+  \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Marolf}},\ and\ \bibinfo
+  {author} {\bibfnamefont {S.~F.}\ \bibnamefont {Ross}},\ }\bibfield  {title}
+  {\bibinfo {title} {Multiboundary wormholes and holographic entanglement},\
+  }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Class. Quantum
+  Grav.}\ }\textbf {\bibinfo {volume} {31}},\ \bibinfo {pages} {185015}
+  (\bibinfo {year} {2014})},\ \Eprint {https://arxiv.org/abs/1406.2663}
+  {1406.2663} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Almheiri}\ \emph {et~al.}(2015)\citenamefont
+  {Almheiri}, \citenamefont {Dong},\ and\ \citenamefont
+  {Harlow}}]{Almheiri:2014lwa}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Almheiri}}, \bibinfo {author} {\bibfnamefont {X.}~\bibnamefont {Dong}},\
+  and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Harlow}},\
+  }\bibfield  {title} {\bibinfo {title} {Bulk locality and quantum error
+  correction in {AdS/CFT}},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo {volume} {04}},\
+  \bibinfo {pages} {163}},\ \Eprint {https://arxiv.org/abs/1411.7041}
+  {1411.7041} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mess}(2007)}]{Mess:2007}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Mess}},\ }\bibfield  {title} {\bibinfo {title} {Lorentz spacetimes of
+  constant curvature},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Geom. Dedicata}\ }\textbf {\bibinfo {volume} {126}},\ \bibinfo
+  {pages} {3} (\bibinfo {year} {2007})},\ \Eprint
+  {https://arxiv.org/abs/0706.1570} {0706.1570} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Maxfield}(2015)}]{Maxfield:2014kra}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Maxfield}},\ }\bibfield  {title} {\bibinfo {title} {Entanglement entropy in
+  three dimensional gravity},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo {volume} {04}},\
+  \bibinfo {pages} {031}},\ \Eprint {https://arxiv.org/abs/1412.0687}
+  {1412.0687} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Palesi}(2022)}]{Palesi:2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Palesi}},\ }\href@noop {} {\bibinfo {title} {Trace systoles and sink
+  constant}} (\bibinfo {year} {2022}),\ \Eprint
+  {https://arxiv.org/abs/2201.09088} {2201.09088} \BibitemShut {NoStop}%
+\bibitem [{SM()}]{SM}%
+  \BibitemOpen
+  \href@noop {} {}\bibinfo {note} {See Supplemental Material for complete
+  proofs, the explicit constructions, the numerical certificates, and the
+  precise hypotheses of each statement}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Marolf}\ \emph {et~al.}(2015)\citenamefont {Marolf},
+  \citenamefont {Maxfield}, \citenamefont {Peach},\ and\ \citenamefont
+  {Ross}}]{Marolf:2015vma}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Marolf}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Maxfield}},
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Peach}},\ and\ \bibinfo
+  {author} {\bibfnamefont {S.~F.}\ \bibnamefont {Ross}},\ }\bibfield  {title}
+  {\bibinfo {title} {Hot multiboundary wormholes from bipartite entanglement},\
+  }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Class. Quantum
+  Grav.}\ }\textbf {\bibinfo {volume} {32}},\ \bibinfo {pages} {215006}
+  (\bibinfo {year} {2015})},\ \Eprint {https://arxiv.org/abs/1506.04128}
+  {1506.04128} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Faulkner}\ \emph {et~al.}(2013)\citenamefont
+  {Faulkner}, \citenamefont {Lewkowycz},\ and\ \citenamefont
+  {Maldacena}}]{Faulkner:2013ana}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Faulkner}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Lewkowycz}},\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Maldacena}},\ }\bibfield  {title} {\bibinfo {title} {Quantum corrections to
+  holographic entanglement entropy},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo {volume}
+  {11}},\ \bibinfo {pages} {074}},\ \Eprint {https://arxiv.org/abs/1307.2892}
+  {1307.2892} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Engelhardt}\ and\ \citenamefont
+  {Wall}(2015)}]{Engelhardt:2014gca}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Engelhardt}}\ and\ \bibinfo {author} {\bibfnamefont {A.~C.}\ \bibnamefont
+  {Wall}},\ }\bibfield  {title} {\bibinfo {title} {Quantum extremal surfaces:
+  holographic entanglement entropy beyond the classical regime},\ }\href@noop
+  {} {\bibfield  {journal} {\bibinfo  {journal} {J. High Energy Phys.}\
+  }\textbf {\bibinfo {volume} {01}},\ \bibinfo {pages} {073}},\ \Eprint
+  {https://arxiv.org/abs/1408.3203} {1408.3203} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Akers}\ \emph {et~al.}(2020)\citenamefont {Akers},
+  \citenamefont {Engelhardt}, \citenamefont {Penington},\ and\ \citenamefont
+  {Usatyuk}}]{Akers:2019lzs}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Akers}}, \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Engelhardt}},
+  \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Penington}},\ and\
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Usatyuk}},\ }\bibfield
+  {title} {\bibinfo {title} {Quantum maximin surfaces},\ }\href@noop {}
+  {\bibfield  {journal} {\bibinfo  {journal} {J. High Energy Phys.}\ }\textbf
+  {\bibinfo {volume} {08}},\ \bibinfo {pages} {140}},\ \Eprint
+  {https://arxiv.org/abs/1912.02799} {1912.02799} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mann}\ and\ \citenamefont
+  {Ross}(1993)}]{Mann:1992ar}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~B.}\ \bibnamefont
+  {Mann}}\ and\ \bibinfo {author} {\bibfnamefont {S.~F.}\ \bibnamefont
+  {Ross}},\ }\bibfield  {title} {\bibinfo {title} {Gravitationally collapsing
+  dust in (2+1)-dimensions},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {47}},\ \bibinfo
+  {pages} {3319} (\bibinfo {year} {1993})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Jafferis}\ \emph {et~al.}(2016)\citenamefont
+  {Jafferis}, \citenamefont {Lewkowycz}, \citenamefont {Maldacena},\ and\
+  \citenamefont {Suh}}]{Jafferis:2015del}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~L.}\ \bibnamefont
+  {Jafferis}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Lewkowycz}},
+  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Maldacena}},\ and\
+  \bibinfo {author} {\bibfnamefont {S.~J.}\ \bibnamefont {Suh}},\ }\bibfield
+  {title} {\bibinfo {title} {Relative entropy equals bulk relative entropy},\
+  }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {J. High Energy
+  Phys.}\ }\textbf {\bibinfo {volume} {06}},\ \bibinfo {pages} {004}},\ \Eprint
+  {https://arxiv.org/abs/1512.06431} {1512.06431} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bousso}\ \emph {et~al.}(2020)\citenamefont {Bousso},
+  \citenamefont {Chandrasekaran}, \citenamefont {Rath},\ and\ \citenamefont
+  {Shahbazi-Moghaddam}}]{Bousso:2020yxi}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Bousso}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Chandrasekaran}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Rath}},\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Shahbazi-Moghaddam}},\ }\bibfield  {title} {\bibinfo {title} {Gravity dual
+  of {C}onnes cocycle flow},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {102}},\ \bibinfo
+  {pages} {066008} (\bibinfo {year} {2020})},\ \Eprint
+  {https://arxiv.org/abs/2007.00230} {2007.00230} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Krasnov}\ and\ \citenamefont
+  {Schlenker}(2008)}]{Krasnov:2008}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Krasnov}}\ and\ \bibinfo {author} {\bibfnamefont {J.-M.}\ \bibnamefont
+  {Schlenker}},\ }\bibfield  {title} {\bibinfo {title} {On the renormalized
+  volume of hyperbolic 3-manifolds},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {Commun. Math. Phys.}\ }\textbf {\bibinfo {volume}
+  {279}},\ \bibinfo {pages} {637} (\bibinfo {year} {2008})},\ \Eprint
+  {https://arxiv.org/abs/math/0607081} {math/0607081} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Giovannini}(2025)}]{Giovannini:2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Giovannini}},\ }\href@noop {} {\bibinfo {title} {Adapted renormalized volume
+  for hyperbolic 3-manifolds with compressible boundary}} (\bibinfo {year}
+  {2025}),\ \Eprint {https://arxiv.org/abs/2507.19291} {2507.19291}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Maloney}\ and\ \citenamefont
+  {Witten}(2010)}]{Maloney:2007ud}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Maloney}}\ and\ \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Witten}},\ }\bibfield  {title} {\bibinfo {title} {Quantum gravity partition
+  functions in three dimensions},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo {volume}
+  {02}},\ \bibinfo {pages} {029}},\ \Eprint {https://arxiv.org/abs/0712.0155}
+  {0712.0155} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Stanford}\ and\ \citenamefont
+  {Yan}(2025)}]{Stanford:2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Stanford}}\ and\ \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Yan}},\
+  }\href@noop {} {\bibinfo {title} {Cusps in 3d gravity}} (\bibinfo {year}
+  {2025}),\ \Eprint {https://arxiv.org/abs/2510.19920} {2510.19920}
+  \BibitemShut {NoStop}%
+\end{thebibliography}%

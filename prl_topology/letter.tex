@@ -1,0 +1,104 @@
+\documentclass[aps,prl,twocolumn,superscriptaddress,nofootinbib,amsmath,amssymb]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{bm}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\begin{document}
+
+\title{Entanglement has a topological price in three-dimensional gravity}
+
+\author{Ansh Mishra}
+\affiliation{[Affiliation]}
+\author{Aryan Senthilkumar}
+\affiliation{[Affiliation]}
+
+\date{\today}
+
+\begin{abstract}
+Entanglement between black holes is carried by the spacetime that connects them. We show that in three-dimensional gravity this connection has a topological price. A time-symmetric wormhole joining several black holes whose pairs are uncorrelated must contain a number of handles that grows linearly with their entropy. A wormhole that evolves in time stores the same entanglement with no handles at all, and positive-energy matter can stand in for handles at a fixed exchange rate. In four dimensions the constraint disappears.
+\end{abstract}
+
+\maketitle
+
+\textit{Introduction}---Holography has taught us that the geometry of spacetime is tied to the entanglement of the quantum state that describes it~\cite{VanRaamsdonk:2010pw,Maldacena:2013xja}. Through the Ryu--Takayanagi (RT) formula and its covariant generalization by Hubeny, Rangamani and Takayanagi (HRT), the entropy of a region is the area of the smallest surface that splits the bulk~\cite{Ryu:2006bv,Hubeny:2007xt}. Two black holes whose interiors are joined by a wormhole are entangled, and the more they are entangled the larger the throat that joins them~\cite{Maldacena:2013xja}.
+
+Much of what is known about this relation is organized by the holographic entropy cone, the set of entropy vectors that geometry can produce~\cite{Bao:2015bfa}. The cone is deliberately coarse. Its realizations are allowed to change the bulk topology and to rescale all entropies at will, so it cannot tell us how much geometry a given pattern of entanglement actually needs. This Letter asks a sharper question: for a fixed pattern of entanglement at a fixed Newton constant, how many handles must the connecting spacetime have?
+
+Multiboundary wormholes in three-dimensional gravity make the question precise~\cite{Brill:1995jv,Krasnov:2000zq,Skenderis:2009ju,Balasubramanian:2014hda}. Here we show that the answer depends sharply on whether the geometry is allowed to evolve in time. A time-reflection-symmetric wormhole must pay for entanglement with topology, at a rate we compute. A wormhole that evolves in time does not pay at all, and matter can pay instead of topology. In four spacetime dimensions the price disappears altogether.
+
+\textit{Black holes with uncorrelated pairs}---Consider four black holes, labeled $R$, $A$, $B$ and $C$, each with entropy $S$, joined behind their horizons by a single connected spacetime. We ask that every pair of black holes carry twice the entropy of one black hole, so that no two of them share any mutual information at leading order. In units where the anti-de Sitter (AdS) radius is one, and writing $H=6S/c$ with $c=3/2G$ the central charge, the entropies are
+\begin{equation}
+\frac{6}{c}\,S(U)=H\,\min\{|U|,\,4-|U|\},
+\label{eq:star}
+\end{equation}
+where $|U|$ counts the black holes in a subset $U$. This pattern is the familiar one of quantum secret sharing~\cite{Almheiri:2014lwa}: any one black hole can be erased and its entanglement with the reference $R$ recovered from the remaining two.
+
+We compare two classes of geometry. A \emph{static} wormhole has a moment of time-reflection symmetry, a totally geodesic slice on which every entropy is a minimal length; we do not assume a global timelike Killing field. A \emph{time-dependent} wormhole has no such slice. In both classes we fix the Newton constant, the cosmological constant, and the number of asymptotic regions. Vacuum solutions of three-dimensional gravity are quotients of AdS$_3$ and are labeled by two hyperbolic surfaces, one for each chirality~\cite{Mess:2007}. The entropy of a union of black holes is the average of the two hyperbolic lengths of a common curve, minimized over curves~\cite{Maxfield:2014kra}. Static wormholes are those for which the two surfaces coincide.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.84\textwidth]{fig/fig1_concept.pdf}
+\caption{Three ways to store the same entanglement. Four black holes (dark disks) share the entropy pattern of Eq.~\eqref{eq:star}. Left: a time-symmetric vacuum wormhole needs a number of handles that grows linearly with the entropy per black hole. Middle: a wormhole that evolves in time stores the same entanglement with no handles. Right: a time-symmetric wormhole filled with positive-energy matter also needs no handles; in the area budget of Eq.~\eqref{eq:budget} one handle counts the same as matter of energy $c/3$.}
+\label{fig:concept}
+\end{figure*}
+
+\textit{Static wormholes need handles}---The pattern of Eq.~\eqref{eq:star} is easy to realize statically when the black holes are small. For a static wormhole with no handles, the four horizons bound a hyperbolic four-holed sphere. By a theorem of Palesi on the shortest curves of such surfaces~\cite{Palesi:2022}, the pattern can be realized without handles exactly when $H\le H_c=2.4573\ldots$, which is $S/c\le0.41$.
+
+Above this scale the static geometry runs out of room, and it is instructive to see why. Remove from the slice the regions bounded by each black hole's minimal surface. What remains is a compact hyperbolic surface whose boundary has total length close to $4H$. Because no two black holes share mutual information, the cheapest way to separate any pair is to go around them; any shortcut through the middle would lower a pair entropy below $2H$. This forces a band of fixed width to fit inside the remaining surface along its entire boundary. But in a static vacuum slice the curvature is fixed, and the Gauss--Bonnet theorem fixes its total area at $2\pi(2g+2)$ for a surface with $g$ handles and four boundaries. A band of length $4H$ and fixed width cannot fit unless $g$ grows with $H$.
+
+Making this quantitative~\cite{SM}, we find that a static realization must have
+\begin{equation}
+g\;\ge\;\Big\lceil \frac{H}{6\,\operatorname{arsinh}\!\big[\tfrac12\tanh(H/2)\big]}\Big\rceil-1 .
+\label{eq:lower}
+\end{equation}
+The bound is sharp at the small end: it reproduces Palesi's threshold $H_c$ exactly, from area alone. At large entropy it gives $g\gtrsim0.346\,H$. Explicit static wormholes, built as finite covers of small examples, show that about $0.40\,H$ handles always suffice. The minimum number of handles is therefore linear in the entropy, and our bounds fix its slope to within about fifteen percent [Fig.~\ref{fig:genus}]. At small scales we can pin it down: one handle suffices up to at least $H=5.03$ and is excluded above $H=5.740$, and at $H=10$ exactly three handles are needed. The linear growth of static topology with horizon size was anticipated qualitatively in studies of hot multiboundary wormholes~\cite{Marolf:2015vma}; here it becomes a sharp statement about the entanglement itself.
+
+\textit{Letting the wormhole evolve}---Time dependence removes the cost entirely. Take a static four-holed sphere and apply a Dehn twist about one interior curve to only one of its two chiral copies. Both copies keep the same horizons and the same black hole masses, and the exterior angular momenta vanish. Every curve that crosses the twisted region becomes long on one side, so the average length of any internal shortcut exceeds $2H$, while the curves around individual black holes are untouched. A twist of fixed size, independent of $H$, is enough. The resulting spacetime has no moment of time symmetry, contains no handles, and reproduces Eq.~\eqref{eq:star} exactly for every $H$~\cite{SM}. What a static geometry achieves with topology, an evolving one achieves with motion.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig/fig2_genus.pdf}
+\caption{The topological price of the entanglement pattern of Eq.~\eqref{eq:star}. (a) Minimum number of handles in a static vacuum wormhole, bracketed by the universal lower bound of Eq.~\eqref{eq:lower} (dashed) and by explicit constructions (solid). Time-dependent wormholes need none (blue). (b) The small-entropy region. Static wormholes need no handles up to $6S/c=2.457$, and at least two above $5.740$.}
+\label{fig:genus}
+\end{figure}
+
+\textit{A budget for entanglement}---The argument above is not special to four black holes or to the pattern of Eq.~\eqref{eq:star}. For any static wormhole with $n$ black holes, let $T$ be the sum of their entropies and $D$ the sum of all pairwise mutual informations, both in units of $c/6$. We prove~\cite{SM} that
+\begin{equation}
+T-K\,D\;\le\;2\pi(2g-2+n)\;+\;\lambda\,8\pi G\,E_{\rm m},
+\label{eq:budget}
+\end{equation}
+where $E_{\rm m}$ is the proper energy of matter on the time-symmetric slice, assumed to have subcritical density $8\pi G\rho<1$, and $K$ is a universal constant. We prove the inequality with $\lambda=\sqrt2$ and expect $\lambda=1$ to be sharp. The right-hand side is the area of the wormhole's interior: by Gauss--Bonnet and the Hamiltonian constraint, each handle contributes $4\pi$ and matter of energy $E_{\rm m}$ contributes $8\pi G E_{\rm m}$. In this budget one handle is worth exactly $1/2G=c/3$ of matter energy. The left-hand side is the entanglement that has to fit inside.
+
+Equation~\eqref{eq:budget} holds for every entropy vector and every number of black holes. Correlations are not forbidden; each unit of mutual information simply relaxes the requirement by a bounded amount, so the price of topology survives in states that are only approximately uncorrelated. It also survives quantum corrections. If the bulk entropy that corrects the RT formula~\cite{Faulkner:2013ana,Engelhardt:2014gca} is uniformly bounded, the quantum entropies satisfy Eq.~\eqref{eq:budget} up to a shift of order $1/c$. This holds even when the minimizing surfaces jump between topological classes, because the inequality constrains values and not minimizers~\cite{Akers:2019lzs}.
+
+The matter term is not a formality. Pressureless dust gives an exact solution in which every point of the slice evolves with the same scale factor,
+\begin{equation}
+ds^2=-dt^2+\cos^2\!t\;h,\qquad 8\pi G\rho=\frac{1+\kappa}{\cos^2 t},
+\end{equation}
+for any complete two-metric $h$ with curvature $-1\le\kappa<0$. Where $\kappa=-1$ the geometry is exactly AdS$_3$ and joins smoothly onto the black hole exteriors, so the dust stays hidden behind the horizons, much as in the collapsing dust of Ref.~\cite{Mann:1992ar}. Choosing $h$ as a stretched copy of a small static example realizes Eq.~\eqref{eq:star} with no handles at any $H$, with the same exterior masses as the vacuum solutions. The price is paid in energy: the peak density must approach the critical value $8\pi G\rho=1$, at which matter cancels the curvature of the cosmological constant [Fig.~\ref{fig:matter}]. Conversely, matter whose density stays below a fixed fraction of that critical value cannot remove the linear growth of topology.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig/fig3_matter.pdf}
+\caption{Matter can replace handles. Peak density needed for a time-symmetric wormhole with no handles to realize Eq.~\eqref{eq:star}: an explicit dust solution (solid) and a lower bound valid for any positive-energy matter of subcritical density (dashed). Both approach the critical density at large entropy.}
+\label{fig:matter}
+\end{figure}
+
+\textit{Preparing the state}---A natural worry is that the time-dependent wormhole might not be the geometry dual to any state one can actually prepare. We address this directly. Prepare a state of four conformal field theories by a Euclidean path integral over a surface with four circular boundaries, half of a genus-three surface, chosen so that its dual is a static four-holed sphere whose interior curves are pinched. Then act on the joint system $RA$ with its own modular flow, $\rho_{RA}^{\,is}$. This unitary leaves every single-black-hole density matrix, and the density matrices of $RA$ and $BC$, exactly unchanged. In the bulk it twists the two chiral copies of the geometry in opposite directions~\cite{Jafferis:2015del,Bousso:2020yxi}, producing the time-dependent wormhole described above.
+
+For the preparation to be meaningful, the static seed must dominate the gravitational path integral. Using recent bounds on the renormalized volume of hyperbolic three-manifolds~\cite{Krasnov:2008,Giovannini:2025}, we show~\cite{SM} that the seed has lower action than every other smooth real filling of the same boundary, by a gap that grows without bound as the interior curves are pinched. The sum over these fillings diverges, just as in the genus-one partition function of Maloney and Witten~\cite{Maloney:2007ud}, but the divergent family lies entirely above the gap. Under the standard regularization of that sum~\cite{Maloney:2007ud,Stanford:2025}, and with no complex saddles below the gap, the seed dominates. The state produced by the flow has a bounded mutual information between $RA$ and $BC$, and Eq.~\eqref{eq:budget} still forces any static realization of it to carry a number of handles growing linearly in $H$.
+
+\textit{Four dimensions}---It is natural to ask whether the price of topology persists in higher dimensions. It does not. In four spacetime dimensions a static slice is only required to have constant scalar curvature, and Gauss--Bonnet no longer fixes its volume. We construct time-symmetric vacuum initial data with toroidal black brane ends in which a cross section of the horizon can change its shape at constant area, with no cost in energy: one circle grows while the other shrinks. Inserting such a neck behind each horizon realizes the four-dimensional analogue of Eq.~\eqref{eq:star} at every entropy with one fixed spatial topology, while holding the shape of every boundary torus and every black hole mass fixed~\cite{SM}. The interior volume can be made arbitrarily large without changing anything an outside observer can measure. The rigidity found above is therefore a genuinely three-dimensional effect, rooted in the fact that a two-dimensional slice has no shape to spare.
+
+\textit{Discussion}---Entanglement fixes more than areas. In three-dimensional gravity it fixes a budget, and topology, matter and time dependence are three different ways of meeting it. A static vacuum wormhole must spend handles, at a rate linear in the entropy; matter can substitute at $c/3$ per handle; and a wormhole that is allowed to evolve spends nothing. The holographic entropy cone cannot see any of this, because it allows topology and scale to change freely.
+
+Several questions remain open. The slope of the linear law is fixed to within fifteen percent, and the matter coefficient $\lambda$ in Eq.~\eqref{eq:budget} is known only to lie between its expected value $1$ and the proved value $\sqrt2$. The dominance of the prepared state rests on the standard regularization of the sum over three-dimensional geometries, which is not yet a theorem. Finally, the four-dimensional counterexample uses time-symmetric data; whether a price of topology returns for strictly stationary black holes, or for other matter content, is left for future work.
+
+\begin{acknowledgments}
+[Acknowledgments.]
+\end{acknowledgments}
+
+\bibliography{refs}
+
+\end{document}
