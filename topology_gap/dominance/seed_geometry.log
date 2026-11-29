@@ -1,0 +1,109 @@
+funnel conformal height  int_0^inf drho/cosh rho = 1.570796326794896619231321691639751442098584699687552910487472296153908203143104499314017412671058533991074043256641153323546922304775291115862679704064240558725142051350969260552779822311474477465191  (pi/2 = 1.570796326794896619231321691639751442098584699687552910487472296153908203143104499314017412671058533991074043256641153323546922304775291115862679704064240558725142051350969260552779822311474477465191 )
+
+=== s = 0.5
+t=10: closure err 1.2e-182; cuffs {'R': '1.59e-9', 'A': '1.59e-9', 'B': '1.59e-9', 'C': '1.59e-9'} (H - Hpred)
+  seam RA: len=       0.5 w=  2.08463 l_Y<=  6.1654 (pi^2/w=4.7345) claimed<=6.995 [claim hyp ok: True]
+  seam BC: len=       0.5 w=  2.08463 l_Y<=  6.1654 (pi^2/w=4.7345) claimed<=6.995 [claim hyp ok: True]
+  seam RB: len=   4.54e-5 w=  11.4482 l_Y<= 0.91311 (pi^2/w=0.86211) claimed<=1.2737 [claim hyp ok: True]
+  seam RC: len=   4.54e-5 w=  11.4482 l_Y<= 0.91311 (pi^2/w=0.86211) claimed<=1.2737 [claim hyp ok: True]
+  seam AB: len=   4.54e-5 w=  11.4482 l_Y<= 0.91311 (pi^2/w=0.86211) claimed<=1.2737 [claim hyp ok: True]
+  seam AC: len=   4.54e-5 w=  11.4482 l_Y<= 0.91311 (pi^2/w=0.86211) claimed<=1.2737 [claim hyp ok: True]
+  l_max bound = 6.1654;  collar => non-P curves >= 1 needs l_max <= 2.8: False
+t=20: closure err 8.8e-166; cuffs {'R': '3.29e-18', 'A': '3.29e-18', 'B': '3.29e-18', 'C': '3.29e-18'} (H - Hpred)
+  seam RA: len=       0.5 w=  2.08463 l_Y<=  6.1654 (pi^2/w=4.7345) claimed<=6.995 [claim hyp ok: True]
+  seam BC: len=       0.5 w=  2.08463 l_Y<=  6.1654 (pi^2/w=4.7345) claimed<=6.995 [claim hyp ok: True]
+  seam RB: len=  2.061e-9 w=  21.4482 l_Y<= 0.47469 (pi^2/w=0.46016) claimed<=0.67987 [claim hyp ok: True]
+  seam RC: len=  2.061e-9 w=  21.4482 l_Y<= 0.47469 (pi^2/w=0.46016) claimed<=0.67987 [claim hyp ok: True]
+  seam AB: len=  2.061e-9 w=  21.4482 l_Y<= 0.47469 (pi^2/w=0.46016) claimed<=0.67987 [claim hyp ok: True]
+  seam AC: len=  2.061e-9 w=  21.4482 l_Y<= 0.47469 (pi^2/w=0.46016) claimed<=0.67987 [claim hyp ok: True]
+  l_max bound = 6.1654;  collar => non-P curves >= 1 needs l_max <= 2.8: False
+t=40: closure err 1.28e-130; cuffs {'R': '1.4e-35', 'A': '1.4e-35', 'B': '1.4e-35', 'C': '1.4e-35'} (H - Hpred)
+  seam RA: len=       0.5 w=  2.08463 l_Y<=  6.1654 (pi^2/w=4.7345) claimed<=6.995 [claim hyp ok: True]
+  seam BC: len=       0.5 w=  2.08463 l_Y<=  6.1654 (pi^2/w=4.7345) claimed<=6.995 [claim hyp ok: True]
+  seam RB: len= 4.248e-18 w=  41.4482 l_Y<= 0.24201 (pi^2/w=0.23812) claimed<=0.35181 [claim hyp ok: True]
+  seam RC: len= 4.248e-18 w=  41.4482 l_Y<= 0.24201 (pi^2/w=0.23812) claimed<=0.35181 [claim hyp ok: True]
+  seam AB: len= 4.248e-18 w=  41.4482 l_Y<= 0.24201 (pi^2/w=0.23812) claimed<=0.35181 [claim hyp ok: True]
+  seam AC: len= 4.248e-18 w=  41.4482 l_Y<= 0.24201 (pi^2/w=0.23812) claimed<=0.35181 [claim hyp ok: True]
+  l_max bound = 6.1654;  collar => non-P curves >= 1 needs l_max <= 2.8: False
+t=80: closure err 4.95e-61; cuffs {'R': '2.52e-70', 'A': '2.52e-70', 'B': '2.52e-70', 'C': '2.52e-70'} (H - Hpred)
+  seam RA: len=       0.5 w=  2.08463 l_Y<=  6.1654 (pi^2/w=4.7345) claimed<=6.995 [claim hyp ok: True]
+  seam BC: len=       0.5 w=  2.08463 l_Y<=  6.1654 (pi^2/w=4.7345) claimed<=6.995 [claim hyp ok: True]
+  seam RB: len= 1.805e-35 w=  81.4482 l_Y<= 0.12218 (pi^2/w=0.12118) claimed<=0.17903 [claim hyp ok: True]
+  seam RC: len= 1.805e-35 w=  81.4482 l_Y<= 0.12218 (pi^2/w=0.12118) claimed<=0.17903 [claim hyp ok: True]
+  seam AB: len= 1.805e-35 w=  81.4482 l_Y<= 0.12218 (pi^2/w=0.12118) claimed<=0.17903 [claim hyp ok: True]
+  seam AC: len= 1.805e-35 w=  81.4482 l_Y<= 0.12218 (pi^2/w=0.12118) claimed<=0.17903 [claim hyp ok: True]
+  l_max bound = 6.1654;  collar => non-P curves >= 1 needs l_max <= 2.8: False
+
+=== s = 0.1
+t=10: closure err 1.4e-181; cuffs {'R': '1.71e-9', 'A': '1.71e-9', 'B': '1.71e-9', 'C': '1.71e-9'} (H - Hpred)
+  seam RA: len=       0.1 w=  3.68909 l_Y<=  3.1368 (pi^2/w=2.6754) claimed<=3.9527 [claim hyp ok: True]
+  seam BC: len=       0.1 w=  3.68909 l_Y<=  3.1368 (pi^2/w=2.6754) claimed<=3.9527 [claim hyp ok: True]
+  seam RB: len=   4.54e-5 w=  11.3888 l_Y<= 0.91517 (pi^2/w=0.86661) claimed<=1.2804 [claim hyp ok: True]
+  seam RC: len=   4.54e-5 w=  11.3888 l_Y<= 0.91517 (pi^2/w=0.86661) claimed<=1.2804 [claim hyp ok: True]
+  seam AB: len=   4.54e-5 w=  11.3888 l_Y<= 0.91517 (pi^2/w=0.86661) claimed<=1.2804 [claim hyp ok: True]
+  seam AC: len=   4.54e-5 w=  11.3888 l_Y<= 0.91517 (pi^2/w=0.86661) claimed<=1.2804 [claim hyp ok: True]
+  l_max bound = 3.1368;  collar => non-P curves >= 1 needs l_max <= 2.8: False
+t=20: closure err 4.0e-164; cuffs {'R': '3.53e-18', 'A': '3.53e-18', 'B': '3.53e-18', 'C': '3.53e-18'} (H - Hpred)
+  seam RA: len=       0.1 w=  3.68909 l_Y<=  3.1368 (pi^2/w=2.6754) claimed<=3.9527 [claim hyp ok: True]
+  seam BC: len=       0.1 w=  3.68909 l_Y<=  3.1368 (pi^2/w=2.6754) claimed<=3.9527 [claim hyp ok: True]
+  seam RB: len=  2.061e-9 w=  21.3888 l_Y<= 0.47521 (pi^2/w=0.46144) claimed<=0.68176 [claim hyp ok: True]
+  seam RC: len=  2.061e-9 w=  21.3888 l_Y<= 0.47521 (pi^2/w=0.46144) claimed<=0.68176 [claim hyp ok: True]
+  seam AB: len=  2.061e-9 w=  21.3888 l_Y<= 0.47521 (pi^2/w=0.46144) claimed<=0.68176 [claim hyp ok: True]
+  seam AC: len=  2.061e-9 w=  21.3888 l_Y<= 0.47521 (pi^2/w=0.46144) claimed<=0.68176 [claim hyp ok: True]
+  l_max bound = 3.1368;  collar => non-P curves >= 1 needs l_max <= 2.8: False
+t=40: closure err 3.11e-129; cuffs {'R': '1.5e-35', 'A': '1.5e-35', 'B': '1.5e-35', 'C': '1.5e-35'} (H - Hpred)
+  seam RA: len=       0.1 w=  3.68909 l_Y<=  3.1368 (pi^2/w=2.6754) claimed<=3.9527 [claim hyp ok: True]
+  seam BC: len=       0.1 w=  3.68909 l_Y<=  3.1368 (pi^2/w=2.6754) claimed<=3.9527 [claim hyp ok: True]
+  seam RB: len= 4.248e-18 w=  41.3888 l_Y<= 0.24214 (pi^2/w=0.23846) claimed<=0.35232 [claim hyp ok: True]
+  seam RC: len= 4.248e-18 w=  41.3888 l_Y<= 0.24214 (pi^2/w=0.23846) claimed<=0.35232 [claim hyp ok: True]
+  seam AB: len= 4.248e-18 w=  41.3888 l_Y<= 0.24214 (pi^2/w=0.23846) claimed<=0.35232 [claim hyp ok: True]
+  seam AC: len= 4.248e-18 w=  41.3888 l_Y<= 0.24214 (pi^2/w=0.23846) claimed<=0.35232 [claim hyp ok: True]
+  l_max bound = 3.1368;  collar => non-P curves >= 1 needs l_max <= 2.8: False
+t=80: closure err 1.19e-59; cuffs {'R': '2.71e-70', 'A': '2.71e-70', 'B': '2.71e-70', 'C': '2.71e-70'} (H - Hpred)
+  seam RA: len=       0.1 w=  3.68909 l_Y<=  3.1368 (pi^2/w=2.6754) claimed<=3.9527 [claim hyp ok: True]
+  seam BC: len=       0.1 w=  3.68909 l_Y<=  3.1368 (pi^2/w=2.6754) claimed<=3.9527 [claim hyp ok: True]
+  seam RB: len= 1.805e-35 w=  81.3888 l_Y<= 0.12222 (pi^2/w=0.12126) claimed<=0.17916 [claim hyp ok: True]
+  seam RC: len= 1.805e-35 w=  81.3888 l_Y<= 0.12222 (pi^2/w=0.12126) claimed<=0.17916 [claim hyp ok: True]
+  seam AB: len= 1.805e-35 w=  81.3888 l_Y<= 0.12222 (pi^2/w=0.12126) claimed<=0.17916 [claim hyp ok: True]
+  seam AC: len= 1.805e-35 w=  81.3888 l_Y<= 0.12222 (pi^2/w=0.12126) claimed<=0.17916 [claim hyp ok: True]
+  l_max bound = 3.1368;  collar => non-P curves >= 1 needs l_max <= 2.8: False
+
+=== s = 0.001
+t=10: closure err 4.66e-177; cuffs {'R': '1.72e-9', 'A': '1.72e-9', 'B': '1.72e-9', 'C': '1.72e-9'} (H - Hpred)
+  seam RA: len=     0.001 w=  8.29405 l_Y<=  1.2813 (pi^2/w=1.19) claimed<=1.7581 [claim hyp ok: True]
+  seam BC: len=     0.001 w=  8.29405 l_Y<=  1.2813 (pi^2/w=1.19) claimed<=1.7581 [claim hyp ok: True]
+  seam RB: len=   4.54e-5 w=  11.3863 l_Y<= 0.91526 (pi^2/w=0.8668) claimed<=1.2807 [claim hyp ok: True]
+  seam RC: len=   4.54e-5 w=  11.3863 l_Y<= 0.91526 (pi^2/w=0.8668) claimed<=1.2807 [claim hyp ok: True]
+  seam AB: len=   4.54e-5 w=  11.3863 l_Y<= 0.91526 (pi^2/w=0.8668) claimed<=1.2807 [claim hyp ok: True]
+  seam AC: len=   4.54e-5 w=  11.3863 l_Y<= 0.91526 (pi^2/w=0.8668) claimed<=1.2807 [claim hyp ok: True]
+  l_max bound = 1.2813;  collar => non-P curves >= 1 needs l_max <= 2.8: True
+t=20: closure err 7.11e-160; cuffs {'R': '3.54e-18', 'A': '3.54e-18', 'B': '3.54e-18', 'C': '3.54e-18'} (H - Hpred)
+  seam RA: len=     0.001 w=  8.29405 l_Y<=  1.2813 (pi^2/w=1.19) claimed<=1.7581 [claim hyp ok: True]
+  seam BC: len=     0.001 w=  8.29405 l_Y<=  1.2813 (pi^2/w=1.19) claimed<=1.7581 [claim hyp ok: True]
+  seam RB: len=  2.061e-9 w=  21.3863 l_Y<= 0.47523 (pi^2/w=0.46149) claimed<=0.68184 [claim hyp ok: True]
+  seam RC: len=  2.061e-9 w=  21.3863 l_Y<= 0.47523 (pi^2/w=0.46149) claimed<=0.68184 [claim hyp ok: True]
+  seam AB: len=  2.061e-9 w=  21.3863 l_Y<= 0.47523 (pi^2/w=0.46149) claimed<=0.68184 [claim hyp ok: True]
+  seam AC: len=  2.061e-9 w=  21.3863 l_Y<= 0.47523 (pi^2/w=0.46149) claimed<=0.68184 [claim hyp ok: True]
+  l_max bound = 1.2813;  collar => non-P curves >= 1 needs l_max <= 2.8: True
+t=40: closure err 4.61e-125; cuffs {'R': '1.5e-35', 'A': '1.5e-35', 'B': '1.5e-35', 'C': '1.5e-35'} (H - Hpred)
+  seam RA: len=     0.001 w=  8.29405 l_Y<=  1.2813 (pi^2/w=1.19) claimed<=1.7581 [claim hyp ok: True]
+  seam BC: len=     0.001 w=  8.29405 l_Y<=  1.2813 (pi^2/w=1.19) claimed<=1.7581 [claim hyp ok: True]
+  seam RB: len= 4.248e-18 w=  41.3863 l_Y<= 0.24214 (pi^2/w=0.23848) claimed<=0.35234 [claim hyp ok: True]
+  seam RC: len= 4.248e-18 w=  41.3863 l_Y<= 0.24214 (pi^2/w=0.23848) claimed<=0.35234 [claim hyp ok: True]
+  seam AB: len= 4.248e-18 w=  41.3863 l_Y<= 0.24214 (pi^2/w=0.23848) claimed<=0.35234 [claim hyp ok: True]
+  seam AC: len= 4.248e-18 w=  41.3863 l_Y<= 0.24214 (pi^2/w=0.23848) claimed<=0.35234 [claim hyp ok: True]
+  l_max bound = 1.2813;  collar => non-P curves >= 1 needs l_max <= 2.8: True
+t=80: closure err 1.37e-55; cuffs {'R': '2.71e-70', 'A': '2.71e-70', 'B': '2.71e-70', 'C': '2.71e-70'} (H - Hpred)
+  seam RA: len=     0.001 w=  8.29405 l_Y<=  1.2813 (pi^2/w=1.19) claimed<=1.7581 [claim hyp ok: True]
+  seam BC: len=     0.001 w=  8.29405 l_Y<=  1.2813 (pi^2/w=1.19) claimed<=1.7581 [claim hyp ok: True]
+  seam RB: len= 1.805e-35 w=  81.3863 l_Y<= 0.12222 (pi^2/w=0.12127) claimed<=0.17917 [claim hyp ok: True]
+  seam RC: len= 1.805e-35 w=  81.3863 l_Y<= 0.12222 (pi^2/w=0.12127) claimed<=0.17917 [claim hyp ok: True]
+  seam AB: len= 1.805e-35 w=  81.3863 l_Y<= 0.12222 (pi^2/w=0.12127) claimed<=0.17917 [claim hyp ok: True]
+  seam AC: len= 1.805e-35 w=  81.3863 l_Y<= 0.12222 (pi^2/w=0.12127) claimed<=0.17917 [claim hyp ok: True]
+  l_max bound = 1.2813;  collar => non-P curves >= 1 needs l_max <= 2.8: True
+
+Gap condition pi^3/l_max > 6 pi^3 + 2 C3  <=>  l_max < 1/(6 + 2 C3/pi^3).
+  C3=    0: need l_max < 0.1667  ->  s < ~ 10^-25.39
+  C3=   10: need l_max < 0.1505  ->  s < ~ 10^-28.15
+  C3=  100: need l_max < 0.08032  ->  s < ~ 10^-53.04
+  C3= 1000: need l_max < 0.01418  ->  s < ~ 10^-301.9
