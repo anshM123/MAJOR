@@ -79,3 +79,4 @@ Problem n=4 obj=Qp iso=False pt=all: f=3415, rank A=3415, Dt=17704, beta residua
     pd it 22  pobj -1.89941450e-03  dobj -1.93132407e-03  mu 2.3e-08  pinf 4.7e-10  dinf 1.6e-08  (1864s)
     pd it 23  pobj -1.90736223e-03  dobj -1.91003577e-03  mu 3.3e-09  pinf 3.5e-11  dinf 2.3e-08  (1948s)
     pd it 24  pobj -1.90869039e-03  dobj -1.90634925e-03  mu 5.0e-10  pinf 3.2e-12  dinf 6.5e-08  (2031s)
+    pd it 25  pobj -1.90886288e-03  dobj -1.90422855e-03  mu 7.8e-11  pinf 3.5e-13  dinf 1.7e-07  (2116s)
