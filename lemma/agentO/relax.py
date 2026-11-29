@@ -75,8 +75,8 @@ class Relaxation:
             grp = [s + tuple(p_ + x for x in t) for s in itertools.permutations(range(p_))
                    for t in itertools.permutations(range(r - p_))]
             # projector average over left and right group actions = (avg left)(avg right)
-            mats_l = [sum(self.left_perm(l, g) for g in grp) / len(grp) for l in range(self.L)]
-            mats_r = [sum(self.right_perm(l, g) for g in grp) / len(grp) for l in range(self.L)]
+            mats_l = [[self.left_perm(l, g) for l in range(self.L)] for g in grp]
+            mats_r = [[self.right_perm(l, g) for l in range(self.L)] for g in grp]
             self.inv_mats[fam] = (grp, mats_l, mats_r)
         # transpose map per factor
         self.tr_mats = [rep.map_matrix(f, f, lambda X: X.T) for f in self.fac]
@@ -90,8 +90,10 @@ class Relaxation:
             ml = []; mr = []
             for l, f in enumerate(self.fac3):
                 n = self.ns[l]
-                ml.append(sum(rep.map_matrix(f, f, (lambda Vp: (lambda X: Vp @ X))(rep.perm_op(n, g))) for g in grp) / len(grp))
-                mr.append(sum(rep.map_matrix(f, f, (lambda Vp: (lambda X: X @ Vp.T))(rep.perm_op(n, g))) for g in grp) / len(grp))
+                ml.append([rep.map_matrix(f, f, (lambda Vp: (lambda X: Vp @ X))(rep.perm_op(n, g))) for g in grp])
+                mr.append([rep.map_matrix(f, f, (lambda Vp: (lambda X: X @ Vp.T))(rep.perm_op(n, g))) for g in grp])
+            ml = [[ml[l][gi] for l in range(self.L)] for gi in range(len(grp))]
+            mr = [[mr[l][gi] for l in range(self.L)] for gi in range(len(grp))]
             self.inv3[fam] = (ml, mr)
 
     def fams3(self):
@@ -113,15 +115,24 @@ class Relaxation:
             out += T.transpose(axes); cnt += 1
         return out / cnt
 
+    @staticmethod
+    def group_avg(matlist, T):
+        if len(matlist) == 1:
+            return T
+        out = np.zeros_like(T)
+        for mats in matlist:
+            out += apply_kron(mats, T)
+        return out / len(matlist)
+
     def proj_inv_family(self, fam, T):
         grp, ml, mr = self.inv_mats[fam]
-        T = apply_kron(ml, T); T = apply_kron(mr, T)
+        T = self.group_avg(ml, T); T = self.group_avg(mr, T)
         T = 0.5 * (T + apply_kron(self.tr_mats, T))
         return self.sym_sites(T)
 
     def proj_inv_3(self, fam, T):
         ml, mr = self.inv3[fam]
-        T = apply_kron(ml, T); T = apply_kron(mr, T)
+        T = self.group_avg(ml, T); T = self.group_avg(mr, T)
         T = 0.5 * (T + apply_kron(self.tr_mats3, T))
         return self.sym_sites(T)
 
