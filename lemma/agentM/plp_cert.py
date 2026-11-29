@@ -15,6 +15,7 @@ def certify(k,j,tg,label):
     for i in np.argsort(-lam):
         if lam[i]>1e-9: print('    y=%.6f'%lam[i], names[i], np.round(Rw[i],5))
     print('    bound multipliers', np.round(res.upper.marginals,6), np.round(res.lower.marginals,6))
-k=int(sys.argv[1])
-for j in range(1,k):
+if __name__=='__main__':
+  k=int(sys.argv[1])
+  for j in range(1,k):
     certify(k,j,[0.0],'inputs I1,I2,I3,M2(0),EP3')
