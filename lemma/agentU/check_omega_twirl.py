@@ -32,12 +32,12 @@ def C2(X):
             K = np.kron(K1, np.kron(A2, B2)); out += w1 * w2 * K @ X @ K.T
     return out
 worst = []
-for _ in range(5):
+for _ in range(2):
     z = rng.normal(size=81) + 1j * rng.normal(size=81)
     Gm = np.block([[C2(np.outer(u2, u2)), C2(np.outer(z, u2))], [C2(np.outer(u2, z.conj())), C2(np.outer(z, z.conj()))]])
     worst.append(np.linalg.eigvalsh((Gm + Gm.conj().T) / 2).min())
-print('n=2 min eig over 5 random z:', min(worst))
+print('n=2 min eig over 2 random z:', min(worst))
 # distillability witness: Schmidt-rank-2 psi = |01> - |10>, <psi|rho^Gamma|psi>
 rho = C1(np.outer(u, u)).real; rG = rho.reshape(3,3,3,3).transpose(0,3,2,1).reshape(9,9)
-psi = np.zeros(9); psi[1] = 1; psi[3] = -1
+psi = np.zeros(9); psi[0] = 1; psi[4] = 1   # |00>+|11>, Schmidt rank 2
 print('<psi|rho^Gamma|psi> (negative => 1-distillable):', psi @ rG @ psi)

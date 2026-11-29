@@ -1,0 +1,5 @@
+k=3 mode=pair pqeq=False unit=False nstart=2 n=24
+ r(C): min 0.5148 median 0.5823 max 0.6344; frac full local rank 3 at all copies 1.00
+ lemma holds (best<=r): 1.0000   worst gap max(best-r) = -2.702e-01
+ adapted-only starts holds: 1.0000   worst adapted gap = -2.702e-01
+ mean best/r ratio: 0.462
