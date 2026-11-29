@@ -110,3 +110,25 @@ decomposition on W_tw (A, B ⪰ 0, primal infeasibility 2e−16), with c·x = �
 in this family that is PPT across every single-site cut has t > −1.909e−3. By the twist equivalence the value of the
 full PPT problem is the same number (the twisted problem is a relaxation, and adding c(I − P) recovers it up to
 strictness).
+| **Q⁻_4\|z\|⁴ mod (zᵀz) (= Q_4): PPT across every single-site cut** | **+5.8e−8** (pinf 1e−12) | **+6.2e−9** (dinf 5.9e−8) | **0: a PPT certificate exists** |
+
+**The explicit PPT certificate of Q_4 (four replicas).** Take the twisted-problem certificate Ŷ (all replica-trivial
+and replica-sign blocks PD, from the interior-point dual) and add 100·(I − P). It is PSD, satisfies the identity to
+dinf 5.9e−8, and the minimum eigenvalues of its partial transposes are:
+
+| λ | PT site (j) | min eig of Γ_s(Ŷ) | min eig of Γ_s(Ŷ + 100(I − P)) |
+|---|---|---|---|
+| 2222 | 0 (j=2) | −12.9 | +2.7e−9 |
+| 2221 | 0 (j=2) | −17.9 | +6.4e−8 |
+| 2221 | 3 (j=1) | −17.9 | +0.315 |
+| 2211 | 0 (j=2) | −25.1 | +2.3e−8 |
+| 2211 | 2 (j=1) | −25.8 | +1.03 |
+| 2111 | 0 (j=2) | −19.9 | +0.080 |
+| 2111 | 1 (j=1) | −16.9 | +1.08 |
+| 1111 | 0 (j=1) | −11.0 | +0.727 |
+
+(c = 10 is not enough; c ≥ 100 saturates, as the Schur-complement argument predicts.) So **Q_4 has a four-replica
+certificate that is PPT across every single-site cut**, in particular across 123|4. The j = 1 cuts, where G's
+three-replica defect sat, now have slack of order 1. The binding cuts are the j = 2 ones, which touch 0. Since
+S₄-averaging preserves "PPT across every single site", this is a statement about honest certificates, not about
+the symmetrised relaxation.

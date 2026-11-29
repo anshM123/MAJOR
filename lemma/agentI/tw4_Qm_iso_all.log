@@ -72,3 +72,24 @@ Problem n=4 obj=Qm iso=True pt=all: f=3305, rank A=3305, Dt=17704, beta residual
     pd it 15  pobj +4.29089904e-04  dobj -2.03430897e-04  mu 1.5e-06  pinf 2.5e-07  dinf 8.4e-09  (1513s)
     pd it 16  pobj +2.42049299e-04  dobj -9.70006033e-05  mu 4.9e-07  pinf 5.9e-08  dinf 2.9e-09  (1610s)
     pd it 17  pobj +1.08094406e-04  dobj -2.87447075e-05  mu 1.4e-07  pinf 1.0e-08  dinf 1.6e-08  (1697s)
+    pd it 18  pobj +3.09228114e-05  dobj -8.10976480e-06  mu 3.5e-08  pinf 2.2e-09  dinf 2.4e-08  (1783s)
+    pd it 19  pobj +1.10448488e-05  dobj -1.82807789e-06  mu 1.2e-08  pinf 6.7e-10  dinf 1.6e-08  (1870s)
+    pd it 20  pobj +3.77316183e-06  dobj -3.41888048e-07  mu 3.6e-09  pinf 1.8e-10  dinf 3.2e-08  (1950s)
+    pd it 21  pobj +1.76275890e-06  dobj -6.24493977e-08  mu 1.6e-09  pinf 6.8e-11  dinf 1.1e-07  (2032s)
+    pd it 22  pobj +4.20483646e-07  dobj +4.10511181e-09  mu 3.7e-10  pinf 1.5e-11  dinf 1.2e-07  (2118s)
+    pd it 23  pobj +5.83313625e-08  dobj +6.20761648e-09  mu 4.6e-11  pinf 1.2e-12  dinf 5.9e-08  (2204s)
+    pd it 24  pobj +1.37470693e-08  dobj +6.73445744e-10  mu 1.0e-11  pinf 2.1e-13  dinf 1.7e-07  (2318s)
+    pd it 25  pobj +2.75052264e-09  dobj -2.40425735e-08  mu 2.0e-12  pinf 3.7e-14  dinf 4.9e-07  (2403s)
+    pd it 26  pobj +2.59984090e-10  dobj -4.25439712e-08  mu 1.7e-13  pinf 2.7e-15  dinf 7.1e-07  (2501s)
+    pd it 27  pobj +6.28865293e-11  dobj -4.15348310e-08  mu 2.6e-14  pinf 4.5e-16  dinf 7.6e-07  (2638s)
+    pd it 28  pobj +3.71446762e-11  dobj -4.76911489e-08  mu 7.7e-15  pinf 1.6e-16  dinf 7.7e-07  (2788s)
+    stop: no progress
+TWIST n=4 lams=2222,2221,2211,2111,1111 obj=Qm iso=1 pt=all: moment (upper bound) 5.83313625e-08  certificate 6.20761648e-09  pinf 1.2e-12 dinf 5.9e-08  (2888s)
+  lam (2, 2, 2, 2) site 0: min eig Gamma(Y + c(I-P)) for c=0,1,10,1e2,1e3,1e4: -1.29e+01 -1.15e+01 2.67e-09 2.67e-09 2.67e-09 2.67e-09
+  lam (2, 2, 2, 1) site 0: min eig Gamma(Y + c(I-P)) for c=0,1,10,1e2,1e3,1e4: -1.79e+01 -1.65e+01 -5.59e+00 6.42e-08 6.42e-08 6.42e-08
+  lam (2, 2, 2, 1) site 3: min eig Gamma(Y + c(I-P)) for c=0,1,10,1e2,1e3,1e4: -1.79e+01 -1.65e+01 -4.82e+00 3.15e-01 3.15e-01 3.15e-01
+  lam (2, 2, 1, 1) site 0: min eig Gamma(Y + c(I-P)) for c=0,1,10,1e2,1e3,1e4: -2.51e+01 -2.37e+01 -1.09e+01 2.33e-08 2.33e-08 2.33e-08
+  lam (2, 2, 1, 1) site 2: min eig Gamma(Y + c(I-P)) for c=0,1,10,1e2,1e3,1e4: -2.58e+01 -2.44e+01 -1.16e+01 1.03e+00 1.03e+00 1.03e+00
+  lam (2, 1, 1, 1) site 0: min eig Gamma(Y + c(I-P)) for c=0,1,10,1e2,1e3,1e4: -1.99e+01 -1.79e+01 -5.63e+00 8.03e-02 8.03e-02 8.03e-02
+  lam (2, 1, 1, 1) site 1: min eig Gamma(Y + c(I-P)) for c=0,1,10,1e2,1e3,1e4: -1.69e+01 -1.55e+01 -4.16e+00 1.08e+00 1.08e+00 1.08e+00
+  lam (1, 1, 1, 1) site 0: min eig Gamma(Y + c(I-P)) for c=0,1,10,1e2,1e3,1e4: -1.10e+01 -9.58e+00 -2.43e+00 7.27e-01 7.27e-01 7.27e-01
