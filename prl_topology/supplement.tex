@@ -1,0 +1,888 @@
+\documentclass[aps,prd,onecolumn,superscriptaddress,nofootinbib,amsmath,amssymb,10pt]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{bm}
+\usepackage{amsthm}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thetable}{S\arabic{table}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\renewcommand{\thetheorem}{S\arabic{theorem}}
+
+\newcommand{\arsinh}{\operatorname{arsinh}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\newcommand{\artanh}{\operatorname{artanh}}
+\newcommand{\Area}{\operatorname{Area}}
+\newcommand{\st}[1]{\textnormal{\textsc{[#1]}}}
+
+\begin{document}
+
+\title{Supplemental Material for ``Entanglement has a topological price in three-dimensional gravity''}
+
+\author{Ansh Mishra}
+\affiliation{[Affiliation]}
+\author{Aryan Senthilkumar}
+\affiliation{[Affiliation]}
+
+\maketitle
+
+\noindent This Supplemental Material (SM) contains the proofs, constructions and numerical certificates behind the Letter. Equations (1)--(4) and Figs.~1--3 refer to the Letter; equations, statements, figures and tables here carry the prefix S. Every result is labeled by its status:
+\st{proved} (a complete argument is given here or in the cited literature);
+\st{certified} (computer-assisted: an explicit surface together with a complete enumeration of all closed geodesics below a rigorous length cutoff, in floating-point arithmetic whose rounding error is many orders of magnitude below the stated margins);
+\st{numerical} (evidence from optimization, not a proof);
+\st{conditional} (proved under hypotheses stated explicitly).
+Code is available from the authors on request. Table~\ref{tab:map} lists where each claim of the Letter is supported.
+
+\begin{table}[h]
+\caption{Claims of the Letter and where they are supported in this SM.}
+\label{tab:map}
+\begin{ruledtabular}
+\begin{tabular}{p{0.52\textwidth}p{0.17\textwidth}p{0.23\textwidth}}
+Claim in the Letter & Location & Status\\ \hline
+HRT entropy as the average of two chiral lengths & Sec.~\ref{sec:setup}, Prop.~\ref{prop:hrt} & proved \\
+Budget, Eq.~(1), vacuum ($K=85+40\sqrt2$) & Thm.~\ref{thm:vac} & proved \\
+Budget, Eq.~(1), with matter ($K=2501$) & Thm.~\ref{thm:matter} & proved for $D=0$; for $D>0$ rests on Lemmas~\ref{lem:lag1}--\ref{lem:lag2} \\
+Exact area budget $2\pi(2g-2+n)+8\pi G E_{\rm m}$ & Lemma~\ref{lem:gb} & proved \\
+Quantum stability, shift of order $1/c$ & Lemma~\ref{lem:quantum} & proved (given its hypotheses) \\
+$g\ge H/\pi-1$ for the star & Cor.~\ref{cor:star1} & proved \\
+Eq.~(3) and its large-$H$ slope $0.346$ & Thm.~\ref{thm:capB}, Cor.~\ref{cor:eq3} & proved \\
+$H_c=2.4573\ldots$, $S/c\le0.41$ & Thm.~\ref{thm:palesi} & proved \\
+About $0.40\,H$ handles suffice; slope fixed to $\approx15\%$; Fig.~2 upper staircase & Cor.~\ref{cor:upper}, Props.~\ref{prop:g1}--\ref{prop:g2} & certified \\
+One handle up to at least $H=5.03$; excluded above $5.740$ & Prop.~\ref{prop:g1}, Thm.~\ref{thm:capB} & certified / proved \\
+At $H=10$ exactly three handles & Cor.~\ref{cor:exact} & lower proved, upper certified \\
+Fixed relative twist realizes Eq.~(2) at genus zero & Thms.~\ref{thm:collar}, \ref{thm:fixed} & proved \\
+Dust solution, Eq.~(4), hidden dust, Cauchy property & Prop.~\ref{prop:dust} & proved \\
+Genus-zero realization of Eq.~(2) with dust; Fig.~3 curves & Prop.~\ref{prop:rescale}, Sec.~\ref{sec:qmin} & proved \\
+Subcritical matter cannot remove linear growth & Cor.~\ref{cor:converse} & proved \\
+Modular flow preserves the marginals & Lemma~\ref{lem:modular} & proved \\
+Seed beats every other real smooth filling & Thm.~\ref{thm:gap} & proved (constant not explicit) \\
+Divergence of the sum over fillings & Prop.~\ref{prop:diverge} & proved \\
+Preparation of the time-dependent wormhole & Prop.~\ref{prop:prep} & conditional on A1--A3 \\
+Four-dimensional constant-area neck and construction & Thm.~\ref{thm:4d} & proved \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+
+
+%======================================================================
+\section{Setup and conventions}
+\label{sec:setup}
+
+\paragraph*{Units and entropies.} We set $L_{\rm AdS}=1$ and $c=3/2G$. For a union $U$ of complete boundaries (black holes) we write
+\begin{equation}
+E(U)=4G\,S(U)=\frac{6}{c}S(U),\qquad h_i=E(i),\qquad T=\sum_i h_i,\qquad d_{ij}=h_i+h_j-E(ij)\ge0,\qquad D=\sum_{i<j}d_{ij}.
+\label{eq:defs}
+\end{equation}
+Thus $T$ and $D$ are the total black hole entropy and the total pairwise mutual information, both in units of $c/6$. For the star of Eq.~(2), $E_H(U)=H\min\{|U|,n-|U|\}$ with $n=4$ and $H=6S/c$, so $T=4H$ and $D=0$. Lengths are in units of $L_{\rm AdS}$, so an RT surface of length $\ell$ has $E=\ell$.
+
+\paragraph*{The static class.} A \emph{static} wormhole is a smooth, connected, orientable solution with $n$ asymptotically AdS$_3$ boundaries and a moment of time-reflection symmetry, that is, a complete totally geodesic Cauchy slice $\Sigma$. We do not assume a global timelike Killing field. By the Hamiltonian constraint the Gauss curvature of $\Sigma$ is
+\begin{equation}
+\kappa=-1+8\pi G\rho ,
+\label{eq:hamc}
+\end{equation}
+with $\rho$ the energy density on $\Sigma$. In vacuum $\Sigma$ is a convex-cocompact hyperbolic surface of genus $g$ with $n$ funnels; its convex core $C_0$ has geodesic boundary and area $2\pi(2g-2+n)$. With matter we assume positive energy and subcritical density, $0\le8\pi G\rho<1$, so $-1\le\kappa<0$; that each end is exactly a hyperbolic funnel outside a compact set; and that $\Sigma$ is complete. Then the universal cover of $\Sigma$ is a Hadamard surface, every nonperipheral free homotopy class contains a unique closed geodesic, and the core $C_0$ bounded by the closed geodesics homotopic to the ends is convex. We write $E_{\rm m}=\int_\Sigma\rho\,dA$ for the matter energy on the symmetric slice; only $\int_{C_0}\rho\,dA\le E_{\rm m}$ enters the bounds.
+
+\paragraph*{Homology regions and RT on the static slice.} A homology region for $U$ is a closed set $W\subset\Sigma$ with rectifiable frontier that contains the ends in $U$ and no other end, with the funnels truncated far out. On the totally geodesic slice the RT prescription gives $E(U)=\min_W \ell(\partial W)$; minimizing frontiers are embedded geodesic multicurves, contained in $C_0$ since $\kappa<0$.
+
+\paragraph*{The time-dependent class.} Vacuum solutions with $n$ asymptotic boundaries and no time symmetry are quotients of an invisible domain in AdS$_3$ by a pair of convex-cocompact Fuchsian representations $(\rho_L,\rho_R)$ of the same surface group, equivalently a pair of marked hyperbolic surfaces $(X_L,X_R)$~\cite{Mess:2007,Bonsante:2011}. A simultaneous change of marking is a diffeomorphism; only the relative marking is physical. Static vacuum wormholes are those with $X_L=X_R$ as marked surfaces. For unions of complete boundaries,
+\begin{equation}
+E(U)=\min_{c\in\mathcal C(U)}\frac{\ell_{X_L}(c)+\ell_{X_R}(c)}{2},
+\label{eq:hrt}
+\end{equation}
+where $\mathcal C(U)$ is the set of embedded multicurves that form a homology cut for $U$ and both lengths are evaluated on the same cut~\cite{Maxfield:2014kra,GradoWhite:2025,Mazzoli:2023}. Minimizing $\ell_{X_L}$ and $\ell_{X_R}$ separately would give the wrong answer. We prove the realization of Eq.~\eqref{eq:hrt} by HRT geodesics on a common smooth Cauchy slice in Prop.~\ref{prop:hrt}. The exterior of boundary $i$ is a BTZ black hole whose left and right horizon lengths are $\ell_{X_L}(\partial_i)$ and $\ell_{X_R}(\partial_i)$; their mean is the mass and their difference the angular momentum. Equal left and right exterior lengths mean zero exterior spin.
+
+%======================================================================
+\section{The budget inequality in vacuum}
+\label{sec:vacuum}
+
+\begin{theorem}[Localized additive-deficit bound; \st{proved}]
+\label{thm:vac}
+Let $\Sigma$ be the time-symmetric slice of a static vacuum wormhole of genus $g$ with $n$ ends. With the notation of Eq.~\eqref{eq:defs},
+\begin{equation}
+T-(85+40\sqrt2)\,D\;\le\;2\pi(2g-2+n).
+\label{eq:vacbudget}
+\end{equation}
+\end{theorem}
+
+\begin{corollary}[\st{proved}]
+\label{cor:star1}
+For the star, $T=4H$, $D=0$ and $n=4$, so $g\ge H/\pi-1$. For the near-star with $E(i)=H$, $E(RA)=E(BC)=2H-\epsilon$ and all other pairs $2H$, one has $D=2\epsilon$ and $g+1\ge(H-71\epsilon)/\pi$.
+\end{corollary}
+
+The proof occupies the rest of this section. Set
+\begin{equation}
+r_0=\arsinh 1,\qquad \sinh r_0=1,\qquad \cosh r_0=\sqrt2 .
+\end{equation}
+
+\begin{lemma}[Residual region]
+\label{lem:residual}
+There are pairwise disjoint singleton minimizing regions $W_1,\dots,W_n$. The closure $C$ of $C_0\setminus\bigcup_iW_i$ is a compact hyperbolic surface with geodesic boundary, $\Area(C)\le\Area(C_0)=2\pi(2g-2+n)$, and
+\begin{equation}
+\ell(\partial C)\;\ge\;T-D .
+\end{equation}
+Each component of $\partial C$ inherits the label $i$ of the region $W_i$ it bounds.
+\end{lemma}
+\begin{proof}
+Choose minimizing regions $W_i$ for each singleton. For a pair $i\ne j$ replace $(W_i,W_j)$ by $(W_i\setminus W_j,\,W_j\setminus W_i)$. The new sets are admissible for $i$ and $j$, and $\ell(\partial(A\setminus B))+\ell(\partial(B\setminus A))\le\ell(\partial A)+\ell(\partial B)$, so both remain minimizing. Each replacement only shrinks the regions, so after the $\binom n2$ replacements the $W_i$ are pairwise disjoint. Suppose $\partial W_i$ and $\partial W_j$ share components of total length $b_{ij}$. Then $W_i\cup W_j$ is admissible for $ij$ with frontier length $h_i+h_j-2b_{ij}$, so $2b_{ij}\le d_{ij}$. The boundary of $C$ consists of the unshared frontier components, so $\ell(\partial C)=T-2\sum_{i<j}b_{ij}\ge T-D$. Finally $C\subset C_0$.
+\end{proof}
+
+\paragraph*{Normal-ray accounting.} Work in the universal cover $\tilde C\subset\mathbb H^2$, a convex region bounded by disjoint geodesic lifts of the components of $\partial C$. For $s\in\partial C$ let $\rho(s)$ be the cut time of the inward normal geodesic. In curvature $-1$ with geodesic boundary there are no focal points, the normal exponential map is injective on $\{0\le t<\rho(s)\}$, and the area element in Fermi coordinates is $\cosh t\,dt\,ds$. Hence
+\begin{equation}
+\Area(C)\;\ge\;\int_{\partial C}\sinh\!\big(\min\{\rho(s),r_0\}\big)\,ds\;=\;\ell(\partial C)-\mathcal L,\qquad
+\mathcal L=\int_{\partial C}\Big[1-\sinh\min\{\rho,r_0\}\Big]ds .
+\label{eq:loss}
+\end{equation}
+The cut point of the normal from a point of a lift $A$ is the first point equidistant from $A$ and some other lift $B$. If $B$ has common perpendicular of length $d$ with $A$ and foot $A(0)$, the normal from $A(t)$ meets the bisector at distance $r_d(t)$, where
+\begin{equation}
+\tanh r_d(t)=\tanh(d/2)\cosh t .
+\label{eq:bisector}
+\end{equation}
+Only lifts with $d<2r_0$ produce $r_d<r_0$. For those put
+\begin{equation}
+k=\sinh(d/2)<1,\qquad b=-\log k>0 .
+\end{equation}
+Then $r_d(t)<r_0$ exactly when $|t|<w(b)$, with $\sinh^2 w(b)=(e^{2b}-1)/2$, and $\sinh r_d\ge k$. Since $1-\sinh\min\{\rho,r_0\}\le\sum_B[1-\sinh\min\{r_{d_B},r_0\}]$, the loss is bounded by a sum over collisions, and each collision costs at most
+\begin{equation}
+L(b)=2w(b)\,(1-e^{-b})
+\label{eq:Lb}
+\end{equation}
+on each of its two sides. As $b\to0$, $L(b)=2b^{3/2}+O(b^{5/2})$, so weak collisions are cheap.
+
+\begin{lemma}[Calibration and deficiency]
+\label{lem:calib}
+For each pair $i\neq j$ there is a weakly closed $1$-form $\omega_{ij}$ on $\Sigma$ with $|\omega_{ij}|\le1$ and Lipschitz local primitives, whose period on any curve homologous to the horizons of $i$ and $j$ is $E(ij)$. Orient $\partial(W_i\cup W_j)$ as the boundary of $W_i\cup W_j$ and define the deficiency $\delta_{ij}=1-\omega_{ij}(\dot\gamma)\ge0$ along it. Then
+\begin{equation}
+\int_{\partial_iC\cup\partial_jC}\delta_{ij}\,ds\;\le\;d_{ij}.
+\label{eq:deficiency}
+\end{equation}
+The same construction for a singleton gives a form $\omega_i$ whose deficiency vanishes almost everywhere on $\partial_iC$.
+\end{lemma}
+\begin{proof}
+Existence of a divergence-free vector field $v$ with $|v|\le1$ whose flux out of the ends $i,j$ equals the minimal cut $E(ij)$ is the Riemannian max-flow/min-cut theorem~\cite{Freedman:2016zud,Headrick:2017ucz}; on the compact truncated core it follows from $L^1$--$L^\infty$ duality and the Hahn--Banach theorem. In two dimensions $\omega=\star v^\flat$ is a weakly closed $L^\infty$ form, which has Lipschitz primitives on simply connected domains. Along a rectifiable curve the primitive is $1$-Lipschitz, so $\delta$ is defined almost everywhere and is nonnegative. The curve $\partial(W_i\cup W_j)$ has length $h_i+h_j-2b_{ij}$ and period $E(ij)$, so the integral of $\delta_{ij}$ over it equals $d_{ij}-2b_{ij}\le d_{ij}$. It contains $\partial_iC\cup\partial_jC$ and $\delta_{ij}\ge0$. For a singleton the same computation gives $h_i-h_i=0$.
+\end{proof}
+
+\begin{lemma}[Four-point estimate]
+\label{lem:fourpoint}
+Let $A,B$ be lifts of components of $\partial C$ with labels $i,j$ (possibly equal), at distance $d<2r_0$, and let $\delta$ be the deficiency of $\omega_{ij}$ (of $\omega_i$ if $i=j$). For $u>0$ let $\Delta(u)$ be the integral of $\delta$ over the two windows $A[-u,u]$ and $B[-u,u]$ of arclength $u$ on either side of the feet of the common perpendicular. Then
+\begin{equation}
+\Delta(u)\;\ge\;4\big[u-\arsinh(k\cosh u)\big],
+\label{eq:fourpoint}
+\end{equation}
+and with $u_b=b+\tfrac12\log\big(4/\min\{b,1\}\big)$ one has $\Delta(u_b)\ge2b$.
+\end{lemma}
+\begin{proof}
+Lift $\omega$ to the universal cover of $\Sigma$, where $\omega=d\varphi$ with $\varphi$ $1$-Lipschitz. The region $\tilde C$ lies between $A$ and $B$, and the singleton regions lie on the far sides, so $A$ and $B$ are oriented antiparallel as parts of $\partial(W_i\cup W_j)$. Moving along the orientation, $\varphi$ grows at rate $1-\delta$. Hence $\varphi(A(-u))-\varphi(A(u))=2u-\int_{A}\delta$ and $\varphi(B(u))-\varphi(B(-u))=2u-\int_B\delta$, in coordinates where $A(\pm u)$ and $B(\pm u)$ lie on the same side of the common perpendicular. Adding, regrouping, and using that $\varphi$ is $1$-Lipschitz,
+\[
+4u-\Delta(u)=[\varphi(A(-u))-\varphi(B(-u))]+[\varphi(B(u))-\varphi(A(u))]\le 2\,\mathrm{dist}\big(A(u),B(u)\big)=4\arsinh(k\cosh u),
+\]
+where the last step is the Saccheri relation $\sinh(D/2)=\sinh(d/2)\cosh u$. For the second claim use $\arsinh y\le\log(2y)+1/(4y^2)$ and $\cosh u\le\tfrac12e^u(1+e^{-2u})$. They give $u-\arsinh(k\cosh u)\ge b-e^{-2u}(1+e^{2b})$. At $u=u_b$ the error term is $\tfrac14\min\{b,1\}(1+e^{-2b})\le b/2$.
+\end{proof}
+
+In particular, applied with the singleton forms $\omega_i$ (zero deficiency), Lemma~\ref{lem:fourpoint} gives $4b\le0$: \emph{lifts with the same label are never closer than $2r_0$ and cause no loss.} Likewise, if $d_{ij}=0$ then lifts with labels $i,j$ cause no loss.
+
+\begin{lemma}[Overlap control]
+\label{lem:overlap}
+Fix a lift $A$. The orthogonal projections (shadows) onto $A$ of the other boundary lifts are pairwise disjoint. The shadow of a lift at distance $d$ is centered at the foot and has half-length $s(d)=\log\coth(d/2)$, which is at least $\tfrac12\log2$ when $d<2r_0$ and at least $b$ when $b\ge1$. Consequently, for every point $x\in A$:
+(i) at most three windows $A[-u_b,u_b]$ with $b\ge1$ contain $x$;
+(ii) for each $j\ge0$, at most $7+j$ windows with $2^{-j-1}<b\le2^{-j}$ contain $x$.
+\end{lemma}
+\begin{proof}
+All lifts bound the convex region $\tilde C$, so none separates another from $A$; their endpoint arcs at infinity are disjoint and so are their shadows (Basmajian~\cite{Basmajian:1993}). A Lambert quadrilateral with one ideal vertex gives $\sinh s\,\sinh d=1$, that is, $s=\log\coth(d/2)$. For $d<2r_0$, $s\ge\log\coth r_0=\tfrac12\log2$. For $b\ge1$, $s=b+\tfrac12\log(1+e^{-2b})\ge b$. (i) A window with $b\ge1$ has half-length $b+\log2$ and contains the interval of half-length $b$ inside its shadow. If $x$ lies in it, that interval meets $(x-\log2,x+\log2)$. Disjoint intervals of length at least $2>2\log2$ meeting an interval of length $2\log2$ number at most two, a fortiori three. (ii) In class $j$ the half-length is at most $2^{-j}+\tfrac12(j+3)\log2$, and the feet are at least $\log2$ apart. The number of feet within that distance of $x$ is at most $2^{1-j}/\log 2+j+4\le7+j$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:vac}]
+For a collision of lifts $A,B$ with labels $i\ne j$ and $b>0$ define the weight $p_b=L(b)/(2b)$. From Eq.~\eqref{eq:Lb}, $p_b\le w(b)(1-e^{-b})/b$. Using $\arsinh y\le y$ and $(e^{2b}-1)/(2b)\le(e^2-1)/2$ for $b\le1$ gives $p_b\le2\sqrt b$. Using $\arsinh y\le\log(2y+1)$ for $b\ge1$ gives $p_b\le(b+0.59)/b\le2$. The collision costs at most $2L(b)=4bp_b\le 2p_b\,\Delta(u_b)$ by Lemma~\ref{lem:fourpoint}. That is, it is paid by the deficiency in its two windows, each charged with weight $2p_b$. Summing over all collisions and exchanging sum and integral on each lift, the total loss is at most $\sum_{i<j}2K\int_{\partial_iC\cup\partial_jC}\delta_{ij}$, where $K$ bounds the weighted multiplicity $\sum_{\text{windows}\ni x}p_b$. On a closed boundary component this is an integral over a fundamental domain of the lift, with every translate of every partner counted. Lemma~\ref{lem:overlap} gives
+\begin{equation}
+K\le3\cdot2+\sum_{j\ge0}(7+j)\cdot2\cdot2^{-j/2}=6+2\,(18+10\sqrt2)=42+20\sqrt2 .
+\end{equation}
+By Eq.~\eqref{eq:deficiency}, $\mathcal L\le2KD$. With Eq.~\eqref{eq:loss} and Lemma~\ref{lem:residual}, $2\pi(2g-2+n)\ge\Area(C)\ge T-D-2KD=T-(85+40\sqrt2)D$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:star1}]
+For the star, Eq.~\eqref{eq:vacbudget} reads $4H\le4\pi(g+1)$. For the near-star, $T-KD=4H-2K\epsilon$ with $K/2=42.5+20\sqrt2<71$.
+\end{proof}
+
+\begin{remark}
+The constant is not optimized. For $D=0$ the argument shows more: no two boundary lifts of $C$ come closer than $2r_0$, so $\Area(C)\ge T$. Sec.~\ref{sec:star} sharpens this case.
+\end{remark}
+
+%======================================================================
+\section{Matter}
+\label{sec:matter}
+
+This section is self-contained, so the matter part of Eq.~(1) can be revised independently of the rest of the SM. We use the static class with matter of Sec.~\ref{sec:setup}: $\Sigma$ complete, $-1\le\kappa<0$, $m:=8\pi G\rho=1+\kappa\in[0,1)$.
+
+\subsection{The exact area budget}
+
+\begin{lemma}[Gauss--Bonnet budget; \st{proved}]
+\label{lem:gb}
+The core satisfies
+\begin{equation}
+\Area(C_0)=2\pi(2g-2+n)+8\pi G\int_{C_0}\rho\,dA .
+\label{eq:gb}
+\end{equation}
+\end{lemma}
+\begin{proof}
+$\partial C_0$ is geodesic and $\chi(C_0)=2-2g-n$, so $\int_{C_0}\kappa\,dA=2\pi\chi(C_0)$. Insert $\kappa=-1+8\pi G\rho$.
+\end{proof}
+
+In vacuum the right-hand side of Eq.~(1) is exactly the area of the interior. With matter, Eq.~\eqref{eq:gb} says that matter of energy $4\pi/8\pi G=1/2G=c/3$ adds as much area as one handle. Eq.~(1) holds with coefficient $\sqrt2$ in front of the matter term. That coefficient is $\cosh r_0$ and comes from the Jacobi-field estimate below.
+
+\subsection{Area of normal bands}
+
+\begin{lemma}[Jacobi-field estimate; \st{proved}]
+\label{lem:jacobi}
+Let $C\subset C_0$ have geodesic boundary and let $\rho(s)$ be the cut time of the inward normal from $s\in\partial C$. Then
+\begin{equation}
+\Area(C)\;\ge\;\int_{\partial C}\sinh\min\{\rho(s),r_0\}\,ds-(\sqrt2-1)\int_C m\,dA .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Along the normal from $s$ the area density $J(r)$ obeys $J''=-\kappa J=(1-m)J$, $J(0)=1$, $J'(0)=0$. Since $\kappa\le0$, $J\ge1$, so there are no focal points and the normal map is injective before the cut time. Variation of constants gives $J(r)=\cosh r-\int_0^r\sinh(r-s)m(s)J(s)\,ds$. Integrating and exchanging the order of integration,
+\[
+\int_0^RJ\,dr=\sinh R-\int_0^R\big[\cosh(R-s)-1\big]m(s)J(s)\,ds\ \ge\ \sinh R-(\sqrt2-1)\int_0^R mJ\,dr\qquad(R\le r_0).
+\]
+Take $R=\min\{\rho(s),r_0\}$ and integrate over $s$; $J\,dr\,ds$ is the area element of a subset of $C$.
+\end{proof}
+
+\subsection{Collisions in variable curvature}
+
+As in Sec.~\ref{sec:vacuum}, write the ideal loss as $\mathcal L=\int_{\partial C}[1-\sinh\min\{\rho,r_0\}]$. Lemmas~\ref{lem:residual} and \ref{lem:calib} hold unchanged, because they use only minimality, uncrossing, $\kappa<0$ and max-flow/min-cut. Work in the universal cover $\tilde C$, a convex subset of a Hadamard surface with $\kappa\ge-1$. For two boundary lifts $A,B$ at distance $d<2r_0$ we keep $k=\sinh(d/2)$ and $b=-\log k$, and set
+\begin{equation}
+I_A=\{t:\ \mathrm{dist}(A(t),B)\le2r_0\},\qquad L_A=\int_A\big[1-\sinh\min\{r_B(t),r_0\}\big]_+dt ,
+\end{equation}
+where $r_B(t)$ is the distance along the normal from $A(t)$ to the first point equidistant from $A$ and $B$. Then $r_B\ge d/2$, and $r_B<r_0$ forces $t\in I_A$, so
+\begin{equation}
+L_A\le(1-e^{-b})\,|I_A|\le\min\{b,1\}\,|I_A| .
+\label{eq:LA}
+\end{equation}
+The function $t\mapsto\mathrm{dist}(A(t),B)$ is convex, so $I_A$ is an interval.
+
+\begin{lemma}[Fermi comparison; \st{proved}]
+\label{lem:fermi}
+In Fermi coordinates $(x,y)$ about the common perpendicular of $A$ and $B$ the metric is $dy^2+G^2dx^2$ with $A=\{x=0\}$, $B=\{x=d\}$, and $G\le\cosh y$. Hence every distance between points of $A\cup B$ is at most the hyperbolic distance between points with the same coordinates. In particular $\mathrm{dist}(A(u),B(u))\le2\arsinh(k\cosh u)$, and Eq.~\eqref{eq:fourpoint} holds in variable curvature.
+\end{lemma}
+\begin{proof}
+$G(x,0)=1$, $G_y(x,0)=0$ and $G_{yy}=-\kappa G\le G$, so $G\le\cosh y$ by Sturm comparison. Every curve is no longer in the true metric than in the model metric $dy^2+\cosh^2y\,dx^2$. The proof of Lemma~\ref{lem:fourpoint} uses only the cross distances.
+\end{proof}
+
+\begin{lemma}[Shadows; \st{proved}]
+\label{lem:shadow}
+Shadows on $A$ of distinct boundary lifts are disjoint. The shadow of a lift at distance $d$ contains the interval of half-length $\log\coth(d/2)$ about the foot.
+\end{lemma}
+\begin{proof}
+Disjointness: if two lifts projected to the same point of $A$, the perpendicular ray from that point would meet one of them before the other, and convexity of $\tilde C$ would put the farther point outside $\tilde C$. For the length, use Fermi coordinates $(x,y)$ about $A$, with metric $dy^2+G^2dx^2$, and the lift tangent to $\{y=d\}$ at the foot. Along it, with $\theta$ the angle to $\partial_x$, $d\theta/ds=(G_y/G)\cos\theta$ and $G_y/G\le\tanh y$ (Riccati comparison). Hence $\cos\theta\ge\cosh d/\cosh y$. Since also $G\le\cosh y$, $dx/dy=\cot\theta/G$ dominates the hyperbolic integrand, whose total is $\arsinh(1/\sinh d)=\log\coth(d/2)$ on each side.
+\end{proof}
+
+\begin{lemma}[Monotone lag; \st{proved}]
+\label{lem:lagmono}
+Parametrize $B$ by arclength $s\ge0$ from the foot and let $r(s)=\mathrm{dist}(B(s),A)$. Define $v(s)=\arcosh(\sinh r/\sinh d)$, the hyperbolic arclength with the same distance, and the lag $\lambda(s)=s-v(s)$. Then $\lambda$ is nonnegative and nondecreasing.
+\end{lemma}
+\begin{proof}
+Hessian comparison for the distance to a geodesic when $\kappa\ge-1$ gives $r''\le\tanh r\,(1-r'^2)$. Then $I=(1-r'^2)\cosh^2r$ satisfies $I'=2r'\cosh^2r\,[\tanh r(1-r'^2)-r'']\ge0$ for $s\ge0$, with $I(0)=\cosh^2d$. So $1-r'^2\ge\cosh^2d/\cosh^2r$, which is equivalent to $v'\le1$.
+\end{proof}
+
+The next two statements control weak collisions, $0<b<1$ with $|I_A|<8r_0$. In that regime curvature above $-1$ lets $A$ and $B$ stay close for longer than in the hyperbolic plane. The lag measures the excess, and the deficiency must grow with it. Write $\lambda_\pm$ for the lags of $B$ at the projections of the two endpoints of $I_A$.
+
+% PENDING LAGCHECK
+\begin{lemma}[Lag bound on the collision interval]
+\label{lem:lag1}
+For a weak collision, $|I_A|\le14\sqrt b+\lambda_++\lambda_-$.
+\end{lemma}
+\begin{proof}[Outline]
+Project the endpoints of $I_A$ to $B$. In the hyperbolic plane each half of the interval has length $V=\arcosh(\sinh2r_0/\sinh d)$, and $V=O(\sqrt b)$. By Lemma~\ref{lem:lagmono} the true arclength along $B$ exceeds the model one by the lag. Nearest-point projection onto a geodesic in a Hadamard surface is $1$-Lipschitz and monotone, which transfers the bound from $B$ to $A$. Tracking the constants gives $14\sqrt b$.
+\end{proof}
+
+% PENDING LAGCHECK
+\begin{lemma}[Lag-enhanced four-point estimate]
+\label{lem:lag2}
+For a weak collision and $u=b+\tfrac12\log(4/b)+12$, the deficiency in the windows of half-length $u$ obeys $\Delta(u)\ge2b+\lambda_++\lambda_-$.
+\end{lemma}
+\begin{proof}[Outline]
+Repeat the proof of Lemma~\ref{lem:fourpoint}, comparing the point $B(\pm u)$ with the hyperbolic model point at arclength $v(\pm u)=\pm(u-\lambda(\pm u))$. The cross distances are then bounded by $2u-\lambda_\pm-b$ up to errors absorbed by the shift of $u$ by $12$. Monotonicity of $\lambda$ lets one replace $\lambda(\pm u)$ by $\lambda_\pm$.
+\end{proof}
+
+\begin{lemma}[Collision bound]
+\label{lem:collision}
+Let $\Delta$ denote the deficiency of $\omega_{ij}$ in the windows indicated. Then:
+\begin{itemize}
+\item[(a)] \emph{Long collisions}, $|I_A|\ge8r_0$: $L_A\le2\Delta$, with windows $I_A\subset A$ and the segment of $B$ between the projections $p_\pm$ of the endpoints of $I_A$. \st{proved}
+\item[(b)] \emph{Strong short collisions}, $b\ge1$ and $|I_A|<8r_0$: $L_A\le4\Delta(b+\log2)$. \st{proved}
+\item[(c)] \emph{Weak short collisions}, $b<1$ and $|I_A|<8r_0$: $L_A\le8\sqrt b\,\Delta(b+\tfrac12\log(4/b)+12)$. \st{proved given Lemmas~\ref{lem:lag1}--\ref{lem:lag2}}
+\end{itemize}
+\end{lemma}
+\begin{proof}
+(a) As in Lemma~\ref{lem:fourpoint}, the primitive $\varphi$ changes by $|I_A|-\int_{I_A}\delta$ along $A$ and by $|p_-p_+|-\int\delta$ along $B$; projection preserves order, so the orientations combine as before. The two connecting segments have length at most $2r_0$. So $\Delta\ge|I_A|+|p_-p_+|-4r_0\ge|I_A|/2$, and Eq.~\eqref{eq:LA} gives $L_A\le|I_A|\le2\Delta$. (b) By Lemma~\ref{lem:fermi} and the estimate in the proof of Lemma~\ref{lem:fourpoint}, $\Delta(b+\log2)\ge2b\ge2$. Also $L_A\le|I_A|<8r_0<8\le4\Delta$. (c) By Eq.~\eqref{eq:LA} and Lemma~\ref{lem:lag1}, $L_A\le b|I_A|\le14b^{3/2}+b(\lambda_++\lambda_-)$. By Lemma~\ref{lem:lag2}, $8\sqrt b\,\Delta\ge16b^{3/2}+8\sqrt b(\lambda_++\lambda_-)$, which is larger since $b<1$.
+\end{proof}
+
+\begin{lemma}[Multiplicity; \st{proved}]
+\label{lem:mult}
+On every boundary lift and at every point, the weighted multiplicity of the windows of Lemma~\ref{lem:collision}, counting both sides of every collision, is at most $2459$. Consequently $\mathcal L\le2459\,D$, given Lemma~\ref{lem:collision}.
+\end{lemma}
+\begin{proof}
+We count windows on a line $\ell$ through a point $x$ and use Lemma~\ref{lem:shadow}.
+\emph{Long, $\ell$ the loss side.} If $x\in I_\ell(B)$, the shadow of $B$ contains $[t_-+2r_0,t_+-2r_0]$, of length at least $4r_0$, and that interval meets $[x-2r_0,x+2r_0]$, because nearest-point projection is $1$-Lipschitz. Disjoint intervals of length at least $4r_0$ meeting an interval of length $4r_0$ number at most three; weight $2$.
+\emph{Long, $\ell$ the partner side.} The window lies in the shadow of the loss-side lift, so there is at most one; weight $2$.
+\emph{Strong.} Windows of half-length $b+\log2$ about the feet; at most three as in Lemma~\ref{lem:overlap}; weight $4$ for each of the two sides of the collision.
+\emph{Weak, class $2^{-j-1}<b\le2^{-j}$.} Half-length at most $2^{-j}+\tfrac12(j+3)\log2+12$, feet at least $\log2$ apart: at most $42+j$ windows; weight $8\cdot2^{-j/2}$ for each side.
+Altogether the multiplicity is at most $6+2+24+16\sum_{j\ge0}(42+j)2^{-j/2}=1440+720\sqrt2<2459$. Summing over pairs with Eq.~\eqref{eq:deficiency} gives the claim.
+\end{proof}
+
+\subsection{The budget with matter}
+
+\begin{theorem}[Budget with matter]
+\label{thm:matter}
+Let $\Sigma$ be the symmetric slice of a static wormhole of genus $g$ with $n$ ends and matter with $0\le8\pi G\rho<1$, as in Sec.~\ref{sec:setup}. Then
+\begin{equation}
+T-2501\,D\;\le\;2\pi(2g-2+n)+\sqrt2\;8\pi G\int_{C_0}\rho\,dA\;\le\;2\pi(2g-2+n)+\sqrt2\;8\pi G E_{\rm m}.
+\label{eq:matterbudget}
+\end{equation}
+Status: \st{proved} when $D=0$ (Corollary~\ref{cor:D0}); for $D>0$ the weak-collision step uses Lemmas~\ref{lem:lag1} and~\ref{lem:lag2}.
+\end{theorem}
+\begin{proof}
+By Lemma~\ref{lem:residual}, $\ell(\partial C)\ge T-D$. Lemmas~\ref{lem:jacobi} and~\ref{lem:mult} give $\Area(C)\ge T-D-2459D-(\sqrt2-1)M(C)$ with $M(C)=\int_C m$. Since $C\subset C_0$, Lemma~\ref{lem:gb} gives $\Area(C)\le\Area(C_0)=2\pi(2g-2+n)+M(C_0)$. Combine, using $M(C)\le M(C_0)$ and $2460\le2501$.
+\end{proof}
+
+\begin{corollary}[Uncorrelated black holes; \st{proved}]
+\label{cor:D0}
+If $D=0$, then $T\le2\pi(2g-2+n)+\sqrt2\,8\pi G\int_{C_0}\rho$. This uses neither Lemma~\ref{lem:lag1} nor Lemma~\ref{lem:lag2}.
+\end{corollary}
+\begin{proof}
+If $D=0$, every deficiency vanishes (Lemma~\ref{lem:calib}). For any two lifts at distance $d<2r_0$, Lemma~\ref{lem:fermi} and the four-point argument with $u\to\infty$ give $0=\Delta(\infty)\ge4b>0$, a contradiction. Hence no two lifts are closer than $2r_0$, $\rho\ge r_0$ everywhere, and Lemma~\ref{lem:jacobi} gives $\Area(C)\ge T-(\sqrt2-1)M(C)$.
+\end{proof}
+
+Since $D\ge0$, Eq.~\eqref{eq:matterbudget} with $K=2501$ also holds in vacuum, where Theorem~\ref{thm:vac} gives the better constant. Eq.~(1) of the Letter is Eq.~\eqref{eq:matterbudget} with $K=2501$.
+
+\subsection{Exact area budget versus the entropy coefficient}
+
+Lemma~\ref{lem:gb} is an identity. If the entropy bound were as efficient as the area budget, matter would enter Eq.~(1) with coefficient $1$, and one handle ($4\pi$ of area) would be worth matter energy $c/3$. The proved coefficient is $\sqrt2=\cosh r_0$. It arises because the Jacobi field grows as $\cosh r$ in vacuum, and matter can reduce the area of a band of width $r_0$ by at most $\cosh r_0-1$ times its own integrated density. With this coefficient a handle is worth at most $c/(3\sqrt2)$ of matter. We do not know whether the factor $\sqrt2$ can be removed. Any proof that keeps a band of fixed width $r_0$ near $\partial C$ loses it.
+
+%======================================================================
+\section{Quantum stability}
+\label{sec:quantum}
+
+\begin{lemma}[Branch-independent stability; \st{proved}]
+\label{lem:quantum}
+Suppose the generalized entropy of every candidate surface $\gamma$ in the variational domain obeys $|S_{\rm gen}(\gamma)-\ell(\gamma)/4G|\le B$, and that the classical and quantum maximin prescriptions use the same variational domain~\cite{Faulkner:2013ana,Engelhardt:2014gca,Akers:2019lzs}. Then for every $U$
+\begin{equation}
+|E_Q(U)-E(U)|\le\frac{6B}{c},\qquad T_Q-K D_Q\;\le\;T-KD+\frac{6B}{c}\,C_{n,K},\qquad C_{n,K}=n|1-K(n-1)|+K\frac{n(n-1)}{2}.
+\end{equation}
+In particular the quantum entropies obey Eq.~(1) with an additive shift $(6B/c)C_{n,K}$, which is $O(1/c)$ when $B=O(c^0)$.
+\end{lemma}
+\begin{proof}
+For functionals with $|f-g|\le B$ on a common domain, $|\sup\inf f-\sup\inf g|\le B$, whichever surfaces attain the extrema. Multiplying by $4G=6/c$ gives the first inequality. Write $T-KD=(1-K(n-1))\sum_ih_i+K\sum_{i<j}E(ij)$ and apply the first inequality term by term.
+\end{proof}
+
+The bound constrains values, not minimizers, so it holds through jumps of the minimizing surface between homology classes.
+
+%======================================================================
+\section{The star}
+\label{sec:star}
+
+\subsection{The genus-zero threshold}
+
+Put $a(H)=2\cosh(H/2)$ and let $x_*(H)$ be the positive root of $x^3-3x^2-6a^2x-(a^4+4a^2-4)=0$, and $\sigma(H)=2\arcosh(x_*/2)$.
+
+\begin{theorem}[Palesi threshold; \st{proved}]
+\label{thm:palesi}
+A static vacuum four-holed sphere with all cuffs $H$ has a pair-separating geodesic of length at most $\sigma(H)$~\cite{Palesi:2022}, and the bound is attained by a tetrahedrally symmetric surface. The star is realized at genus zero if and only if $H\le H_c$, where $\sigma(H_c)=2H_c$,
+\begin{equation}
+H_c=2\arcosh(a_c/2),\qquad a_c=\tfrac43+\tfrac83\cos\!\big[\tfrac13\arccos\tfrac5{32}\big],\qquad H_c=2.457283307908998\ldots
+\end{equation}
+In CFT units the condition is $S/c\le H_c/6=0.40955$.
+\end{theorem}
+\begin{proof}
+Equal singleton entropies force all cuffs to equal $H$: a singleton minimum other than the cuff contains either three cuffs or an internal separator and a cuff, and both are longer. Every internal simple curve separates the boundaries into two pairs, so the star requires every internal curve to be at least $2H$, which fails for $H>H_c$ by Palesi's bound. For $H\le H_c$, take the tetrahedral surface, the degree-12 cover of the $(2,3)$ orbifold disk with boundary $H/3$ associated with $C_2*C_3\to A_4$. Its three symmetric pair curves have equal trace $x_*$, and an induction on outward Farey mutations shows every other simple curve is longer. Since $2\cosh H=a^2-2$, $P_a(a^2-2)=(a^3-4a^2+4)(a^3+4a^2-4)$, whose relevant root gives $a_c$.
+\end{proof}
+
+\subsection{The hexagon capacity bound}
+
+\begin{theorem}[Cut-locus capacity; \st{proved}]
+\label{thm:capA}
+Let $C$ be a compact hyperbolic surface with nonempty geodesic boundary in which every orthogeodesic has length at least $2r$. Then
+\begin{equation}
+\ell(\partial C)\;\le\;12\,|\chi(C)|\,\arsinh\!\Big(\frac1{2\sinh r}\Big),
+\end{equation}
+with equality exactly for tilings by regular right-angled hexagons with alternate sides $2r$.
+\end{theorem}
+\begin{proof}
+(1) In Fermi coordinates about $\partial C$ the metric is $dt^2+\cosh^2t\,ds^2$, there are no focal points, and the normal map is a diffeomorphism from $\{0\le t<\rho(s)\}$ onto $C$ minus the cut locus $\Sigma_c$. So $\Area(C)=\int_{\partial C}\sinh\rho\,ds$.
+(2) At a minimum of $\rho$ the two minimizing segments are opposite and form an orthogeodesic, so $\rho\ge r$.
+(3) $\Sigma_c$ is a finite geodesic graph whose edges lie on bisectors of pairs of boundary lifts and whose vertices have degree at least three. $C$ retracts onto $\Sigma_c$, so $\chi(\Sigma_c)=\chi(C)$ and the number of edges is $E\le3|\chi(C)|$.
+(4) Nearest-point projection splits $\partial C$, up to finitely many points, into at most $2E\le6|\chi|$ stretches. On a stretch Eq.~\eqref{eq:bisector} holds: $\tanh\rho(s)=\tanh r_e\cosh(s-c_e)$ with $r_e\ge r$.
+(5) Put $f(u)=\sinh\artanh(\tanh r\cosh u)$. Then $\int_0^xf=\arcsin(\sinh x\sinh r)$, and $f$ is even, increasing in $|u|$ and in $r$. Centering the stretch minimizes its area; if $c_e$ lies outside the stretch, the profile dominates a centered one. Hence a stretch of length $\lambda$ has area at least $G(\lambda)=2\arcsin(\sinh(\lambda/2)\sinh r)$.
+(6) $G$ is convex with $G(0)=0$, so $N\mapsto NG(\ell/N)$ is nonincreasing. Therefore $2\pi|\chi|=\Area(C)\ge6|\chi|\,G(\ell(\partial C)/6|\chi|)$, that is $\sinh(\ell/12|\chi|)\sinh r\le\tfrac12$. Equality forces a trivalent cut locus and equal centered stretches with $r_e=r$.
+\end{proof}
+
+We checked steps (1), (2), (3) and (5) numerically: the Fermi profile formula to $10^{-15}$, the integral identity, the minimal stretch area under random search, and the inequality on random genus-zero and genus-one surfaces.
+
+\begin{theorem}[Capacity bound for additive entropies; \st{proved}]
+\label{thm:capB}
+Let a static vacuum wormhole of genus $g$ with $n\ge4$ ends have $E(i)=h_i$ and $E(ij)=h_i+h_j$ for all $i\ne j$, and put $T=\sum h_i$, $M=\max h_i$. Then
+\begin{equation}
+T\;\le\;12\,(2g-2+n)\,\arsinh\!\big(\tfrac12\tanh(M/2)\big).
+\end{equation}
+\end{theorem}
+\begin{proof}
+Apply Theorem~\ref{thm:capA} to the residual region $C$ of Lemma~\ref{lem:residual}. Here $D=0$, so $\ell(\partial C)=T$, and $|\chi(C)|=\Area(C)/2\pi\le2g-2+n$. It remains to bound the shortest orthogonal arc of $C$. Grow normal collars from $\partial C$. At the first collision, a simple arc of length $2r$ either joins boundary components of lengths $a,b$, or returns to one of length $c$, and together with them bounds an embedded pair of pants. Adjoining the pants to the singleton regions concerned shows, by singleton minimality or pair additivity, that the new cuff $z$ obeys $z\ge a+b$, or $a+b\ge c$ in the returning case. The right-angled hexagon then gives $\cosh2r\ge1+2\coth(a/2)\coth(b/2)\ge1+2\coth^2(M/2)$, so $\sinh r\ge\coth(M/2)$. The pentagon relations $\sinh x\sinh r=\cosh(a/2)$, $\sinh y\sinh r=\cosh(b/2)$ with $x+y=c/2$, and convexity of $t\mapsto\arsinh(\cosh t/\sinh r)$, give $\sinh r\ge\coth(c/4)$ in the returning case. Thus $1/(2\sinh r)\le\tfrac12\tanh(M/2)$.
+\end{proof}
+
+\begin{corollary}[Eq.~(3); \st{proved}]
+\label{cor:eq3}
+Every static vacuum realization of the star has
+\begin{equation}
+g\ \ge\ \Big\lceil\frac{H}{6\arsinh[\frac12\tanh(H/2)]}\Big\rceil-1 .
+\end{equation}
+At $g=0$ this is $H\le H_c$, the same number as in Theorem~\ref{thm:palesi}: with $c=\cosh(H/6)$, the equation $\sinh(H/6)=\tfrac12\tanh(H/2)$ and the cubic of Theorem~\ref{thm:palesi} share the factor $8c^3-4c^2-6c+1$, and the roots agree to 30 digits. The tetrahedral surface is the equality case: all six seams equal $2\arsinh\coth(H_c/2)$. As $H\to\infty$, $\arsinh\tfrac12=\log\varphi$ with $\varphi$ the golden ratio, so $\liminf g_{\min}/H\ge1/(6\log\varphi)=0.346348$.
+\end{corollary}
+\begin{proof}
+Take $n=4$, $T=4H$, $M=H$ in Theorem~\ref{thm:capB}. We may assume all four singleton minima are the cuffs; otherwise a non-peripheral singleton region has area at least $2\pi$, and the bound improves to $H\le3(2g+1)\arsinh(\tfrac12\tanh(H/2))$.
+\end{proof}
+
+For comparison, Eq.~(1) gives $g\ge H/\pi-1$ (slope $0.318$), and the older collar count gives $g>H\coth(H/2)/\pi-1$.
+
+\subsection{Finite covers}
+
+\begin{lemma}[Entropy of a finite cover; \st{proved}]
+\label{lem:cover}
+Let $\pi:\tilde X\to X$ be a finite degree-$N$ local-isometric cover of hyperbolic surfaces with funnels. For a union $U$ of base boundaries, $E_{\tilde X}(\pi^{-1}U)=N\,E_X(U)$.
+\end{lemma}
+\begin{proof}
+Lifting a minimizing region gives $\le$. Conversely, let $W$ be a minimizing region upstairs with perimeter $m$ and put $u(x)=N^{-1}\sum_{y\in\pi^{-1}(x)}\mathbf 1_W(y)$. On evenly covered charts $|Du|\le N^{-1}\pi_*|D\mathbf 1_W|$, so $|Du|(X)\le m/N$. At each end $u$ is $1$ or $0$ according to whether the base end lies in $U$, because all lifts are selected. By the coarea formula~\cite{Federer:1969}, $m/N\ge\int_0^1\mathrm{Per}\{u>t\}dt\ge E_X(U)$. Regularity of the cover is not needed, and upstairs cuts that break the covering symmetry are included.
+\end{proof}
+
+A connected cyclic $N$-fold cover of a four-holed sphere with boundary monodromies $(1,1,-1,-1)\in\mathbb Z_N$ has four boundaries of length $Nh$ and genus $N-1$. A cyclic cover of a genus-$g$ seed with every boundary monodromy a generator has genus $N(g+1)-1$. By Lemma~\ref{lem:cover} it realizes $E_{NH}$ if the seed realizes $E_H$.
+
+\subsection{Explicit constructions and certified thresholds}
+
+\paragraph*{Method.} Collapse the four boundaries to vertices of an ideal triangulation. The orthogeodesic arcs in the edge classes cut the convex core into right-angled hexagons, and their lengths $a_e>0$ are global coordinates on the Teichm\"uller space with free boundary lengths (12 for genus one, 18 for genus two). A closed geodesic is a cyclic word of left and right turns through the triangles. Passing a hexagon from one arc side to another costs at least the boundary side between them, and this lower bound is additive along prefixes. A depth-first search with this bound therefore lists \emph{all} closed geodesics, simple or not, of length below any cutoff $L$. A union of closed geodesics with the $\mathbb Z/2$ homology class of $\partial U$ is never shorter than $E(U)$, since resolving crossings and taking a level set yields a region. Hence $E(U)$ is a shortest path in the group of $\mathbb Z/2$ classes, exact once $L$ exceeds the value. With all cuffs equal to $H$, the star is realized if and only if every internal cycle in a singleton class is at least $H$ and every internal cycle in a pair class is at least $2H$. We validated the code on the tetrahedral surface (Palesi's $\sigma$ to $10^{-10}$), on the regular covers (thresholds $H_c,2H_c,3H_c$ to $10^{-12}$), with two independent enumerators, and against Basmajian's identity.
+
+\begin{lemma}[Monotone enlargement~\cite{Parlier:2005}]
+\label{lem:parlier}
+Let $X$ be a compact hyperbolic surface with geodesic boundary. For any nonnegative increments of the boundary lengths there is a surface $X'$ of the same marked type with the incremented boundary lengths, on which every simple closed geodesic is at least as long as on $X$.
+\end{lemma}
+
+\begin{proposition}[One handle up to $H=5.03$; \st{certified}]
+\label{prop:g1}
+The star is realized by a static vacuum wormhole of genus one for every $0<H\le5.0343$.
+\end{proposition}
+\begin{proof}
+For $H\le2H_c=4.9146$ use the double cover of the tetrahedral surface (Lemma~\ref{lem:cover}) \st{proved}. At $H_0\in\{4.90,4.95,4.99,5.00,5.015,5.025,5.03\}$ we exhibit genus-one surfaces (Table~\ref{tab:cert}) whose internal cuts exceed $H_0+t$ (singleton classes) and $2H_0+t$ (pair classes) with margin $t>0$. We verified this by complete enumeration below the cutoff $2H_0+0.6$, and repeated it with cutoff $2H_0+1.5$. By Lemma~\ref{lem:parlier}, raising all four cuffs to $H\in[H_0,H_0+t/2]$ keeps every internal cut above $2H$ and $H$, so the star is realized on $[H_0,H_0+t/2]$. The intervals in Table~\ref{tab:cert} overlap and cover $[4.90,5.0343]$.
+\end{proof}
+
+\begin{proposition}[Two handles up to $H=7.53$; \st{certified}]
+\label{prop:g2}
+The star is realized by a static vacuum wormhole of genus two for every $0<H\le7.5323$.
+\end{proposition}
+\begin{proof}
+For $H\le3H_c=7.3718$ use the threefold cyclic cover of the tetrahedral surface \st{proved}. In the chart of the threefold cover of the tetrahedral triangulation we certified, as in Prop.~\ref{prop:g1}, genus-two surfaces at $H_0=7.30$, $7.40$, $7.45$, $7.48$, $7.50$, $7.515$, $7.522$ and $7.5272$, with margins $0.2482$, $0.1424$, $0.0901$, $0.0590$, $0.0383$, $0.0228$, $0.0156$ and $0.0103$. Both enumerators agree, and the margins are unchanged with cutoff $2H_0+1$. By Lemma~\ref{lem:parlier} the intervals $[H_0,H_0+t/2]$ overlap and cover $[7.30,7.5323]$.
+\end{proof}
+
+\begin{table}[t]
+\caption{Genus-one certificates. Arc lengths are in the chart of the double cover of the tetrahedral triangulation; six arcs share the value $a_1$, two share $a_2$, two share $a_3$, and $a_4,a_5$ are single. The margin $t$ is the smallest excess of an internal cut over its requirement; the last column is the interval on which Lemma~\ref{lem:parlier} gives a realization.}
+\label{tab:cert}
+\begin{ruledtabular}
+\begin{tabular}{cccccccc}
+$H_0$ & $a_1$ & $a_2$ & $a_3$ & $a_4$ & $a_5$ & margin $t$ & interval\\ \hline
+4.900 & 1.836075101 & 2.264529754 & 2.301854925 & 2.355347208 & 2.266860021 & 0.14733 & [4.900, 4.9737]\\
+4.950 & 1.815917132 & 2.255173936 & 2.294374476 & 2.350328278 & 2.257655321 & 0.09363 & [4.950, 4.9968]\\
+4.990 & 1.800011635 & 2.247828132 & 2.288541568 & 2.346474100 & 2.250432118 & 0.05095 & [4.990, 5.0155]\\
+5.000 & 1.796065520 & 2.246010646 & 2.287103920 & 2.345532316 & 2.248645499 & 0.04032 & [5.000, 5.0202]\\
+5.015 & 1.790168840 & 2.243298489 & 2.284962666 & 2.344135678 & 2.245979791 & 0.02441 & [5.015, 5.0272]\\
+5.025 & 1.786252644 & 2.241499712 & 2.283545231 & 2.343215177 & 2.244212077 & 0.01382 & [5.025, 5.0319]\\
+5.030 & 1.784299005 & 2.240603107 & 2.282839514 & 2.342758078 & 2.243331032 & 0.00853 & [5.030, 5.0343]\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\paragraph*{Numerical optima.} Maximizing $H$ over the 12 arc lengths of genus one, with an active-set method that re-enumerates all short curves after every step, gave from 156 random starts, 17 other triangulation charts and 150 basin-hopping steps the largest value $H_1^*=5.0380683317026598\ldots$ The optimum is an isolated vertex with 9 active constraints in 9 free dimensions, polished by Newton's method to 40 digits. Six arcs equal $2\arsinh\coth(H/2)$, the systole $4.667$ is a non-separating curve shorter than $H$, and the only symmetry is one involution; the optimum is not a cover. \st{numerical}: we have no proof of global optimality. In genus two (18 arcs, cuts with up to three components), 138 local searches and about 150 basin-hopping steps gave $H_2^*=7.5371784386\ldots$ \st{numerical}; the landscape is rugged, so this is best read as a lower bound on the true optimum.
+
+\begin{corollary}[Linear upper bound; \st{certified}]
+\label{cor:upper}
+For every $H>0$, $g_{\min}(H)\le\min\{\lceil H/H_c\rceil-1,\ 2\lceil H/5.03\rceil-1,\ 3\lceil H/7.527\rceil-1\}$, the upper staircase of Fig.~2. Hence $\limsup g_{\min}/H\le2/5.03=0.3976$; with the numerical optimum, $2/H_1^*=0.39698$. Together with Corollary~\ref{cor:eq3}, the slope lies in $[0.3463,0.3976]$, a window of $15\%$.
+\end{corollary}
+\begin{proof}
+For $N=\lceil H/5.03\rceil$, $H/N\in(0,5.03]$ is realized at genus one by Proposition~\ref{prop:g1}. The cyclic $N$-fold cover with boundary monodromies generating $\mathbb Z_N$ has genus $2N-1$ and realizes $E_H$ by Lemma~\ref{lem:cover}. The third bound uses Prop.~\ref{prop:g2} in the same way, with genus $3N-1$. The first bound uses covers of the tetrahedral surface \st{proved}.
+\end{proof}
+
+\begin{corollary}[Exact values; lower bounds \st{proved}, upper bounds \st{certified}]
+\label{cor:exact}
+Genus one is excluded for $H>5.740130407755090$ and genus two for $H>8.659019065930$ (Corollary~\ref{cor:eq3}). Moreover $g_{\min}(6)=2$ \st{proved}, $g_{\min}(10)=3$, and $34\le g_{\min}(100)\le39$.
+\end{corollary}
+\begin{proof}
+The lower bounds are Corollary~\ref{cor:eq3}: the ratio $H/(6\arsinh[\frac12\tanh(H/2)])$ equals $2.088$, $3.464$ and $34.63$ at $H=6,10,100$. Upper bounds: at $H=6$ the threefold cover of the tetrahedral surface at $h=2\le H_c$ has genus two; at $H=10$ the double cover of the certified genus-one surface at $H_0=5.00$ has genus three; at $H=100$, $2\lceil100/5.03\rceil-1=39$.
+\end{proof}
+
+Equality in Theorem~\ref{thm:capA} in genus one would require a regular-hexagon surface on a 6-regular four-vertex torus triangulation. Of the 669 combinatorial types, the three 6-regular ones have negative star margins at the bound \st{certified}, so the genus-one threshold lies strictly below $5.74013$. Numerically genus two is needed throughout the window $(H_1^*,5.74013)$; we have not proved this.
+
+\begin{table}[t]
+\caption{Thresholds for the star at fixed genus. ``Realized'' gives values of $H$ at which a static realization of that genus exists; ``excluded'' means none exists above the value.}
+\label{tab:thresholds}
+\begin{ruledtabular}
+\begin{tabular}{lll}
+Quantity & Value & Status\\ \hline
+genus 0 realized iff $H\le H_c$ & $H_c=2.457283307908998$ & proved\\
+genus 1 realized & $H\le2H_c=4.914566615817996$ & proved\\
+genus 1 realized & $H\le5.0343$ (Prop.~\ref{prop:g1}) & certified\\
+genus 1, numerical optimum & $H_1^*=5.0380683317027$ & numerical\\
+genus 1 excluded & $H>5.740130407755090$ & proved\\
+genus 2 realized & $H\le3H_c=7.371849923727$ & proved\\
+genus 2 realized & $H\le7.5323$ (Prop.~\ref{prop:g2}) & certified\\
+genus 2, numerical optimum & $H_2^*=7.5371784386$ & numerical\\
+genus 2 excluded & $H>8.659019065930$ & proved\\
+$g_{\min}(6)$, $g_{\min}(10)$, $g_{\min}(100)$ & $2$;\ $3$;\ $34$--$39$ & proved; certified; certified\\
+slope $\liminf g_{\min}/H$ & $\ge1/(6\log\varphi)=0.346348$ & proved\\
+slope $\limsup g_{\min}/H$ & $\le2/5.03=0.3976$ & certified\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+%======================================================================
+\section{The time-dependent construction}
+\label{sec:twist}
+
+\subsection{HRT realization on a common maximal slice}
+
+\begin{lemma}[Complete invariant maximal slice; \st{proved}]
+\label{lem:maxslice}
+Every orientation-compatible convex-cocompact chiral pair on a surface with nonempty boundary and negative Euler characteristic admits, in its wormhole, a complete smooth spacelike maximal Cauchy slice with principal curvatures $\pm\lambda$, $\sup|\lambda|<1$.
+\end{lemma}
+\begin{proof}
+Choose a smooth marked diffeomorphism between the compact cores and extend it through each pair of funnels $dr^2+h_i^2\cosh^2r\,d\theta^2$ by $(r,\theta)\mapsto(r,\theta)$. This map is bilipschitz because the cuff lengths have a finite ratio. Its equivariant lift extends to a quasisymmetric homeomorphism of the ideal circles. Its graph $C$ is an acausal curve in $\partial$AdS$_3$ containing the limit set. Bonsante and Schlenker~\cite[Thm.~1.10, Prop.~1.11]{Bonsante:2010} give a unique maximal graph with boundary $C$, of bounded curvature and uniformly negative intrinsic curvature. Uniqueness makes it $\Gamma$-invariant, and the Gauss equation $K_I=-1+\lambda^2<0$ gives $\sup|\lambda|<1$. Completeness follows from their formula $4I=h_L((1+b)\cdot,(1+b)\cdot)\ge h_L$ with $b$ positive self-adjoint. The Cauchy property follows from a limiting-curve argument in the Einstein conformal cover: an inextendible causal curve that avoided the graph would accumulate at a point of the boundary causally related to the limit set, contradicting invisibility or acausality.
+\end{proof}
+
+\begin{proposition}[Closed-cut HRT realization; \st{proved}]
+\label{prop:hrt}
+In the wormhole of any chiral pair $(X_L,X_R)$, every embedded closed homology cut $c$ is realized by simple spacelike geodesics on one smooth Cauchy homology slice, with total length $\frac12(\ell_{X_L}(c)+\ell_{X_R}(c))$. For unions of complete boundaries Eq.~\eqref{eq:hrt} holds, and the minimum is attained.
+\end{proposition}
+\begin{proof}[Proof (summary)]
+Conjugate a holonomy to diagonal left and right matrices with translation lengths $a,b$. The spacelike geodesic joining its attracting and repelling fixed points is translated by $(a+b)/2$. Every other invariant plane omits an extreme eigendirection and cannot meet the invisible domain, so the admissible closed component has exactly the paired length~\cite{Mazzoli:2023}. For an embedded multicurve, the lifted endpoint pairs are unlinked on the acausal circle of Lemma~\ref{lem:maxslice}. A signed computation of $N(X,Y)=\mathrm{tr}(\mathrm{adj}(X)Y)$ for positive rank-one lifts shows $N>2$, that is, distinct axes are mutually acausal. Their quotient is a finite union of disjoint closed spacelike curves. A thin normal ribbon is compact and acausal, and by Bernal--S\'anchez~\cite{Bernal:2006} it extends to a smooth spacelike Cauchy surface. Homology regions transfer by parity of crossings, since the lifted axes and the left hyperbolic representatives have the same cyclic order of endpoints. Conversely, an extremal closed cut on any admissible Cauchy slice consists of such axes. The minimum is attained because a peripheral competitor bounds the cost and a convex-cocompact surface has finitely many closed geodesics below any length.
+\end{proof}
+
+\subsection{Relative Dehn twist: collar and intersection bound}
+
+Let $X_H$ be the four-holed sphere formed by gluing two pairs of pants with cuffs $(H,H,1)$, with internal curve $\alpha$ of length one separating $\{R,A\}$ from $\{B,C\}$. Label essential simple curves by primitive slopes $(r,s)$ up to sign, with $\alpha=(1,0)$ and $i((r,s),(u,v))=2|rv-su|$. For odd $p$ let
+\begin{equation}
+M_p=\begin{pmatrix}p&p-1\\p^2+1&p^2+1-p\end{pmatrix},\qquad \beta=f_p\alpha=(p,p^2+1).
+\end{equation}
+$M_p$ has determinant one and is the identity mod two, so it fixes the four branch points of the pillowcase and lifts to a pure mapping class $f_p$ fixing every boundary.
+
+\begin{theorem}[Collar certificate; \st{proved}]
+\label{thm:collar}
+Take $(X_L,X_R)=(X_H,(f_p^{-1})^*X_H)$ and $w=\arsinh(1/\sinh\tfrac12)=1.40683$. For every essential nonperipheral simple curve $\gamma$,
+\begin{equation}
+\frac{\ell_L(\gamma)+\ell_R(\gamma)}{2}\ \ge\ w\big[i(\gamma,\alpha)+i(\gamma,\beta)\big]\ \ge\ 2w(p+1).
+\end{equation}
+If $w(p+1)>H$, the pair realizes the star at genus zero with zero exterior spins.
+\end{theorem}
+\begin{proof}
+On the left $\alpha$ has length one and on the right $\beta$ does. A geodesic of length one has an embedded collar of half-width $w$, which every crossing curve traverses. This is the collar lemma in its intersection form~\cite{McShane:2007}: $\ell_L(\gamma)\ge2w\,i(\gamma,\alpha)$ and $\ell_R(\gamma)\ge2w\,i(\gamma,\beta)$. For $\gamma=(r,s)$ and $N=p^2+1$, $i(\gamma,\alpha)+i(\gamma,\beta)=2(|s|+|Nr-ps|)$. The identity $s^2+(Nr-ps)^2=N[r^2+(s-pr)^2]\ge N$ shows $|s|+|Nr-ps|\ge p+1$ for $\gamma\ne\alpha$. For $\gamma=\alpha$, $|Nr-ps|=N$. So every cut containing an internal curve costs more than $2H$, while a peripheral cut of cost at most $2H$ exists for every union; by Prop.~\ref{prop:hrt} all minima are peripheral. Both chiral surfaces have the same cuffs, so every exterior is nonrotating. For $H=4$, $p=3$ gives $8w=11.25>8$.
+\end{proof}
+
+\subsection{One fixed twist suffices}
+
+\begin{theorem}[Fixed twist; \st{proved}]
+\label{thm:fixed}
+For every $H\ge1$ there is a marked four-holed sphere $X_H$ with cuffs $H$ and nonperipheral systole one such that, for the fixed Dehn twist $f=\begin{pmatrix}1&0\\2&1\end{pmatrix}$, the pair $(X_H,(f^{-1})^*X_H)$ realizes the star exactly. Every nonperipheral simple curve has paired length greater than $2H$, both unmarked chiral metrics equal $X_H$, and all exterior angular momenta vanish. For $0<H<1$ the same holds with internal systole $H$.
+\end{theorem}
+\begin{proof}
+Glue two pairs of pants with cuffs $(H,H,1)$ in the balanced way, so that the Farey triple $\alpha=(1,0)$, $\beta=(0,1)$, $\gamma=(1,1)$ has traces $(x,y,y)$ with $x=2\cosh\tfrac12$. With $A=(2\cosh(H/2))^2$ and $\lambda=2A$, the equal-cuff Fricke relation gives
+\begin{equation}
+(x-2)y^2-4Ay-(x^2+2Ax+A^2+4A-4)=0,\qquad y=t+\frac{A}{t-2},\quad t=2\cosh\tfrac14 .
+\end{equation}
+Evaluating at $y=A$ shows $y>A$. A Farey flip replaces $v$ in $(v,u,z)$ by $uz-\lambda-v$. Since $(x-2)y-\lambda=t(A+x-2)>0$ and $y^2-2y-\lambda>0$, induction along the dual tree shows that every curve other than $\alpha$ has trace greater than $y$, hence length at least $2\arcosh(y/2)>2H$ (using $A-2=2\cosh H$). The twist $f$ fixes the four boundaries and sends $\alpha$ to $(1,2)$. Two flips give its trace $x_+=y^2-2A-x>(A-2)^2-2=2\cosh2H$, and similarly for $f^{-1}\alpha$. So for $\alpha$ and $f\alpha$ one chiral length is one and the other exceeds $4H$, and every other curve exceeds $2H$ on both sides. Prop.~\ref{prop:hrt} completes the proof. For $H<1$ replace $\ell(\alpha)=1$ by $H$ and $t$ by $2\cosh(H/4)$.
+\end{proof}
+
+The marked surface depends on $H$, but the relative mapping class does not, so a twist of fixed size realizes the star at every $H$. This is the construction of Fig.~1 (middle) and Fig.~2.
+
+\subsection{A near-star along a continuous twist path}
+
+\begin{theorem}[Twist path with a fixed HRT branch; \st{proved}]
+\label{thm:path}
+Let $X$ be a static four-holed sphere with cuffs $H$ and an $RA|BC$ separator $\alpha$ of length $a=2H-\epsilon<2H$ that is the unique shortest curve of its partition. Let $\beta$ cross $\alpha$ twice, $b_\beta=\ell_X(\beta)$, $w_\beta=\arsinh(1/\sinh(b_\beta/2))$, and choose an integer $m>H/(4w_\beta)$. Then $(X_L,X_R)=(T_\alpha^mX,T_\alpha^{-m}X)$ is a genus-zero wormhole with zero exterior spins and
+\begin{equation}
+E(i)=E(ijk)=H,\qquad E(RA)=E(BC)=2H-\epsilon,\qquad E(RB)=E(RC)=E(AB)=E(AC)=2H.
+\label{eq:nearstar}
+\end{equation}
+Along the whole path $(X_\tau,X_{-\tau})$, $0\le\tau\le ma$, the curve $\alpha$ remains the unique HRT cut for $RA$.
+\end{theorem}
+\begin{proof}
+In the common marking the two chiral collar curves of length $b_\beta$ have slopes $\beta_\pm=(\pm2m,1)$, and for any slope $(r,s)\ne\pm(1,0)$, $i((r,s),\beta_+)+i((r,s),\beta_-)=2|r-2ms|+2|r+2ms|=4\max\{|r|,2m|s|\}\ge8m$. As in Theorem~\ref{thm:collar}, the paired length of every $\delta\ne\alpha$ is $L(\delta)\ge w_\beta[i(\delta,\beta_+)+i(\delta,\beta_-)]\ge8mw_\beta>2H$, while $L(\alpha)=a$. Peripheral cuts cost $2H$, and singleton cuts are their own cuffs. Along the path, marked length is convex along Fenchel--Nielsen earthquakes~\cite{Kerckhoff:1983}, so $\frac12(\ell_{X_\tau}(\delta)+\ell_{X_{-\tau}}(\delta))\ge\ell_X(\delta)>a$ for every competing $RA$ cut, while $\alpha$ stays at length $a$.
+\end{proof}
+
+%======================================================================
+\section{Einstein--dust solutions}
+\label{sec:dust}
+
+\subsection{The solution}
+
+\begin{proposition}[Dust wormholes; \st{proved}]
+\label{prop:dust}
+Let $h$ be a complete Riemannian metric on a surface with Gauss curvature $-1\le\kappa_h<0$. Then
+\begin{equation}
+ds^2=-dt^2+\cos^2t\;h,\qquad 8\pi G\rho=\frac{1+\kappa_h}{\cos^2t},\qquad u=\partial_t,\qquad |t|<\pi/2,
+\label{eq:dust}
+\end{equation}
+solves $G_{ab}-g_{ab}=8\pi G\rho\,u_au_b$ with pressureless dust. The slice $t=0$ is totally geodesic and Eq.~\eqref{eq:hamc} holds there. Every slice $t=$ const is Cauchy, and the region $|t|<\pi/2$ is globally hyperbolic.
+\end{proposition}
+\begin{proof}
+For $h=e^{2\phi}(dx^2+dy^2)$ with general $\phi$ we computed the Einstein tensor symbolically: $G_{ab}-g_{ab}-(1+\kappa_h)\sec^2t\,u_au_b=0$ identically, with $\kappa_h=-e^{-2\phi}\Delta\phi$. Also $\Gamma^i_{tt}=0$ and $\nabla_a(\rho u^a)=0$, so the dust is geodesic and conserved. Positivity of $\rho$ is $\kappa_h\ge-1$. With $d\tau=dt/\cos t$ the metric is $\cos^2t(-d\tau^2+h)$, conformal to an ultrastatic metric with $\tau\in\mathbb R$. Such a metric is globally hyperbolic, with every slice Cauchy, if and only if $h$ is complete.
+\end{proof}
+
+\paragraph*{BTZ matching and hidden dust.} Where $\kappa_h=-1$ the equations reduce to vacuum, so the region is locally AdS$_3$. Suppose $\kappa_h=-1$ on the funnel side $\Sigma_+$ of each cuff geodesic. The data on $\Sigma_+$ coincide with the $t=0$ slice of the BTZ exterior, a hyperbolic funnel. By uniqueness of the vacuum development, $D(\Sigma_+)$ is the BTZ exterior, with bifurcation circle at the cuff. For $p\in D^+(\Sigma_{\rm core})$, a causal curve from $p$ to $D(\Sigma_+)$ would extend to a past-inextendible causal curve through $D(\Sigma_+)$ that meets $\Sigma_{\rm core}$, which is impossible. So the dust and its crunch at $t=\pm\pi/2$ (where $\rho\propto\sec^2t$ diverges wherever $\kappa_h>-1$) lie behind the horizons, as for the collapsing dust of Ref.~\cite{Mann:1992ar}. The condition $\kappa_h<0$ is not needed by the field equations; it makes the universal cover Hadamard and the cuffs and funnels well defined.
+
+\subsection{Rescaling with funnel-side bands}
+
+Let $X_0$ be the tetrahedral surface at $H_c$ (Theorem~\ref{thm:palesi}) and $s=H/H_c>1$.
+
+\begin{proposition}[Genus-zero star with dust; \st{proved}]
+\label{prop:rescale}
+For every $H>H_c$ and $W>0$ there is a complete metric $h$ on the four-holed sphere with $-1\le\kappa_h\le-1/s^2$ whose core is exactly $s^2h_{X_0}$, with a band of width $W$ on the funnel side of each cuff in which $\kappa_h$ interpolates monotonically from $-1/s^2$ to $-1$, and with hyperbolic funnels beyond. In the solution~\eqref{eq:dust}, $E(U)=H\min\{|U|,4-|U|\}$ for all $U$, and the peak density is attained in the core:
+\begin{equation}
+8\pi G\sup\rho=1-\frac{H_c^2}{H^2}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Scaling multiplies every length by $s$ and sets $\kappa=-1/s^2$. In the band, with Fermi coordinate $r\ge0$ from the cuff, the equidistant circles have length $f(r)$ with $f''=-\kappa f>0$ and $f'(0)=0$, so $f$ is nondecreasing. Radial projection of the band and the funnel onto the cuff is length non-increasing, so every cut can be pushed into the core without becoming longer. In the core all cut lengths are $s$ times those of $X_0$, where $E_{X_0}(U)=H_c\min\{|U|,4-|U|\}$; ties of internal curves at $2H_c$ are allowed. So $E(U)=sH_c\min\{|U|,4-|U|\}$. The density is $8\pi G\rho=1+\kappa_h\le1-1/s^2$, with equality on the core.
+\end{proof}
+
+In this version the dust extends into the thin bands outside the cuffs. The RT surfaces are still the cuffs, but the exterior is exactly BTZ only beyond the band. Its horizon parameter $L_\infty=2\pi\sqrt{f^2-f'^2}$ exceeds $H$ and tends to $H$ as $W\to0$; for $s=2$ we find $L_\infty/H=1.0000,\,1.0038,\,1.044,\,1.57$ at $W=0.01,\,0.3,\,1,\,3$. So the exterior masses approach the vacuum values as the band narrows, but are not equal to them.
+
+\begin{remark}[Vacuum exteriors]
+\label{rem:coreband}
+To keep every exterior exactly BTZ, with the dust behind the horizons and the masses exactly those of the vacuum wormholes, one must correct the curvature to $-1$ on the core side of the cuffs. This cannot be done with $\kappa_h\le-1/s^2$ everywhere. Sturm comparison in the phase plane $(f,f')$ forces a compensating zone with $-\kappa_h<1/s^2$. Its excess density $\eta$ obeys $\eta(f_2^2-f_a^2)=(1-s^{-2})(f_a^2-f_0^2)$ and vanishes as the vacuum layer thins, so the peak density $1-H_c^2/H^2+\eta$ is achieved for every $\eta>0$. The modified annulus is radially compressed, so curves that enter it are slightly shortened. The tight competitors (the tetrahedral systoles) stay at distance at least $0.604\,s$ from the cuffs, and curves that dip into the band have slack of order their depth. We have checked this numerically but not written a complete proof; the statement in this form is \st{numerical}.
+\end{remark}
+
+\subsection{Bounds on the peak density}
+\label{sec:qmin}
+
+Let $q=8\pi G\sup_\Sigma\rho<1$ and $\nu=\sqrt{1-q}$, and consider genus-zero static realizations of the star with $D=0$. Fig.~3 shows the construction of Prop.~\ref{prop:rescale} (solid) and the maximum of the bounds (a) and (c) below (dashed); both are proved. Fig.~\ref{fig:qmin} shows the bounds separately, together with the bound (c).
+
+\emph{(a) Schwarz lemma \st{proved}.} Let $h_{\rm hyp}$ be the complete hyperbolic metric in the conformal class of $h$. By Yau's Schwarz lemma~\cite{Yau:1978}, $\kappa_h\ge-1$ gives $h_{\rm hyp}\le h$, and $\kappa(\nu^2h)\le-1$ gives $\nu^2h\le h_{\rm hyp}$. Cut classes are metric-independent, so $M_{\rm hyp}\le M=H$ and $P_{\rm hyp}\ge\nu P=2\nu H$. Palesi's bound with unequal cuffs, which is monotone in each cuff, then gives $\nu\cdot2H\le\sigma(H)$, that is
+\begin{equation}
+q\ \ge\ 1-\frac{\sigma(H)^2}{4H^2}\ \longrightarrow\ \frac59 .
+\end{equation}
+
+\emph{(b) Collision radius.} Collars about the cuffs of curvature at most $-\nu^2$ have area at least $\ell\sinh(\nu r)/\nu$ and total curvature at least $\ell\,\nu\sinh(\nu r)$, where $r$ is a lower bound on the first-collision radius that depends only on $\kappa\ge-1$. With $\ell=4H$ and total curvature $4\pi$ this gives $\nu\sinh(r_*\nu)\le\pi/H$, that is $q\ge1-\nu_*^2$. The joining case is handled by Fermi comparison (Lemma~\ref{lem:fermi}), and the returning case by the collar lemma under a lower curvature bound, $\mathrm{dist}\ge\arsinh(1/\sinh(c/2))$ (proved as in Lemma~\ref{lem:shadow}). Minimizing the resulting bound over cuff lengths and splitting parameters on a fine grid gives $r_*=0.396$; this minimization is \st{numerical}.
+
+\emph{(c) Budget \st{proved}.} Corollary~\ref{cor:D0} with $g=0$, $n=4$ and $T=4H$ gives $4H\le4\pi+\sqrt2M(C_0)$. Since $M(C_0)\le q\Area(C_0)=q(4\pi+M(C_0))$, $M(C_0)\le4\pi q/(1-q)$, and
+\begin{equation}
+q\ \ge\ \frac{H/\pi-1}{H/\pi-1+\sqrt2}\qquad(H>\pi).
+\label{eq:qbudget}
+\end{equation}
+Bound (c) uses no numerical input and exceeds (b) at every $H$. It exceeds (a) for $H>8.27$. Asymptotically $1-q\le\sqrt2\pi/H$ from (c), and $1-q\ge H_c^2/H^2$ from the construction. We expect, but have not proved, that $1-q_{\min}$ decays as $1/H^2$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.55\textwidth]{fig/sm_fig_qmin.pdf}
+\caption{Peak density $8\pi G\sup\rho$ needed by a time-symmetric genus-zero wormhole realizing Eq.~(2). Solid green: the dust construction of Prop.~\ref{prop:rescale}. Dashed and dotted: bounds (a) and (b). Solid black: bound (c), Eq.~\eqref{eq:qbudget}, which follows from Eq.~(1) with $D=0$. The dashed curve of Fig.~3 is the maximum of (a) and (c).}
+\label{fig:qmin}
+\end{figure}
+
+\subsection{Subcritical matter does not remove the linear growth}
+
+\begin{corollary}[\st{proved}]
+\label{cor:converse}
+If $8\pi G\rho\le q_0<1$ on $C_0$, every static realization of the star has
+\begin{equation}
+g+1\ \ge\ \frac{H}{\pi}\,\frac{1-q_0}{1-q_0+\sqrt2\,q_0}.
+\end{equation}
+\end{corollary}
+\begin{proof}
+As in (c), $M(C_0)\le q_0\Area(C_0)$ and $\Area(C_0)=4\pi(g+1)+M(C_0)$ give $M(C_0)\le4\pi(g+1)q_0/(1-q_0)$. Insert this into Corollary~\ref{cor:D0}.
+\end{proof}
+
+\paragraph*{Energies.} Each exterior of the construction with vacuum exteriors is BTZ with horizon $H$, of energy $cH^2/48\pi^2$ as in vacuum. The interior rest energy on $t=0$ is $E_{\rm dust}=(c/12\pi)[\Area(C_0)-4\pi(g+1)]$. For the rescaled star this is $E_{\rm dust}=\frac c3(H^2/H_c^2-1)$, about $6.5$ times the total exterior energy at large $H$. Corollary~\ref{cor:D0} gives the rigorous lower bound $E_{\rm dust}\ge\frac{c}{3\sqrt2}(H/\pi-1)$, linear in $H$. Thus handles are cheap (linear in $H$) and matter appears to be expensive (quadratic in the construction).
+
+%======================================================================
+\section{Preparation and saddles}
+\label{sec:prep}
+
+Everything in this section is a statement about individual saddles or is conditional. The conditional statement, Prop.~\ref{prop:prep}, is exactly the one made in the Letter.
+
+\subsection{The state and its marginals}
+
+Let $|\Psi_0\rangle\in\mathcal H_R\otimes\mathcal H_A\otimes\mathcal H_B\otimes\mathcal H_C$ be normalized, $\rho_{RA}=\mathrm{Tr}_{BC}|\Psi_0\rangle\langle\Psi_0|$, and for real $s$
+\begin{equation}
+|\Psi_s\rangle=(\rho_{RA}^{\,is}\otimes\mathbf 1_{BC})|\Psi_0\rangle,
+\end{equation}
+with the spectral power extended as a unitary on the kernel.
+
+\begin{lemma}[Modular-flow invariance; \st{proved}]
+\label{lem:modular}
+For all $s$, $\rho_{RA}(s)=\rho_{RA}$ and $\rho_{BC}(s)=\rho_{BC}$. In particular all four single-boundary density matrices, including their energy and spin distributions, are unchanged.
+\end{lemma}
+\begin{proof}
+In a Schmidt decomposition $|\Psi_0\rangle=\sum_j\sqrt{p_j}|j\rangle_{RA}|j\rangle_{BC}$ the flow only multiplies the coefficients by phases $p_j^{is}$, which drop out of both partial traces. Tracing once more gives the single-boundary statements.
+\end{proof}
+
+The flow acts jointly on $R$ and $A$, so other pair marginals can change. If $\rho_{RA}$ is proportional to a projector, the flow is a global phase. A code state with maximally mixed marginals is therefore not a useful seed.
+
+\paragraph*{Bulk action of the flow.} In a large code, boundary modular flow by $\rho_{RA}^{is}$ acts at leading order as the flow generated by the HRT area of the $RA$ cut~\cite{Jafferis:2015del,Bousso:2020yxi,Kaplan:2022orm,Dong:2026mf}. For a closed HRT geodesic $\alpha$ of length $a$ this is a relative normal boost $\pm2\pi s$ across $\alpha$, which in the BTZ normalization $-\sinh^2\!\rho\,d\eta^2+d\rho^2+\cosh^2\!\rho\,dx^2$ shifts the length-normalized chiral twists by $\Delta\tau_L=2\pi s$, $\Delta\tau_R=-2\pi s$. A full Dehn twist is $\tau=a$. So
+\begin{equation}
+s_m=\frac{ma}{2\pi}\quad\Longrightarrow\quad(X_L,X_R)=(T_\alpha^mX,\,T_\alpha^{-m}X).
+\end{equation}
+Up to a simultaneous change of marking this is the relative twist $T_\alpha^{2m}$ of Sec.~\ref{sec:twist}.
+
+\subsection{The seed}
+
+Let $X(s,t)$ be the four-holed sphere glued from four right-angled hexagons in the pattern of a tetrahedron. Its six seams are the orthogeodesics between pairs of cuffs, with lengths $s$ for the seams $RA$ and $BC$ and $e^{-t}$ for the other four. The four cuffs are equal, with
+\begin{equation}
+H(t)=4t+\log16+4\log\cosh\tfrac s2-2\log\sinh\tfrac s2+o(1)\qquad(t\to\infty),
+\end{equation}
+which we verified to high precision. The $RA|BC$ separator $\alpha$ has length $a=2H-\epsilon$ with $\epsilon=-4\log\sinh(s/2)+o(1)$, independent of $t$. We verified numerically, by complete enumeration of closed geodesics below $2H+3$ for several $(s,t)$, that $\alpha$ is the unique shortest curve of its partition, the next one being longer than $2H$. The other pair separators have length $H+O(1)$, so the seed itself is far from the star. A curve $\beta$ crossing $\alpha$ twice exists with $b_\beta=H+O(1)$, so Theorem~\ref{thm:path} applies with some finite $m$. The twisted state then realizes the near-star~\eqref{eq:nearstar}, with $I(R{:}A)=I(B{:}C)=\epsilon$ bounded independently of $H$, and Corollary~\ref{cor:star1} forces $g+1\ge(H-71\epsilon)/\pi$ on any static realization.
+
+The seed is the Fuchsian filling $M_*=\mathbb H^3/\Gamma$ of the double $Y$ of $X_\infty$ (the surface $X$ with its funnels attached), a genus-three surface. Half of $Y$ is a surface with four circular boundaries, and the path integral over it prepares $|\Psi_0\rangle$. A funnel $d\varrho^2+\cosh^2\!\varrho\,d\theta^2$ is conformally a flat half-cylinder of height $\int_0^\infty d\varrho/\cosh\varrho=\pi/2$, so $Y$ is the double of $X$ with flat cylinders of circumference $H$ and height $\pi$ attached. The doubles of the six seams form a pants decomposition $P$ of $Y$ by meridians of $M_*$. Its curves become short on $Y$ as the seams shrink: an embedded band of Fermi half-width $w$ around a seam of length $\sigma$, closed up through the two cylinders, gives by Maskit's comparison~\cite{Maskit:1985}
+\begin{equation}
+\ell_Y(\gamma)\le\frac{\pi(\pi w+\sigma\sinh w)}{w^2},\qquad w_\epsilon=t+O(1),\qquad w_s=\arsinh\frac1{\sinh(s/2)}.
+\end{equation}
+So the four $\epsilon$-curves have $\ell_Y\lesssim\pi^2/t$, and the two $s$-curves have $\ell_Y\lesssim\pi^2/\log(4/s)$. These pinched curves are curves of the boundary surface $Y$, doubles of the short orthogeodesic seams of $X$; the interior closed geodesics of $X$ are long.
+
+\subsection{Giovannini's bound}
+
+Let $V_R$ be the renormalized volume of a convex-cocompact filling $M$ of a marked conformal boundary $Y$, $V_C$ its convex-core volume, and $D_M(Y)=\max_m\pi^3\sum_{\gamma\in m}1/\ell_Y(\gamma)$, the maximum over multicurves on $Y$ compressible in $M$ (zero if there are none). Giovannini's adapted renormalized volume is $\tilde V_R=V_R+D_M$.
+
+\begin{theorem}[Giovannini~\cite{Giovannini:2025}, Thm.~4.16]
+\label{thm:giov}
+There is a constant $A(\partial M)$, depending only on the topology of $\partial M$, such that $|\tilde V_R(X)-V_C(X)|\le A(\partial M)$ for every convex-cocompact $M$ and every point $X$ of its deformation space.
+\end{theorem}
+
+The bound is two-sided, holds for compressible and incompressible boundary, and needs no short-curve threshold. For genus-three boundaries we write $C_3=A(S_3)$. The constant is not explicit. The Euclidean action of a filling is $I(M)=V_R(M)/4\pi G+(\text{filling-independent})=(c/6\pi)V_R(M)+\ldots$~\cite{Krasnov:2000zq,Takhtajan:2002cc}. As a check, pinching a meridian of length $\ell$ gives $V_R\approx-\pi^3/\ell$ and $e^{-I}\approx e^{c\pi^2/6\ell}$, the vacuum Casimir weight of an annulus of modulus $\pi/\ell$.
+
+\subsection{The per-saddle gap}
+
+\begin{theorem}[Individual-saddle gap; \st{proved}, constant not explicit]
+\label{thm:gap}
+There is $s_0>0$, depending only on $C_3$, such that for $0<s<s_0$ and all large $t$, every real convex-cocompact hyperbolic filling $M\ne M_*$ of $Y$ satisfies
+\begin{equation}
+I(M)-I(M_*)\ \ge\ \frac{c}{6\pi}\Big[V_C(M)+\frac{\pi^3}{\ell_{\max}}-6\pi^3-2C_3\Big]>0,
+\end{equation}
+where $\ell_{\max}$ is the largest $\ell_Y$ of a curve of $P$. Since $\ell_{\max}\lesssim\pi^2/\log(4/s)$, the gap grows without bound as $s\to0$. Fillings that fail to compress some $\epsilon$-curve obey the stronger bound with $\pi^3/\ell_\epsilon\gtrsim\pi t$ in place of $\pi^3/\ell_{\max}$.
+\end{theorem}
+\begin{proof}
+(i) $V_C(M_*)=0$: the limit set lies in a round circle, so the convex core is the surface $X$. (ii) The curves of $P$ bound disjoint embedded disks in $M_*$: the vertical planes over the extended seams descend to embedded disks, which cut $M_*$ into four balls. (iii) If a filling $M$ compresses all six curves of $P$, they bound disjoint disks in $M$ by innermost-disk surgery. Cutting along them leaves balls by irreducibility, with the combinatorics of $M_*$. Alexander's trick and Ahlfors--Bers then give $M=M_*$ as marked convex-cocompact manifolds. (iv) If $\ell_{\max}\le2\arsinh(1/\sinh\frac12)$, any simple closed curve outside $P$ crosses a curve of $P$ and has $\ell_Y\ge1$ by the collar lemma. (v) Let $m$ realize $D_M$. By (iii), $P\not\subset m$, and at most six curves of $m$ lie outside $P$, each of length at least one. So $D_{M_*}-D_M\ge\pi^3/\ell_{\max}-6\pi^3$. (vi) Theorem~\ref{thm:giov} gives $V_R(M)\ge V_C(M)-D_M-C_3$ and $V_R(M_*)\le-D_{M_*}+C_3$; subtract. The gap is positive once $\ell_{\max}<1/(6+2C_3/\pi^3)$, which holds for $s<s_0(C_3)$. For instance $C_3=0$ requires $s\lesssim10^{-25}$, so the threshold is an existence statement. For the last claim, if some $\epsilon$-curve is not compressed, then $D_{M_*}-D_M\ge\pi^3/\ell_\epsilon-6\pi^3$.
+\end{proof}
+
+The theorem compares individual real saddles. It does not cover geometrically finite fillings with rank-two cusps (limits of convex-cocompact ones), complex saddles, or sums over fillings.
+
+\subsection{Divergence of the sum over fillings}
+
+\begin{proposition}[Multitwist family; \st{proved}]
+\label{prop:diverge}
+Let $c_R,c_A,c_B$ be three of the horizon curves on $Y$, and for $\mathbf n\in\mathbb Z^3$ let $M_{\mathbf n}=f_{\mathbf n}M_*$ with $f_{\mathbf n}=\prod_xT_{c_x}^{n_x}$. The $M_{\mathbf n}$ are pairwise inequivalent fillings of $Y$, $|V_R(M_{\mathbf n})|\le B_Y$ uniformly in $\mathbf n$, and $\sum_{\mathbf n}e^{-I(M_{\mathbf n})}=\infty$ for every $c$. Every member with $\mathbf n\ne0$ fails to compress at least two $\epsilon$-curves, so the whole family lies above the gap of Theorem~\ref{thm:gap}: $I(M_{\mathbf n})-I(M_*)\ge(c/6\pi)[2\pi(t+1.4)-6\pi^3-2C_3]$.
+\end{proposition}
+\begin{proof}
+$f_{\mathbf n}$ fixes the stratum of the Weil--Petersson completion where the $c_x$ are pinched, so $d_{WP}(Y,f_{\mathbf n}Y)\le2(2\pi\sum_x\ell_{c_x})^{1/2}$~\cite{Wolpert:2003}. Giovannini's Lipschitz bound (Cor.~4.14 of Ref.~\cite{Giovannini:2025}) and $0\le D\le6\pi^3/\mathrm{sys}(Y)$ give the uniform bound on $V_R$. The meridian Lagrangians $\mathrm{span}\{a_x+n_xb_x\}$ are pairwise distinct, so the fillings are inequivalent; we also checked this for $\mathbf n\in\{-2,\dots,2\}^3$. A curve of $P$ can be compressible in $M_{\mathbf n}$ only if its class lies in that Lagrangian; for $\mathbf n\ne0$ at least three curves of $P$ fail this, at least two of them $\epsilon$-curves.
+\end{proof}
+
+These are Euclidean Dehn twists along the horizons, the genus-three analogue of the BTZ images in the genus-one sum of Maloney and Witten~\cite{Maloney:2007ud}. That sum is likewise divergent and was regularized. A cusp renormalization has been proposed for torus boundaries~\cite{Stanford:2025}; it does not cover genus three, multi-cusp limits, or nested accumulation.
+
+\subsection{Assumptions and the conditional statement}
+
+\begin{itemize}
+\item[\textbf{A1}] \emph{Regularized dominance.} The sum over real smooth fillings admits a regularization, for instance zeta-function or cusp counterterms extended to genus three, under which each accumulating family contributes at most $e^{o(c)}$ times $e^{-\inf I}$ over the family, and one-loop factors are $e^{o(c)}$ uniformly~\cite{Giombi:2008vd}. The regularized sum is then dominated by its lowest action.
+\item[\textbf{A2}] \emph{No lower complex saddles.} No complex saddle, and no non-hyperbolic contribution such as Seifert-fibred or conical-defect sectors~\cite{Maxfield:2020ale}, has $\mathrm{Re}\,I<I(M_*)+(c/6\pi)\cdot\mathrm{gap}$, and the seed has nonzero thimble coefficient.
+\item[\textbf{A3}] \emph{Modular-flow dictionary.} The large-code modular-flow dictionary~\cite{Jafferis:2015del,Bousso:2020yxi,Dong:2026mf} applies to $|\Psi_0\rangle$ at $s=s_m$: a controlled small-$G$ expansion about the dominant seed, approximate isometry of the large code on the reference and test states, the R\'enyi relation at complex index, sector distinguishability, and Gaussian area fluctuations of width $O(\sqrt G)$.
+\end{itemize}
+We also assume a holographic CFT whose dual in this regime is pure three-dimensional gravity; no such CFT is known.
+
+\begin{proposition}[Conditional preparation; \st{conditional} on A1--A3]
+\label{prop:prep}
+Under A1--A3, for $0<s<s_0$, large $t$, and $m$ as in Theorem~\ref{thm:path}, the state $|\Psi_m\rangle=(\rho_{RA}^{\,ima/2\pi}\otimes\mathbf 1)|\Psi_0\rangle$ has leading smooth vacuum bulk $(T_\alpha^mX,T_\alpha^{-m}X)$. Its entropies are given by Eq.~\eqref{eq:nearstar} up to $o(c)$, and its four single-boundary density matrices equal those of the seed exactly. Any static realization of the same entropies has $g+1\ge(H-71\epsilon)/\pi$.
+\end{proposition}
+\begin{proof}
+A1, A2 and Theorem~\ref{thm:gap} make $M_*$ the dominant saddle of $|\Psi_0\rangle$. A3 and the bulk action of the flow give the leading bulk. Theorem~\ref{thm:path} shows that the flow does not cross an HRT branch transition and gives Eq.~\eqref{eq:nearstar}. The marginals are Lemma~\ref{lem:modular}, and the genus bound is Corollary~\ref{cor:star1}.
+\end{proof}
+
+The limit is $G\to0$ at fixed $H$, $\epsilon$ and $m$; the modular parameter $s_m$ is then $O(G^0)$, although large. Because $s_0$ is very small, $\epsilon$ is large (for $C_3=0$, $\epsilon\approx240$), and the linear handle count of Corollary~\ref{cor:star1} becomes nontrivial only for $H\gtrsim71\epsilon$.
+
+%======================================================================
+\section{Four dimensions}
+\label{sec:4d}
+
+We work with time-symmetric vacuum initial data for $\Lambda=-3$, so the slice has scalar curvature $R=-6$, and with $S=\Area/4G_4$.
+
+\subsection{Constraint and mass}
+
+For $h=dr^2+f(r)^2dx^2+v(r)^2dy^2$ with $x,y$ of period one, set $q=f'/f+v'/v$ (the mean curvature of the torus at $r$), $d=f'/f-v'/v$ (its shape change), and $a=\sqrt{fv}$ (so $a^2$ is the torus area). Then
+\begin{equation}
+R=-2\Big[q'+\tfrac14(3q^2+d^2)\Big],\qquad R=-6\iff q'=3-\tfrac14(3q^2+d^2).
+\label{eq:ode}
+\end{equation}
+The function $m=a^3(1-q^2/4)$ satisfies, on solutions,
+\begin{equation}
+m'=\tfrac18\,a^3qd^2 .
+\label{eq:mass}
+\end{equation}
+Both identities we verified symbolically. On the $t=0$ slice of the toroidal AdS black brane~\cite{Vanzo:1997gw}, $dR^2/(R^2-\mu/R)+R^2(e^\theta dx^2+e^{-\theta}dy^2)$, one has $d=0$ and $m=\mu$. So $m$ is a mass function: it is constant where $d=0$ and nondecreasing wherever $q\ge0$.
+
+\subsection{The constant-area neck}
+
+$q=0$, $d=2\sqrt3$ solves Eq.~\eqref{eq:ode}:
+\begin{equation}
+h=dr^2+f_0^2e^{2\sqrt3\,r}dx^2+v_0^2e^{-2\sqrt3\,r}dy^2 .
+\end{equation}
+Along the neck the torus area $f_0v_0$ and the mass $m=(f_0v_0)^{3/2}$ are constant, while the aspect ratio $f/v$ changes by $e^{2\sqrt3\,\ell}$ over a length $\ell$. A horizon cross-section can change its shape at no cost in area or energy. With $d=-2\sqrt3$ the shape changes the other way.
+
+\subsection{The construction}
+
+\begin{theorem}[Four-dimensional star; \st{proved}]
+\label{thm:4d}
+Let $A>0$, let $\mu_1,\dots,\mu_4$ satisfy $A^{3/2}<\min_i\mu_i$, and fix four rectangular boundary tori. For every $V_0>0$ there are smooth, complete, time-symmetric vacuum data on $(S^2\setminus4\text{ disks})\times S^1$ with four toroidal black-brane ends, the $i$-th of mass parameter $\mu_i$ and the prescribed conformal boundary torus. The data have
+\begin{equation}
+S(U)=\frac{A}{4G_4}\min\{|U|,4-|U|\}\quad\text{for every union $U$ of ends},
+\end{equation}
+and interior volume larger than $V_0$.
+\end{theorem}
+
+\paragraph*{Core.} Let $X$ be the tetrahedral four-holed sphere with all cuffs $\sqrt3h_0\le H_c$, rescaled to curvature $-3$ (cuffs $h_0$), and put $L=A/h_0$. The core $K=X\times S^1_L$, with metric $h_X+L^2dy^2$, has $R=2\kappa_X=-6$. Each boundary torus $c_i\times S^1_L$ is totally geodesic with area $h_0L=A$. Its volume $\Area(X)L=\frac{4\pi}{3}\cdot\frac{A}{h_0}$ is unbounded as $h_0\to0$.
+
+\paragraph*{Ends.} Near a cuff, the continuation of $X$ beyond the cuff is the product funnel $f=h_0\cosh(\sqrt3r)$, $v=L$, which has $q=d=\sqrt3\tanh(\sqrt3r)$ and solves Eq.~\eqref{eq:ode}. Prescribe a smooth $d(r)$ that agrees with this near $r=0$ and solve Eq.~\eqref{eq:ode} for $q$, with $(\log f)'=(q+d)/2$ and $(\log v)'=(q-d)/2$. The pieces are as follows; Fig.~\ref{fig:4d} shows a numerical example.
+\begin{itemize}
+\item[(T1)] On a short interval $d$ rises above $2\sqrt3$ by a bump of amplitude $p$ and returns to exactly $2\sqrt3$. While $d^2<12$, $q$ cannot cross zero downward, since $q'=3-d^2/4>0$ at $q=0$. While $d^2\ge12$, $q'\le-3q^2/4$, so $q$ is nonincreasing, and once negative it stays negative. Hence the end value $q_{\rm end}(p)$ is positive for $p=0$, negative for large $p$, and continuous. By the intermediate value theorem some $p$ gives $q_{\rm end}=0$, and then $q\ge0$ on the whole interval. Shrinking the interval makes the neck area $A_N\ge A$ as close to $A$ as desired.
+\item[(N)] The exact neck, $q=0$, $d=\pm2\sqrt3$, of adjustable length $\ell$.
+\item[(T2)] $d$ decreases smoothly from $2\sqrt3$ to $0$ over a length $\lambda$, then $d\equiv0$. Then $q\ge0$, $q<2$ (since $q'\le3-3q^2/4$), and $m$ increases from $A_N^{3/2}$. The final mass is continuous in $\lambda$, tends to $A_N^{3/2}$ as $\lambda\to0$, and is unbounded as $\lambda\to\infty$, because a stretch with $d^2=3$ drives $q\to\sqrt3$ and $a$ grows exponentially. So every $\mu_i>A_N^{3/2}$ is attained.
+\item[(B)] For $d\equiv0$ with $0<q<2$ the data are the black-brane exterior of mass $m=\mu_i$ at radius $R>\mu_i^{1/3}$, out to the conformal boundary.
+\end{itemize}
+The conformal shape of the boundary torus is $\log(f/v)$ at infinity, which equals $\log(h_0^2/A)$ plus the shape changes of (T1), (N) and (T2). Only (N) changes it without changing the mass, and its length $\ell\ge0$ and sign are free. Since $\log(h_0^2/A)\to-\infty$ as $h_0\to0$, any rectangular torus is reached. All functions are smooth, since $d$ is smooth and $q$ solves a smooth ODE.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.55\textwidth]{fig/sm_fig4d.pdf}
+\caption{One end of the four-dimensional construction (numerical example, $A=1$, $h_0=1/4$, $\mu=3A^{3/2}$). Top: the prescribed shape change $d$ and the resulting mean curvature $q$ of the torus cross-sections. The overshoot of $d$ returns $q$ exactly to zero, then the neck (shaded) changes the shape at $q=0$, and a final transition raises the mass before the black-brane region. Bottom: the cross-section area $a^2$ is nondecreasing, so the core cuff torus is the minimal surface, and the mass function $m$ of Eq.~\eqref{eq:mass} is constant along the neck.}
+\label{fig:4d}
+\end{figure}
+
+\subsection{Entropies}
+
+\begin{proof}[Proof of Theorem~\ref{thm:4d}]
+Upper bound: the peripheral tori give $S(U)\le\frac A{4G_4}\min\{|U|,4-|U|\}$. Lower bound: let $Z$ be a surface separating the ends in $U$ from the others, and let $\Pi$ retract each end onto its core torus along $r$. On an end, $d\Pi$ kills $\partial_r$ and multiplies the $x$ and $y$ directions by $h_0/f$ and $L/v$. Its $2$-Jacobian on any plane is therefore at most $(h_0/f)(L/v)=A/a^2\le1$, because $q\ge0$ makes $a^2$ nondecreasing from $A$. So $\Area(Z)\ge\Area(\Pi Z)$, and $\Pi Z$ is a cycle in $K=X\times S^1_L$ separating the cuff tori of $U$ from the others. For almost every $y$ the slice $\Pi Z\cap(X\times\{y\})$ separates the corresponding cuffs in $X$, so its length is at least $h_0\min\{|U|,4-|U|\}$, because $X$ realizes the star at scale $h_0$ (Theorem~\ref{thm:palesi}). The coarea inequality for the projection to $S^1_L$ then gives $\Area(\Pi Z)\ge Lh_0\min\{|U|,4-|U|\}=A\min\{|U|,4-|U|\}$. The ends are the brane exteriors beyond (T2), with masses $\mu_i$ and the prescribed tori. The core volume exceeds $V_0$ for $h_0$ small.
+\end{proof}
+
+The fine-grained entropy $A$ of each end is smaller than its coarse-grained brane entropy $\mu_i^{2/3}$; the condition $A^{3/2}<\min_i\mu_i$ is necessary for this construction, since $m$ is nondecreasing outward from $A^{3/2}$.
+
+\subsection{Variant without extra minimal tori}
+
+In the exact neck every torus $r=$ const is minimal ($q=0$), with area $A_N\ge A$. These are additional extremal surfaces, but not minimizers below $A$. To remove them, replace (N) by $q\equiv\eta>0$, $d=\sqrt{12-3\eta^2}$, which solves Eq.~\eqref{eq:ode}. The fixed point $q=\eta$ is attracting, so no tuning is needed in (T1). All cross-sections outside the core are then strictly mean-convex, and the mass increases slowly along the neck, $m'=\frac18a^3\eta d^2$. The rest of the argument is unchanged.
+
+\subsection{What is not ruled out}
+
+The core $X\times S^1$ is not the slice of a static (Killing) solution. For $-N^2dt^2+h$ the lapse equations require $N^{-1}\nabla^2N=\mathrm{Ric}(h)+3h$. In the $y$ direction $\mathrm{Ric}_{yy}=0$ and $\partial_y^2N=3L^2N$, which has no positive periodic solution. Our counterexample therefore concerns time-symmetric data and the area budget. Whether a topological price returns for strictly stationary black holes, or for entropy inequalities other than the area budget, is open.
+
+\bibliography{refs,sm_refs}
+
+\end{document}

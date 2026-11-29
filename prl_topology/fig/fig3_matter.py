@@ -9,9 +9,10 @@ def sigma(H):
     return 2*np.arccosh(x/2)
 def q_lower(H):
     if H <= Hc: return 0.0
-    a = 1 - sigma(H)**2/(4*H*H)
-    k = brentq(lambda k: k*np.sinh(RSTAR*k) - np.pi/H, 1e-9, 50)
-    return max(0.0, a, 1 - k*k)
+    a = 1 - sigma(H)**2/(4*H*H)          # Schwarz-Yau comparison with Palesi's bound
+    x = H/np.pi - 1                       # Eq. (1) with D = 0, g = 0, n = 4
+    b = x/(x + np.sqrt(2)) if x > 0 else 0.0
+    return max(0.0, a, b)
 def q_upper(H):
     return 0.0 if H <= Hc else 1 - Hc**2/H**2
 H = np.linspace(0.5, 40, 800)
