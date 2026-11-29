@@ -1,0 +1,2 @@
+['4', 'c', '3', 'rand'] mu=1e+01 TrF=0.00101 lmin(sigG)=0.00026 minH1=-3.57e-06 minH2=-5.82e-06 nit=3000 t=51
+['4', 'c', '3', 'rand'] mu=1e+02 TrF=0.00073 lmin(sigG)=0.00016 minH1=-6.96e-07 minH2=-1.73e-06 nit=3000 t=78

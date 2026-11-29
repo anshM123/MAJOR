@@ -1,0 +1,11 @@
+['0', 'r', '3', 'cov', '0.0'] mu=1e+01 TrF=0.26930 lmin(sigG)=0.08977 minH1=4.44e-02 minH2=2.77e-04 nit=5 t=0
+['0', 'r', '3', 'cov', '0.0'] mu=1e+02 TrF=0.26930 lmin(sigG)=0.08977 minH1=4.44e-02 minH2=2.77e-04 nit=0 t=1
+['0', 'r', '3', 'cov', '0.0'] mu=1e+03 TrF=0.26930 lmin(sigG)=0.08977 minH1=4.44e-02 minH2=2.77e-04 nit=0 t=1
+['0', 'r', '3', 'cov', '0.0'] mu=1e+04 TrF=0.26930 lmin(sigG)=0.08977 minH1=4.44e-02 minH2=2.77e-04 nit=0 t=1
+['0', 'r', '3', 'cov', '0.0'] mu=1e+05 TrF=0.26930 lmin(sigG)=0.08977 minH1=4.44e-02 minH2=2.77e-04 nit=0 t=1
+['0', 'r', '3', 'cov', '0.0'] mu=1e+06 TrF=0.26930 lmin(sigG)=0.08977 minH1=4.44e-02 minH2=2.77e-04 nit=0 t=1
+['2', 'r', '3', 'cov', '0.3'] mu=1e+01 TrF=0.00001 lmin(sigG)=0.00000 minH1=-2.61e-07 minH2=-5.27e-07 nit=3000 t=28
+['2', 'r', '3', 'cov', '0.3'] mu=1e+02 TrF=0.00001 lmin(sigG)=0.00000 minH1=-5.35e-08 minH2=-8.85e-08 nit=3000 t=50
+['2', 'r', '3', 'cov', '0.3'] mu=1e+03 TrF=0.00001 lmin(sigG)=0.00000 minH1=-1.33e-08 minH2=-1.38e-08 nit=3000 t=64
+['2', 'r', '3', 'cov', '0.3'] mu=1e+04 TrF=0.00001 lmin(sigG)=0.00000 minH1=-1.76e-09 minH2=-2.79e-09 nit=3000 t=76
+['2', 'r', '3', 'cov', '0.3'] mu=1e+05 TrF=0.00001 lmin(sigG)=0.00000 minH1=-4.11e-10 minH2=-7.22e-10 nit=3000 t=94

@@ -7,7 +7,7 @@ from scipy.optimize import minimize
 import xlib as X
 
 class Model:
-    def __init__(self, DA, DB, rA=None, rB=None, rR=None, cplx=False, mu=1e4, delta=0.0, scale=None):
+    def __init__(self, DA, DB, rA=None, rB=None, rR=None, cplx=False, mu=1e4, delta=0.0, scale=None, obj='F'):
         self.DA, self.DB, self.cplx = DA, DB, cplx
         self.mA, self.mB = 3 * DA, 3 * DB
         self.N = self.mA * self.mB
@@ -18,6 +18,8 @@ class Model:
         self.Pi = np.eye(self.N) - self.U @ self.U.T / D
         self.P_G = X.pt_lin(self.N, DA, DB)
         self.mu, self.delta = mu, delta
+        self.obj = obj
+        self.F = X.F3(); u3 = np.eye(3).reshape(-1); self.Phi = np.outer(u3, u3) / 3
         self.scale = scale if scale is not None else self.N  # eigenvalues of H1,H2 multiplied by this
         self.shapes = [(self.mA, self.rA), (self.mB, self.rB), (self.N, self.rR)]
         self.sizes = [a * b for a, b in self.shapes]
@@ -57,8 +59,12 @@ class Model:
         U, Pi, sc, mu, dl = self.U, self.Pi, self.scale, self.mu, self.delta
         sig = U.T @ Jh @ U
         w3, V3 = np.linalg.eigh(X.ptB(sig))
-        f = w3[0]
-        G3 = np.outer(V3[:, 0], V3[:, 0].conj())      # d lmin / d sigma^Gamma
+        if self.obj == 'F':   # Tr(F sigma)/3 = <Phi|sigma^Gamma|Phi>
+            f = np.real(np.trace(self.F @ sig)) / 3
+            G3 = self.Phi
+        else:
+            f = w3[0]
+            G3 = np.outer(V3[:, 0], V3[:, 0].conj())      # d lmin / d sigma^Gamma
         H1 = sc * (2 * Jh - P); H2 = sc * self.G(Jh - P)
         w1, V1 = np.linalg.eigh(H1); w2, V2 = np.linalg.eigh(H2)
         v1 = np.maximum(dl - w1, 0); v2 = np.maximum(dl - w2, 0)
@@ -80,7 +86,7 @@ class Model:
         gR = 2 * GPs @ R
         if not self.cplx:
             gA, gB, gR = gA.real, gB.real, gR.real
-        return f, self.pack([gA, gB, gR]), (w3[0], w1[0] / sc, w2[0] / sc)
+        return f, self.pack([gA, gB, gR]), (w3[0], w1[0] / sc, w2[0] / sc, np.real(np.trace(self.F @ sig)))
 
     def run(self, x0, maxiter=3000):
         res = minimize(lambda x: self.fg(x)[:2], x0, jac=True, method='L-BFGS-B',
