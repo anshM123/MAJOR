@@ -22,8 +22,9 @@ def family(name, rng, d):
         a1, c1, w1, a2, c2, w2 = rng.uniform(0.3, 1), rng.uniform(0, 6), rng.uniform(0.3, 3), \
             rng.uniform(0, 1), rng.uniform(0, 6), rng.uniform(0.3, 3)
         p = dict(a1=a1, c1=c1, w1=w1, a2=a2, c2=c2, w2=w2)
-        return (lambda x, y: 0 * x + np.where(y > 0, a1 * np.exp(-((y - c1) / w1) ** 2),
-                                               a2 * np.exp(-((-y - c2) / w2) ** 2))), p
+        hv = lambda y: 0.5 * (1 + np.tanh(y / 0.1))       # smooth junction at y = 0
+        return (lambda x, y: 0 * x + hv(y) * a1 * np.exp(-((y - c1) / w1) ** 2)
+                + hv(-y) * a2 * np.exp(-((-y - c2) / w2) ** 2)), p
     if name == "flatcore":  # nearly flat band around sigma -> large lags
         L1, L2, a, w = rng.uniform(0, 4), rng.uniform(0, 4), rng.uniform(0.6, 1), rng.uniform(0.1, 1)
         p = dict(L1=L1, L2=L2, a=a, w=w)

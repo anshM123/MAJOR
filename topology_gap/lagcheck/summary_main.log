@@ -1,6 +1,6 @@
-metrics: 2100  errors: 8 Counter({'patch': 8})
-cases: Counter({'C': 1653, 'A': 257, 'B': 181, 'A(long, >14)': 1})
-by family x case: [(('bumps', 'A'), 62), (('bumps', 'B'), 9), (('bumps', 'C'), 229), (('field', 'A'), 38), (('field', 'B'), 25), (('field', 'C'), 237), (('flatcore', 'A'), 44), (('flatcore', 'B'), 25), (('flatcore', 'C'), 231), (('hyp', 'A'), 17), (('hyp', 'B'), 53), (('hyp', 'C'), 230), (('patch', 'A'), 29), (('patch', 'B'), 16), (('patch', 'C'), 247), (('rev', 'A'), 23), (('rev', 'B'), 37), (('rev', 'C'), 240), (('xonly', 'A'), 44), (('xonly', 'A(long, >14)'), 1), (('xonly', 'B'), 16), (('xonly', 'C'), 239)]
+metrics: 2100  errors: 0 Counter()
+cases: Counter({'C': 1653, 'A': 265, 'B': 181, 'A(long, >14)': 1})
+by family x case: [(('bumps', 'A'), 62), (('bumps', 'B'), 9), (('bumps', 'C'), 229), (('field', 'A'), 38), (('field', 'B'), 25), (('field', 'C'), 237), (('flatcore', 'A'), 44), (('flatcore', 'B'), 25), (('flatcore', 'C'), 231), (('hyp', 'A'), 17), (('hyp', 'B'), 53), (('hyp', 'C'), 230), (('patch', 'A'), 37), (('patch', 'B'), 16), (('patch', 'C'), 247), (('rev', 'A'), 23), (('rev', 'B'), 37), (('rev', 'C'), 240), (('xonly', 'A'), 44), (('xonly', 'A(long, >14)'), 1), (('xonly', 'B'), 16), (('xonly', 'C'), 239)]
 
 --- case C (weak, |I_A| < 8 r0): 1653
   b range: 1.00e-03 .. 0.977 ; max |I_A| = 6.934 ; max lamA = 3.028 ; max lamB = 2.938
@@ -19,9 +19,9 @@ by family x case: [(('bumps', 'A'), 62), (('bumps', 'B'), 9), (('bumps', 'C'), 2
   min slack lemma D(u) <= u + phi(v_A(u))                 = +2.574e-10
   min slack lemma D(u) <= u + phi(v_B(u))                 = +2.574e-10
   min slack shadow half-length - log coth(d/2)            = +3.086e-10
-  lambda_A >= 0 and nondecreasing on all grids: False
+  lambda_A >= 0 and nondecreasing on all grids: True
 
 --- case B (strong, b >= 1, |I_A| < 8r0): 181
   min Delta(u_b) - 2b = +1.1759 ; max L_bd/Delta = 0.6726 (claim 4)
 
---- case A (long): 258  (bound Delta_A >= |I_A| - 4r0 is a triangle inequality; L_A <= |I_A|)
+--- case A (long): 266  (bound Delta_A >= |I_A| - 4r0 is a triangle inequality; L_A <= |I_A|)

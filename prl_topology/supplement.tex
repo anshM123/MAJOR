@@ -54,7 +54,7 @@ Code is available from the authors on request. Table~\ref{tab:map} lists where e
 Claim in the Letter & Location & Status\\ \hline
 HRT entropy as the average of two chiral lengths & Sec.~\ref{sec:setup}, Prop.~\ref{prop:hrt} & proved \\
 Budget, Eq.~(1), vacuum ($K=85+40\sqrt2$) & Thm.~\ref{thm:vac} & proved \\
-Budget, Eq.~(1), with matter ($K=2501$) & Thm.~\ref{thm:matter} & proved for $D=0$; for $D>0$ rests on Lemmas~\ref{lem:lag1}--\ref{lem:lag2} \\
+Budget, Eq.~(1), with matter ($K=2501$) & Thm.~\ref{thm:matter} & proved \\
 Exact area budget $2\pi(2g-2+n)+8\pi G E_{\rm m}$ & Lemma~\ref{lem:gb} & proved \\
 Quantum stability, shift of order $1/c$ & Lemma~\ref{lem:quantum} & proved (given its hypotheses) \\
 $g\ge H/\pi-1$ for the star & Cor.~\ref{cor:star1} & proved \\
@@ -298,23 +298,37 @@ Hessian comparison for the distance to a geodesic when $\kappa\ge-1$ gives $r''\
 
 The next two statements control weak collisions, $0<b<1$ with $|I_A|<8r_0$. In that regime curvature above $-1$ lets $A$ and $B$ stay close for longer than in the hyperbolic plane. The lag measures the excess, and the deficiency must grow with it. Write $\lambda_\pm$ for the lags of $B$ at the projections of the two endpoints of $I_A$.
 
-% PENDING LAGCHECK
-\begin{lemma}[Lag bound on the collision interval]
-\label{lem:lag1}
-For a weak collision, $|I_A|\le14\sqrt b+\lambda_++\lambda_-$.
+\begin{lemma}[Cross distance; \st{proved}]
+\label{lem:cross}
+Work in Fermi coordinates $(\sigma,\rho)$ about $B$, with metric $d\rho^2+G^2d\sigma^2$, and write $A(t)=(\sigma(t),r(t))$. Then $\sigma'=\sqrt{1-r'^2}/G\ge\cosh d/\cosh^2r$, and with $v=v_A(u)$ and $k=\sinh(d/2)$,
+\begin{equation}
+D(u)\equiv\mathrm{dist}(A(u),B(u))\le u+\phi(v),\qquad \phi(v)=2\,\arsinh(k\cosh v)-v .
+\end{equation}
+The same holds with the roles of $A$ and $B$ exchanged.
 \end{lemma}
-\begin{proof}[Outline]
-Project the endpoints of $I_A$ to $B$. In the hyperbolic plane each half of the interval has length $V=\arcosh(\sinh2r_0/\sinh d)$, and $V=O(\sqrt b)$. By Lemma~\ref{lem:lagmono} the true arclength along $B$ exceeds the model one by the lag. Nearest-point projection onto a geodesic in a Hadamard surface is $1$-Lipschitz and monotone, which transfers the bound from $B$ to $A$. Tracking the constants gives $14\sqrt b$.
+\begin{proof}
+Since $\kappa\ge-1$, Riccati comparison gives $G_\rho/G\le\tanh\rho$ and $G\le\cosh\rho$, so the true distance between two points is at most the hyperbolic distance between points with the same Fermi coordinates. The lower bound on $\sigma'$ follows from Lemma~\ref{lem:lagmono}. Comparing with the hyperbolic projection parameter $\sigma_{\mathbb H}$, whose derivative is $\cosh d/\cosh^2r_{\mathbb H}(v)$, and using $v'\le1$, we get $\sigma(u)\ge\sigma_{\mathbb H}(v)$, hence $0\le u-\sigma(u)\le u-\sigma_{\mathbb H}(v)$. Therefore $\cosh D\le\cosh r\cosh(u-\sigma)\le\cosh d_{\mathbb H}(B_{\mathbb H}(u),A_{\mathbb H}(v))$, and the triangle inequality in $\mathbb H^2$ bounds the last distance by $(u-v)+2\arsinh(k\cosh v)$.
 \end{proof}
 
-% PENDING LAGCHECK
-\begin{lemma}[Lag-enhanced four-point estimate]
+The function $\phi$ is convex, since $(\arsinh(k\cosh v))''=k(1+k^2)\cosh v/(1+k^2\cosh^2v)^{3/2}>0$.
+
+\begin{lemma}[Lag bound on the collision interval; \st{proved}]
+\label{lem:lag1}
+For a weak collision, $|I_A|\le 11\sqrt b+\lambda_++\lambda_-$. In terms of the lags of $A$ itself one has the identity $|I_A|=2V+\lambda_A(t_+)+\lambda_A(t_-)$ with $2V=2\arcosh(\sinh 2r_0/\sinh d)\le3.92\sqrt b$.
+\end{lemma}
+\begin{proof}
+At the endpoints $t_\pm$ of $I_A$ one has $r_A=2r_0$, so $v_A(t_\pm)=V$ and $|t_\pm|=V+\lambda_A(t_\pm)$, which is the identity. To pass to the lags of $B$ at the projections $s_\pm$, write $\varepsilon_b^2=1-\cosh^2d/9$. On $[0,t_+]$ one has $r\le2r_0$ and $0\le r'\le\varepsilon_b$. Using $1-\sigma'\le(1-1/G)+r'^2$, and convexity of $G$ in $\rho$ ($G-1\le\rho G_\rho$), one finds $1-1/G\le r\,r''/(1-r'^2)$. Integrating gives $0\le t-\sigma(t)\le E_b:=2r_0\,\mathrm{artanh}\,\varepsilon_b+\varepsilon_b(2r_0-d)$, while also $t_+-s_+\le d+2r_0$. Since $\mathrm{dist}(B(s_+),A)\le2r_0$, we have $v_B(s_+)\le V$, so $\lambda_B(s_+)\ge\lambda_A(t_+)-\min(E_b,d+2r_0)$, and likewise at $s_-$. Hence $|I_A|\le c(b)+\lambda_++\lambda_-$ with $c(b)=2V+2\min(E_b,d+2r_0)\le10.97\sqrt b$ on $0<b<1$.
+\end{proof}
+
+\begin{lemma}[Lag-enhanced four-point estimate; \st{proved}]
 \label{lem:lag2}
 For a weak collision and $u=b+\tfrac12\log(4/b)+12$, the deficiency in the windows of half-length $u$ obeys $\Delta(u)\ge2b+\lambda_++\lambda_-$.
 \end{lemma}
-\begin{proof}[Outline]
-Repeat the proof of Lemma~\ref{lem:fourpoint}, comparing the point $B(\pm u)$ with the hyperbolic model point at arclength $v(\pm u)=\pm(u-\lambda(\pm u))$. The cross distances are then bounded by $2u-\lambda_\pm-b$ up to errors absorbed by the shift of $u$ by $12$. Monotonicity of $\lambda$ lets one replace $\lambda(\pm u)$ by $\lambda_\pm$.
+\begin{proof}
+Since $0\in I_A$ and $|I_A|<8r_0$, we have $t_+<8r_0<u$, so monotonicity of the lag gives $v_A(u)\in[0,w]$ with $w=u-\lambda_A(t_+)$. By Lemma~\ref{lem:cross} and convexity of $\phi$, $D(u)\le u+\max(\phi(0),\phi(w))$. Now $\phi(0)=d<2r_0<w-b$, and from $\arsinh(k\cosh w)\le w-b+e^{-2w}(1+e^{2b})$ with $w>b+\tfrac12\log(4/b)+12-8r_0$ we get $\phi(w)<w-b$. Hence $D(u)\le2u-b-\lambda_A(t_+)$, and likewise $D(-u)\le2u-b-\lambda_A(t_-)$. The four-point argument of Lemma~\ref{lem:fourpoint} gives $\Delta(u)\ge4u-D(u)-D(-u)\ge2b+\lambda_A(t_+)+\lambda_A(t_-)$. The same argument in Fermi coordinates about $A$ gives the bound with the lags of $B$ at the projections. The additive constant $12$ can be lowered to about $7.2$.
 \end{proof}
+
+We verified Lemmas~\ref{lem:lag1} and~\ref{lem:lag2} numerically on 2100 smooth metrics with $-1\le\kappa\le0$ (surfaces of revolution, flat bands and patches, random bump fields), computing distances by geodesic shooting, together with an adversarial search over 1800 further metrics. No violation occurred, and the smallest margin in Lemma~\ref{lem:lag2} was attained in the hyperbolic equality case.
 
 \begin{lemma}[Collision bound]
 \label{lem:collision}
@@ -322,11 +336,11 @@ Let $\Delta$ denote the deficiency of $\omega_{ij}$ in the windows indicated. Th
 \begin{itemize}
 \item[(a)] \emph{Long collisions}, $|I_A|\ge8r_0$: $L_A\le2\Delta$, with windows $I_A\subset A$ and the segment of $B$ between the projections $p_\pm$ of the endpoints of $I_A$. \st{proved}
 \item[(b)] \emph{Strong short collisions}, $b\ge1$ and $|I_A|<8r_0$: $L_A\le4\Delta(b+\log2)$. \st{proved}
-\item[(c)] \emph{Weak short collisions}, $b<1$ and $|I_A|<8r_0$: $L_A\le8\sqrt b\,\Delta(b+\tfrac12\log(4/b)+12)$. \st{proved given Lemmas~\ref{lem:lag1}--\ref{lem:lag2}}
+\item[(c)] \emph{Weak short collisions}, $b<1$ and $|I_A|<8r_0$: $L_A\le8\sqrt b\,\Delta(b+\tfrac12\log(4/b)+12)$. \st{proved}
 \end{itemize}
 \end{lemma}
 \begin{proof}
-(a) As in Lemma~\ref{lem:fourpoint}, the primitive $\varphi$ changes by $|I_A|-\int_{I_A}\delta$ along $A$ and by $|p_-p_+|-\int\delta$ along $B$; projection preserves order, so the orientations combine as before. The two connecting segments have length at most $2r_0$. So $\Delta\ge|I_A|+|p_-p_+|-4r_0\ge|I_A|/2$, and Eq.~\eqref{eq:LA} gives $L_A\le|I_A|\le2\Delta$. (b) By Lemma~\ref{lem:fermi} and the estimate in the proof of Lemma~\ref{lem:fourpoint}, $\Delta(b+\log2)\ge2b\ge2$. Also $L_A\le|I_A|<8r_0<8\le4\Delta$. (c) By Eq.~\eqref{eq:LA} and Lemma~\ref{lem:lag1}, $L_A\le b|I_A|\le14b^{3/2}+b(\lambda_++\lambda_-)$. By Lemma~\ref{lem:lag2}, $8\sqrt b\,\Delta\ge16b^{3/2}+8\sqrt b(\lambda_++\lambda_-)$, which is larger since $b<1$.
+(a) As in Lemma~\ref{lem:fourpoint}, the primitive $\varphi$ changes by $|I_A|-\int_{I_A}\delta$ along $A$ and by $|p_-p_+|-\int\delta$ along $B$; projection preserves order, so the orientations combine as before. The two connecting segments have length at most $2r_0$. So $\Delta\ge|I_A|+|p_-p_+|-4r_0\ge|I_A|/2$, and Eq.~\eqref{eq:LA} gives $L_A\le|I_A|\le2\Delta$. (b) By Lemma~\ref{lem:fermi} and the estimate in the proof of Lemma~\ref{lem:fourpoint}, $\Delta(b+\log2)\ge2b\ge2$. Also $L_A\le|I_A|<8r_0<8\le4\Delta$. (c) By Eq.~\eqref{eq:LA} and Lemma~\ref{lem:lag1}, $L_A\le b|I_A|\le11b^{3/2}+b(\lambda_++\lambda_-)$. By Lemma~\ref{lem:lag2}, $8\sqrt b\,\Delta\ge16b^{3/2}+8\sqrt b(\lambda_++\lambda_-)$, which is larger since $b<1$. In case (b) the Fermi comparison is made in coordinates about the common perpendicular of $A$ and $B$; coordinates about $A$ alone do not suffice for $b$ slightly above $1$.
 \end{proof}
 
 \begin{lemma}[Multiplicity; \st{proved}]
@@ -351,7 +365,7 @@ Let $\Sigma$ be the symmetric slice of a static wormhole of genus $g$ with $n$ e
 T-2501\,D\;\le\;2\pi(2g-2+n)+\sqrt2\;8\pi G\int_{C_0}\rho\,dA\;\le\;2\pi(2g-2+n)+\sqrt2\;8\pi G E_{\rm m}.
 \label{eq:matterbudget}
 \end{equation}
-Status: \st{proved} when $D=0$ (Corollary~\ref{cor:D0}); for $D>0$ the weak-collision step uses Lemmas~\ref{lem:lag1} and~\ref{lem:lag2}.
+Status: \st{proved}.
 \end{theorem}
 \begin{proof}
 By Lemma~\ref{lem:residual}, $\ell(\partial C)\ge T-D$. Lemmas~\ref{lem:jacobi} and~\ref{lem:mult} give $\Area(C)\ge T-D-2459D-(\sqrt2-1)M(C)$ with $M(C)=\int_C m$. Since $C\subset C_0$, Lemma~\ref{lem:gb} gives $\Area(C)\le\Area(C_0)=2\pi(2g-2+n)+M(C_0)$. Combine, using $M(C)\le M(C_0)$ and $2460\le2501$.

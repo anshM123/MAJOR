@@ -120,6 +120,25 @@ def _shoot_y(Hg, Pg, x0, hx, y0, hy, xs, ys, a, Yt, xlo, xhi, h, smax):
     return np.nan, np.nan
 
 
+@njit(cache=True)
+def _shoot_x(Hg, Pg, x0, hx, y0, hy, xs, ys, a, Xt, h, smax):
+    """integrate until x = Xt; returns (y at event, length)."""
+    x = xs; y = ys; s = 0.0
+    sg = 1.0 if Xt > xs else -1.0
+    while s < smax:
+        xn, yn, an = _step(Hg, Pg, x0, hx, y0, hy, x, y, a, h)
+        if sg * (xn - Xt) >= 0:
+            hh = h * (Xt - x) / (xn - x)
+            for _ in range(5):
+                xr, yr, ar = _step(Hg, Pg, x0, hx, y0, hy, x, y, a, hh)
+                vx = math.sin(ar) * math.exp(-_interp(Hg, x0, hx, y0, hy, xr, yr))
+                hh = hh - (xr - Xt) / vx
+            xr, yr, ar = _step(Hg, Pg, x0, hx, y0, hy, x, y, a, hh)
+            return yr, s + hh
+        x = xn; y = yn; a = an; s += h
+    return np.nan, np.nan
+
+
 class Surface:
     def __init__(self, mfun, d, Y=21.0, hy=0.01, hx=0.02, margin=0.1, h=0.01):
         self.d = d; self.Y = Y; self.h = h
@@ -162,6 +181,11 @@ class Surface:
         f = lambda s: self._clip(self.sy(self.d, s, -math.pi / 2, t)[0])
         e = 1e-11 * max(1.0, abs(t))
         lo, hi = (1e-15, t - e) if t > 0 else (t + e, -1e-15)
+        edge = hi if t > 0 else lo
+        if f(edge) <= 0:
+            # flat strip: the normal from B(t) stays at height t; then s = t
+            y, L = _shoot_x(self.Hg, self.Pg, self.x0, self.hx, self.y0, self.hy, self.d, t, -math.pi / 2, 0.0, self.h, 100.0)
+            return L, t
         s = brentq(f, lo, hi, xtol=xtol, rtol=1e-15, maxiter=200)
         return self.sy(self.d, s, -math.pi / 2, t)[1], s
 
@@ -172,6 +196,10 @@ class Surface:
         f = lambda t: self._clip(self.sy(0.0, t, math.pi / 2, s)[0]) - self.d
         e = 1e-11 * max(1.0, abs(s))
         lo, hi = (1e-15, s - e) if s > 0 else (s + e, -1e-15)
+        edge = hi if s > 0 else lo
+        if f(edge) >= 0:
+            y, L = _shoot_x(self.Hg, self.Pg, self.x0, self.hx, self.y0, self.hy, 0.0, s, math.pi / 2, self.d, self.h, 100.0)
+            return L, s
         t = brentq(f, lo, hi, xtol=xtol, rtol=1e-15, maxiter=200)
         return self.sy(0.0, t, math.pi / 2, s)[1], t
 
@@ -198,7 +226,23 @@ class Surface:
             lo, hi = 1e-9, u * (1 - 1e-12)
         else:
             lo, hi = u * (1 - 1e-12), -1e-9
-        ym = brentq(g, lo, hi, xtol=1e-15, rtol=1e-15, maxiter=200)
+        edge = hi if u > 0 else lo
+        ge = g(edge)
+        if ge == 0 or ((ge > 0) if u > 0 else (ge < 0)):
+            # flat strip at height u: the connecting geodesic is the horizontal segment y = u
+            y, L = _shoot_x(self.Hg, self.Pg, self.x0, self.hx, self.y0, self.hy, 0.0, u, math.pi / 2, d, self.h, 100.0)
+            if abs(y - u) < 1e-6:
+                return L
+        try:
+            ym = brentq(g, lo, hi, xtol=1e-15, rtol=1e-15, maxiter=200)
+        except ValueError:
+            # nearly flat strip at height u (lowest point within ~1e-12 of u): direct shooting from
+            # A(u) is well conditioned there
+            def fy(al):
+                y, L = _shoot_x(self.Hg, self.Pg, self.x0, self.hx, self.y0, self.hy, 0.0, u, al, d, self.h, 100.0)
+                return (y - u) if y == y else 50.0
+            al = brentq(fy, math.pi / 2 - 0.3, math.pi / 2 + 0.3, xtol=1e-15, rtol=1e-15, maxiter=200)
+            return _shoot_x(self.Hg, self.Pg, self.x0, self.hx, self.y0, self.hy, 0.0, u, al, d, self.h, 100.0)[1]
         xm = xm_of(ym)
         xL, xR, L = self._turn(xm, ym, u)
         return L
