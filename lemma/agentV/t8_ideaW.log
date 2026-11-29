@@ -2,3 +2,11 @@ counterexample_fullsupport_k2_d0.02_r0.1.npz: k=2 r=1.0015e-01 D_file=+0.0213 ad
 counterexample_fullsupport_k2_d0.05.npz: k=2 r=7.2280e-02 D_file=+0.0047 adapted min_i r-r=+0.0047 | optimised: P!=Q -4.9026e-02 (ratio 0.322), P=Q -4.8796e-02, one-sided(L) -1.5946e-02
 counterexample_fullsupport_k2_d0.1.npz: k=2 r=1.2755e-01 D_file=+0.0448 adapted min_i r-r=+0.0448 | optimised: P!=Q -5.2718e-02 (ratio 0.587), P=Q -5.2590e-02, one-sided(L) +4.2165e-03
 counterexample_fullsupport_k2_d0.1_gapped.npz: k=2 r=1.2758e-01 D_file=+0.0497 adapted min_i r-r=+0.0497 | optimised: P!=Q -4.1062e-02 (ratio 0.678), P=Q -3.6328e-02, one-sided(L) +3.0898e-03
+counterexample_test1_k2.npz: k=2 r=7.4451e-01 D_file=+0.0812 adapted min_i r-r=+0.0812 | optimised: P!=Q -4.0270e-01 (ratio 0.459), P=Q -3.7893e-01, one-sided(L) -2.0502e-01
+counterexample_test1_k2_wellgapped.npz: k=2 r=7.1828e-01 D_file=+0.0384 adapted min_i r-r=+0.0384 | optimised: P!=Q -3.6832e-01 (ratio 0.487), P=Q -2.5489e-01, one-sided(L) -1.4629e-01
+counterexample_test3_k2_hill.npz: k=2 r=5.2268e-01 D_file=+0.4310 adapted min_i r-r=+0.4310 | optimised: P!=Q -4.2587e-01 (ratio 0.185), P=Q -4.0585e-01, one-sided(L) -1.8796e-01
+counterexample_test3_k2_hillgap.npz: k=2 r=4.4943e-01 D_file=+0.5182 adapted min_i r-r=+0.5182 | optimised: P!=Q -1.3840e-01 (ratio 0.692), P=Q -1.3519e-01, one-sided(L) -9.8150e-02
+counterexample_test3_k2_nm.npz: k=2 r=4.6585e-01 D_file=+0.4529 adapted min_i r-r=+0.4529 | optimised: P!=Q -1.8528e-01 (ratio 0.602), P=Q -1.6726e-01, one-sided(L) -1.3249e-01
+counterexample_test3_k3_hill.npz: k=3 r=5.4447e-01 D_file=+0.2267 adapted min_i r-r=+0.2267 | optimised: P!=Q -1.7031e-01 (ratio 0.687), P=Q -1.6730e-01, one-sided(L) -8.7920e-02
+counterexample_test3_k3_hillgap.npz: k=3 r=5.3862e-01 D_file=+0.3340 adapted min_i r-r=+0.3340 | optimised: P!=Q -2.0505e-01 (ratio 0.619), P=Q -2.0294e-01, one-sided(L) -1.5260e-01
+counterexample_test3_k3_nm.npz: k=3 r=6.5569e-01 D_file=+0.0903 adapted min_i r-r=+0.0903 | optimised: P!=Q -1.6934e-01 (ratio 0.742), P=Q -1.5493e-01, one-sided(L) -1.1706e-01
