@@ -160,3 +160,75 @@ Reading.
 - As at three replicas, one charge block suffices. The extension by one replica of F's essential block
   z⊗z⊗z̄ is the block z⊗z⊗z⊗z̄; the charge-4 block alone is useless.
 - Q⁻_5 itself at n = 5 was not computed (§5).
+
+### 4b. Minimal structure of the four-replica certificate at n = 4 (Q⁺_4|x|⁴, all x, zzzb block only)
+
+| blocks kept (zzzb only) | primal | dual | verdict |
+|---|---|---|---|
+| all λ ∈ {0..4}⁴ | +6.5e−7 | −1.9e−6 | 0 |
+| no j = 0 factor | +3.8e−6 | −7.7e−6 | 0 |
+| no j = 3 factor | +5.1e−7 | −7.0e−7 | 0 |
+| no j = 4 factor | +9.0e−7 | −1.9e−6 | 0 |
+| **λ ∈ {1,2}⁴ only** (5 sorted λ: 1111, 2111, 2211, 2221, 2222) | +9.5e−7 | −2.2e−6 | **0** |
+| λ ∈ {1,2}⁴, only the Stab(λ)-trivial (fully site-symmetric) GT components | diverges (primal → −2.7e6) | | fails |
+
+(Further λ-drop ablations inside {1,2}⁴ are listed in §6 if they finished.)
+
+**The same language for F's certificate.** F's three-replica certificate of Q_4 (n = 4, block zz z̄) needs:
+- the j = 0 (ε) sectors: dropping them gives −1.24e−2;
+- j = 3: dropping it gives −6.4e−4;
+- λ outside {1,2}⁴: keeping only {1,2}⁴ gives −1.5e−2.
+
+The four-replica certificate of Q⁺_4 needs none of these. It lives entirely on the per-site sectors j = 1
+(multiplicity 6) and j = 2 (multiplicity 6) of A_4, but it needs the non-symmetric S₄-isotypic parts. So the
+ε / Λ³ sectors that are essential at the minimal level are not essential one replica higher. The extra replica
+replaces them: the four-replica j ∈ {1,2} multiplicity spaces contain the ε⊗ε contractions, since for even k the
+O(3) and SO(3) commutants coincide.
+
+Side fact used for the slices: for an isotropic site w, ψ_zzzb(w) = w⊗w⊗w⊗w̄ has no j = 1 (or j = 0) component
+(weights j = 2, 3, 4: 0.714, 0.25, 0.036). For a real site the weights are j = 0, 2, 4: 0.2, 0.571, 0.229.
+
+### 4c. Where the new site has to be entangled (3 → 4, three replicas; `cut3.py` with `PPTJ`)
+
+The PPT-across-(123 | 4) constraint was imposed only on the blocks whose appended-site sector is j₄:
+
+| PPT imposed on blocks with | max t |
+|---|---|
+| j₄ = 1 only (multiplicity 3: the pair contractions K12, K13, K23 of F's §2) | **−1.87e−4** (the whole obstruction) |
+| j₄ = 2 only (multiplicity 2: the pseudo-tensor maps T1, T2) | −2.6e−7 (= 0) |
+| j₄ = 0, 3 | multiplicity 1, so PPT is automatic |
+
+So **the entanglement a recursion must create sits exactly in the vector (j = 1) channel of the appended site.**
+That channel is the 3-dimensional space spanned by the three ways of contracting two of the three replicas at
+the new site and passing the third one through. Everything else can be a separable (product-law-like) transfer.
+
+## 5. Why a recursion that uses the n-copy certificate as a black box cannot work, and where it breaks
+
+Write z = Σ_{i=1}^{3} z_i ⊗ e_i (the appended site). Then
+
+    2^{n+2} Q_{n+1}(z) = ⟨ξ₀|3A⁻ − 2A⁺|ξ₀⟩ − ⟨ξ₁|2A⁻ + A⁺|ξ₁⟩ + ⟨ξ₂|A⁺|ξ₂⟩,    ξ_j = (I ⊗ E_j)|z z⟩,
+
+with A^± = X^{⊗n} ± Y^{⊗n} the n-site two-replica operators (from (1a) with X = 2F − I, Y = 2D − I, per site (x ± y)/2 = (3, −2, 0) and
+(−2, −1, 1) on E₀, E₁, E₂; checked to 1e−15 at n + 1 = 2, 3, 4 by `check_letters.py`). Equivalently Q_{n+1} is a linear functional of the
+9 × 9 letter-resolved matrices ⟨z_a z_b|A^±|z_c z_d⟩, the compression-notes object.
+
+A recursion that uses the level-n certificate Y_n only through letter-resolved evaluations ⟨Ψ_I|Y_n|Ψ_J⟩,
+Ψ_I = z_{i₁} ⊗ z_{i₂} ⊗ z̄_{i₃} ⊗ ⋯, contracted against a weight W_{IJ} coming from the new site, produces
+exactly Y_{n+1} = Y_n ⊗ W. Any sum of such terms with PSD weights is separable across the cut. Allowing positive
+maps L_m on the old sites (Y_{n+1} = Σ L_m(Y_n) ⊗ R_m) keeps it separable. §3 / §4c show that **every certificate
+at 3 → 4 is non-PPT across the new cut, with the defect in the j = 1 channel**. Hence:
+- (i) no product-law / transfer / black-box recursion exists at the minimal degree;
+- (ii) a working map must be genuinely entangling, Y_{n+1} = Σ_r V_r (Y_n ⊗ R_r) V_r† with V_r = Σ_m A_m ⊗ B_m
+  coupling old sites and the new one;
+- (iii) such a V must lift k replicas to k + 1 on the old sites.
+
+Point (iii) is the obstruction I could not get past. An O(3)-equivariant per-site map V^{⊗k} → V^{⊗(k+1)} has an
+odd number of strands, so it exists only through ε (SO(3); −I is a global phase here, so that is allowed). Worse,
+V†ψ_{k+1}(z) is then **not** of the form ψ_k(x) for any x. The level-n certificate is only known to be
+nonnegative on vectors ψ_k(x), not on these lifted vectors. So positivity of the appended blocks is not
+inherited, and the identity in n would have to be proved from scratch at each level. This is the same
+phenomenon as the compression-notes minimax obstruction (a fixed convex statement about the 9 × 9 matrix cannot
+work), seen from the certificate side.
+
+I did not find an explicit entangling formula reproducing 3 → 4 exactly, so step 3 (an all-n proof) was not
+reached.

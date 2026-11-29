@@ -1,0 +1,2 @@
+n=4 groups=012,3 mode=cut obj=Qm : t* = -1.874990e-04 (optimal) 157s
+n=4 groups=012,3 mode=cut obj=Qm : t* = -2.580302e-07 (optimal) 91s
