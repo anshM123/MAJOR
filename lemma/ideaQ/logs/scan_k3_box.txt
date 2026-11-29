@@ -1,0 +1,7 @@
+k=3 mode=box n=25 restarts=12 time=60s
+  min over samples of min_C ratio: +1.145688e-03
+  #samples with min_C < -1e-9 : 0   (box mode: conjecture says 0)
+  max |min - W|: 5.988e-15;  #(min < W - 1e-7): 0
+    worst t=[0.499 0.357 0.156] min=+0.001146 W=+0.001146
+    worst t=[0.395 0.488 0.014] min=+0.013872 W=+0.013872
+    worst t=[0.345 0.483 0.057] min=+0.021583 W=+0.021583

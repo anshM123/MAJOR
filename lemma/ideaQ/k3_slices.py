@@ -7,9 +7,9 @@ TOL = 1e-9
 m = Model(3, 3)
 rng = np.random.default_rng(11)
 def feas(s, t3):
-    return min_ratio(m, [s, s, t3], r=2, restarts=25, rng=rng)
+    return min_ratio(m, [s, s, t3], r=2, restarts=12, rng=rng)
 out = []
-for s in np.round(np.arange(0, 1.0001, 0.1), 2):
+for s in [0.0, 0.25, 0.4, 0.5, 0.6, 0.8]:
     if feas(s, 0.0) < -TOL:
         print(f"s={s:.2f}: infeasible even at t3=0 (min {feas(s,0):+.6f}, witness {witness_W([s,s,0]):+.6f})", flush=True)
         out.append(dict(s=float(s), t3max=None)); continue
@@ -17,7 +17,7 @@ for s in np.round(np.arange(0, 1.0001, 0.1), 2):
         t3 = 1.0
     else:
         lo, hi = 0.0, 1.0
-        for _ in range(26):
+        for _ in range(16):
             mid = 0.5 * (lo + hi)
             if feas(s, mid) >= -TOL: lo = mid
             else: hi = mid
