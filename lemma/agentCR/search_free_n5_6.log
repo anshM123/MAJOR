@@ -1,0 +1,10 @@
+n=5 starts=4 seed=25 lam=2.0
+  sign +1 free : max s*r = 1.000000000000  (penalty at best 5.53e-02); spread of run values: min 1.000000, median 1.000000   [1s]
+  sign +1 near : max s*r = 1.000000000000  (penalty at best 4.35e-01); spread of run values: min 1.000000, median 1.000000   [2s]
+  sign -1 free : max s*r = 1.000000000000  (penalty at best 8.48e-01); spread of run values: min 1.000000, median 1.000000   [3s]
+  sign -1 near : max s*r = 1.000000000000  (penalty at best 1.03e+00); spread of run values: min 1.000000, median 1.000000   [4s]
+n=6 starts=4 seed=26 lam=2.0
+  sign +1 free : max s*r = 1.000000000000  (penalty at best 2.70e-02); spread of run values: min 1.000000, median 1.000000   [1s]
+  sign +1 near : max s*r = 1.000000000000  (penalty at best 7.98e-02); spread of run values: min 1.000000, median 1.000000   [3s]
+  sign -1 free : max s*r = 1.000000000000  (penalty at best 1.43e+00); spread of run values: min 1.000000, median 1.000000   [6s]
+  sign -1 near : max s*r = 1.000000000000  (penalty at best 1.33e+00); spread of run values: min 1.000000, median 1.000000   [9s]

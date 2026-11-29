@@ -1,0 +1,3 @@
+n=6 starts=4 seed=16 lam=2.0
+  sign +1 bal  : max s*r = 0.473116669248  (penalty at best 1.05e-13); spread of run values: min 0.450276, median 0.472527   [16s]
+  sign -1 bal  : max s*r = 0.173506613186  (penalty at best 1.55e-10); spread of run values: min 0.157775, median 0.169686   [59s]

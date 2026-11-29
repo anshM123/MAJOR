@@ -11,3 +11,10 @@ n=3 starts=8 seed=13 lam=2.0
 n=4 starts=8 seed=14 lam=2.0
   sign +1 thick: max s*r = 1.000000000000  (penalty at best 2.29e-19); spread of run values: min 1.000000, median 1.000000   [1s]
   sign +1 bal  : max s*r = 0.418183917176  (penalty at best 5.25e-10); spread of run values: min 0.418184, median 0.418184   [4s]
+  sign -1 thick: max s*r = 0.454564725926  (penalty at best 4.82e-09); spread of run values: min 0.438282, median 0.438282   [40s]
+  sign -1 bal  : max s*r = 0.041233266089  (penalty at best 8.14e-11); spread of run values: min 0.039203, median 0.040128   [146s]
+n=5 starts=8 seed=15 lam=2.0
+  sign +1 thick: max s*r = 1.000000000000  (penalty at best 1.10e-19); spread of run values: min 1.000000, median 1.000000   [2s]
+  sign +1 bal  : max s*r = 0.319148936170  (penalty at best 5.12e-19); spread of run values: min 0.303717, median 0.319149   [39s]
+  sign -1 thick: max s*r = 0.718168269409  (penalty at best 1.19e-08); spread of run values: min 0.699919, median 0.718168   [44s]
+  sign -1 bal  : max s*r = 0.206784149744  (penalty at best 6.65e-10); spread of run values: min 0.192626, median 0.202767   [137s]
