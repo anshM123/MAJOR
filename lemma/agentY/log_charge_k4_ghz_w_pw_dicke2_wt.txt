@@ -22,3 +22,4 @@ pw raw margins [-0.00837 -0.08703 -0.     ]
 pw FINAL t3 >= 0.003047 margins [0.003157 0.016452 0.003047] nfev 1250  397s
 dicke2 k=4 torus dim 9; 405 rep1 sectors (max 96), 513 rep2 sectors (max 195)  (setup 9s)
 dicke2 raw margins [-0.09135 -0.05502 -0.     ]
+   beta=100 best=-0.005679 margins=[ 0.00366   0.005733 -0.005679] (86s)
