@@ -1,3 +1,4 @@
   LMI: 3415 free variables, 5 blocks (max 81), setup 7.9s
     pd it  0  pobj +4.82068473e-01  dobj +4.49106331e-01  mu 1.0e+00  pinf 1.0e+00  dinf 7.7e-01  (0s)
     pd it  1  pobj +5.19716299e+01  dobj +4.17000210e-01  mu 1.1e+00  pinf 1.0e+00  dinf 7.6e-01  (23s)
+    pd it  2  pobj +7.36582367e+01  dobj +3.79755116e-01  mu 1.4e+00  pinf 9.7e-01  dinf 7.4e-01  (46s)
