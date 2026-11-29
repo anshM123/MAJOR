@@ -1,0 +1,11 @@
+H=5.030  boundary spread 1.8e-15  max margin 0.008527
+H=5.000  boundary spread 1.8e-15  max margin 0.040322
+H=4.950  boundary spread 3.6e-15  max margin 0.093627
+H=4.900  boundary spread 8.9e-16  max margin 0.147331
+H=4.800  boundary spread 4.4e-15  max margin 0.255962
+H=4.600  boundary spread 9.1e-14  max margin 0.478329
+H=4.300  boundary spread 2.7e-15  max margin 0.825526
+H=4.000  boundary spread 4.4e-15  max margin 1.190505
+H=3.500  boundary spread 2.7e-15  max margin 1.850217
+H=3.000  boundary spread 3.1e-15  max margin 2.550713
+H=2.500  boundary spread 1.1e-14  max margin 3.294868

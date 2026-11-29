@@ -1,0 +1,22 @@
+H=7.537178438610 margin=-2.49e-14 active=15 (square needs 15)
+   req 2H  lengths [15.074357]
+   req 2H  lengths [15.074357]
+   req 2H  lengths [7.537178, 7.537178]
+   req 2H  lengths [10.325112, 4.749245]
+   req 2H  lengths [5.44519, 4.879922, 4.749245]
+   req 2H  lengths [10.325112, 4.749245]
+   req 2H  lengths [15.074357]
+   req 2H  lengths [7.537178, 7.537178]
+   req 2H  lengths [15.074357]
+   req 2H  lengths [15.074357]
+   req 2H  lengths [15.074357]
+   req 2H  lengths [10.325112, 4.749245]
+   req 2H  lengths [4.879922, 4.749245, 5.44519]
+   req 2H  lengths [10.325112, 4.749245]
+   req 2H  lengths [15.074357]
+arcs: [1.764255 2.427043 2.035918 2.035918 1.764255 2.270775 1.922177 2.270775
+ 1.764255 2.035918 2.270775 1.922177 1.764255 2.427043 1.764255 2.270775
+ 2.035918 1.764255]  #arcs at d0(H)=1.764255: 6
+polished H_2 candidate = 7.537178438609539070288898
+double margin after polish: -1.7763568394002505e-15
+certificate at H=7.5272: margin 0.01027

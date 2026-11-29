@@ -1,0 +1,4 @@
+cocycle (0, 0, 1, 0, 1, 2) nE 18
+  outer 0: H=6.5305250479 margin=-7.222e-01 ncurves=773 active=12 cons=9
+     slsqp: H=20.1100862517 spread=1.1e-14 true margin=-1.778e+01 (Optimization terminated successfully)
+  outer 1: H=20.1100862517 margin=-1.778e+01 ncurves=15296 active=661 cons=770

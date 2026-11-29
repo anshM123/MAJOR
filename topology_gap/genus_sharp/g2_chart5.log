@@ -1,0 +1,6 @@
+chart degrees [6, 7, 7, 16]
+FAIL 0 RuntimeError('enumeration node budget exceeded')
+FAIL 1 RuntimeError('enumeration node budget exceeded')
+FAIL 2 RuntimeError('enumeration node budget exceeded')
+FAIL 3 RuntimeError('enumeration node budget exceeded')
+FAIL 4 RuntimeError('enumeration node budget exceeded')
