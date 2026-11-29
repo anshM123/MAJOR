@@ -1,2 +1,4 @@
   start 1: kind=generic value=0.06955406 spec=[0.06574 0.06955 0.58606 0.59207] 44.4s
   start 2: kind=product value=0.12391850 spec=[0.11902 0.12392 0.32362 0.61849] 60.8s
+  start 3: kind=ghz value=0.12501067 spec=[0.11658 0.12501 0.70624 0.85337] 59.2s
+k=4 t=0.5 mode=GAP best=0.0695540555 (seed kind generic) spec=[0.06574265 0.06955406 0.58605731 0.59206813]
