@@ -14,7 +14,7 @@ Context: Faisal arXiv:2611.34921, Lemmas 5-6: K = |<00|τ|11>| ≤ (p00 p01 p10 
   C(ρ_AB) = 2 max{0, |z| − √(ad), |w| − √(bc)}."
   [So for an X-state: separable (C = 0) iff |w| ≤ √(bc) and |z| ≤ √(ad). In Faisal's labels w = <00|τ|11>, b = p01, c = p10: the PPT/separability condition is K ≤ √(p01 p10).]
 
-### 1b. Hu (?) et al., arXiv:1202.0157, "Relations between entanglement, Bell-inequality violation and teleportation fidelity for the two-qubit X states"
+### 1b. M.-L. Hu, arXiv:1202.0157, "Relations between entanglement, Bell-inequality violation and teleportation fidelity for the two-qubit X states"
 - Positivity alone: "the anti-diagonal elements w and z satisfy |w|² ⩽ ad, |z|² ⩽ bc. (2)"
   [So positivity gives K ≤ √(p00 p11); the separability/PPT condition swaps in the other pair, K ≤ √(p01 p10).]
 
