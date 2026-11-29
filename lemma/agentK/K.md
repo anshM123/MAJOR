@@ -164,7 +164,9 @@ below. (Numerical; random starts only.)
 
 A constrained run (`mc4.py`: minimise q_k(t,C)/‖C‖² subject to ν₃^{(l)} ≥ ε for range and co-range at every copy,
 SLSQP with analytic Jacobians) gives at k = 2, t = ½: min ≈ 0.79ε (ε = 0.02), 0.72ε (ε = 0.05), consistent with
-Tomar's Conjecture 7.1 (≥ 2^{−k}ε). The k = 3 runs are in `mc4_k3_*.log`.
+Tomar's Conjecture 7.1 (≥ 2^{−k}ε). At k = 3 (`mc4_k3_*.log`, 3 starts, stopped after the first ε):
+ε = 0.05 gives min 0.01197 = 0.24ε at t = ½ (Conjecture 7.1 bound: 0.125ε), and **0.04854 at t = 0.45, well above
+μ₃(0.45) = 0.03025**. So forcing full support costs a definite margin over the product value at t < ½ (numerical).
 
 ## II.3 The product law for the minimum (Conjecture M) — proved at k = 2
 
@@ -175,7 +177,8 @@ Tomar's Conjecture 7.1 (≥ 2^{−k}ε). The k = 3 runs are in `mc4_k3_*.log`.
 attained at C = Π₂ ⊗ |e⟩⟨e|^{⊗(k−1)} (Π₂ a rank-2 projector on one copy). At t = ½ this is EP_k.
 
 Numerics (`mc3.py`, `mc3_*.log`): equality to 8 digits for (d,k) = (3,2) at t ∈ {0.2, 0.34, 0.4, 0.45, 0.48,
-0.495}; (3,3) at t ≤ 0.45; (4,2) at t ≤ 0.48; (2,5) at t ≤ 0.4; **(3,4) at t = 0.4, 0.47, 0.49**. No run went
+0.495}; (3,3) at t ≤ 0.45; (4,2) at t ≤ 0.48; (2,5) at t ≤ 0.4; **(3,4) at t = 0.4, 0.47, 0.49; (3,5) at t = 0.45** (4 starts; the t = 0.49
+run was stopped). All runs use generic complex C = UV†, i.e. the nonnormal sector (ran C ≠ ran C*) is included. No run went
 below the product value.
 
 Why it matters for the minimal-counterexample route: a critical zero at t* < ½ is a point where M_k fails
@@ -199,5 +202,61 @@ rank-2 projector is at most 2 + 1 = 3. ∎
 
 For k ≥ 3, q_k(t,C) − μ-product is a polynomial of degree k in t, so the two-endpoint argument does not apply. The
 first-order (t → 0) part of M_k is Σ_i ‖Tr_i C‖² ≤ (k+1)‖C‖² for rank 2, which reduces in the same way to
-Σ_i λ_max(Tr_i P_V) ≤ k + 1 for a plane V; I did not prove this for k ≥ 3 (conjectured; it holds at the product
-minimiser with equality).
+Σ_i λ_max(Tr_i P_V) ≤ k + 1 for a plane V. The Ky Fan step that closes k = 2 is too lossy for k ≥ 3: λ₁ + λ₂ of
+Σ_i I_i ⊗ |u_i⟩⟨u_i| reaches 5 at (d,k) = (2,3), (3,3) and 7 at (2,4) (`mc6.py`), above k + 1. The inequality
+Σ_i ‖Tr_i C‖² ≤ (k+1)‖C‖² itself holds numerically at d = 3, k = 2, 3, 4 (maxima 3.0000, 4.0000, 5.0000, `mc5.py`).
+Not proved for k ≥ 3.
+
+**Proposition M-ind (proved; the inductive step for M_k on operators with a thin copy).** Let 0 ≤ t ≤ ½, suppose
+M_{k−1}(t) holds (μ_{k−1}(t) = (1−2t)(1−t)^{k−2}), and let C have rank ≤ 2 and τ_i ≤ 2 at some copy i. Then
+
+    q_k(t, C) ≥ μ_{k−1}(t)·(‖C‖² − t‖Tr_i C‖²).
+
+In particular, if ‖Tr_i C‖² ≤ ‖C‖² at such a copy, then q_k(t,C) ≥ (1−t)μ_{k−1}(t)‖C‖² = μ_k^{prod}(t)‖C‖², which
+is M_k for that C. The condition is tight: it holds with equality at the |e⟩⟨e| copies of the product minimiser.
+
+*Proof.* Tomar's Lemma 6.1 decomposition at copy i gives q_k(t,C) = (1−2t)Σ_{xy} q_{k−1}(t,C_xy) + 2tΣ_α q_{k−1}(t,C_α),
+all with rank ≤ 2, so each term is ≥ μ_{k−1}(t) times its norm². Here Σ_{xy}‖C_xy‖² = ‖C‖², and
+Σ_α‖C_α‖² = ⟨ψ_C|(I_K − ½|ω⟩⟨ω|) ⊗ I|ψ_C⟩ = ‖C‖² − ½‖Tr_i C‖². ∎
+
+So M_k, by induction, is reduced to two classes:
+- (a) operators with a thin copy, where ‖Tr_i C‖² > ‖C‖² at every thin copy (it is always ≤ 2‖C‖² there). Here
+  M-ind only gives (1−2t)μ_{k−1}; the rank-one pieces C_xy, C_α (bound (1−t)^{k−1}) have to be tracked separately.
+- (b) operators with full support at every copy: exactly Tomar's critical-zero class, where the Gurvits–Barnum
+  split has coefficient 1 − 3t < 0 for t > 1/3. This is the real obstacle, unchanged.
+
+## II.4 Status of the minimal-counterexample route
+
+- **Base case.** EP₄(3) is open (coordinator's note: Tomar proves only t ≤ 0.4979 at k = 4, d = 3), so the
+  induction has no base beyond k = 3. At k = 4 a critical zero would need t* ∈ (0.4979, ½), full support at every
+  copy, and √ν₃ + √ν₃′ ≳ (1 − 2t*)⁴/2 ≈ 10^{−10} at each copy (II.1). Numerically no full-support local minimum at
+  all exists at t = 0.45, 0.49 (II.2), and μ₄(t) is exactly the product value up to t = 0.49 (II.3).
+- **Step.** Not proved. What *is* proved: t* > 1/3; Tomar's support conditions; the support-margin bound (II.1);
+  M₂ for every d; and M-ind, which carries M_{k−1} to M_k on every operator with a thin copy where
+  ‖Tr_i C‖² ≤ ‖C‖². The full-support class (b) is untouched: there the per-copy Gurvits–Barnum split has a negative
+  coefficient 1 − 3t, and the stationarity conditions (B_t(C) Q = 0 and P B_t(C) = 0, with P, Q the range and
+  co-range projectors; equivalently E_t(ψψ*)φ = 0 and E_t(φφ*)ψ = 0) did not yield a lower-copy zero.
+- **Recommended next target.** Prove M_k in class (b) at k = 3 (where EP₃ is known, so M₃ is a pure margin
+  statement), then try the induction M_{k−1} ⇒ M_k with the rank-one pieces kept separately.
+
+## Scripts
+
+Part I (thin lemma):
+- `klib.py`: q-forms (uniform and mixed local dimensions, general t), the span form of L_g, minimisers, Dinkelbach.
+- `t1_check.py`: the real-form L_g equals J's complex form; n = 2 threshold 4.
+- `t2_span_sdp.py`: span-route cutting-plane SDP (not run to convergence; superseded by K1/K3).
+- `t3_single.py`: one site of dimension d: no violation up to g = 8.
+- `t4_wit.py`, `t5_zero.py`, `t6_leak.py`: analysis of J's g* witnesses (the zero a = v ⊗ real, leakage pattern).
+- `t7_oneq.py`, `t8_oneq_big.py`: Dinkelbach in the class "one qutrit + qubits" (n ≤ 6).
+- `t9_struct.py`: GHZ structure of the extremal zero.
+- `t10_tangent.py` (a-fixed tangent, superseded), `t11_tangent2.py` (full second-order form at (a, ia); log
+  `tan7.log`), `t13_nullvec.py` (null vector = e ⊗ GHZ⁻), `t14_tan_full.py` (full qutrit perturbations).
+- `t12_complex.py`: complex rank-2 open plane, threshold 2 at n = 1 (K2).
+- `t15_rcs.py`, `t16_rcs_lp.py`: the real crossed Cauchy–Schwarz constant and its LP relaxation.
+- `t17_thick.py`: thick λ₊ search (stopped).
+Part II (minimal counterexamples, general complex rank 2, general t):
+- `mc_lib.py`: q_k(t, C) on C = UV†, analytic gradient, local-support spectra.
+- `mc1.py`, `mc2.py`: μ_k(t) and the census of local minima (logs `mc2_*.log`).
+- `mc3.py`: Conjecture M test (logs `mc3_*.log`).
+- `mc4.py`: minimum under full-support constraints ν₃ ≥ ε (logs `mc4_*.log`).
+- `mc5.py`, `mc6.py`: first-order part of M and the Ky Fan test.
