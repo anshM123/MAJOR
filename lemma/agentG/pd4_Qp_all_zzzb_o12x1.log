@@ -1,0 +1,13 @@
+  LMI: 3415 free variables, 17 blocks (max 81), setup 7.8s
+    pd it  0  pobj +4.82068473e-01  dobj +4.51048028e-01  mu 1.0e+00  pinf 1.0e+00  dinf 8.0e-01  (0s)
+    pd it  1  pobj +4.44345805e+01  dobj +4.30291722e-01  mu 1.0e+00  pinf 1.0e+00  dinf 8.0e-01  (28s)
+    pd it  2  pobj +6.82920322e+01  dobj +3.70988817e-01  mu 1.2e+00  pinf 9.7e-01  dinf 7.7e-01  (54s)
+    pd it  3  pobj +8.23301598e+01  dobj +2.80739074e-01  mu 1.3e+00  pinf 8.9e-01  dinf 7.1e-01  (82s)
+    pd it  4  pobj +1.73631391e+01  dobj +1.93809171e-01  mu 1.4e+00  pinf 7.4e-01  dinf 6.2e-01  (114s)
+    pd it  5  pobj -1.57439330e+02  dobj +1.48376915e-01  mu 1.4e+00  pinf 5.6e-01  dinf 5.6e-01  (149s)
+    pd it  6  pobj -3.75494514e+02  dobj +1.01155960e-01  mu 1.6e+00  pinf 4.4e-01  dinf 4.9e-01  (185s)
+    pd it  7  pobj -7.09947421e+02  dobj +8.31898735e-02  mu 1.8e+00  pinf 3.8e-01  dinf 4.5e-01  (220s)
+    pd it  8  pobj -8.92906943e+02  dobj +7.61198957e-02  mu 1.9e+00  pinf 3.7e-01  dinf 4.3e-01  (256s)
+    pd it  9  pobj -1.42250730e+03  dobj +6.80583042e-02  mu 2.2e+00  pinf 3.4e-01  dinf 4.1e-01  (292s)
+    diverging: relaxation unbounded / certificate infeasible
+RESULT n=4 4-replica Qp iso=False blocks=zzzb filter=o12x1: primal -1.42250730e+03  dual 6.80583042e-02

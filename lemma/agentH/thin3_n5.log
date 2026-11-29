@@ -1,0 +1,13 @@
+n=5: 269 orbits (5 isotropy-zero), 4.3s
+  built 99 PSD blocks (max size 122) in 25.5s
+theta 0.000 sign -1 herm err 0.0e+00
+theta 0.000 sign 1 herm err 0.0e+00
+theta 0.196 sign -1 herm err 9.2e-19
+theta 0.196 sign 1 herm err 7.6e-19
+theta 0.393 sign -1 herm err 2.1e-17
+theta 0.393 sign 1 herm err 2.1e-17
+theta 0.589 sign -1 herm err 3.5e-17
+theta 0.589 sign 1 herm err 3.5e-17
+theta 0.785 sign -1 herm err 1.6e-19
+theta 0.785 sign 1 herm err 8.7e-19
+localizers built 287s

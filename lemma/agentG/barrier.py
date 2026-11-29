@@ -220,6 +220,9 @@ def pdsolve(P, maxit=80, tol=1e-8, verbose=True):
                 it, pobj, dobj, mu, pinf, dinf, time.time() - t0), flush=True)
         if mu < tol and pinf < tol and dinf < tol:
             break
+        if pobj < -1e3 and it > 8:
+            print('    diverging: relaxation unbounded / certificate infeasible', flush=True)
+            break
         # Schur complement M = sum_b Bv Bv^T, Bv_j = P_b^T A_j R_b  (X = P P^T, S^-1 = R R^T)
         M = np.zeros((f, f))
         Sinv = []
