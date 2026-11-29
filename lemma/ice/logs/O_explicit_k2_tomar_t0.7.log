@@ -1,0 +1,10 @@
+  family aaab: reduced size 212, max block 5
+  family aabb: reduced size 487, max block 7
+  family abbb: reduced size 212, max block 5
+  built solver in 0.0s; 5 equality groups
+variables 599
+ col 0 0.003078460693359375
+ col 200 0.6804170608520508
+ col 400 1.3054544925689697
+equalities (1459, 599) rank 172
+psd blocks 803 max size 96

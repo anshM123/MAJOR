@@ -1,2 +1,4 @@
 rho: True
 n=1 min eig over 50 random z: -2.7709411591972605e-15
+n=2 min eig over 2 random z: -9.980996069076879e-15
+<psi|rho^Gamma|psi> (negative => 1-distillable): -2.0

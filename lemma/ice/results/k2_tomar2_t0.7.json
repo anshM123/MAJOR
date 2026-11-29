@@ -1,0 +1,35 @@
+{
+ "args": {
+  "k": 2,
+  "d": 3,
+  "variant": "tomar2",
+  "t": 0.7,
+  "threads": 2,
+  "method": null,
+  "tol": 1e-09,
+  "max_iter": 300,
+  "seed": 0,
+  "out": "/home/user/MAJOR/lemma/ice/results/k2_tomar2_t0.7",
+  "build_only": false,
+  "ep3": null,
+  "ep3lin": false,
+  "ep4loc": null,
+  "locdeg": 2
+ },
+ "build_time": 3.43782377243042,
+ "sizes": {
+  "nvar": 358,
+  "npsd": 582,
+  "maxm": 60,
+  "svec_rows": 16460,
+  "nnz": 3329647
+ },
+ "n_lin": 0,
+ "peak_gb_after_build": 0.20280075073242188,
+ "status": "AlmostSolved",
+ "primal": -0.20000001179659688,
+ "dual": -0.20000001214890004,
+ "iterations": 15,
+ "solve_time": 18.295233249664307,
+ "peak_gb": 0.9240455627441406
+}

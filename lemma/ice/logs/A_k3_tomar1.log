@@ -1,0 +1,9 @@
+  family aaab: 57 orbits, 577 variables, max block m 14
+  family aabb: 59 orbits, 1220 variables, max block m 21
+  family abbb: 57 orbits, 577 variables, max block m 14
+variables: 2374 (aaab:577, aabb:1220, abbb:577); 0.5s
+equalities: 406 rows after per-block reduction (3.0s)
+  class F=() rows=['aaab'] : 88 PSD pieces, max 10, svec rows 577, 0.3s
+  class F=() rows=['bbba'] : 88 PSD pieces, max 10, svec rows 577, 0.4s
+  class F=(3,) rows=['aaab'] : 88 PSD pieces, max 10, svec rows 577, 3.2s
+  class F=(3,) rows=['bbba'] : 88 PSD pieces, max 10, svec rows 577, 3.0s

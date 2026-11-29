@@ -614,9 +614,9 @@ class SDP:
             Rrep = []
             for pi, perm in rgrp:
                 mats_pi = []
-                for l, n in enumerate(P.ns):
+                for l, nl in enumerate(P.ns):
                     H = facF[l].blocks[nu[l]][2]
-                    mats_pi.append(H.T @ rep.perm_op(n, pi) @ H)
+                    mats_pi.append(H.T @ rep.perm_op(nl, pi) @ H)
                 Rrep.append((perm, mats_pi))
             elems = [(s, rr) for s in range(len(stab)) for rr in range(len(Rrep))]
             shp = [R] + msn
