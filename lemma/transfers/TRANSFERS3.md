@@ -210,6 +210,7 @@ Fetched because Wu–Zou and Costa Rico–Wolf cite it as [24] and [Ric25] (see 
 - **Conj. 1 (Werner).** "Let α ∈ [−1, 1], d ≥ 2. A Werner state ρ_α ∈ L(C^d ⊗ C^d), is n-undistillable for every n ∈ N if, and only if α ≥ −1/2."
 - **Conj. 2 (rank-r endpoint).** "Let C ∈ L((C^d)^{⊗n}) be a matrix with rank C = r. Then, q^{(n)}(α, C) ≥ 0, for every α ≥ −1/r." "Notice that proving Conjecture 2 for r = 1 and r = 2, proves Conjecture 1, due to Theorem 1."
 - **Eq. (26) (n = 1).** "q^{(1)}(α, C) = ∥C∥²₂ + α|tr C|²", "which is positive for every matrix of rank r if α ≥ −1/r". At r = 2, "we get the expected boundary value α = −1/2 for the 1-distillability."
+- **Remark 5 (n = 2, rank 2), eq. (48) [IMG].** For rank-2 C, q^{(2)}(−1/2, C) ≥ 0 is equivalent to ∥tr_1 C∥²₂ + ∥tr_2 C∥²₂ ≤ 2∥C∥²₂ + ½|tr C|². "Since we cannot prove (47) for a general rank 2 matrix yet, the problem of the 2-distillabilty remains open." (The paper's spelling.) This was the state of the art when the paper was written. Wu–Zou (Sec. 1) state that "Four recent works have established the exact two-copy threshold [26–29]", which include Fu–Gao–Park and Song–Chen.
 - **Prop. 3 (opposite-sign theorem).** "If C ∈ L(H_1 ⊗ H_2 ⊗ H_3) is a self-adjoint rank 2 matrix with one positive and one negative eigenvalue, then q^{(3)}(−1/2, C) ≥ 0." Wu–Zou restate it as q_3(αP_u − βP_v) ≥ 0 for u ⊥ v and α, β > 0, and use it for the normal sector (their Cor. 6.1).
 
 ### 2^{−k} and all-k status
