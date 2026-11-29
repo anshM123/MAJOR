@@ -1,0 +1,6 @@
+identity max error: 1.343153566146782e-08
+max (sinh R - int J)/int mJ over 3000 random profiles: 0.18788   (sqrt2-1 = 0.41421), violations: 0
+   flat layer of width 0.100 at the boundary: ratio = 0.36653
+   flat layer of width 0.010 at the boundary: ratio = 0.40924
+   flat layer of width 0.001 at the boundary: ratio = 0.41371
+=> coefficient sqrt2-1 is correct and sharp for this step; total matter coefficient 1 + (sqrt2-1) = sqrt2.

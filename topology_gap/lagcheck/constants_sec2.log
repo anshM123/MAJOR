@@ -1,0 +1,24 @@
+== (i') identity |I_A| = 2V + lamA(t+) + lamA(t-),  V = arccosh(2 sqrt2 / sinh d)
+   sup_{0<b<1} 2V/sqrt(b) = 3.9129   (claim uses 14)
+   b->0: 2V/sqrt(b) -> 2 sqrt(3) = 3.4641
+== (i) literal: t+ - s+ <= min(E_b, d + 2 r0)  =>  |I_A| <= c(b) + lamB(s+) + lamB(s-),
+   c(b) = 2V + 2 min(E_b, d + 2r0)
+   sup c(b)/sqrt(b) = 10.9634 at b = 0.6053   (<= 14 ?) True
+   b=1e-06   eps_b/sqrt(b)=1.633  E_b/sqrt(b)=2.879  (d+2r0)/sqrt(b)=3525.493  c(b)/sqrt(b)=9.221
+   b=0.001   eps_b/sqrt(b)=1.632  E_b/sqrt(b)=2.881  (d+2r0)/sqrt(b)=111.441  c(b)/sqrt(b)=9.227
+   b=0.05    eps_b/sqrt(b)=1.568  E_b/sqrt(b)=2.995  (d+2r0)/sqrt(b)=15.454  c(b)/sqrt(b)=9.482
+   b=0.2     eps_b/sqrt(b)=1.399  E_b/sqrt(b)=3.268  (d+2r0)/sqrt(b)=7.283  c(b)/sqrt(b)=10.110
+   b=0.5     eps_b/sqrt(b)=1.153  E_b/sqrt(b)=3.559  (d+2r0)/sqrt(b)=4.118  c(b)/sqrt(b)=10.832
+   b=1       eps_b/sqrt(b)=0.906  E_b/sqrt(b)=3.596  (d+2r0)/sqrt(b)=2.483  c(b)/sqrt(b)=8.879
+== (ii): with u = b + 1/2 log(4/b) + c0, the proof needs w=u-lam+ >= b + 1/2log(4/b) + (c0-8r0) and
+   (a) w - b >= d,  (b) 2 e^{-2w}(1+e^{2b}) <= b.  Smallest c0 that works for all b in (0,1):
+   c0_min = 7.1606  (claim uses 12: True)
+== case-C weight: L_A <= (1-e^{-b})(2V + lam+ + lam-) <= max(V,b)/... -> L_A <= c_w sqrt(b) Delta
+   c_w = sup max(V,b)(1-e^-b)/b^{3/2} = 1.7321  (claim uses 8)
+== global weighted multiplicity, Section 2
+   weak counts n_j (j=0..9): [21, 28, 34, 38, 40, 42, 44, 45, 46, 47]  claimed 42+j: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+   n_j <= 42+j for all j<200: True
+   long A-side windows containing a point (I_A in shadow +- 2r0, shadows >= log2): <= 7
+   claimed total 56 + 16 sum(42+j)2^{-j/2} = 2482.23 (< 2500: True)
+   rigorous recount with the claimed weights (2, 4, 8 sqrt b) = 1767.47
+   rigorous recount with weight c_w sqrt(b) in case C        = 407.74

@@ -1,0 +1,55 @@
+------------------------------------------------------------------------------
+1. Bisector formula  tanh r_d(t) = tanh(d/2) cosh t
+   max |r_numeric - formula| = 4.615197113366776e-13
+------------------------------------------------------------------------------
+2. w(b) = arsinh sqrt((e^{2b}-1)/2) solves r_d(w) = r0
+   max error = 4.0090153419214403e-13
+------------------------------------------------------------------------------
+3. One-sided loss L(b) = int_{|t|<w} (1 - sinh r_d(t)) dt  vs bound 2w(1-e^{-b})
+   b        L_quad        L_closed      bound         L/b^1.5   p_b=L/2b  2sqrt(b)
+   1e-06    1.333333e-09  1.333333e-09  2.000000e-09  1.3333    0.0007    0.0020
+   0.0001   1.333333e-06  1.333333e-06  1.999967e-06  1.3333    0.0067    0.0200
+   0.01     1.333324e-03  1.333324e-03  1.996673e-03  1.3333    0.0667    0.2000
+   0.1      4.213365e-02  4.213365e-02  6.221092e-02  1.3324    0.2107    0.6325
+   0.5      4.633856e-01  4.633856e-01  6.521575e-01  1.3107    0.4634    1.4142
+   1        1.253492e+00  1.253492e+00  1.699479e+00  1.2535    0.6267    2.0000
+   2        3.140584e+00  3.140584e+00  4.057926e+00  1.1104    0.7851    (<=2)
+   5        9.122396e+00  9.122396e+00  1.062110e+01  0.8159    0.9122    (<=2)
+   10       1.912235e+01  1.912235e+01  2.069221e+01  0.6047    0.9561    (<=2)
+   max L/bound = 0.9241 (<1 OK).  Small-b asymptotics L ~ (4/3) b^{3/2}.
+   p_b <= 2 sqrt(b) on (0,1]: True   p_b <= 2 on [1,60]: True   sup p_b/sqrt(b) on (0,1] = 0.6667, sup p_b on [1,60] = 0.9927
+------------------------------------------------------------------------------
+4. Four-point distances dist(A(u),B(u)) = 2 arsinh(k cosh u),  k = sinh(d/2)
+   max error = 1.7763568394002505e-15
+   Delta(u) -> 4b check: b=0.3, u=40: 1.2  4b = 1.2
+   choice u_b = b + 1/2 log(4/min(b,1)):  min over b of Delta(u_b)/(2b)
+   min (ratio - 1) = 1.500e-12 at b = 1e-12   (needs >= 0; ratio -> 1 as b -> 0, so u_b is tight)
+   ratio-1 at b=1e-30: 1.500e-30
+------------------------------------------------------------------------------
+5. Calibration deficiency: Kantorovich LP on the four points (orientation signs)
+   d=1.0 u=1.0  window length 4u=4.0000 | antiparallel sup=2.9434 (=min(4u,2D)=2.9434) -> deficiency>=1.0566 | parallel sup=4.0000 -> deficiency>=0.0000
+   d=0.4 u=3.0  window length 4u=12.0000 | antiparallel sup=5.8226 (=min(4u,2D)=5.8226) -> deficiency>=6.1774 | parallel sup=12.0000 -> deficiency>=0.0000
+   d=1.5 u=5.0  window length 4u=20.0000 | antiparallel sup=19.2179 (=min(4u,2D)=19.2179) -> deficiency>=0.7821 | parallel sup=20.0000 -> deficiency>=0.0000
+   => the four-point bound needs the two strands anti-parallel; it is the best bound obtainable
+      from a 1-Lipschitz potential (LP optimum = min(4u, D+ + D-)).
+------------------------------------------------------------------------------
+6. Basmajian shadow of B on A: half-length = atanh(sech d) = log coth(d/2)
+   max error (s=30 endpoint proxy) = 1.2434497875801753e-14
+   s_b = b + 1/2 log(1+e^{-2b}) >= 1/2 log 2 = 0.3466; at b=0: 0.3466
+------------------------------------------------------------------------------
+7. Multiplicities
+   strong: x lies within 0.6931 of every core containing-window; cores have length >= 2.1269
+   => at most 2 strong windows contain x (claimed <= 3)
+   weak class j: rigorous count floor(u_max/s_min)+1 for j=0..9: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+   claimed 7+j:                                     [7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+   all counts <= 7+j for j<80: True
+   K = 6 + sum 2(7+j)2^{-j/2} = 70.2842712475 ;  42+20sqrt2 = 70.2842712475
+   1 + 2K = 141.5685424949 ; 85+40sqrt2 = 141.5685424949 ; (1+2K)/2 = 70.7843 (corollary uses 71)
+   refined K with exact counts and exact sup p_b per class: 14.1514 -> 1+2K = 29.303
+------------------------------------------------------------------------------
+8. Same-label collisions: singleton calibration forces sinh(d/2) >= 1.
+   Test: pair of pants (x,y,z), orthogeodesic eta from cuff x to itself (pentagon formulas
+   cosh(y/2)=sinh(eta/2)sinh p, cosh(z/2)=sinh(eta/2)sinh(x/2-p)).  Claim: x <= y+z => eta >= 2 r0.
+   20000 random pants with x <= y+z: min eta = 1.763777, 2r0 = 1.762747, violations = 0
+   boundary case x=y+z=40: eta = 1.76274718
+   (and when x > y+z the arc can be shorter: min eta found = 0.0000)
