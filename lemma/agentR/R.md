@@ -44,12 +44,13 @@ local-unitarily covariant local projective measurement, and the law of T is all 
 | 3 | 0.851851852 | 0.407407407 | 0.074074074 | | |
 | 4 | 0.901234568 | 0.555555556 | 0.185185185 | 0.024691358 | |
 | 5 | 0.934156379 | 0.670781893 | 0.308641975 | 0.078189300 | 0.008230453 |
+| 6 | 0.956104252 | 0.758573388 | 0.429355281 | 0.155006859 | 0.031550051 (m=6: 0.002743484) |
 
-Every entry equals P(N* ≥ m) to ≤ 1e−11. For m < k the maximiser law is exactly the law of N*. For m = k the
+Every entry equals P(N* ≥ m) to ≤ 1e−11; k = 6 is weaker evidence (2 random starts, 30 alternations; agreement 1e−8 or better). For m < k the maximiser law is exactly the law of N*. For m = k the
 maximiser is not unique: any C ∝ a rank-2 projector works (P(N=k) = |Tr C|²/(3^k‖C‖²)), and the remaining law
 varies. So:
 
-**SD3 (numerical, k ≤ 5): N ≤_st N*,** i.e. P(N ≥ m) ≤ P(N* ≥ m) for all m. This is the stochastic dominance in
+**SD3 (numerical, k ≤ 6): N ≤_st N*,** i.e. P(N ≥ m) ≤ P(N* ≥ m) for all m. This is the stochastic dominance in
 the same direction as Agent N's SD2 at d = 2. The reverse fails trivially: min P(N ≥ m) = 0 for every m ≥ 1,
 attained by C = |0⟩⟨1|^{⊗k} with N ≡ 0.
 
@@ -60,7 +61,7 @@ a_m(k) = (2/3)a_m(k−1) + (1/3)a_{m−1}(k−1) holds exactly for k ≤ 5. It i
 max_{rank 2} P(T ∈ 𝒜) = max_j P*_j(T ∈ 𝒜). This holds for all 18 nontrivial up-sets at k = 3 and all 166 at
 k = 4 (worst excess 2e−15; `r5_k3.log`, `r5_k4.log`).
 
-**Factorial moments** (`r6_k*.log`). max F_j = F*_j = 3^{−j}(C(k,j) + C(k−1,j−1)) for all j at k ≤ 4. This
+**Factorial moments** (`r6_k*.log`). max F_j = F*_j = 3^{−j}(C(k,j) + C(k−1,j−1)) for all j at k ≤ 3, and j = 1 at k = 4 (the k = 4 run was stopped). This
 follows from SD3, since C(n,j) is nondecreasing. min F_j = 0 for every j (traceless product C).
 
 **Point probabilities** behave very differently. At k = 3: max P(N=0) = 1, max P(N=1) = 2/3,
@@ -240,7 +241,7 @@ not provide them on (1/3, ½). I found no further use of Thm 6.3 in this route.
   - Proposition R2 (tails plus EP_k do not give M_k on (1/3, ½) for k ≥ 3);
   - exact M₂(d) ⟸ EP₂(d) + |Tr C|² ≤ 2‖C‖².
 - Numerical:
-  - SD3 for k ≤ 5, and set-level dominance for all up-sets at k ≤ 4;
+  - SD3 for k ≤ 6, and set-level dominance for all up-sets at k ≤ 4;
   - max F_j = F*_j;
   - the minimal sufficient family T + EP_k + b_2…b_{k−1} (k ≤ 7);
   - PSD Schmidt-rank-2 multiplicativity (R3);

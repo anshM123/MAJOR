@@ -273,3 +273,47 @@ Checks, lemma by lemma:
   - Hence **Eriksson's d = 4 certificate C = ½(P₊⊗M₁ + P₋⊗M₂) does not dilate as written**: the P₋ term is forbidden
     whatever Q is.
   - Another product decomposition of the same C might dilate; that was not tested.
+
+### S4. The flagged SDP at d = 3: no gain over a single product **[num]**
+
+Implementations: `sdp_flag.py` (direct) and `sdp_flag2.py` (sparse, memory-efficient). They agree on test cases.
+- For a fixed flag set, the feasible α form an interval: the SDP is jointly convex in (λ, Q̂) and α enters linearly.
+
+| flag set (covariant products, a = c = 1) | T | feasible | infeasible |
+|---|---|---|---|
+| 4 extreme generators only | 4 | (none found ≤ −0.105) | −0.105 and below |
+| extremes + single optimum (b,e) = (−0.5452, 1.2415) + (−0.7, 0.8), (−0.4, 2.0) | 7 | −0.18203 | −0.18340 |
+| extremes + 5×5 grid (b ∈ [−0.95, −0.05], e ∈ [0.2, 8]) | 29 | | −0.19 |
+| extremes + 3×3 coarse grid + 3×3 local grid around the single optimum | 22 | | −0.184, −0.187, −0.2 |
+
+- **The flagged (rigorous) route reaches only about −0.183 at d = 3.** That is the single-product value α* = −0.18312.
+  - In the T = 7 run the solver puts almost all weight on the single-product optimum.
+  - This is nowhere near −1/3, so **no NPT qutrit certificate exists in this class**.
+  - There is nothing to export to `../verifier/`.
+- The flagged one-copy necessary LMI (z̃ = |tt⟩⊗|01⟩ for each flag, plus common z) is much weaker than the full SDP:
+  - it passes at −0.25 (T = 29) and −0.2717 (T = 68), and fails at −1/3 (T = 29), in `g01_flag*.py`;
+  - so the full flagged SDP, not this LMI, is the binding object.
+- **Caveat:**
+  - The flags are finite grids of covariant products. Non-covariant flagged terms were not tried, and no dual proof over
+    the continuum of products was written.
+  - The evidence is consistent across grids, but it is not a proof that no flagged certificate exists below −0.184.
+- Summary for d = 3:
+
+| route | best α |
+|---|---|
+| single product (rigorous via Faisal) | −0.1831 |
+| flagged sums (rigorous via dilation) | ≈ −0.183 (no gain found) |
+| unflagged sums (Lemma 5 not available) | −0.3448 |
+| any sum-of-products route, necessary n = 1 bound | ≥ −0.3954 |
+
+  - The endpoint −½ is excluded in all cases.
+
+New scripts:
+
+| file | purpose |
+|---|---|
+| `sdp_sum.py` | unflagged sum-of-products SDP |
+| `g01_sum.py` | z = \|01⟩ LMI for sums |
+| `sdp_flag.py`, `sdp_flag2.py` | flagged (dilated) SDP |
+| `flag_bisect.py`, `flag_test.py`, `flag2_local.py` | flagged runs |
+| `g01_flag.py`, `g01_flag_test*.py`, `g01_flag_bis.py` | flagged necessary LMI |

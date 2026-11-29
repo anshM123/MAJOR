@@ -37,3 +37,34 @@ dir=[-0.259 -0.966] r=0.25865 f(bdry)=[-0.      0.6349  0.3174  0.7504]  f/f_k=[
 dir=[-0.131 -0.991] r=0.28337 f(bdry)=[-0.      0.6105  0.3052  0.7839]  f/f_k=[-0.      0.7788  0.3894  1.    ] outside-maximiser law=[0.2593 0.5556 0.1111 0.0741]
 dir=[-0. -1.] r=0.31935 f(bdry)=[-0.      0.5803  0.2902  0.8252]  f/f_k=[-0.      0.7033  0.3516  1.    ] outside-maximiser law=[0.2593 0.5556 0.1111 0.0741]
 dir=[ 0.131 -0.991] r=0.37312 f(bdry)=[-0.      0.5407  0.2703  0.8797]  f/f_k=[-0.      0.6146  0.3073  1.    ] outside-maximiser law=[0.2593 0.5556 0.1111 0.0741]
+dir=[ 0.259 -0.966] r=0.45808 f(bdry)=[-0.      0.4838  0.2419  0.9577]  f/f_k=[-0.      0.5051  0.2526  1.    ] outside-maximiser law=[0.2593 0.5556 0.1111 0.0741]
+dir=[ 0.383 -0.924] r=0.60660 f(bdry)=[-0.      0.3913  0.1957  1.0847]  f/f_k=[-0.      0.3607  0.1804  1.    ] outside-maximiser law=[0.2593 0.5556 0.1111 0.0741]
+dir=[ 0.5   -0.866] r=0.92090 f(bdry)=[-0.      0.2054  0.1027  1.3399]  f/f_k=[-0.      0.1533  0.0766  1.    ] outside-maximiser law=[0.2593 0.5556 0.1111 0.0741]
+dir=[ 0.609 -0.793] r=1.28491 f(bdry)=[-0.     -0.0567  0.0567  1.6262]  f/f_k=[-0.     -0.0348  0.0348  1.    ] outside-maximiser law=[0.6162 0.2104 0.0993 0.0741]
+dir=[ 0.707 -0.707] r=1.31918 f(bdry)=[-0.     -0.1793  0.1793  1.6358]  f/f_k=[-0.     -0.1096  0.1096  1.    ] outside-maximiser law=[0.5992 0.2189 0.1078 0.0741]
+Traceback (most recent call last):
+  File "/home/user/MAJOR/lemma/agentR/r3_cone.py", line 24, in <module>
+    if gap(c+hi*g)[0]<1e-9: res.append((u,hi,None)); print("unbounded?",u); continue
+       ~~~^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentR/r3_cone.py", line 8, in gap
+    h,C=L.maximise(L.wdiag_from_f(f),starts=starts,seed=7,init=[extremal(k)])
+        ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentR/rlib.py", line 85, in maximise
+    try:
+    
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 1664, in eigsh
+    ret = eigs(A, k, M=M, sigma=sigma, which=which, v0=v0,
+               ncv=ncv, maxiter=maxiter, tol=tol,
+               return_eigenvectors=return_eigenvectors, Minv=Minv,
+               OPinv=OPinv)
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 1438, in eigs
+    params.iterate()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 850, in iterate
+    self._raise_no_convergence()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 441, in _raise_no_convergence
+    raise ArpackNoConvergence(f"No convergence ({num_iter} iterations, "
+                              f"{k_ok}/{self.k} eigenvectors converged)",
+                              ev, vec)
+scipy.sparse.linalg._eigen.arpack.arpack.ArpackNoConvergence: ARPACK error -1: No convergence (541 iterations, 0/1 eigenvectors converged)
