@@ -13,7 +13,7 @@ def ptr_other(X, i, k, d=3):
 
 def inner_obj(x, C, i, k, pqeq=False):
     nP = x[0:3] + 1j * x[3:6]; nQ = nP if pqeq else x[6:9] + 1j * x[9:12]
-    P = perp(nP); Q = perp(nQ)
+    P = perp(nP); Q = np.eye(3) if pqeq == 'one' else perp(nQ)
     CQ = apply_copy(Q, C, i, k, side='R')
     Cc = apply_copy(P, CQ, i, k, side='L')
     n2 = np.vdot(Cc, Cc).real
@@ -27,7 +27,7 @@ def inner_obj(x, C, i, k, pqeq=False):
         gg = -B @ n / nn + (np.vdot(n, B @ n).real) * n / nn ** 2
         return np.concatenate([2 * gg.real, 2 * gg.imag])
     gP = g(nP, A); gQ = g(nQ, Bq)
-    grad = gP + gQ if pqeq else np.concatenate([gP, gQ])
+    grad = gP if pqeq == 'one' else (gP + gQ if pqeq else np.concatenate([gP, gQ]))
     return rr, grad, (P, Q, H)
 
 def inner_best(C, i, k, starts, pqeq=False):
@@ -78,7 +78,8 @@ if __name__ == '__main__':
     k = int(sys.argv[1]); mode = sys.argv[2]; nrun = int(sys.argv[3]); seed = int(sys.argv[4])
     eps = float(sys.argv[5]) if len(sys.argv) > 5 else 1e-3
     maxit = int(sys.argv[6]) if len(sys.argv) > 6 else 150
-    pqeq = False
+    import os
+    pqeq = {'0': False, '1': True, 'one': 'one'}[os.environ.get('PQEQ','0')]
     rng = np.random.default_rng(seed); N = 3 ** k
     zs = None
     if mode == 'near':
@@ -93,6 +94,10 @@ if __name__ == '__main__':
                 gU = 2 * HR @ V; gV = 2 * HR.conj().T @ U
                 g = np.concatenate([gU.ravel(), gV.ravel()]); return np.concatenate([g.real, g.imag])
             y0 = rng.standard_normal(8 * N)
+            if len(sys.argv) > 7:      # start from saved C (e.g. a full-support constrained minimiser)
+                Cs = np.load(sys.argv[7 + run % (len(sys.argv) - 7)])
+                Us, ss, Vhs = np.linalg.svd(Cs)
+                y0 = packUV(Us[:, :2] * np.sqrt(ss[:2]), Vhs[:2].conj().T * np.sqrt(ss[:2]))
         else:
             base = zs[run % len(zs)]
             U0, V0 = unpackUV(base, N); s0 = np.linalg.norm(U0); t0 = np.linalg.norm(V0)
@@ -122,4 +127,4 @@ if __name__ == '__main__':
         print(f"run {run}: R0={R0:.3f} -> R={-res.fun:.5f} (verified, 8 restarts: {min(vals)/r0:.5f}) r={r0:.3e} "
               f"best/r per copy={np.array2string(np.array(vals)/r0, precision=4)} adapted/r={np.array2string(np.array(ad)/r0, precision=4)}",
               "nu:", ' '.join(f"[{a[1]:.2e},{a[2]:.2e}|{b[1]:.2e},{b[2]:.2e}]" for a, b in sp), flush=True)
-        np.save(f'mm_{mode}_k{k}_s{seed}_run{run}.npy', C)
+        np.save(f'mm_{mode}_k{k}_s{seed}_run{run}_pq{pqeq}.npy', C)

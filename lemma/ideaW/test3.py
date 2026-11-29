@@ -10,16 +10,29 @@ def Dx(x, k):
         return -np.inf
     return d if np.isfinite(d) else -np.inf
 
+GAMMA = 0.05
+
+def Dx_gap(x, k):
+    """D minus a penalty forcing eigen-gap nu2-nu3 >= GAMMA on every rho_i, sigma_i."""
+    F, A = unpack(x, k)
+    try:
+        d, r0, ri, eigs = D_val(F, A, k, return_all=True)
+    except np.linalg.LinAlgError:
+        return -np.inf
+    gap = min(min(wr[1] - wr[0], wc[1] - wc[0]) for wr, wc in eigs)
+    return d - 1e3 * max(0, GAMMA - gap) ** 2 if np.isfinite(d) else -np.inf
+
 def normalize(x):
     return x / np.linalg.norm(x)
 
-def hill(k, seed, iters):
+def hill(k, seed, iters, fun=None):
+    fun = fun or Dx
     rng = np.random.default_rng(seed)
     x = normalize(pack(*rand_FA(k, rng)))
-    f = Dx(x, k); sig = 0.05; f0 = f
+    f = fun(x, k); sig = 0.05; f0 = f
     for t in range(iters):
         y = normalize(x + sig * rng.standard_normal(x.size) / np.sqrt(x.size) * 3)
-        g = Dx(y, k)
+        g = fun(y, k)
         if g > f:
             x, f = y, g; sig *= 1.5
         else:
@@ -40,11 +53,13 @@ if __name__ == '__main__':
     out = []; best = (-np.inf, None)
     for s in range(n):
         t = time.time()
-        f0, f, x = (hill if method == 'hill' else nm)(k, 7000 + 100 * k + s, budget)
+        f0, f, x = (hill(k, 7000 + 100 * k + s, budget, Dx_gap) if method == 'hillgap' else
+                     (hill if method == 'hill' else nm)(k, 7000 + 100 * k + s, budget))
         F, A = unpack(x, k)
         D, r0, ri, eigs = D_val(F, A, k, return_all=True)
         nu3 = min(min(wr[0], wc[0]) for wr, wc in eigs)
-        d = dict(k=k, method=method, start=s, D_start=f0, D_final=D, r=r0, r_i=list(ri), nu3min=nu3, time=time.time() - t)
+        gap = min(min(wr[1] - wr[0], wc[1] - wc[0]) for wr, wc in eigs)
+        d = dict(gap=gap, k=k, method=method, start=s, D_start=f0, D_final=D, r=r0, r_i=list(ri), nu3min=nu3, time=time.time() - t)
         print(json.dumps(d), flush=True); out.append(d)
         if D > best[0]:
             best = (D, x)
