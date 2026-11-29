@@ -187,7 +187,7 @@ class Solver:
             self.R.gram_adjoint(g, Ys, T)
         return {f: yscale(self.F[f].extract(T[f]), 1 / np.sqrt(self.d[f])) for f in self.R.fams}
 
-    def solve(self, rho=1.0, iters=500, log_every=10, tol=1e-6, state=None, save=None):
+    def solve(self, rho=1.0, iters=500, log_every=10, tol=1e-6, state=None, save=None, alpha=1.6, adapt=25):
         R = self.R
         c = self.cvec_red()
         if state is None:
@@ -209,15 +209,16 @@ class Solver:
             Mx = self.M(X)
             rp = 0.0; rd = 0.0; mins = []
             znew = []
+            Mh = [[alpha * a + (1 - alpha) * b for a, b in zip(Mx[gi], z[gi])] for gi in range(len(R.gram))]
             for gi, g in enumerate(R.gram):
-                vv = [a + b for a, b in zip(Mx[gi], u[gi])]
+                vv = [a + b for a, b in zip(Mh[gi], u[gi])]
                 mn = R.gram_project(g, vv)
                 mins.append(mn)
                 znew.append(vv)
             for gi in range(len(R.gram)):
                 for e in range(len(z[gi])):
                     rd += np.sum((znew[gi][e] - z[gi][e]) ** 2)
-                    u[gi][e] += Mx[gi][e] - znew[gi][e]
+                    u[gi][e] += Mh[gi][e] - znew[gi][e]
                     rp += np.sum((Mx[gi][e] - znew[gi][e]) ** 2)
             z = znew
             obj = R.objective(X)
@@ -229,11 +230,11 @@ class Solver:
                 print(f"converged it {it} obj {obj:+.8e}")
                 break
             # simple rho adaptation
-            if it % 50 == 49:
-                if np.sqrt(rp) > 10 * rho * np.sqrt(rd):
+            if it % adapt == adapt - 1:
+                if np.sqrt(rp) > 5 * rho * np.sqrt(rd):
                     rho *= 2; u = [[x / 2 for x in ul] for ul in u]
                     print("  rho ->", rho)
-                elif rho * np.sqrt(rd) > 10 * np.sqrt(rp):
+                elif rho * np.sqrt(rd) > 5 * np.sqrt(rp):
                     rho /= 2; u = [[x * 2 for x in ul] for ul in u]
                     print("  rho ->", rho)
         self.state = (xs, z, u); self.rho = rho
