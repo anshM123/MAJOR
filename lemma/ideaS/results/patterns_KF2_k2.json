@@ -1,0 +1,24 @@
+{
+ "minimiser_file": "/home/user/MAJOR/lemma/ideaS/results/KF2_k2_t0.5_sweep_min.npz",
+ "minimiser_spec": [
+  0.16117429673128425,
+  0.33058767919469756,
+  0.8388257032393033,
+  0.8990180352238459
+ ],
+ "minimiser_p_product": {
+  "max_prod_fidelity": 0.9999999999838858,
+  "complement_max_prod": 0.9733111885530459
+ },
+ "minimiser_q_product": {
+  "max_prod_fidelity": 0.999999999905606,
+  "complement_max_prod": 0.9733114262604826
+ },
+ "product_seed_local_min_values": [
+  0.5000000000051399,
+  0.5000000000052336,
+  0.5000000000053069,
+  0.5000000003251759
+ ],
+ "product_seed_best": 0.5000000000051399
+}
