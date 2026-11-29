@@ -14,10 +14,10 @@ def f(alpha):
     lo, hi = bs[max(k-1, 0)], bs[min(k+1, len(bs)-1)] if k+1 < len(bs) else alpha - 1e-6
     r = minimize_scalar(negt, bounds=(lo, hi), method='bounded', options={'xatol': 1e-4})
     return -min(r.fun, min(vals)), (r.x if r.fun < min(vals) else bs[k])
-lo, hi = -1.0/d*0.3, -0.9  # lo feasible, hi infeasible (check)
+lo, hi = (float(sys.argv[2]), float(sys.argv[3])) if len(sys.argv) > 3 else (-1.0/d*0.3, -0.9)
 tlo, blo = f(lo); thi, bhi = f(hi)
 print("d=%d f(%.3f)=%.4g  f(%.3f)=%.4g" % (d, lo, tlo, hi, thi), flush=True)
-for it in range(16):
+for it in range(int(sys.argv[4]) if len(sys.argv) > 4 else 16):
     mid = (lo+hi)/2; tm, bm = f(mid)
     print("  alpha=%.6f t=%.4g b*=%.4f" % (mid, tm, bm), flush=True)
     if tm >= 0: lo, blo = mid, bm
