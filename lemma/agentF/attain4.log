@@ -1,0 +1,12 @@
+n=4: 89 orbits (4 isotropy-zero), 0.2s
+eps 1e-06: status Solved primal -1.339e-07 dual -1.447e-07  |dual PSD part|_1 = 1.374e+03
+eps 1e-07: status Solved primal -5.726e-09 dual -6.168e-09  |dual PSD part|_1 = 1.373e+03
+eps 1e-08: status AlmostSolved primal -5.726e-09 dual -6.168e-09  |dual PSD part|_1 = 1.373e+03
+eps 1e-09: status AlmostSolved primal -5.726e-09 dual -6.168e-09  |dual PSD part|_1 = 1.373e+03
+eps 1e-10: status AlmostSolved primal -5.726e-09 dual -6.168e-09  |dual PSD part|_1 = 1.373e+03
+trace bound T=1e+01: kappa(T) = +nan   (t = 3.75e-01, DualInfeasible)
+trace bound T=1e+02: kappa(T) = -2.7891e-02   (t = 7.55e-04, AlmostSolved)
+trace bound T=1e+03: kappa(T) = -3.2277e-08   (t = -3.70e-11, AlmostSolved)
+trace bound T=1e+04: kappa(T) = -1.8654e-08   (t = -3.30e-12, AlmostSolved)
+trace bound T=1e+05: kappa(T) = -8.5386e-09   (t = -1.65e-13, Solved)
+trace bound T=1e+06: kappa(T) = -8.2534e-10   (t = -1.57e-15, Solved)

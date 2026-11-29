@@ -1,0 +1,7 @@
+n=4: 89 orbits (4 isotropy-zero), 0.2s
+all 81 vector-type cubic vectors (block 1111)                  margin -1.6508e-09 (Solved)
+tensor at site 1 + vectors (block 2111, 54 vectors)            margin -3.2818e-10 (AlmostSolved)
+both families                                                  margin -4.2635e-02 (Solved)
+vectors without z.z contractions (16) + 2111 family            margin -1.8057e-10 (AlmostSolved)
+81 vectors + 2111 family without z.z (16)                      margin -3.0663e-09 (Solved)
+16 + 16 (no z.z contractions anywhere)                         margin +2.6496e-09 (Solved)

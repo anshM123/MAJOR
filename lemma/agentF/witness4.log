@@ -4,3 +4,29 @@ witness Q = -127/1264; 9 pinned degree-4 orbits; Q recomputed from pins = -0.100
 all blocks          : (-0.0019162557411653283, 'AlmostSolved')
 charge-1 (z z zbar) : (-0.0017094322342953619, 'AlmostSolved')
 charge-3 (z z z)    : (-0.0, 'NumericalError')
+single blocks, most violating first:
+   margin -1.7996e+14  zzz   (3, 3, 2, 2)  InsufficientProgress
+   margin -1.0281e+04  zzz   (3, 3, 3, 1)  InsufficientProgress
+   margin -1.9995e-01  zzz   (2, 2, 0, 0)  InsufficientProgress
+   margin -1.1089e-08  zzzb  (2, 2, 2, 1)  AlmostSolved
+   margin -1.1004e-08  zzz   (3, 2, 1, 0)  AlmostSolved
+   margin -1.0958e-08  zzz   (2, 2, 1, 0)  AlmostSolved
+   margin -1.0799e-08  zzz   (2, 1, 0, 0)  AlmostSolved
+   margin -1.0309e-08  zzz   (3, 3, 2, 1)  AlmostSolved
+   margin -8.3933e-09  zzz   (3, 1, 0, 0)  AlmostSolved
+   margin -7.1618e-09  zzz   (3, 2, 2, 1)  AlmostSolved
+   margin -5.1217e-09  zzzb  (2, 2, 1, 0)  AlmostSolved
+   margin -4.1138e-09  zzzb  (3, 3, 1, 0)  Solved
+   margin -2.9621e-09  zzzb  (3, 3, 2, 1)  AlmostSolved
+   margin -2.3892e-09  zzzb  (2, 1, 0, 0)  AlmostSolved
+   margin -2.3213e-09  zzz   (2, 2, 2, 0)  Solved
+   margin -2.2358e-09  zzzb  (3, 2, 1, 0)  AlmostSolved
+   margin -1.8218e-09  zzzb  (1, 0, 0, 0)  Solved
+   margin -1.4189e-09  zzz   (2, 2, 2, 1)  AlmostSolved
+   margin -1.3006e-09  zzz   (3, 2, 2, 2)  Solved
+   margin -1.0613e-09  zzzb  (1, 1, 1, 1)  AlmostSolved
+   margin -9.3944e-10  zzzb  (3, 1, 0, 0)  Solved
+   margin -9.2646e-10  zzzb  (2, 1, 1, 1)  AlmostSolved
+   margin -8.6033e-10  zzzb  (3, 2, 2, 2)  AlmostSolved
+   margin -8.4702e-10  zzzb  (3, 3, 2, 2)  Solved
+   margin -8.1389e-10  zzzb  (2, 2, 0, 0)  Solved

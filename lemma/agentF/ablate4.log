@@ -1,0 +1,11 @@
+n=4: 89 orbits (4 isotropy-zero), 0.2s
+zzzb, all lambda                          33 blocks  min Q = -5.7263e-09  (AlmostSolved)
+zzzb, no j=0 (pseudoscalar) factor        15 blocks  min Q = -1.2443e-02  (Solved)
+zzzb, no j=3 factor                       15 blocks  min Q = -6.3885e-04  (Solved)
+zzzb, no j=2 factor                       13 blocks  min Q = -5.1935e+02  (InsufficientProgress)
+zzzb, no j=1 factor                       13 blocks  min Q = +nan  (DualInfeasible)
+zzzb, lambda in {1,2}^n only               5 blocks  min Q = -1.5113e-02  (Solved)
+zzzb, at most 2 sites with j=1            29 blocks  min Q = -3.2729e-02  (Solved)
+zzzb, at most 3 sites with j=1            32 blocks  min Q = -2.7473e-03  (Solved)
+zzzb, blocks of size <= 12                28 blocks  min Q = -9.2263e-02  (Solved)
+zzzb, blocks of size <= 24                31 blocks  min Q = -2.4764e-02  (Solved)

@@ -168,10 +168,48 @@ JORDER = [3, 2, 1, 0]
 MULT = {j: WB[j][0] for j in WB}
 
 
+# ---- global replica symmetry of psi (automatically respected by the orbit identification) ----
+def _perm_op(perm):
+    """operator on V^{(x)3} permuting tensor factors: e_{i0 i1 i2} -> e_{i_perm...}"""
+    P = np.zeros((27, 27))
+    for idx in itertools.product(range(3), repeat=3):
+        new = tuple(idx[perm[r]] for r in range(3))
+        P[new[0] * 9 + new[1] * 3 + new[2], idx[0] * 9 + idx[1] * 3 + idx[2]] = 1
+    return P
+
+
+def _mult_rep(P):
+    out = {}
+    for j in WB:
+        m, E, C = WB[j]
+        out[j] = np.array([[np.trace(E[i][k] @ P) / (2 * j + 1) for i in range(m)] for k in range(m)])
+    return out
+
+
+SYMGROUP = {
+    'zzzb': [_mult_rep(_perm_op(p)) for p in [(0, 1, 2), (1, 0, 2)]],
+    'zzz': [_mult_rep(_perm_op(p)) for p in itertools.permutations(range(3))],
+}
+
+
+def sym_basis(b, lam):
+    Pj = None
+    for rep in SYMGROUP[b]:
+        M = np.ones((1, 1))
+        for j in lam:
+            M = np.kron(M, rep[j])
+        Pj = M if Pj is None else Pj + M
+    Pj /= len(SYMGROUP[b])
+    Pj = 0.5 * (Pj + Pj.T)
+    w, V = np.linalg.eigh(Pj)
+    return V[:, w > 0.5]
+
+
 # ---------------- build relaxation ----------------
 class Relax:
-    def __init__(self, n, verbose=True):
+    def __init__(self, n, verbose=True, reduce=True):
         self.n = n
+        self.reduce = reduce
         t0 = time.time()
         T = np.array(list(itertools.product(range(NM), repeat=n)), dtype=np.int64)  # diagram tuples (slot-matching indices)
         codes = canon_codes(T)
@@ -223,28 +261,50 @@ class Relax:
                 for i in range(m):
                     rowid[(j, k, i)] = len(CM); CM.append(WB[j][2][k, i])
         CM = np.array(CM)  # (15,15)
+        lam_info = []
+        for lam in itertools.combinations_with_replacement(JORDER, n):
+            ms = [MULT[j] for j in lam]
+            size = prod(ms)
+            idxs = list(itertools.product(*[range(m) for m in ms]))
+            pairs, sel = [], []
+            for a in range(size):
+                for c in range(a, size):
+                    i, k = idxs[a], idxs[c]
+                    sel.append(tuple(rowid[(lam[s], k[s], i[s])] for s in range(n)))
+                    pairs.append((a, c))
+            lam_info.append((lam, size, pairs, tuple(np.array(sel).T)))
+        chunk = max(1, int(2e7 // (15 ** n)))
         for b in DIAG2SLOT:
             orb = self.blk_orb[b]
-            Tt = np.zeros((15 ** n, self.norb))
-            Tt[np.arange(15 ** n), orb] = 1.0
-            Tt = Tt.reshape([15] * n + [self.norb])
-            for s in range(n):
-                Tt = np.tensordot(CM, Tt, axes=([1], [s]))
-                Tt = np.moveaxis(Tt, 0, s)
-            for lam in itertools.combinations_with_replacement(JORDER, n):
-                ms = [MULT[j] for j in lam]
-                size = prod(ms)
-                idxs = list(itertools.product(*[range(m) for m in ms]))
-                pairs, sel = [], []
-                for a in range(size):
-                    for c in range(a, size):
-                        i, k = idxs[a], idxs[c]
-                        sel.append(tuple(rowid[(lam[s], k[s], i[s])] for s in range(n)))
-                        pairs.append((a, c))
-                sel = np.array(sel).T
-                rows = Tt[tuple(sel)]
-                self.blocks.append((b, lam, size, pairs, rows))
-            del Tt
+            out = [np.zeros((len(pairs), self.norb)) for (lam, size, pairs, sel) in lam_info]
+            for c0 in range(0, self.norb, chunk):
+                cols = np.arange(c0, min(self.norb, c0 + chunk))
+                msk = (orb >= c0) & (orb < c0 + len(cols))
+                Tt = np.zeros((15 ** n, len(cols)))
+                Tt[np.where(msk)[0], orb[msk] - c0] = 1.0
+                Tt = Tt.reshape([15] * n + [len(cols)])
+                for s in range(n):
+                    Tt = np.tensordot(CM, Tt, axes=([1], [s]))
+                    Tt = np.moveaxis(Tt, 0, s)
+                for li, (lam, size, pairs, sel) in enumerate(lam_info):
+                    out[li][:, cols] = Tt[sel]
+                del Tt
+            for li, (lam, size, pairs, sel) in enumerate(lam_info):
+                rows = out[li]
+                if self.reduce:
+                    V = sym_basis(b, lam)
+                    r = V.shape[1]
+                    if r == 0:
+                        continue
+                    Gc = np.zeros((size, size, self.norb))
+                    ia = np.array([p[0] for p in pairs]); ic = np.array([p[1] for p in pairs])
+                    Gc[ia, ic] = rows; Gc[ic, ia] = rows
+                    Gr = np.einsum('ai,abo,bk->iko', V, Gc, V, optimize=True)
+                    pr = [(a, c) for a in range(r) for c in range(a, r)]
+                    rows = np.array([Gr[a, c] for (a, c) in pr])
+                    self.blocks.append((b, lam, r, pr, rows))
+                else:
+                    self.blocks.append((b, lam, size, pairs, rows))
         if verbose:
             print('  built %d PSD blocks (max size %d) in %.1fs' % (len(self.blocks),
                   max(bl[2] for bl in self.blocks), time.time() - t0))
