@@ -17,3 +17,8 @@ pw k=4 torus dim 7; 357 rep1 sectors (max 152), 419 rep2 sectors (max 203)  (set
 pw raw margins [-0.00837 -0.08703 -0.     ]
    beta=100 best=-0.007595 margins=[-0.00097   0.020547 -0.007595] (102s)
    beta=300 best=0.001642 margins=[0.002267 0.013443 0.001642] (94s)
+   beta=1000 best=0.002888 margins=[0.00343  0.015971 0.002888] (94s)
+   beta=3000 best=0.003047 margins=[0.003157 0.016452 0.003047] (100s)
+pw FINAL t3 >= 0.003047 margins [0.003157 0.016452 0.003047] nfev 1250  397s
+dicke2 k=4 torus dim 9; 405 rep1 sectors (max 96), 513 rep2 sectors (max 195)  (setup 9s)
+dicke2 raw margins [-0.09135 -0.05502 -0.     ]
