@@ -1,0 +1,12 @@
+--k 4 --mode KF2 --starts 3 --maxiter 800 --tag _main
+--k 4 --mode GAP --starts 3 --maxiter 800 --tag _main
+--k 4 --mode KF3 --starts 3 --maxiter 800 --tag _main
+--k 4 --mode TR --starts 3 --maxiter 800 --tag _main
+--k 2 --t 0.51 --mode KF2 --starts 10 --maxiter 1500 --tag _main
+--k 2 --t 0.55 --mode KF2 --starts 10 --maxiter 1500 --tag _main
+--k 2 --t 0.51 --mode L1 --starts 10 --maxiter 1500 --tag _main
+--k 2 --t 0.55 --mode L1 --starts 10 --maxiter 1500 --tag _main
+--k 4 --t 0.51 --mode KF2 --starts 3 --maxiter 800 --tag _main
+--k 4 --t 0.55 --mode KF2 --starts 3 --maxiter 800 --tag _main
+--k 4 --mode L1 --starts 3 --maxiter 800 --tag _main
+--k 2 --mode RATIO --starts 10 --maxiter 1500 --tag _main

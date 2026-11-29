@@ -1,0 +1,20 @@
+18 nontrivial up-sets
+A(min elems)=[7] max=0.074074074 P*=0.074074074 diff=+9.71e-17 
+A(min elems)=[3] max=0.222222222 P*=0.222222222 diff=+1.94e-16 
+A(min elems)=[5] max=0.222222222 P*=0.222222222 diff=+2.22e-16 
+A(min elems)=[3, 5] max=0.370370370 P*=0.370370370 diff=-3.72e-13 
+A(min elems)=[1] max=0.666666667 P*=0.666666667 diff=+7.77e-16 
+A(min elems)=[6] max=0.222222222 P*=0.222222222 diff=+2.78e-16 
+A(min elems)=[3, 6] max=0.370370370 P*=0.370370370 diff=-4.47e-13 
+A(min elems)=[2] max=0.666666667 P*=0.666666667 diff=+7.77e-16 
+A(min elems)=[5, 6] max=0.370370370 P*=0.370370370 diff=-3.15e-13 
+A(min elems)=[3, 5, 6] max=0.407407407 P*=0.407407407 diff=-6.94e-13 
+A(min elems)=[1, 6] max=0.703703704 P*=0.703703704 diff=-1.33e-15 
+A(min elems)=[2, 5] max=0.703703704 P*=0.703703704 diff=-1.11e-15 
+A(min elems)=[1, 2] max=0.777777778 P*=0.777777778 diff=-7.46e-14 
+A(min elems)=[4] max=0.666666667 P*=0.666666667 diff=+1.22e-15 
+A(min elems)=[3, 4] max=0.703703704 P*=0.703703704 diff=-1.22e-15 
+A(min elems)=[1, 4] max=0.777777778 P*=0.777777778 diff=-6.89e-14 
+A(min elems)=[2, 4] max=0.777777778 P*=0.777777778 diff=-8.08e-14 
+A(min elems)=[1, 2, 4] max=0.851851852 P*=0.851851852 diff=-1.43e-13 
+worst diff 1.2212453270876722e-15

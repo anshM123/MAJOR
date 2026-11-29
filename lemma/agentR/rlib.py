@@ -82,7 +82,12 @@ class Law:
                         Ym = x.reshape(D, 2); return (self.apply(U @ Ym.conj().T, wdiag).conj().T @ U).ravel()
                 op = LinearOperator((2 * D, 2 * D), matvec=mv, dtype=complex)
                 v0 = X.ravel() if X is not None else None
-                lam, vec = eigsh(op, k=1, which='LA', tol=1e-13, v0=v0)
+                try:
+                    lam, vec = eigsh(op, k=1, which='LA', tol=1e-13, v0=v0)
+                except Exception:
+                    Mden = np.column_stack([mv(e) for e in np.eye(2 * D, dtype=complex)])
+                    w_, v_ = np.linalg.eigh((Mden + Mden.conj().T) / 2)
+                    lam, vec = w_[-1:], v_[:, -1:]
                 X = vec[:, 0].reshape(D, 2)
                 val = lam[0]
                 if side == 'V':

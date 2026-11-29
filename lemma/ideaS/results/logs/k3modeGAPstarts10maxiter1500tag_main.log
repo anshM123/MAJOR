@@ -1,0 +1,11 @@
+  start 1: kind=generic value=0.12625967 spec=[0.12623 0.12626 0.50553 0.56302] 13.6s
+  start 2: kind=product value=0.13435012 spec=[0.13302 0.13435 0.44888 0.55058] 10.7s
+  start 3: kind=ghz value=0.12579969 spec=[0.1258  0.1258  0.60298 0.61745] 11.0s
+  start 4: kind=coord value=0.16251294 spec=[0.16231 0.16251 0.34728 0.49893] 20.7s
+  start 5: kind=generic value=0.12659481 spec=[0.12659 0.12659 0.47084 0.53687] 17.2s
+  start 6: kind=product value=0.12542990 spec=[0.12542 0.12543 0.50433 0.55784] 12.5s
+  start 7: kind=ghz value=0.12796814 spec=[0.12787 0.12797 0.48462 0.55686] 6.3s
+  start 8: kind=coord value=0.12510145 spec=[0.1251  0.1251  0.5601  0.57175] 6.4s
+  start 9: kind=generic value=0.12615956 spec=[0.12599 0.12616 0.65325 0.6569 ] 6.3s
+  start 10: kind=product value=0.20886370 spec=[0.20532 0.20886 0.43616 0.66861] 6.7s
+k=3 t=0.5 mode=GAP best=0.1251014492 (seed kind coord) spec=[0.12510141 0.12510145 0.56010049 0.57174608]

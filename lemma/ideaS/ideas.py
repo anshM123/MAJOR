@@ -136,6 +136,7 @@ def run_mode(k, t, mode, starts, kinds, seed, maxiter, extra_seeds=()):
         rec = dict(seed_kind=kind, value=float(val), spec=[float(v) for v in ev],
                    feasible=feas, secs=round(time.time()-t0, 1))
         log.append(rec)
+        print(f"  start {len(log)}: kind={kind} value={val:.8f} spec={np.round(ev,5)} {rec['secs']}s", flush=True)
         if mode != 'RATIO' or feas:
             if best is None or val < best[0]:
                 best = (val, ev, A, B, kind)
