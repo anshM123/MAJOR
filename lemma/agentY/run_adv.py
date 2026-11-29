@@ -30,7 +30,9 @@ if fam == 'sym3':
 else:
     perms, charges = stabiliser(a0.astype(complex), S.k)
 lp = float(sys.argv[4]) if len(sys.argv) > 4 else None
-hist = run(S, basis, th0, perms, charges, outer=outer, tag=fam, log=log, lowpen=lp)
+inn = int(sys.argv[5]) if len(sys.argv) > 5 else 40
+eta = float(sys.argv[6]) if len(sys.argv) > 6 else 0.3
+hist = run(S, basis, th0, perms, charges, outer=outer, tag=fam, log=log, lowpen=lp, inner_it=inn, eta=eta)
 tb = min(h[0] for h in hist); i = int(np.argmin([h[0] for h in hist]))
 log('MIN t3 lower bound seen %.6f at it %d theta %s' % (tb, i, np.round(hist[i][2], 4)))
-np.save('adv_%s_%d.npy' % (fam, seed), np.array([np.concatenate([[h[0], h[1]], h[2]]) for h in hist]))
+np.save('adv_%s_%d%s.npy' % (fam, seed, '_lp' if len(sys.argv) > 4 else ''), np.array([np.concatenate([[h[0], h[1]], h[2]]) for h in hist]))

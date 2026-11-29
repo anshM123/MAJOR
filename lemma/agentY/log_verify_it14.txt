@@ -1,0 +1,10 @@
+strong perms=6 torus=0  rep1 blocks [(84, 1), (240, 2), (165, 1)]  rep2 blocks [(165, 1), (240, 2), (84, 1)]  setup 0s
+ strong beta=100 t3>=-0.002986 margins=[ 0.005438  0.028841 -0.002986] (51s)
+   Farkas: value=0.018975 (normalised 0.0313511), stat_min=3.20e-11 shift=3.10e-07 Z2min=3.1e-07 Z3min=-4.3e-19
+ strong beta=300 t3>=0.000464 margins=[0.002499 0.030336 0.000464] (51s)
+   Farkas: value=0.027268 (normalised 0.0398272), stat_min=3.02e-09 shift=3.02e-05 Z2min=3.0e-05 Z3min=-1.4e-18
+ordinary perms=6 torus=0  rep1 blocks [(84, 1), (240, 2), (165, 1)]  rep2 blocks [(165, 1), (240, 2), (84, 1)]  setup 0s
+ ordinary beta=100 t3>=-0.002583 margins=[ 0.004711 -0.002583] (46s)
+   Farkas: value=0.018732 (normalised 0.0309261), stat_min=2.96e-11 shift=2.86e-07 Z2min=0.0e+00 Z3min=2.9e-07
+ ordinary beta=300 t3>=0.000493 margins=[0.002415 0.000493] (46s)
+   Farkas: value=0.016261 (normalised 0.0236414), stat_min=3.44e-09 shift=3.44e-05 Z2min=0.0e+00 Z3min=3.4e-05

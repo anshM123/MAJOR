@@ -1,0 +1,19 @@
+setup 3s
+ghz k=4 torus dim 9; 1135 rep1 sectors (max 51), 1795 rep2 sectors (max 87)  (setup 11s)
+ghz raw margins [ 0.0472   0.00631 -0.     ]
+   beta=100 best=0.002399 margins=[0.014756 0.019518 0.002399] (26s)
+   beta=300 best=0.017864 margins=[0.023122 0.042695 0.017864] (59s)
+   beta=1000 best=0.023490 margins=[0.024141 0.04695  0.02349 ] (52s)
+   beta=3000 best=0.025022 margins=[0.025189 0.047326 0.025022] (47s)
+ghz FINAL t3 >= 0.025022 margins [0.025189 0.047326 0.025022] nfev 1135  195s
+w k=4 torus dim 9; 405 rep1 sectors (max 96), 513 rep2 sectors (max 195)  (setup 8s)
+w raw margins [-0.01493 -0.0926  -0.     ]
+   beta=100 best=-0.011809 margins=[-0.003353  0.004685 -0.011809] (87s)
+   beta=300 best=-0.001501 margins=[ 0.001153  0.013407 -0.001501] (80s)
+   beta=1000 best=-0.000231 margins=[ 0.000458  0.01486  -0.000231] (80s)
+   beta=3000 best=-0.000070 margins=[ 1.2200e-04  1.4923e-02 -7.0000e-05] (77s)
+w FINAL t3 >= -0.000070 margins [ 1.2200e-04  1.4923e-02 -7.0000e-05] nfev 1281  332s
+pw k=4 torus dim 7; 357 rep1 sectors (max 152), 419 rep2 sectors (max 203)  (setup 8s)
+pw raw margins [-0.00837 -0.08703 -0.     ]
+   beta=100 best=-0.007595 margins=[-0.00097   0.020547 -0.007595] (102s)
+   beta=300 best=0.001642 margins=[0.002267 0.013443 0.001642] (94s)
