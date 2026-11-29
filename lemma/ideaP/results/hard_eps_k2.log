@@ -29,3 +29,25 @@ done 28 / 48
 done 29 / 48
 done 30 / 48
 done 31 / 48
+done 32 / 48
+done 33 / 48
+done 34 / 48
+done 35 / 48
+done 36 / 48
+done 37 / 48
+done 38 / 48
+done 39 / 48
+done 40 / 48
+done 41 / 48
+done 42 / 48
+done 43 / 48
+done 44 / 48
+done 45 / 48
+done 46 / 48
+done 47 / 48
+done 48 / 48
+k=2 nstart=2: 48 cases
+ eps=0.001 r-range [1.05e-06,1.76e-06] | strong_single: holds 1.00 worst -5.67e-07 | a_PeqQ: holds 1.00 worst -5.68e-07 | b_unit: holds 1.00 worst -5.67e-07 | adapted_only: holds 1.00 worst -5.67e-07 
+ eps=0.01 r-range [1.06e-04,1.75e-04] | strong_single: holds 1.00 worst -5.85e-05 | a_PeqQ: holds 1.00 worst -5.85e-05 | b_unit: holds 1.00 worst -5.85e-05 | adapted_only: holds 1.00 worst -5.85e-05 
+ eps=0.1 r-range [1.11e-02,1.71e-02] | strong_single: holds 1.00 worst -6.50e-03 | a_PeqQ: holds 1.00 worst -6.47e-03 | b_unit: holds 1.00 worst -6.50e-03 | adapted_only: holds 1.00 worst -6.50e-03 
+ full local rank 3 at all copies: 1.0
