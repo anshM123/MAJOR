@@ -8,7 +8,7 @@ def blocks(y, t):
     B1 = (1-t)**k - np.prod(y - t) - mu_*(1-Y)
     B2 = np.prod(1 - t*y) - (1-t)**k*Y - mu_*(1-Y)
     N11 = (1-t)**k + np.prod(y - t) - mu_*(1+Y)
-    N22 = np.prod(1 - t*y) + Y*((1-t)**k - mu_) - mu_*(1+Y)
+    N22 = np.prod(1 - t*y) + Y*(1-t)**k - mu_*(1+Y)
     N12 = 2*P*t*(1-t)**(k-1)
     return B1, B2, N11, N22, N12
 # 1. exact check at d=2, k=3
