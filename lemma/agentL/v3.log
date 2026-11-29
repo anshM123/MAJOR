@@ -1,3 +1,4 @@
 Lemma 2 (n=1): C(uu^T) == 37(23I-3F): True
 n=2 random real min eig G/max: 0.012767502044655439
 n=2 |01>|23> min eig G/max: 0.00020499032529193136
+n=2 |01> (x) u min eig G/max: 0.0001993664039993872

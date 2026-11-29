@@ -45,7 +45,7 @@ Q = (1/40) Σ_π m_π U_π^{Γ₂}, with permutations in lexicographic order of 
     [[C(uu†), C(zu†)], [C(uz†), C(zz†)]] ⪰ 0, and E-congruence turns it into Ω_{v,w}.
   - Numerical spot check for Faisal's maps **[num]**:
     - n = 1: G(|01⟩) has λ_min = 1.48 > 0, and 20 random z give λ_min > 0.
-    - n = 2: see `v3.log`.
+    - n = 2: λ_min(G)/max|G| is +1.3e−2 for a random z, +2.0e−4 for z = |01⟩|23⟩ and +2.0e−4 for z = |01⟩⊗u (`v3.log`).
 - Lemma 5 and Appendix B **[read]**:
   - (11) is correct.
   - E₀′ and E₁′ commute because E₀′ + E₁′ = Π. P commutes with both.
@@ -144,7 +144,7 @@ Observations:
 
 **Caveats.**
 - Non-covariant factorisations: ρ = J_{L∘M′}, with an arbitrary middle dimension k. An alternating SDP over
-  (J_L, Q) and (J_M, Q) (`alt.py`) was run with k = 3 and k = 4, from the covariant optimum and from perturbed
+  (J_L, Q) and (J_M, Q) (`alt.py`) was run with k = 3 (a k = 4 run was started but stopped unfinished), from the covariant optimum and from perturbed
   starts, at α = −0.19 and −0.15. **[num, heuristic]**
   - From the covariant optimum it stays at the covariant value: the covariant optimum is a stationary point.
   - Perturbed starts end lower.
