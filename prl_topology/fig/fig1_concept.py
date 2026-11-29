@@ -34,5 +34,5 @@ rng = np.random.default_rng(3)
 pts = rng.uniform(-0.85, 0.85, size=(170, 2))
 keep = [p for p in pts if all(np.hypot(p[0]-cx, p[1]-cy) > 0.42 for cx, cy in [(-1.05, .85), (1.05, .85), (-1.05, -.85), (1.05, -.85)])]
 keep = np.array(keep); ax.scatter(keep[:, 0], keep[:, 1], s=2.2, color=C_MATTER, zorder=4, lw=0)
-frame(ax, "time-symmetric, with matter", "no handles; one handle\n" + r"is traded for energy $\approx c/3$", C_MATTER)
+frame(ax, "time-symmetric, with matter", "no handles; matter\nenlarges the interior", C_MATTER)
 fig.savefig(sys.argv[1] if len(sys.argv) > 1 else "fig1_concept.pdf")

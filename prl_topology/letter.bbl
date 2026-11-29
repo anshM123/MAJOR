@@ -6,7 +6,7 @@
 %Control: page (0) single
 %Control: year (1) truncated
 %Control: production of eprint (0) enabled
-\begin{thebibliography}{25}%
+\begin{thebibliography}{26}%
 \makeatletter
 \providecommand \@ifxundefined [1]{%
  \@ifx{#1\undefined}
@@ -146,18 +146,6 @@
   Grav.}\ }\textbf {\bibinfo {volume} {31}},\ \bibinfo {pages} {185015}
   (\bibinfo {year} {2014})},\ \Eprint {https://arxiv.org/abs/1406.2663}
   {1406.2663} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Almheiri}\ \emph {et~al.}(2015)\citenamefont
-  {Almheiri}, \citenamefont {Dong},\ and\ \citenamefont
-  {Harlow}}]{Almheiri:2014lwa}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
-  {Almheiri}}, \bibinfo {author} {\bibfnamefont {X.}~\bibnamefont {Dong}},\
-  and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Harlow}},\
-  }\bibfield  {title} {\bibinfo {title} {Bulk locality and quantum error
-  correction in {AdS/CFT}},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
-  {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo {volume} {04}},\
-  \bibinfo {pages} {163}},\ \Eprint {https://arxiv.org/abs/1411.7041}
-  {1411.7041} \BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Mess}(2007)}]{Mess:2007}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
@@ -174,30 +162,11 @@
   {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo {volume} {04}},\
   \bibinfo {pages} {031}},\ \Eprint {https://arxiv.org/abs/1412.0687}
   {1412.0687} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Palesi}(2022)}]{Palesi:2022}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
-  {Palesi}},\ }\href@noop {} {\bibinfo {title} {Trace systoles and sink
-  constant}} (\bibinfo {year} {2022}),\ \Eprint
-  {https://arxiv.org/abs/2201.09088} {2201.09088} \BibitemShut {NoStop}%
 \bibitem [{SM()}]{SM}%
   \BibitemOpen
   \href@noop {} {}\bibinfo {note} {See Supplemental Material for complete
   proofs, the explicit constructions, the numerical certificates, and the
   precise hypotheses of each statement}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Marolf}\ \emph {et~al.}(2015)\citenamefont {Marolf},
-  \citenamefont {Maxfield}, \citenamefont {Peach},\ and\ \citenamefont
-  {Ross}}]{Marolf:2015vma}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
-  {Marolf}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Maxfield}},
-  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Peach}},\ and\ \bibinfo
-  {author} {\bibfnamefont {S.~F.}\ \bibnamefont {Ross}},\ }\bibfield  {title}
-  {\bibinfo {title} {Hot multiboundary wormholes from bipartite entanglement},\
-  }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Class. Quantum
-  Grav.}\ }\textbf {\bibinfo {volume} {32}},\ \bibinfo {pages} {215006}
-  (\bibinfo {year} {2015})},\ \Eprint {https://arxiv.org/abs/1506.04128}
-  {1506.04128} \BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Faulkner}\ \emph {et~al.}(2013)\citenamefont
   {Faulkner}, \citenamefont {Lewkowycz},\ and\ \citenamefont
   {Maldacena}}]{Faulkner:2013ana}%
@@ -232,6 +201,37 @@
   {\bibfield  {journal} {\bibinfo  {journal} {J. High Energy Phys.}\ }\textbf
   {\bibinfo {volume} {08}},\ \bibinfo {pages} {140}},\ \Eprint
   {https://arxiv.org/abs/1912.02799} {1912.02799} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Almheiri}\ \emph {et~al.}(2015)\citenamefont
+  {Almheiri}, \citenamefont {Dong},\ and\ \citenamefont
+  {Harlow}}]{Almheiri:2014lwa}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Almheiri}}, \bibinfo {author} {\bibfnamefont {X.}~\bibnamefont {Dong}},\
+  and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Harlow}},\
+  }\bibfield  {title} {\bibinfo {title} {Bulk locality and quantum error
+  correction in {AdS/CFT}},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo {volume} {04}},\
+  \bibinfo {pages} {163}},\ \Eprint {https://arxiv.org/abs/1411.7041}
+  {1411.7041} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Palesi}(2022)}]{Palesi:2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Palesi}},\ }\href@noop {} {\bibinfo {title} {Trace systoles and sink
+  constant}} (\bibinfo {year} {2022}),\ \Eprint
+  {https://arxiv.org/abs/2201.09088} {2201.09088} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Marolf}\ \emph {et~al.}(2015)\citenamefont {Marolf},
+  \citenamefont {Maxfield}, \citenamefont {Peach},\ and\ \citenamefont
+  {Ross}}]{Marolf:2015vma}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Marolf}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont {Maxfield}},
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Peach}},\ and\ \bibinfo
+  {author} {\bibfnamefont {S.~F.}\ \bibnamefont {Ross}},\ }\bibfield  {title}
+  {\bibinfo {title} {Hot multiboundary wormholes from bipartite entanglement},\
+  }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Class. Quantum
+  Grav.}\ }\textbf {\bibinfo {volume} {32}},\ \bibinfo {pages} {215006}
+  (\bibinfo {year} {2015})},\ \Eprint {https://arxiv.org/abs/1506.04128}
+  {1506.04128} \BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Mann}\ and\ \citenamefont
   {Ross}(1993)}]{Mann:1992ar}%
   \BibitemOpen
@@ -241,6 +241,17 @@
   dust in (2+1)-dimensions},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
   {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {47}},\ \bibinfo
   {pages} {3319} (\bibinfo {year} {1993})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Marolf}\ \emph {et~al.}(2017)\citenamefont {Marolf},
+  \citenamefont {Rota},\ and\ \citenamefont {Wien}}]{Marolf:2017shp}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Marolf}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Rota}},\ and\
+  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Wien}},\ }\bibfield
+  {title} {\bibinfo {title} {Handlebody phases and the polyhedrality of the
+  holographic entropy cone},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo {volume} {10}},\
+  \bibinfo {pages} {069}},\ \Eprint {https://arxiv.org/abs/1705.10736}
+  {1705.10736} \BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Jafferis}\ \emph {et~al.}(2016)\citenamefont
   {Jafferis}, \citenamefont {Lewkowycz}, \citenamefont {Maldacena},\ and\
   \citenamefont {Suh}}]{Jafferis:2015del}%
