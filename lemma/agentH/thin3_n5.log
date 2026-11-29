@@ -12,3 +12,4 @@ theta 0.785 sign -1 herm err 1.6e-19
 theta 0.785 sign 1 herm err 8.7e-19
 localizers built 287s
 plain: -2.204474e-03
+n=5 3-replica + thin-copy localizers: AlmostSolved -2.204529e-03 -2.204530e-03 (1202s)
