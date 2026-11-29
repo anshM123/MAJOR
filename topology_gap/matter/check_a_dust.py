@@ -29,3 +29,9 @@ print("continuity residual:", sp.simplify(sp.diff(rho8,t)+rho8*th))
 # BTZ: for K_h=-1, metric -dt^2+cos^2t h_hyp is locally AdS3 (Riemann = -(g g - g g)). check with phi = -log(y) (upper half plane)
 sub={phi:-sp.log(y)}
 Rm=lambda: None
+# Vacuum region K_h=-1: residual above gives G - g = 0, i.e. Einstein with Lambda=-1; in 3D that is
+# constant curvature -1, so locally AdS3 (Weyl vanishes identically in 3D).
+# Conformal form: dtau = dt/cos t -> ds^2 = cos^2 t(-dtau^2 + h), tau in R: ultrastatic, globally
+# hyperbolic iff h complete; every t=const slice is Cauchy for the Fuchsian patch.
+tau=sp.symbols('tau')
+print("tau(t)=gd^-1(t):", sp.simplify(sp.diff(sp.log(sp.sec(t)+sp.tan(t)),t)-1/sp.cos(t)))
