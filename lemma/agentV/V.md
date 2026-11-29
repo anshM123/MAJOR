@@ -13,9 +13,9 @@ For unit e, f: E = ee*, F = ff*, P = I − E, Q = I − F (rank-2 projectors at 
 |---|---|
 | **adapted** P, Q (top-2 eigenprojectors of the copy-i reduced range / co-range projectors), any copy | **FAILS** (numerical, robust; explicit k = 2 counterexample in `cex_adapted_k2.txt`; also k = 3; mechanism proved to second order, §3) |
 | adapted, at the copy with the largest ν₃ (or any other copy rule) | **FAILS** (in the counterexamples the adapted compression raises r at *every* copy simultaneously) |
-| optimised rank-2 P ≠ Q, one copy | holds in every test (k = 2, 3, 4), but the margin shrinks to **0.992** at k = 4 under max-min search (§1, see the final numbers there) |
+| optimised rank-2 P ≠ Q, one copy | holds in every test (k = 2, 3, 4), including all 12 of ideaW's adapted counterexamples; the margin shrinks to **0.992** at k = 4 under max-min search (§1) |
 | optimised P = Q, one copy | holds in every test at k = 2, 3 (max-min: 0.82 at k = 2, 0.917 at k = 3) |
-| optimised one-sided (P_i ⊗ I)C (enough for Lemma 6.1, since τ_i ≤ rank P = 2) | holds at k = 2, 3 but with margin **0.995** at k = 3 |
+| optimised one-sided (P_i ⊗ I)C (enough for Lemma 6.1, since τ_i ≤ rank P = 2) | left-only FAILS on two of ideaW's k = 2 full-support points; left-or-right holds there; left-only max-min margin 0.995 at k = 3 |
 
 What is proved (§2–§4): an exact identity for q(PCQ) − m‖PCQ‖² at every critical point of r (any t), with the
 P = Q and Haar-averaged specialisations; a second-order proof of the (optimised, fixed-support) lemma near every
@@ -65,7 +65,21 @@ inner restarts). The lemma holds iff R ≤ 1; R_ad is the same with the adapted 
   τ = Tr(P₀Q₀) = 2.000000, i.e. **P₀ = Q₀** (`tau_zeros.py`). At k = 4 one zero is thin at copy 3 only
   (ν₃ = 1e−3, 4e−2, 4e−2 at the other copies).
 
-FINAL_K4_PLACEHOLDER
+**Final k = 4 max-min numbers** (`t3_free_k4.log`, `t3_fatstart_k4.log`, `t3_push_k4.log`, `t3_fatstart2_k4.log`):
+- Free random starts: R = 0.884, 0.874.
+- From full-support constrained minimisers: R = 0.992, 0.960, 0.941.
+- The 0.992 point is a local maximum of the max-min: a 300-iteration push left it at 0.99199. At that point
+  r = 0.064 and ν₃ = (0.071, 0.11, 0.0028, 0.0027) at the four copies.
+- So the optimised lemma survives at k = 4, but with less than 1% margin.
+
+**ideaW's saved adapted counterexamples** (coordinator's request; `t8_ideaW.py`, `t8_ideaW.log`, `t8b.log`):
+- All 12 files reproduce ideaW's D = min_i r(adapted_i) − r exactly (adapted fails on all of them).
+- The **optimised P ≠ Q compression holds on all 12**, with ratios best/r between 0.12 and 0.74.
+- The optimised P = Q compression also holds on all 12.
+- The one-sided, left-only compression fails on the two δ = 0.1 full-support cases (+0.0042, +0.0031). The
+  right-only compression holds there (−0.026, −0.018).
+- So the pointwise optimised lemma is **not** refuted by ideaW's data. Only the adapted, and the left-only
+  one-sided, variants are.
 
 ## 2. The critical-point identity (proved, any t, any k ≥ 2, d = 3; the argument works for every d)
 
@@ -199,6 +213,17 @@ the fixed, unrotated) support avoids the rotation term, which is why it survives
   - So a working choice must be **non-orthogonal and unequal** (0 < |⟨e|f⟩| < 1).
 
 ## 5. The exact remaining gap
+
+**On the variational form (coordinator's item 2; proved, from V2 and Lemma 6.1).** The pointwise optimised lemma
+was not refuted, but I checked what the variational form can give.
+- "A global minimiser with r ≤ 0 can be taken thin" says nothing new at t = ½. At a negative critical point
+  every compression strictly increases r: Δ ≥ −m‖PCQ‖² > 0, by Lemma 6.1.
+- At a critical zero at t* < ½ (Tomar's Theorem 6.3 setting), Lemmas 6.1 and 6.2 give
+  q(PCQ) ≥ (1 − 2t*)^k ‖PCQ‖² > 0, so again every compression strictly increases r.
+- So stationarity plus compression can never show that a critical zero or a negative minimiser is thin.
+  Thinness of minimisers must come from elsewhere: for example from a second-order or global argument in the
+  full-support region, or from Conjecture 7.1 itself.
+
 
 1. **The lemma is false at the only point where the induction uses it.** The induction applies the lemma at a
    global minimiser C* with r(C*) = m < 0 (rank 2, full support at every copy). There, V3(iv) shows that every
