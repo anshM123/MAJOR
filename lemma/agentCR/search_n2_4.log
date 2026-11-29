@@ -1,0 +1,20 @@
+n=2 starts=8 seed=2 lam=2.0
+  sign +1 free : max s*r = 1.000000000000  (penalty at best 5.50e-01); spread of run values: min 1.000000, median 1.000000   [1s]
+  sign +1 near : max s*r = 1.000000000000  (penalty at best 3.32e-01); spread of run values: min 1.000000, median 1.000000   [1s]
+  sign +1 thick: max s*r = 1.000000000000  (penalty at best 3.51e-19); spread of run values: min 1.000000, median 1.000000   [1s]
+  sign -1 free : max s*r = 1.000000000000  (penalty at best 1.33e+00); spread of run values: min 1.000000, median 1.000000   [1s]
+  sign -1 near : max s*r = 1.000000000000  (penalty at best 1.33e+00); spread of run values: min 1.000000, median 1.000000   [1s]
+  sign -1 thick: max s*r = 0.090909090909  (penalty at best 6.20e-20); spread of run values: min 0.090909, median 0.090909   [1s]
+n=3 starts=8 seed=3 lam=2.0
+  sign +1 free : max s*r = 1.000000000000  (penalty at best 2.14e-01); spread of run values: min 1.000000, median 1.000000   [1s]
+  sign +1 near : max s*r = 1.000000000000  (penalty at best 4.96e-01); spread of run values: min 1.000000, median 1.000000   [1s]
+  sign +1 thick: max s*r = 1.000000000000  (penalty at best 3.04e-17); spread of run values: min 1.000000, median 1.000000   [2s]
+  sign -1 free : max s*r = 1.000000000000  (penalty at best 6.61e-01); spread of run values: min 1.000000, median 1.000000   [2s]
+  sign -1 near : max s*r = 1.000000000000  (penalty at best 9.63e-01); spread of run values: min 1.000000, median 1.000000   [2s]
+  sign -1 thick: max s*r = 0.600000000000  (penalty at best 2.16e-17); spread of run values: min 0.579001, median 0.600000   [3s]
+n=4 starts=8 seed=4 lam=2.0
+  sign +1 free : max s*r = 1.000000000000  (penalty at best 7.24e-02); spread of run values: min 1.000000, median 1.000000   [0s]
+  sign +1 near : max s*r = 1.000000000000  (penalty at best 2.19e-01); spread of run values: min 1.000000, median 1.000000   [1s]
+  sign +1 thick: max s*r = 1.000000000000  (penalty at best 4.33e-17); spread of run values: min 1.000000, median 1.000000   [2s]
+  sign -1 free : max s*r = 1.000000000000  (penalty at best 1.07e+00); spread of run values: min 1.000000, median 1.000000   [2s]
+  sign -1 near : max s*r = 1.000000000000  (penalty at best 1.10e+00); spread of run values: min 1.000000, median 1.000000   [3s]
