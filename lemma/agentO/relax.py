@@ -298,12 +298,12 @@ class Relaxation:
         rest = int(np.prod(u.shape[1:]))
         bra2 = bra.reshape(N0, rest); ket2 = ket.reshape(N0, rest)
         # T[k, rest_bra, rest_ket] = sum_{i,j} bra[i,rb] B[k,i,j] ket[j,rk]
-        T = np.einsum('ia,kij,jb->kab', bra2, fac[0].Bstack, ket2)
+        T = np.einsum('ia,kij,jb->kab', bra2, fac[0].Bstack, ket2, optimize=True)
         dims = [self.ns[l] ** r for l in range(1, L)]
         for l in range(1, L):
             Nl = dims[0]; restd = int(np.prod(dims[1:])) if len(dims) > 1 else 1
             T = T.reshape(T.shape[:-2] + (Nl, restd, Nl, restd))
-            T = np.einsum('...iajb,kij->...kab', T, fac[l].Bstack)
+            T = np.einsum('...iajb,kij->...kab', T, fac[l].Bstack, optimize=True)
             dims = dims[1:]
         T = T.reshape(T.shape[:-2])
         T = T.real
