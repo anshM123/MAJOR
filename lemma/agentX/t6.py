@@ -8,7 +8,7 @@ m = NL.Model(8,8,cplx=False,mu=1e2,delta=delta,obj='F')
 x = m.init_from(JL,JM,P)
 f,g,info = m.fg(x); print("start", info, flush=True)
 t0=time.time()
-for mu in [1e2,1e3,1e4,1e5]:
+for mu in [1e0,1e1,1e2,1e3,1e4]:
     m.mu=mu
     x,info,res = m.run(x,maxiter=iters)
     print(f"{sys.argv[1:]} mu={mu:.0e} TrF={info[3]:.5f} lmin={info[0]:.5f} minH1={info[1]*m.N:.2e} minH2={info[2]*m.N:.2e} nit={res.nit} t={time.time()-t0:.0f}",flush=True)

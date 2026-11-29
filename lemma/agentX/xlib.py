@@ -104,7 +104,7 @@ def covariant(b, e, DA=3, DB=3):
 import scipy.sparse as sp
 import sdpkit as K
 
-def step2(Jfix, which, W, DA, DB, cplx=False, margin=0.0, trbound=1e3, verbose=False, sym_extra=None):
+def step2(Jfix, which, W, DA, DB, cplx=False, margin=0.0, trbound=1e3, verbose=False, sym_extra=None, eta=0.0):
     """as step(), built directly for Clarabel.  Returns (X, Q, status, obj)."""
     mL, mM = DA * d, DB * d
     N = mL * mM
@@ -127,6 +127,8 @@ def step2(Jfix, which, W, DA, DB, cplx=False, margin=0.0, trbound=1e3, verbose=F
     pr.add_psd(AQG, -margin * Iv, N)
     AE = K.congr_map(np.eye(N), U) @ (AJ - AQ)
     pr.add_eq(AE, np.zeros(N * 9))
+    if eta > 0:
+        pr.add_psd(Asig, -eta / 9 * np.eye(9).reshape(-1), 9)
     tr = np.eye(9).reshape(1, -1)
     pr.add_eq(sp.csr_matrix(tr) @ Asig, np.array([-1.0]))
     pr.add_le(sp.csr_matrix(np.eye(m).reshape(1, -1)) @ AX, np.array([-trbound]))

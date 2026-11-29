@@ -7,7 +7,7 @@ from scipy.optimize import minimize
 import xlib as X
 
 class Model:
-    def __init__(self, DA, DB, rA=None, rB=None, rR=None, cplx=False, mu=1e4, delta=0.0, scale=None, obj='F'):
+    def __init__(self, DA, DB, rA=None, rB=None, rR=None, cplx=False, mu=1e4, delta=0.0, scale=None, obj='F', eta=0.0):
         self.DA, self.DB, self.cplx = DA, DB, cplx
         self.mA, self.mB = 3 * DA, 3 * DB
         self.N = self.mA * self.mB
@@ -19,6 +19,7 @@ class Model:
         self.P_G = X.pt_lin(self.N, DA, DB)
         self.mu, self.delta = mu, delta
         self.obj = obj
+        self.eta = eta
         self.F = X.F3(); u3 = np.eye(3).reshape(-1); self.Phi = np.outer(u3, u3) / 3
         self.scale = scale if scale is not None else self.N  # eigenvalues of H1,H2 multiplied by this
         self.shapes = [(self.mA, self.rA), (self.mB, self.rB), (self.N, self.rR)]
@@ -73,6 +74,12 @@ class Model:
         G2 = (V2 * (-2 * mu * v2)) @ V2.conj().T * sc
         # gradients wrt Jh and P (as matrices, df = Re Tr(G dH))
         GJ = 2 * G1 + self.G(G2) + U @ X.ptB(G3) @ U.T
+        if self.eta > 0:   # sigma >= eta I/9  (penalised, scale 9)
+            w4, V4 = np.linalg.eigh(9 * sig - self.eta * np.eye(9))
+            v4 = np.maximum(-w4, 0)
+            f += mu * (v4 @ v4)
+            G4 = (V4 * (-2 * mu * v4)) @ V4.conj().T * 9
+            GJ = GJ + U @ G4 @ U.T
         GP = -G1 - self.G(G2)
         # Jh = J/s
         GJp = GJ / s - np.real(np.sum(GJ.conj() * J)) / s ** 2 * (U @ U.T)  # careful: <G,J>=Re Tr(G J)
@@ -90,7 +97,7 @@ class Model:
 
     def run(self, x0, maxiter=3000):
         res = minimize(lambda x: self.fg(x)[:2], x0, jac=True, method='L-BFGS-B',
-                       options={'maxiter': maxiter, 'maxcor': 30, 'ftol': 1e-15, 'gtol': 1e-12})
+                       options={'maxiter': maxiter, 'maxcor': 30, 'ftol': 1e-15, 'gtol': 1e-12, 'maxls': 100})
         return res.x, self.fg(res.x)[2], res
 
     def init_from(self, JL, JM, Pmat=None, rng=None, eps=0.0):
