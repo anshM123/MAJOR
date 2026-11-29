@@ -1,0 +1,13 @@
+  LMI: 3415 free variables, 20 blocks (max 81), setup 5.8s
+    pd it  0  pobj +4.82068473e-01  dobj +4.49647350e-01  mu 1.0e+00  pinf 1.0e+00  dinf 8.1e-01  (0s)
+    pd it  1  pobj +2.38548141e+01  dobj +4.12877026e-01  mu 1.1e+00  pinf 1.0e+00  dinf 8.0e-01  (13s)
+    pd it  2  pobj +7.07761992e+01  dobj +3.04688348e-01  mu 1.1e+00  pinf 9.3e-01  dinf 7.5e-01  (27s)
+    pd it  3  pobj +7.90941981e+01  dobj -2.20095481e-02  mu 1.3e+00  pinf 7.5e-01  dinf 4.8e-01  (39s)
+    pd it  4  pobj +2.97365642e+01  dobj -3.24294329e-01  mu 4.4e-01  pinf 1.9e-01  dinf 2.4e-02  (52s)
+    pd it  5  pobj +1.79783302e+00  dobj -3.31139955e-01  mu 2.6e-02  pinf 1.1e-02  dinf 1.2e-03  (65s)
+    pd it  6  pobj +3.22271981e-01  dobj -2.51335714e-01  mu 4.2e-03  pinf 1.7e-03  dinf 6.0e-05  (79s)
+    pd it  7  pobj +1.21546479e-01  dobj -1.51198218e-01  mu 1.6e-03  pinf 5.8e-04  dinf 3.3e-05  (92s)
+    pd it  8  pobj +7.41672310e-02  dobj -9.16843669e-02  mu 1.2e-03  pinf 3.8e-04  dinf 2.1e-05  (106s)
+    pd it  9  pobj +3.77119849e-02  dobj -7.92008543e-02  mu 8.4e-04  pinf 2.5e-04  dinf 1.6e-05  (120s)
+    pd it 10  pobj -6.67946177e-04  dobj -5.39619402e-02  mu 2.9e-04  pinf 7.4e-05  dinf 9.6e-06  (134s)
+    pd it 11  pobj -3.31568749e-03  dobj -2.70693914e-02  mu 1.2e-04  pinf 2.5e-05  dinf 4.4e-06  (148s)

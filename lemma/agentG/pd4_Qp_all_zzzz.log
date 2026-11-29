@@ -1,0 +1,30 @@
+  LMI: 3415 free variables, 127 blocks (max 25), setup 2.3s
+    pd it  0  pobj +4.82068473e-01  dobj +3.13183777e-01  mu 1.0e+00  pinf 1.0e+00  dinf 8.2e-01  (0s)
+    pd it  1  pobj +2.05159494e+03  dobj -9.93730928e-01  mu 1.3e+01  pinf 9.8e-01  dinf 1.5e-01  (17s)
+    pd it  2  pobj -1.20411909e+02  dobj -1.02036429e+00  mu 1.9e+00  pinf 1.8e-01  dinf 1.3e-01  (33s)
+    pd it  3  pobj -9.01266545e+01  dobj -1.95719960e+00  mu 2.7e+00  pinf 1.5e-01  dinf 6.6e-03  (50s)
+    pd it  4  pobj -5.30609436e+00  dobj -1.96976536e+00  mu 1.4e-01  pinf 7.5e-03  dinf 3.3e-04  (64s)
+    pd it  5  pobj -1.10965191e+00  dobj -1.92303836e+00  mu 8.2e-03  pinf 3.8e-04  dinf 1.7e-05  (81s)
+    pd it  6  pobj -1.21387108e+00  dobj -1.53585872e+00  mu 7.8e-04  pinf 1.9e-05  dinf 8.3e-07  (97s)
+    pd it  7  pobj -1.45133584e+00  dobj -1.46719842e+00  mu 3.9e-05  pinf 1.0e-06  dinf 4.3e-08  (113s)
+    pd it  8  pobj -1.46341237e+00  dobj -1.46365827e+00  mu 2.0e-06  pinf 5.0e-08  dinf 3.0e-08  (130s)
+    pd it  9  pobj -1.46401658e+00  dobj -1.46348334e+00  mu 9.8e-08  pinf 2.5e-09  dinf 3.1e-08  (148s)
+    pd it 10  pobj -1.46404680e+00  dobj -1.46346798e+00  mu 4.9e-09  pinf 1.3e-10  dinf 2.8e-08  (165s)
+    pd it 11  pobj -1.46404831e+00  dobj -1.46340488e+00  mu 2.5e-10  pinf 6.4e-12  dinf 3.2e-08  (183s)
+    pd it 12  pobj -1.46404839e+00  dobj -1.46331923e+00  mu 1.3e-11  pinf 4.3e-13  dinf 4.1e-08  (201s)
+    pd it 13  pobj -1.46404839e+00  dobj -1.46328726e+00  mu 6.9e-13  pinf 2.5e-13  dinf 4.2e-08  (219s)
+    pd it 14  pobj -1.46404839e+00  dobj -1.46328088e+00  mu 3.7e-14  pinf 2.9e-13  dinf 4.1e-08  (238s)
+    pd it 15  pobj -1.46404839e+00  dobj -1.46329807e+00  mu 2.2e-15  pinf 1.5e-13  dinf 4.1e-08  (256s)
+    pd it 16  pobj -1.46404839e+00  dobj -1.46380614e+00  mu 1.4e-15  pinf 3.6e-13  dinf 9.9e-08  (275s)
+    pd it 17  pobj -1.46404839e+00  dobj -1.46220420e+00  mu 1.8e-16  pinf 2.5e-13  dinf 2.7e-07  (293s)
+Traceback (most recent call last):
+  File "/home/user/MAJOR/lemma/agentG/solve4s.py", line 38, in <module>
+    pobj, dobj, y = pdsolve(P, tol=1e-8)
+                    ~~~~~~~^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentG/barrier.py", line 229, in pdsolve
+    Si = np.linalg.inv(S); Si = 0.5 * (Si + Si.T)
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 659, in inv
+    ainv = _umath_linalg.inv(a, signature=signature)
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 144, in _raise_linalgerror_singular
+    raise LinAlgError("Singular matrix")
+numpy.linalg.LinAlgError: Singular matrix

@@ -1,0 +1,3 @@
+n=4 groups=[[0, 1], [2, 3]]: 319 orbits (8 iso-zero) 0.4s
+  100 blocks, max size 81, 2.0s
+n=4 groups=01,23 mode=cut obj=Qm : t* = -1.083290e-03 (optimal) 240s

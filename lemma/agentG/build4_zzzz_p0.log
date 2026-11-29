@@ -1,0 +1,4 @@
+n=4: 6011 orbits (0.2s)
+  zzzz: |R_beta| = 1152, coset terms total 117621 (13.9s)
+  block zzzz (fast): 127 blocks, max 25 (448.9s)
+done zzzz part 0: 127 blocks in 449s
