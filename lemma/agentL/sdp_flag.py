@@ -12,7 +12,7 @@ warnings.filterwarnings('ignore')
 from sdp import Problem, INV
 from sdp_sum import rho_coef
 
-def solve(P, alpha, G, solver='SCS', ret=False, verbose=False):
+def solve(P, alpha, G, solver='SCS', ret=False, verbose=False, pure=False):
     d = P.d; T = len(G)
     lam = cp.Variable(T, nonneg=True); t = cp.Variable()
     V = {}
@@ -36,14 +36,14 @@ def solve(P, alpha, G, solver='SCS', ret=False, verbose=False):
         Qb = [[sum(coef(a, b)[k]*Bb[k] for k in range(24)) for b in range(T)] for a in range(T)]
         for sgn in (+1, -1):
             M = cp.bmat([[(lam[a]*Jbl[a][bi] if a == b else np.zeros((n, n))) + sgn*Qb[a][b] for b in range(T)] for a in range(T)])
-            cons.append((M + M.T)/2 >> (t*np.eye(n*T) if sgn > 0 else 0))
+            cons.append((M + M.T)/2 >> (t*np.eye(n*T) if (sgn > 0 and not pure) else 0))
     for Bb in P.B2:
         n = Bb.shape[1]
         Qg = [[sum(coef(a, b)[k]*Bb[k] for k in range(24)) for b in range(T)] for a in range(T)]
         M = cp.bmat([[Qg[b][a] for b in range(T)] for a in range(T)])  # (s,t) entry = Qh[t][s]^Gamma
-        cons.append((M + M.T)/2 >> t*np.eye(n*T))
+        cons.append((M + M.T)/2 >> (t*np.eye(n*T) if not pure else 0))
     cons.append(t <= 1)
-    pr = cp.Problem(cp.Maximize(t), cons)
+    pr = cp.Problem(cp.Maximize(t) if not pure else cp.Minimize(0), cons)
     pr.solve(solver=solver, verbose=verbose)
     if ret: return t.value, lam.value, {k: v.value for k, v in V.items()}, pr.status
     return t.value, lam.value, pr.status
