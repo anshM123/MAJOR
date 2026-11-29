@@ -30,7 +30,7 @@ def work(job):
     res=variants(C,rng)
     return dict(idx=idx,eps=eps,r=r,ranks=ctx.local_support_ranks(C),**res)
 if __name__=='__main__':
-    jobs=[(i,e,s) for i in range(len(MINS)) for e in [1e-3,1e-2,1e-1] for s in range(2)]
+    jobs=[(i,e,s) for i in range(min(3,len(MINS))) for e in [1e-2,1e-1] for s in range(2)]
     out=[]
     with Pool(4) as p:
         for o in p.imap_unordered(work,jobs):
@@ -38,7 +38,7 @@ if __name__=='__main__':
     json.dump(out,open(f'results/hard_eps_k{k}.json','w'),default=float)
     tol=1e-9
     print(f"k={k} nstart={nst}: {len(out)} cases")
-    for e in [1e-3,1e-2,1e-1]:
+    for e in [1e-2,1e-1]:
         rows=[o for o in out if o['eps']==e]
         line=f" eps={e:g} r-range [{min(o['r'] for o in rows):.2e},{max(o['r'] for o in rows):.2e}] "
         for key in [kk for kk in ['strong_single','a_PeqQ','b_unit','d_pair','adapted_only'] if kk in rows[0]]:

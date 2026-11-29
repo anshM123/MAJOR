@@ -1,0 +1,4 @@
+it 0 best gap -1.4514e-01 r 0.5850
+it 20 best gap -1.1072e-01 r 0.5512
+it 40 best gap -1.1072e-01 r 0.5512
+FINAL k=3 mode=single pqeq=False unit=False best gap -9.6135e-02 at r(C)=0.5241

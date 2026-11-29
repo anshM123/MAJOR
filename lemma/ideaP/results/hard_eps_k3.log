@@ -1,0 +1,16 @@
+done 1 / 12
+done 2 / 12
+done 3 / 12
+done 4 / 12
+done 5 / 12
+done 6 / 12
+done 7 / 12
+done 8 / 12
+done 9 / 12
+done 10 / 12
+done 11 / 12
+done 12 / 12
+k=3 nstart=1: 12 cases
+ eps=0.01 r-range [1.02e-04,1.27e-04] | strong_single: holds 1.00 worst -4.90e-05 | a_PeqQ: holds 1.00 worst -4.89e-05 | b_unit: holds 1.00 worst -4.90e-05 | adapted_only: holds 1.00 worst -4.90e-05 
+ eps=0.1 r-range [9.89e-03,1.26e-02] | strong_single: holds 1.00 worst -4.71e-03 | a_PeqQ: holds 1.00 worst -4.71e-03 | b_unit: holds 1.00 worst -4.71e-03 | adapted_only: holds 1.00 worst -4.71e-03 
+ full local rank 3 at all copies: 1.0
