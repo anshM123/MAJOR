@@ -1,1 +1,4 @@
 k=4 m=1: max P(N>=m) = 1.000000   1+Bin bound = 1.000000   OK
+k=4 m=2: max P(N>=m) = 0.875000   1+Bin bound = 0.875000   OK
+k=4 m=3: max P(N>=m) = 0.500000   1+Bin bound = 0.500000   OK
+k=4 m=4: max P(N>=m) = 0.125000   1+Bin bound = 0.125000   OK

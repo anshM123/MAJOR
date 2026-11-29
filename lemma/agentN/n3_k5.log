@@ -1,0 +1,5 @@
+k=5 m=1: max P(N>=m) = 1.000000   1+Bin bound = 1.000000   OK
+k=5 m=2: max P(N>=m) = 0.937499   1+Bin bound = 0.937500   OK
+k=5 m=3: max P(N>=m) = 0.687499   1+Bin bound = 0.687500   OK
+k=5 m=4: max P(N>=m) = 0.312498   1+Bin bound = 0.312500   OK
+k=5 m=5: max P(N>=m) = 0.062500   1+Bin bound = 0.062500   OK
