@@ -24,3 +24,8 @@ dicke2 k=4 torus dim 9; 405 rep1 sectors (max 96), 513 rep2 sectors (max 195)  (
 dicke2 raw margins [-0.09135 -0.05502 -0.     ]
    beta=100 best=-0.005679 margins=[ 0.00366   0.005733 -0.005679] (86s)
    beta=300 best=-0.000773 margins=[ 0.001488  0.015223 -0.000773] (98s)
+   beta=1000 best=-0.000054 margins=[ 2.0000e-06  1.5359e-02 -5.4000e-05] (84s)
+   beta=3000 best=-0.000054 margins=[ 2.0000e-06  1.5359e-02 -5.4000e-05] (30s)
+dicke2 FINAL t3 >= -0.000054 margins [ 2.0000e-06  1.5359e-02 -5.4000e-05] nfev 1047  306s
+wt k=4 torus dim 7; 357 rep1 sectors (max 152), 419 rep2 sectors (max 203)  (setup 7s)
+wt raw margins [-0.00275 -0.08011 -0.     ]
