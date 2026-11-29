@@ -1,0 +1,8 @@
+n = (-1, 0, 0)  excluded P-curves: ['RC', 'RA', 'RB']  (# eps: 2 )
+n = (0, -1, 0)  excluded P-curves: ['AC', 'RA', 'AB']  (# eps: 2 )
+n = (0, 0, -1)  excluded P-curves: ['BC', 'RB', 'AB']  (# eps: 2 )
+n = (0, 0, 1)  excluded P-curves: ['BC', 'RB', 'AB']  (# eps: 2 )
+n = (0, 1, 0)  excluded P-curves: ['AC', 'RA', 'AB']  (# eps: 2 )
+n = (1, 0, 0)  excluded P-curves: ['RC', 'RA', 'RB']  (# eps: 2 )
+distinct Lagrangians: 125 of 125 -> all distinct: True
+minimum number of excluded eps-curves over n != 0: 2
