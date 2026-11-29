@@ -67,3 +67,7 @@ Problem n=4 obj=Qm iso=True pt=all: f=3305, rank A=3305, Dt=17704, beta residual
     pd it 10  pobj -4.46613050e-03  dobj -1.50981308e-02  mu 9.0e-05  pinf 3.0e-05  dinf 1.6e-06  (961s)
     pd it 11  pobj -1.92798706e-03  dobj -6.39560765e-03  mu 3.7e-05  pinf 1.1e-05  dinf 5.6e-07  (1071s)
     pd it 12  pobj +6.65324626e-04  dobj -3.63820147e-03  mu 1.9e-05  pinf 4.8e-06  dinf 2.7e-07  (1186s)
+    pd it 13  pobj +4.15249796e-04  dobj -1.03301570e-03  mu 6.9e-06  pinf 1.6e-06  dinf 7.1e-08  (1310s)
+    pd it 14  pobj +5.54434966e-04  dobj -4.31980026e-04  mu 3.2e-06  pinf 6.3e-07  dinf 2.2e-08  (1413s)
+    pd it 15  pobj +4.29089904e-04  dobj -2.03430897e-04  mu 1.5e-06  pinf 2.5e-07  dinf 8.4e-09  (1513s)
+    pd it 16  pobj +2.42049299e-04  dobj -9.70006033e-05  mu 4.9e-07  pinf 5.9e-08  dinf 2.9e-09  (1610s)
