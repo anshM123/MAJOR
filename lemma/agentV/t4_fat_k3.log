@@ -8,3 +8,5 @@ run 1 eps=1e-02: success=True r=2.4758e-03 r/eps=0.248 min nu3=1.00e-02 adapted/
 run 1 eps=3e-03: success=True r=7.4777e-04 r/eps=0.249 min nu3=3.00e-03 adapted/r=[0.9985 0.9985 0.0067] best/r=[0.0072 0.0068 0.0067] PQ-eq best/r=[0.0072 0.0068 0.0067]
 run 2 eps=1e-01: success=False r=2.8368e-02 r/eps=0.284 min nu3=1.00e-01 adapted/r=[0.0045 0.8527 0.7273] best/r=[0.0044 0.029  0.029 ] PQ-eq best/r=[0.0044 0.9227 0.9227]
 run 2 eps=3e-02: success=True r=7.8008e-03 r/eps=0.260 min nu3=3.00e-02 adapted/r=[4.1385e-04 9.7461e-01 2.1912e-01] best/r=[0.0004 0.0072 0.0072] PQ-eq best/r=[4.1195e-04 9.7449e-01 9.7449e-01]
+run 2 eps=1e-02: success=True r=2.5334e-03 r/eps=0.253 min nu3=1.00e-02 adapted/r=[4.6453e-05 9.9125e-01 6.6179e-01] best/r=[4.6253e-05 2.2861e-03 2.2861e-03] PQ-eq best/r=[4.6253e-05 9.9124e-01 9.9124e-01]
+run 2 eps=3e-03: success=True r=7.5300e-04 r/eps=0.251 min nu3=3.00e-03 adapted/r=[4.1962e-06 9.9735e-01 9.5339e-01] best/r=[4.1786e-06 6.7239e-04 6.7239e-04] PQ-eq best/r=[4.1786e-06 9.9735e-01 9.9735e-01]

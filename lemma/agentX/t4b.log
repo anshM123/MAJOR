@@ -3,3 +3,6 @@
 ['1', 'r', '3', 'rand'] mu=1e+03 TrF=0.00160 lmin(sigG)=0.00038 minH1=-5.32e-07 minH2=-6.40e-07 nit=3000 t=65
 ['1', 'r', '3', 'rand'] mu=1e+04 TrF=0.00168 lmin(sigG)=0.00039 minH1=-1.81e-07 minH2=-2.26e-07 nit=3000 t=75
 ['1', 'r', '3', 'rand'] mu=1e+05 TrF=0.00177 lmin(sigG)=0.00042 minH1=-4.81e-08 minH2=-6.90e-08 nit=3000 t=93
+['1', 'r', '3', 'rand'] mu=1e+06 TrF=0.00185 lmin(sigG)=0.00045 minH1=-1.29e-08 minH2=-2.13e-08 nit=3000 t=108
+['3', 'r', '3', 'rand'] mu=1e+01 TrF=0.00273 lmin(sigG)=0.00060 minH1=-3.68e-06 minH2=-7.58e-06 nit=3000 t=10
+['3', 'r', '3', 'rand'] mu=1e+02 TrF=0.00219 lmin(sigG)=0.00044 minH1=-7.76e-07 minH2=-1.08e-06 nit=3000 t=18
