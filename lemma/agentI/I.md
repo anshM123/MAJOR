@@ -91,3 +91,22 @@ abelian, so W_tw is the whole replica-symmetric subspace and the twist gives not
 replicas the replica group S₃ is non-abelian, and its 2-dimensional representation S supplies PT slack for free
 through I − P. Only the T⊗T ⊕ A⊗A corner across the cut is constrained. The same holds for every block
 z^{⊗(k−1)} ⊗ z̄ with k ≥ 4 (replica group S_{k−1}, with W_tw = T⊗T ⊕ A⊗A).
+
+**Check at n = 3** (four replicas, Q⁺_3|x|⁴ on all x, λ ∈ {1,2}³, PT on every site): twisted problem 0 (moment
++6.2e−9, certificate −8.5e−9; `pd2`). Ŷ + c(I − P) with c = 100 is PSD and has PT spectra ≥ 0 on all six (λ, s)
+(minimum +7e−9 … +1.1). So an explicit four-replica Q⁺_3 certificate that is **PPT across every single-site cut** exists,
+built exactly as the twist predicts. Two consistency checks: Clarabel on the full model stalled at −1.8e−4 while still
+moving towards 0, and the iterated-cut method stayed at 0.
+
+## 4. n = 4, four replicas: results (`twistsolve.py`, `pd2`; floating point)
+
+| statement (zzzb block, λ ∈ {1,2}⁴, PT on every single site) | moment (upper bound) | certificate | verdict |
+|---|---|---|---|
+| no PT (G's minimal family, my bases) | +3.9e−12 | −3.8e−8 | 0 |
+| **Q⁺_4\|x\|⁴, all x: PPT across every single-site cut** | **−1.908902e−3** (pinf 2e−16) | −1.9063e−3 (dinf 6e−8) | **< 0: no PPT certificate** |
+
+The moment side is the rigorous direction: it is a moment functional x with E x = e and G_λ(x) = A + Γ*(B)-type
+decomposition on W_tw (A, B ⪰ 0, primal infeasibility 2e−16), with c·x = −1.9089e−3. By weak duality no certificate
+in this family that is PPT across every single-site cut has t > −1.909e−3. By the twist equivalence the value of the
+full PPT problem is the same number (the twisted problem is a relaxation, and adding c(I − P) recovers it up to
+strictness).

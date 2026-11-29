@@ -1,0 +1,69 @@
+Problem n=4 obj=Qm iso=True pt=all: f=3305, rank A=3305, Dt=17704, beta residual 1.0e-12, setup 72s
+   lam (2, 2, 2, 2) N 1296 K1 blocks [28, 42, 14, 36, 70, 34, 22, 35, 13, 14, 35, 21, 2, 5, 3] PT sites [0] {0: [64, 112, 48, 72, 140, 68, 16, 40, 24]}
+   lam (2, 2, 2, 1) N 1296 K1 blocks [56, 112, 56, 70, 140, 70, 20, 40, 20] PT sites [0, 3] {0: [126, 252, 126, 90, 180, 90], 3: [56, 112, 56, 70, 140, 70, 20, 40, 20]}
+   lam (2, 2, 1, 1) N 1296 K1 blocks [81, 147, 66, 45, 105, 60, 51, 105, 54, 39, 75, 36] PT sites [0, 2] {0: [132, 252, 120, 84, 180, 96], 2: [126, 252, 126, 90, 180, 90]}
+   lam (2, 1, 1, 1) N 1296 K1 blocks [56, 112, 56, 70, 140, 70, 20, 40, 20] PT sites [0, 1] {0: [56, 112, 56, 70, 140, 70, 20, 40, 20], 1: [126, 252, 126, 90, 180, 90]}
+   lam (1, 1, 1, 1) N 1296 K1 blocks [24, 42, 18, 32, 70, 38, 22, 35, 13, 16, 35, 19, 4, 5, 1] PT sites [0] {0: [56, 112, 56, 70, 140, 70, 20, 40, 20]}
+  lam (2, 2, 2, 2) site 0 (j=2): dim W_tw = 80 (of N=1296), eig(P^G) range [-0.500, 1.000], per K2 block [28, 0, 0, 24, 0, 0, 4, 0, 0]
+  lam (2, 2, 2, 1) site 0 (j=2): dim W_tw = 72 (of N=1296), eig(P^G) range [-0.500, 1.000], per K2 block [42, 0, 0, 30, 0, 0]
+  lam (2, 2, 2, 1) site 3 (j=1): dim W_tw = 72 (of N=1296), eig(P^G) range [-0.500, 1.000], per K2 block [20, 0, 0, 22, 0, 0, 8, 0, 0]
+  lam (2, 2, 1, 1) site 0 (j=2): dim W_tw = 72 (of N=1296), eig(P^G) range [-0.500, 1.000], per K2 block [48, 0, 0, 24, 0, 0]
+  lam (2, 2, 1, 1) site 2 (j=1): dim W_tw = 72 (of N=1296), eig(P^G) range [-0.500, 1.000], per K2 block [42, 0, 0, 30, 0, 0]
+  lam (2, 1, 1, 1) site 0 (j=2): dim W_tw = 72 (of N=1296), eig(P^G) range [-0.500, 1.000], per K2 block [20, 0, 0, 22, 0, 0, 8, 0, 0]
+  lam (2, 1, 1, 1) site 1 (j=1): dim W_tw = 72 (of N=1296), eig(P^G) range [-0.500, 1.000], per K2 block [42, 0, 0, 30, 0, 0]
+  lam (1, 1, 1, 1) site 0 (j=1): dim W_tw = 72 (of N=1296), eig(P^G) range [-0.500, 1.000], per K2 block [20, 0, 0, 22, 0, 0, 8, 0, 0]
+  cuts built 96s
+    lam (2, 2, 2, 2) K1 block (((4,),), (3,)) m=28: max |cut coef| 4.86e-01
+    lam (2, 2, 2, 2) K1 block (((4,),), (1, 1, 1)) m=14: max |cut coef| 1.39e-30
+    lam (2, 2, 2, 2) K1 block (((3, 1),), (3,)) m=36: max |cut coef| 5.40e-01
+    lam (2, 2, 2, 2) K1 block (((3, 1),), (1, 1, 1)) m=34: max |cut coef| 1.56e-30
+    lam (2, 2, 2, 2) K1 block (((2, 2),), (3,)) m=22: max |cut coef| 4.56e-01
+    lam (2, 2, 2, 2) K1 block (((2, 2),), (1, 1, 1)) m=13: max |cut coef| 1.20e-30
+    lam (2, 2, 2, 2) K1 block (((2, 1, 1),), (3,)) m=14: max |cut coef| 4.75e-01
+    lam (2, 2, 2, 2) K1 block (((2, 1, 1),), (1, 1, 1)) m=21: max |cut coef| 7.10e-31
+    lam (2, 2, 2, 2) K1 block (((1, 1, 1, 1),), (3,)) m=2: max |cut coef| 4.73e-01
+    lam (2, 2, 2, 2) K1 block (((1, 1, 1, 1),), (1, 1, 1)) m=3: max |cut coef| 4.65e-31
+    lam (2, 2, 2, 1) K1 block (((3,), (1,)), (3,)) m=56: max |cut coef| 7.75e-01
+    lam (2, 2, 2, 1) K1 block (((3,), (1,)), (1, 1, 1)) m=56: max |cut coef| 5.37e-01
+    lam (2, 2, 2, 1) K1 block (((2, 1), (1,)), (3,)) m=70: max |cut coef| 6.13e-01
+    lam (2, 2, 2, 1) K1 block (((2, 1), (1,)), (1, 1, 1)) m=70: max |cut coef| 5.07e-01
+    lam (2, 2, 2, 1) K1 block (((1, 1, 1), (1,)), (3,)) m=20: max |cut coef| 7.51e-01
+    lam (2, 2, 2, 1) K1 block (((1, 1, 1), (1,)), (1, 1, 1)) m=20: max |cut coef| 3.92e-01
+    lam (2, 2, 1, 1) K1 block (((2,), (2,)), (3,)) m=81: max |cut coef| 8.70e-01
+    lam (2, 2, 1, 1) K1 block (((2,), (2,)), (1, 1, 1)) m=66: max |cut coef| 3.24e-01
+    lam (2, 2, 1, 1) K1 block (((2,), (1, 1)), (3,)) m=45: max |cut coef| 5.29e-01
+    lam (2, 2, 1, 1) K1 block (((2,), (1, 1)), (1, 1, 1)) m=60: max |cut coef| 2.42e-01
+    lam (2, 2, 1, 1) K1 block (((1, 1), (2,)), (3,)) m=51: max |cut coef| 7.90e-01
+    lam (2, 2, 1, 1) K1 block (((1, 1), (2,)), (1, 1, 1)) m=54: max |cut coef| 2.87e-01
+    lam (2, 2, 1, 1) K1 block (((1, 1), (1, 1)), (3,)) m=39: max |cut coef| 4.38e-01
+    lam (2, 2, 1, 1) K1 block (((1, 1), (1, 1)), (1, 1, 1)) m=36: max |cut coef| 2.09e-01
+    lam (2, 1, 1, 1) K1 block (((1,), (3,)), (3,)) m=56: max |cut coef| 5.01e-01
+    lam (2, 1, 1, 1) K1 block (((1,), (3,)), (1, 1, 1)) m=56: max |cut coef| 2.84e-01
+    lam (2, 1, 1, 1) K1 block (((1,), (2, 1)), (3,)) m=70: max |cut coef| 6.65e-01
+    lam (2, 1, 1, 1) K1 block (((1,), (2, 1)), (1, 1, 1)) m=70: max |cut coef| 2.82e-01
+    lam (2, 1, 1, 1) K1 block (((1,), (1, 1, 1)), (3,)) m=20: max |cut coef| 7.84e-01
+    lam (2, 1, 1, 1) K1 block (((1,), (1, 1, 1)), (1, 1, 1)) m=20: max |cut coef| 2.07e-01
+    lam (1, 1, 1, 1) K1 block (((4,),), (3,)) m=24: max |cut coef| 9.02e-01
+    lam (1, 1, 1, 1) K1 block (((4,),), (1, 1, 1)) m=18: max |cut coef| 3.03e-01
+    lam (1, 1, 1, 1) K1 block (((3, 1),), (3,)) m=32: max |cut coef| 3.43e-01
+    lam (1, 1, 1, 1) K1 block (((3, 1),), (1, 1, 1)) m=38: max |cut coef| 2.30e-01
+    lam (1, 1, 1, 1) K1 block (((2, 2),), (3,)) m=22: max |cut coef| 3.80e-01
+    lam (1, 1, 1, 1) K1 block (((2, 2),), (1, 1, 1)) m=13: max |cut coef| 2.10e-01
+    lam (1, 1, 1, 1) K1 block (((2, 1, 1),), (3,)) m=16: max |cut coef| 4.28e-01
+    lam (1, 1, 1, 1) K1 block (((2, 1, 1),), (1, 1, 1)) m=19: max |cut coef| 4.01e-01
+    lam (1, 1, 1, 1) K1 block (((1, 1, 1, 1),), (3,)) m=4: max |cut coef| 2.20e-01
+    lam (1, 1, 1, 1) K1 block (((1, 1, 1, 1),), (1, 1, 1)) m=1: max |cut coef| 3.80e-01
+  pd: 11098 variables (3305 moments + 7793 cut), 55 blocks
+    pd it  0  pobj +4.39262595e-01  dobj +4.07150966e-01  mu 1.0e+00  pinf 1.0e+00  dinf 8.3e-01  (0s)
+    pd it  1  pobj -2.21267257e+00  dobj +3.51996061e-01  mu 1.1e+00  pinf 1.0e+00  dinf 8.0e-01  (104s)
+    pd it  2  pobj -4.45808109e+01  dobj +2.35030669e-01  mu 1.2e+00  pinf 9.4e-01  dinf 6.7e-01  (209s)
+    pd it  3  pobj -1.28807686e+02  dobj +1.34193956e-01  mu 1.1e+00  pinf 7.9e-01  dinf 5.4e-01  (333s)
+    pd it  4  pobj -2.27376725e+01  dobj -2.15973866e-01  mu 8.3e-01  pinf 4.0e-01  dinf 2.7e-02  (425s)
+    pd it  5  pobj -1.06455965e+00  dobj -2.28578720e-01  mu 4.3e-02  pinf 2.1e-02  dinf 1.3e-03  (508s)
+    pd it  6  pobj -5.67606604e-02  dobj -2.06618063e-01  mu 3.5e-03  pinf 1.6e-03  dinf 6.7e-05  (607s)
+    pd it  7  pobj -1.51142336e-02  dobj -1.05966946e-01  mu 9.0e-04  pinf 4.1e-04  dinf 1.7e-05  (694s)
+    pd it  8  pobj -4.25872081e-03  dobj -6.35982754e-02  mu 4.6e-04  pinf 1.8e-04  dinf 9.1e-06  (780s)
+    pd it  9  pobj -8.34790342e-03  dobj -3.31880916e-02  mu 1.6e-04  pinf 5.8e-05  dinf 3.8e-06  (872s)
+    pd it 10  pobj -4.46613050e-03  dobj -1.50981308e-02  mu 9.0e-05  pinf 3.0e-05  dinf 1.6e-06  (961s)
+    pd it 11  pobj -1.92798706e-03  dobj -6.39560765e-03  mu 3.7e-05  pinf 1.1e-05  dinf 5.6e-07  (1071s)
+    pd it 12  pobj +6.65324626e-04  dobj -3.63820147e-03  mu 1.9e-05  pinf 4.8e-06  dinf 2.7e-07  (1186s)

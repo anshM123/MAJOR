@@ -57,10 +57,14 @@ def solve(blocks, c, c0=0.0, maxit=80, tol=1e-8, verbose=True, y0=None):
         merit = max(pinf, dinf) + abs(pobj - dobj) + mu
         if best is None or merit < best[-1]:
             best = (pobj, dobj, y.copy(), [X.copy() for X in Xs], pinf, dinf, mu, merit)
+            best_it = it
         if verbose:
             print('    pd it %2d  pobj %+.8e  dobj %+.8e  mu %.1e  pinf %.1e  dinf %.1e  (%.0fs)' % (
                 it, pobj, dobj, mu, pinf, dinf, time.time() - t0), flush=True)
         if mu < tol and pinf < tol and dinf < tol:
+            break
+        if mu < 1e-11 and it - best_it > 4:
+            print('    stop: no progress', flush=True)
             break
         if pobj < -1e3 and it > 8:
             print('    diverging', flush=True)
