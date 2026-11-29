@@ -1,1 +1,4 @@
-*.pkl *.npz *.npy __pycache__/
+*.pkl
+*.npz
+*.npy
+__pycache__/
