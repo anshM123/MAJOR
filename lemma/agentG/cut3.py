@@ -132,8 +132,12 @@ def dual(R, obj, mode='none', cut_sites=None, solver='CLARABEL', verbose=False):
                 sets = [[s] for s in range(R.n)]
             else:
                 sets = []
+            import os
+            pj = os.environ.get('PPTJ')
             for C in sets:
                 if all(ms[s] == 1 for s in C):
+                    continue
+                if pj is not None and str(lam[C[-1]]) not in pj:
                     continue
                 cons.append(ptrans(Y, ms, C) >> 0)
     import os
