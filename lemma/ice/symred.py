@@ -151,7 +151,9 @@ class Problem:
     def fmap(self, key, l, fin, fout, fn):
         kk = (key, self.ns[l], id(fin), id(fout))
         if kk not in self._mapcache:
-            self._mapcache[kk] = rep.map_matrix(fin, fout, fn)
+            M = rep.map_matrix(fin, fout, fn)
+            M[np.abs(M) < 1e-12] = 0.0
+            self._mapcache[kk] = M
         return self._mapcache[kk]
 
     def gram_entry_mats(self, F, alpha, beta, fam):
@@ -324,7 +326,7 @@ def apply_to_target(P, FV, mats, tgt_blk, nu, cache=None):
                 ot, mt = tgt_blk[l][nu[l]]
                 os_, ms_ = P.blk[l][lp[l]]
                 M = mats[l][ot:ot + mt * mt, os_:os_ + ms_ * ms_]
-                if not np.any(M):
+                if np.abs(M).max() < 1e-12:
                     ok = False; break
                 sub.append(M)
             if not ok:
@@ -583,7 +585,7 @@ class SDP:
             emats = []
             for (_, _, fam, a, b) in ents:
                 base = P.gram_entry_mats(F, a, b, fam)
-                emats.append([po[2] @ M for po, M in zip(post, base)])
+                emats.append([po[1] @ M for po, M in zip(post, base)])
         tblk = [f.blockslices() for f in facF]
         R = len(rows)
         rgrp = self.replica_group(F, rows) if (use_rep_sym and post is None) else [(tuple(range(r)), tuple(range(R)))]
@@ -640,25 +642,32 @@ class SDP:
             mtot = W.shape[1]
             Wr = W.reshape(R, Pn, mtot)
             offs = np.cumsum([0] + [V.shape[1] for V in Vs])
-            # accumulate compressed images per variable orbit
+            # accumulate compressed images per variable orbit, per isotypic piece
+            Wp = [[Wr[i][:, offs[ri]:offs[ri + 1]] for ri in range(len(Vs))] for i in range(R)]
             acc = {}
+            CH = 64
             for e, (i, j, fam, a, b) in enumerate(ents):
                 for o, S in imgs[e]:
                     key = (fam, o['off'])
-                    C = np.matmul(Wr[i].T[None], np.matmul(S, Wr[j][None]))  # (nv, mtot, mtot)
-                    if i != j:
-                        C = C + np.matmul(Wr[j].T[None], np.matmul(S.transpose(0, 2, 1), Wr[i][None]))
-                    if key in acc:
-                        acc[key][1] += C
-                    else:
-                        acc[key] = [self.off[fam] + o['off'], C]
+                    if key not in acc:
+                        acc[key] = [self.off[fam] + o['off'], [np.zeros((S.shape[0], V.shape[1], V.shape[1])) for V in Vs]]
+                    tgt = acc[key][1]
+                    for c0 in range(0, S.shape[0], CH):
+                        Sc = S[c0:c0 + CH]
+                        T1 = np.matmul(Sc, Wr[j][None])  # (nv, P, mtot)
+                        T2 = np.matmul(Sc.transpose(0, 2, 1), Wr[i][None]) if i != j else None
+                        for ri in range(len(Vs)):
+                            a0, a1 = offs[ri], offs[ri + 1]
+                            C = np.matmul(Wp[i][ri].T[None], T1[:, :, a0:a1])
+                            if T2 is not None:
+                                C = C + np.matmul(Wp[j][ri].T[None], T2[:, :, a0:a1])
+                            tgt[ri][c0:c0 + CH] += C
             for ri, V in enumerate(Vs):
                 m = V.shape[1]
                 I_, J_, w_ = svec_index(m)
-                a0, a1 = offs[ri], offs[ri + 1]
                 rows_l, cols_l, vals_l = [], [], []
-                for key, (c0, C) in acc.items():
-                    Cb = C[:, a0:a1, a0:a1]
+                for key, (c0, Cl) in acc.items():
+                    Cb = Cl[ri]
                     Cb = 0.5 * (Cb + Cb.transpose(0, 2, 1))
                     sv = Cb[:, I_, J_] * w_[None]  # (nv, t)
                     nzv, nzt = np.nonzero(np.abs(sv) > 1e-13)
@@ -681,10 +690,10 @@ class SDP:
         b_eq = np.zeros(A_eq.shape[0]); b_eq[-1] = 1.0
         return A_eq, b_eq
 
-    def reduce_equalities(self, A_eq, b_eq, dense_limit=40000):
+    def reduce_equalities(self, A_eq, b_eq, max_entries=2.5e8):
         """Global rank reduction (QR on A^T) when affordable."""
         nr = A_eq.shape[0]
-        if nr * self.nvar > dense_limit ** 2:
+        if nr * self.nvar > max_entries:
             return A_eq, b_eq
         M = A_eq.toarray()
         Q, Rr, piv = sla.qr(M.T, mode='economic', pivoting=True)

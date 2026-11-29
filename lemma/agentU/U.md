@@ -106,6 +106,18 @@ For a product C = L⊗M, Faisal's Lemma 5 is the bridge. It works because:
 For a sum, the pulled-back operators are Σ_τ E_i^τ ⊗ F_j^τ, and no common P exists. The counterexample shows this is
 not a technicality.
 
+
+**Coordinator follow-up (Choi 1980, Thm 4.5; Kye; Majewski–Marciniak).** **[proved]**
+- Requiring the swapped-block matrix ⪰ 0 for *all* v and w is 2-copositivity of C_n. Faisal's Ω gives it only on
+  the anchored family v + w = u_n.
+- No bridge from the anchored family to DiVincenzo's Lemma 7 can exist when the only extra hypothesis is
+  separability of C, whether through linear-dependence results such as Choi's Thm 4.5 or otherwise.
+- Reason: the twirl map of §1 satisfies the anchored Ω for every n, because its certificate is tensor-stable. It is
+  separable. Yet ρ(3, −1) is 1-copy distillable, so Λ = T∘S_ρ is not 2-positive.
+- Any bridge must use more structure of C: the product form (Faisal's Lemma 5), or per-term certificates (§2).
+- The twirl C is not 2-copositive. The anchored test passes only because C(|z⟩⟨u|) ∝ (uᵀz)ρ̃ collapses every
+  plane through u.
+
 **Angle 1, term by term with Hölder.** **[proved]**
 - The per-term condition needed is a full certificate for each product: Q_t with (2a)–(2d) for
   J_t = J_{L_t} ⊗ J_{M_t}.
