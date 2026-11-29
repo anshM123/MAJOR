@@ -1,0 +1,11 @@
+  start 1: kind=generic value=-0.02000000 spec=[-0.02     0.64989  1.       1.     ] 0.6s
+  start 2: kind=product value=-0.02000000 spec=[-0.02    0.7061  1.      1.    ] 0.5s
+  start 3: kind=ghz value=-0.02000000 spec=[-0.02    0.5526  1.      1.    ] 0.7s
+  start 4: kind=coord value=-0.02000000 spec=[-0.02     0.55491  1.       1.     ] 0.6s
+  start 5: kind=generic value=-0.02000000 spec=[-0.02     0.73098  1.       1.     ] 0.6s
+  start 6: kind=product value=-0.02000000 spec=[-0.02     0.72644  1.       1.     ] 0.7s
+  start 7: kind=ghz value=-0.02000000 spec=[-0.02     0.52692  1.       1.     ] 0.5s
+  start 8: kind=coord value=-0.02000000 spec=[-0.02  1.    1.    1.  ] 0.4s
+  start 9: kind=generic value=-0.02000000 spec=[-0.02     0.55341  1.       1.     ] 0.5s
+  start 10: kind=product value=-0.02000000 spec=[-0.02     0.71189  1.       1.     ] 0.6s
+k=2 t=0.51 mode=L1 best=-0.0200000000 (seed kind coord) spec=[-0.02        0.99999953  1.          1.        ]
