@@ -1,0 +1,1 @@
+s=0.00: t3max=0.5000000  (k=2 box prediction 0.5)  W-formula t3max: 0.5
