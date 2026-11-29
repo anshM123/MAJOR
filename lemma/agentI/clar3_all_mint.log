@@ -1,0 +1,90 @@
+Problem n=3 obj=Qp iso=False pt=all: f=230, rank A=230, Dt=1046, beta residual 1.5e-13, setup 0s
+   lam (2, 2, 2) N 216 K1 blocks [14, 18, 6, 12, 24, 10, 2, 6, 6] PT sites [0] {0: [26, 42, 16, 14, 30, 16]}
+   lam (2, 2, 1) N 216 K1 blocks [21, 42, 21, 15, 30, 15] PT sites [0, 2] {0: [36, 72, 36], 2: [21, 42, 21, 15, 30, 15]}
+   lam (2, 1, 1) N 216 K1 blocks [24, 42, 18, 12, 30, 18] PT sites [0, 1] {0: [24, 42, 18, 12, 30, 18], 1: [36, 72, 36]}
+   lam (1, 1, 1) N 216 K1 blocks [10, 18, 10, 11, 24, 11, 4, 6, 4] PT sites [0] {0: [21, 42, 21, 15, 30, 15]}
+===============================================================================
+                                     CVXPY                                     
+                                     v1.9.3                                    
+===============================================================================
+(CVXPY) Nov 29 04:16:30 PM: Your problem has 16578 variables, 48432 constraints, and 0 parameters.
+(CVXPY) Nov 29 04:16:30 PM: It is compliant with the following grammars: DCP, DQCP
+(CVXPY) Nov 29 04:16:30 PM: DCP verification time: 0.0025 seconds.
+(CVXPY) Nov 29 04:16:30 PM: Expression tree has 9 nodes.
+(CVXPY) Nov 29 04:16:30 PM: (If you need to solve this problem multiple times, but with different data, consider using parameters.)
+(CVXPY) Nov 29 04:16:30 PM: CVXPY will first compile your problem; then, it will invoke a numerical solver to obtain a solution.
+(CVXPY) Nov 29 04:16:30 PM: Your problem is compiled with the CPP canonicalization backend.
+-------------------------------------------------------------------------------
+                                  Compilation                                  
+-------------------------------------------------------------------------------
+(CVXPY) Nov 29 04:16:30 PM: Compiling problem (target solver=CLARABEL).
+(CVXPY) Nov 29 04:16:30 PM: Reduction chain: Dcp2Cone -> CvxAttr2Constr -> ExactCone2Cone -> EliminateZeroSized -> ConeMatrixStuffing -> CLARABEL
+(CVXPY) Nov 29 04:16:30 PM: Applying reduction Dcp2Cone
+(CVXPY) Nov 29 04:16:30 PM: Applying reduction CvxAttr2Constr
+(CVXPY) Nov 29 04:16:30 PM: Applying reduction ExactCone2Cone
+(CVXPY) Nov 29 04:16:30 PM: Applying reduction EliminateZeroSized
+(CVXPY) Nov 29 04:16:30 PM: Applying reduction ConeMatrixStuffing
+(CVXPY) Nov 29 04:17:04 PM: Applying reduction CLARABEL
+(CVXPY) Nov 29 04:17:14 PM: Finished problem compilation (took 4.424e+01 seconds).
+-------------------------------------------------------------------------------
+                                Numerical solver                               
+-------------------------------------------------------------------------------
+(CVXPY) Nov 29 04:17:14 PM: Invoking solver CLARABEL  to obtain a solution.
+-------------------------------------------------------------
+           Clarabel.rs v0.11.1  -  Clever Acronym                
+
+                   (c) Paul Goulart                          
+                University of Oxford, 2022                   
+-------------------------------------------------------------
+
+problem:
+  variables     = 11375
+  constraints   = 27849
+  nnz(P)        = 0
+  nnz(A)        = 28554005
+  cones (total) = 61
+    :        Zero = 1,  numel = 5918
+    : PSDTriangle = 60,  numel = (105,171,21,78,...,120)
+
+settings:
+  linear algebra: direct / faer, precision: 64 bit (4 threads)
+  max iter = 200, time limit = Inf,  max step = 0.990
+  tol_feas = 1.0e-8, tol_gap_abs = 1.0e-8, tol_gap_rel = 1.0e-8,
+  static reg : on, ϵ1 = 1.0e-8, ϵ2 = 4.9e-32
+  dynamic reg: on, ϵ = 1.0e-13, δ = 2.0e-7
+  iter refine: on, reltol = 1.0e-13, abstol = 1.0e-12,
+               max iter = 10, stop ratio = 5.0
+  equilibrate: on, min_scale = 1.0e-4, max_scale = 1.0e4
+               max iter = 10
+
+iter    pcost        dcost       gap       pres      dres      k/t        μ       step      
+---------------------------------------------------------------------------------------------
+  0  +3.4837e-01  +3.4837e-01  1.60e-10  9.80e-01  1.13e+00  1.00e+00  2.26e+01   ------   
+  1  -5.2591e-02  +1.6131e+01  1.62e+01  6.64e-01  1.88e-01  1.71e+01  9.20e+00  9.14e-01  
+  2  -7.2121e-01  +9.3365e+00  1.01e+01  1.92e-01  1.31e-01  1.04e+01  2.31e+00  8.28e-01  
+  3  -1.8203e+00  +3.2123e+00  2.76e+00  2.40e-02  1.97e-02  5.09e+00  3.11e-01  9.02e-01  
+  4  -3.5530e+00  -8.0446e-01  2.75e+00  2.05e-03  1.91e-03  2.76e+00  2.71e-02  9.14e-01  
+  5  -3.8790e+02  -4.7522e+00  8.06e+01  2.62e-04  2.47e-04  3.83e+02  3.47e-03  8.98e-01  
+  6  -3.8592e+04  -4.6568e+00  8.29e+03  2.63e-06  2.48e-06  3.86e+04  3.48e-05  9.90e-01  
+  7  -3.8566e+06  -4.7799e+00  8.07e+05  2.63e-08  2.48e-08  3.86e+06  3.48e-07  9.90e-01  
+  8  -3.8566e+06  -4.7799e+00  8.07e+05  2.63e-08  2.48e-08  3.86e+06  3.48e-07  0.00e+00  
+---------------------------------------------------------------------------------------------
+Terminated with status = NumericalError
+solve time = 106.894674724s
+Traceback (most recent call last):
+  File "/home/user/MAJOR/lemma/agentI/ppt_clar.py", line 67, in <module>
+    val, st, tm = run(a.n, lams, a.obj, bool(a.iso), a.pt, a.v)
+                  ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentI/ppt_clar.py", line 56, in run
+    prob.solve(solver='CLARABEL', verbose=verbose)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/cvxpy/problems/problem.py", line 687, in solve
+    return solve_func(self, *args, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/cvxpy/problems/problem.py", line 1148, in _solve
+    self.unpack_results(solution, solving_chain, inverse_data)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/cvxpy/problems/problem.py", line 1453, in unpack_results
+    raise error.SolverError(
+    ...<2 lines>...
+            "information.")
+cvxpy.error.SolverError: Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information.

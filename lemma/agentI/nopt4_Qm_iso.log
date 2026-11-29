@@ -1,0 +1,44 @@
+  LMI: 3305 free variables, 20 blocks (max 81), setup 31.1s
+    pd it  0  pobj +4.39262595e-01  dobj +4.07150966e-01  mu 1.0e+00  pinf 1.0e+00  dinf 8.3e-01  (0s)
+    pd it  1  pobj -3.05476886e+01  dobj +3.48633573e-01  mu 1.1e+00  pinf 1.0e+00  dinf 8.0e-01  (22s)
+    pd it  2  pobj +4.04877535e+01  dobj +1.69432005e-01  mu 1.2e+00  pinf 8.3e-01  dinf 6.3e-01  (45s)
+    pd it  3  pobj +1.43613092e+01  dobj -1.93475222e-01  mu 9.2e-01  pinf 4.5e-01  dinf 1.1e-01  (68s)
+    pd it  4  pobj +1.33864359e+00  dobj -2.42855033e-01  mu 5.4e-02  pinf 2.5e-02  dinf 5.4e-03  (91s)
+    pd it  5  pobj +1.66082279e-01  dobj -2.11494836e-01  mu 4.7e-03  pinf 2.1e-03  dinf 2.7e-04  (114s)
+    pd it  6  pobj +5.57079713e-02  dobj -1.10799777e-01  mu 1.3e-03  pinf 5.4e-04  dinf 1.1e-04  (136s)
+    pd it  7  pobj +3.06479743e-02  dobj -7.18567398e-02  mu 8.0e-04  pinf 2.9e-04  dinf 7.7e-05  (158s)
+    pd it  8  pobj +1.13917690e-02  dobj -5.09563986e-02  mu 4.2e-04  pinf 1.4e-04  dinf 5.3e-05  (181s)
+    pd it  9  pobj +2.30009015e-03  dobj -3.01204974e-02  mu 1.6e-04  pinf 4.6e-05  dinf 3.0e-05  (203s)
+    pd it 10  pobj +1.78789474e-03  dobj -1.45950778e-02  mu 6.2e-05  pinf 1.3e-05  dinf 1.4e-05  (225s)
+    pd it 11  pobj +1.69892728e-03  dobj -6.71730043e-03  mu 2.6e-05  pinf 4.1e-06  dinf 6.6e-06  (249s)
+    pd it 12  pobj +8.66247946e-04  dobj -2.96800331e-03  mu 8.8e-06  pinf 9.4e-07  dinf 2.9e-06  (271s)
+    pd it 13  pobj +5.18870799e-04  dobj -1.39622807e-03  mu 3.7e-06  pinf 2.5e-07  dinf 1.4e-06  (294s)
+    pd it 14  pobj +2.20958821e-04  dobj -4.34947130e-04  mu 1.2e-06  pinf 5.9e-08  dinf 4.2e-07  (317s)
+    pd it 15  pobj +4.55587494e-05  dobj -9.48929789e-05  mu 2.3e-07  pinf 7.7e-09  dinf 9.0e-08  (339s)
+    pd it 16  pobj +1.64238360e-05  dobj -2.58230067e-05  mu 6.8e-08  pinf 1.6e-09  dinf 2.3e-08  (363s)
+    pd it 17  pobj +7.43719326e-06  dobj -5.41452350e-06  mu 2.1e-08  pinf 4.7e-10  dinf 4.8e-09  (385s)
+    pd it 18  pobj +3.27528533e-06  dobj -1.55245023e-06  mu 7.7e-09  pinf 1.2e-10  dinf 2.3e-09  (411s)
+    pd it 19  pobj +1.02474768e-06  dobj -5.92774977e-07  mu 2.3e-09  pinf 6.2e-12  dinf 4.6e-09  (437s)
+    pd it 20  pobj +2.46238183e-07  dobj -1.49571073e-07  mu 5.7e-10  pinf 3.1e-13  dinf 2.9e-09  (460s)
+    pd it 21  pobj +7.34743466e-08  dobj -4.02526577e-08  mu 1.7e-10  pinf 5.1e-14  dinf 2.2e-09  (483s)
+    pd it 22  pobj +2.25896414e-08  dobj -1.74621572e-08  mu 6.1e-11  pinf 2.6e-15  dinf 1.7e-09  (506s)
+    pd it 23  pobj +7.32355004e-09  dobj -4.43038511e-09  mu 1.8e-11  pinf 6.7e-16  dinf 6.3e-09  (530s)
+    pd it 24  pobj +3.16272264e-09  dobj -2.16419338e-09  mu 7.5e-12  pinf 1.4e-16  dinf 9.7e-09  (553s)
+    pd it 25  pobj +1.20550514e-09  dobj -1.32103029e-09  mu 3.2e-12  pinf 4.5e-17  dinf 9.2e-09  (577s)
+    pd it 26  pobj +9.80425019e-10  dobj -2.20243351e-09  mu 2.0e-12  pinf 4.9e-17  dinf 2.3e-08  (602s)
+    pd it 27  pobj +9.88675419e-10  dobj -2.21591873e-09  mu 2.0e-12  pinf 3.4e-17  dinf 2.3e-08  (626s)
+    pd it 28  pobj +1.01046699e-09  dobj -2.13555401e-09  mu 2.1e-12  pinf 3.7e-17  dinf 2.5e-08  (649s)
+    pd it 29  pobj +1.04546033e-09  dobj -1.76719239e-09  mu 2.1e-12  pinf 4.3e-17  dinf 7.2e-08  (673s)
+    pd it 30  pobj +1.08835019e-09  dobj +5.39551537e-09  mu 2.2e-12  pinf 5.5e-17  dinf 6.0e-07  (696s)
+    pd it 31  pobj +1.13084903e-09  dobj +5.39740536e-09  mu 2.2e-12  pinf 4.7e-17  dinf 6.0e-07  (720s)
+    pd it 32  pobj +1.17726301e-09  dobj +5.39800749e-09  mu 2.3e-12  pinf 3.1e-17  dinf 6.0e-07  (742s)
+    stop: Cholesky failure
+NOPT n=4 lams=2222,2221,2211,2111,1111 Qm iso=1: primal 1.17726301e-09 dual 5.39800749e-09
+  lam (2, 2, 2, 2) PT site 0 (j=2): min eig -2.874e+04  max eig 2.874e+04  #neg 169
+  lam (2, 2, 2, 1) PT site 0 (j=2): min eig -8.894e+06  max eig 1.056e+07  #neg 203
+  lam (2, 2, 2, 1) PT site 3 (j=1): min eig -9.642e+06  max eig 9.642e+06  #neg 180
+  lam (2, 2, 1, 1) PT site 0 (j=2): min eig -2.388e+04  max eig 2.388e+04  #neg 236
+  lam (2, 2, 1, 1) PT site 2 (j=1): min eig -2.237e+04  max eig 2.415e+04  #neg 339
+  lam (2, 1, 1, 1) PT site 0 (j=2): min eig -2.517e+04  max eig 2.517e+04  #neg 155
+  lam (2, 1, 1, 1) PT site 1 (j=1): min eig -2.984e+04  max eig 2.984e+04  #neg 321
+  lam (1, 1, 1, 1) PT site 0 (j=1): min eig -2.042e+04  max eig 2.370e+04  #neg 220

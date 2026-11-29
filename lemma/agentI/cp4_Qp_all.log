@@ -1,0 +1,128 @@
+Problem n=4 obj=Qp iso=False pt=all: f=3415, rank A=3415, Dt=17704, beta residual 1.7e-12, setup 70s
+   lam (2, 2, 2, 2) N 1296 K1 blocks [28, 42, 14, 36, 70, 34, 22, 35, 13, 14, 35, 21, 2, 5, 3] PT sites [0] {0: [64, 112, 48, 72, 140, 68, 16, 40, 24]}
+   lam (2, 2, 2, 1) N 1296 K1 blocks [56, 112, 56, 70, 140, 70, 20, 40, 20] PT sites [0, 3] {0: [126, 252, 126, 90, 180, 90], 3: [56, 112, 56, 70, 140, 70, 20, 40, 20]}
+   lam (2, 2, 1, 1) N 1296 K1 blocks [81, 147, 66, 45, 105, 60, 51, 105, 54, 39, 75, 36] PT sites [0, 2] {0: [132, 252, 120, 84, 180, 96], 2: [126, 252, 126, 90, 180, 90]}
+   lam (2, 1, 1, 1) N 1296 K1 blocks [56, 112, 56, 70, 140, 70, 20, 40, 20] PT sites [0, 1] {0: [56, 112, 56, 70, 140, 70, 20, 40, 20], 1: [126, 252, 126, 90, 180, 90]}
+   lam (1, 1, 1, 1) N 1296 K1 blocks [24, 42, 18, 32, 70, 38, 22, 35, 13, 16, 35, 19, 4, 5, 1] PT sites [0] {0: [56, 112, 56, 70, 140, 70, 20, 40, 20]}
+    PT lam (2, 2, 2, 2) site 0 (j=2): min eig -7.768e+00  max 7.768e+00  #viol 170
+    PT lam (2, 2, 2, 1) site 0 (j=2): min eig -2.870e+01  max 4.422e+01  #viol 262
+    PT lam (2, 2, 2, 1) site 3 (j=1): min eig -3.419e+01  max 4.041e+01  #viol 217
+    PT lam (2, 2, 1, 1) site 0 (j=2): min eig -4.893e+01  max 5.729e+01  #viol 259
+    PT lam (2, 2, 1, 1) site 2 (j=1): min eig -4.374e+01  max 5.963e+01  #viol 352
+    PT lam (2, 1, 1, 1) site 0 (j=2): min eig -4.000e+01  max 5.657e+01  #viol 173
+    PT lam (2, 1, 1, 1) site 1 (j=1): min eig -2.664e+01  max 5.359e+01  #viol 334
+    PT lam (1, 1, 1, 1) site 0 (j=1): min eig -3.582e+01  max 1.066e+02  #viol 223
+ROUND 0: added 1990 cuts (total 1990) in 13s
+  pd: 5405 variables (3415 moments + 1990 cut), 2050 blocks
+    pd it  0  pobj +4.82068473e-01  dobj +4.49953722e-01  mu 1.0e+00  pinf 1.0e+00  dinf 8.3e-01  (0s)
+    pd it  1  pobj +4.59656681e+00  dobj +4.12286657e-01  mu 1.0e+00  pinf 1.0e+00  dinf 8.2e-01  (35s)
+    pd it  2  pobj +2.42451742e+01  dobj +3.02870275e-01  mu 1.0e+00  pinf 9.3e-01  dinf 7.5e-01  (68s)
+    pd it  3  pobj +2.67526561e+01  dobj +1.13349243e-02  mu 9.9e-01  pinf 7.6e-01  dinf 4.8e-01  (101s)
+    pd it  4  pobj +1.60488173e+01  dobj -2.91387170e-01  mu 3.7e-01  pinf 2.3e-01  dinf 2.4e-02  (137s)
+    pd it  5  pobj +9.37626478e-01  dobj -3.01524414e-01  mu 2.0e-02  pinf 1.2e-02  dinf 1.2e-03  (168s)
+    pd it  6  pobj +1.40336468e-01  dobj -2.57512551e-01  mu 2.3e-03  pinf 1.4e-03  dinf 6.1e-05  (200s)
+    pd it  7  pobj +6.03781586e-02  dobj -1.42352811e-01  mu 8.4e-04  pinf 4.8e-04  dinf 2.5e-05  (232s)
+    pd it  8  pobj +3.03287467e-02  dobj -8.28927558e-02  mu 5.5e-04  pinf 2.7e-04  dinf 1.4e-05  (263s)
+    pd it  9  pobj +2.93598209e-03  dobj -5.51781312e-02  mu 2.8e-04  pinf 1.3e-04  dinf 7.9e-06  (294s)
+    pd it 10  pobj -7.14538567e-03  dobj -2.64527403e-02  mu 1.2e-04  pinf 5.4e-05  dinf 2.8e-06  (324s)
+    pd it 11  pobj -6.28932548e-03  dobj -1.52749627e-02  mu 4.7e-05  pinf 2.0e-05  dinf 1.3e-06  (356s)
+    pd it 12  pobj -2.41445306e-03  dobj -1.05873397e-02  mu 2.1e-05  pinf 7.4e-06  dinf 8.8e-07  (388s)
+    pd it 13  pobj -9.12711949e-04  dobj -6.80819272e-03  mu 1.1e-05  pinf 3.3e-06  dinf 5.7e-07  (418s)
+    pd it 14  pobj +1.26884462e-04  dobj -5.08668138e-03  mu 5.3e-06  pinf 1.3e-06  dinf 4.4e-07  (448s)
+    pd it 15  pobj +4.20315306e-04  dobj -3.12541044e-03  mu 2.4e-06  pinf 4.7e-07  dinf 2.8e-07  (478s)
+    pd it 16  pobj +5.00739147e-04  dobj -2.35492100e-03  mu 1.3e-06  pinf 1.8e-07  dinf 2.2e-07  (509s)
+    pd it 17  pobj +3.68333725e-04  dobj -1.49169311e-03  mu 7.0e-07  pinf 6.6e-08  dinf 1.5e-07  (541s)
+    pd it 18  pobj +2.29411772e-04  dobj -8.55581781e-04  mu 3.5e-07  pinf 2.1e-08  dinf 8.8e-08  (575s)
+    pd it 19  pobj +1.16839470e-04  dobj -5.03489719e-04  mu 1.7e-07  pinf 5.7e-09  dinf 4.7e-08  (612s)
+    pd it 20  pobj +7.08259426e-05  dobj -4.09573776e-04  mu 1.2e-07  pinf 1.8e-09  dinf 5.1e-08  (646s)
+    pd it 21  pobj +3.80149862e-05  dobj -1.32132615e-04  mu 4.4e-08  pinf 6.0e-10  dinf 1.2e-07  (679s)
+    pd it 22  pobj +1.90268988e-05  dobj -5.26567303e-05  mu 2.0e-08  pinf 2.2e-10  dinf 1.1e-07  (712s)
+    pd it 23  pobj +8.69803534e-06  dobj -2.38805693e-05  mu 9.3e-09  pinf 7.4e-11  dinf 2.3e-07  (746s)
+    pd it 24  pobj +2.93413245e-06  dobj -7.33240067e-06  mu 3.0e-09  pinf 1.8e-11  dinf 5.0e-07  (781s)
+    pd it 25  pobj +9.14129182e-07  dobj -1.89064495e-06  mu 8.8e-10  pinf 3.8e-12  dinf 1.2e-06  (815s)
+    pd it 26  pobj +3.52158805e-07  dobj -8.34744245e-07  mu 3.6e-10  pinf 9.6e-13  dinf 2.9e-06  (849s)
+    pd it 27  pobj +1.25530555e-07  dobj +2.81159576e-07  mu 1.1e-10  pinf 2.5e-13  dinf 7.2e-06  (884s)
+    pd it 28  pobj +5.47360071e-08  dobj +1.83764240e-06  mu 3.6e-11  pinf 3.3e-14  dinf 9.3e-06  (917s)
+    pd it 29  pobj +2.81000528e-08  dobj +2.66959254e-05  mu 7.4e-12  pinf 6.2e-15  dinf 1.6e-05  (953s)
+    pd it 30  pobj +2.10254454e-08  dobj +6.58882175e-05  mu 1.3e-12  pinf 1.2e-15  dinf 3.5e-05  (991s)
+    pd it 31  pobj +1.99191559e-08  dobj +9.48943244e-05  mu 5.2e-13  pinf 4.7e-16  dinf 5.2e-05  (1026s)
+    pd it 32  pobj +1.95881265e-08  dobj +9.42744433e-05  mu 2.6e-13  pinf 1.8e-16  dinf 5.1e-05  (1062s)
+    pd it 33  pobj +1.94581853e-08  dobj +1.45395412e-04  mu 9.0e-14  pinf 1.0e-16  dinf 7.5e-05  (1098s)
+    pd it 34  pobj +1.94214660e-08  dobj +2.18857747e-04  mu 1.3e-14  pinf 1.1e-16  dinf 1.0e-04  (1133s)
+    pd it 35  pobj +1.94163814e-08  dobj +2.75474928e-04  mu 1.6e-15  pinf 8.1e-17  dinf 1.1e-04  (1169s)
+    pd it 36  pobj +1.94157870e-08  dobj +2.86536691e-04  mu 2.2e-16  pinf 7.5e-17  dinf 1.1e-04  (1207s)
+    pd it 37  pobj +1.94157161e-08  dobj +2.89361183e-04  mu 3.1e-17  pinf 8.0e-17  dinf 1.1e-04  (1243s)
+    pd it 38  pobj +1.94157045e-08  dobj +2.93421723e-04  mu 8.0e-18  pinf 1.0e-16  dinf 1.1e-04  (1278s)
+    pd it 39  pobj +1.94157057e-08  dobj +2.91486741e-04  mu 7.2e-18  pinf 6.5e-17  dinf 1.1e-04  (1313s)
+    stop: Cholesky failure
+ROUND 0 RESULT: upper bound (moment) 1.94157057e-08  certificate t 2.91486741e-04  pinf 6.5e-17 dinf 1.1e-04  (1419s)
+    PT lam (2, 2, 2, 2) site 0 (j=2): min eig -5.535e+02  max 4.895e+03  #viol 54
+    PT lam (2, 2, 2, 1) site 0 (j=2): min eig -6.319e+02  max 4.965e+03  #viol 65
+    PT lam (2, 2, 2, 1) site 3 (j=1): min eig -4.569e+02  max 5.679e+03  #viol 40
+    PT lam (2, 2, 1, 1) site 0 (j=2): min eig -3.006e+02  max 4.904e+03  #viol 57
+    PT lam (2, 2, 1, 1) site 2 (j=1): min eig -3.208e+02  max 4.978e+03  #viol 54
+    PT lam (2, 1, 1, 1) site 0 (j=2): min eig -4.521e+02  max 6.074e+03  #viol 39
+    PT lam (2, 1, 1, 1) site 1 (j=1): min eig -6.030e+02  max 5.109e+03  #viol 56
+    PT lam (1, 1, 1, 1) site 0 (j=1): min eig -7.171e+02  max 5.084e+03  #viol 41
+ROUND 1: added 406 cuts (total 2396) in 2s
+  pd: 5811 variables (3415 moments + 2396 cut), 2456 blocks
+    pd it  0  pobj +4.82068473e-01  dobj +4.49953722e-01  mu 1.0e+00  pinf 1.0e+00  dinf 8.3e-01  (0s)
+    pd it  1  pobj +8.96458772e+00  dobj +4.11815580e-01  mu 1.0e+00  pinf 1.0e+00  dinf 8.1e-01  (38s)
+    pd it  2  pobj +4.20659585e+01  dobj +3.06560042e-01  mu 1.0e+00  pinf 9.3e-01  dinf 7.5e-01  (75s)
+    pd it  3  pobj +4.49069851e+01  dobj +3.06154837e-02  mu 9.6e-01  pinf 7.4e-01  dinf 4.9e-01  (113s)
+    pd it  4  pobj +2.49816094e+01  dobj -2.79172851e-01  mu 3.6e-01  pinf 2.2e-01  dinf 2.5e-02  (151s)
+    pd it  5  pobj +1.42726241e+00  dobj -2.89791823e-01  mu 1.9e-02  pinf 1.2e-02  dinf 1.2e-03  (188s)
+    pd it  6  pobj +2.01290943e-01  dobj -2.52160514e-01  mu 2.2e-03  pinf 1.3e-03  dinf 6.1e-05  (223s)
+    pd it  7  pobj +9.21193753e-02  dobj -1.46364667e-01  mu 8.2e-04  pinf 4.7e-04  dinf 2.6e-05  (261s)
+    pd it  8  pobj +5.87065290e-02  dobj -8.90582254e-02  mu 5.9e-04  pinf 2.9e-04  dinf 1.5e-05  (299s)
+    pd it  9  pobj +2.71251946e-02  dobj -6.65109036e-02  mu 3.7e-04  pinf 1.8e-04  dinf 1.0e-05  (337s)
+    pd it 10  pobj +2.97976648e-03  dobj -4.23683601e-02  mu 1.8e-04  pinf 8.3e-05  dinf 5.4e-06  (376s)
+    pd it 11  pobj -5.59328192e-03  dobj -2.47981435e-02  mu 6.4e-05  pinf 2.8e-05  dinf 2.7e-06  (413s)
+    pd it 12  pobj -2.59611820e-03  dobj -1.50440847e-02  mu 3.3e-05  pinf 1.2e-05  dinf 1.6e-06  (451s)
+    pd it 13  pobj -7.08924174e-04  dobj -1.05490648e-02  mu 1.4e-05  pinf 4.6e-06  dinf 1.1e-06  (489s)
+    pd it 14  pobj +1.75545797e-04  dobj -6.64455891e-03  mu 6.5e-06  pinf 1.7e-06  dinf 7.4e-07  (526s)
+    pd it 15  pobj +6.52712293e-04  dobj -4.70359722e-03  mu 3.5e-06  pinf 7.3e-07  dinf 5.5e-07  (563s)
+    pd it 16  pobj +6.68992344e-04  dobj -3.17954555e-03  mu 1.8e-06  pinf 2.8e-07  dinf 3.9e-07  (600s)
+    pd it 17  pobj +5.57240020e-04  dobj -2.19376442e-03  mu 1.0e-06  pinf 1.2e-07  dinf 2.8e-07  (638s)
+    pd it 18  pobj +3.36206680e-04  dobj -1.22573850e-03  mu 5.0e-07  pinf 3.8e-08  dinf 1.7e-07  (676s)
+    pd it 19  pobj +2.00381919e-04  dobj -8.32845160e-04  mu 2.8e-07  pinf 1.3e-08  dinf 1.1e-07  (713s)
+    pd it 20  pobj +1.11019099e-04  dobj -6.06759626e-04  mu 1.6e-07  pinf 3.4e-09  dinf 7.8e-08  (751s)
+    pd it 21  pobj +6.69994864e-05  dobj -3.64035600e-04  mu 9.8e-08  pinf 1.3e-09  dinf 7.7e-08  (787s)
+    pd it 22  pobj +3.71517119e-05  dobj -2.44667729e-04  mu 6.1e-08  pinf 4.6e-10  dinf 1.3e-07  (823s)
+    pd it 23  pobj +2.43455004e-05  dobj -7.54388196e-05  mu 2.6e-08  pinf 2.4e-10  dinf 2.2e-07  (860s)
+    pd it 24  pobj +8.91903547e-06  dobj -1.10497583e-05  mu 6.9e-09  pinf 7.6e-11  dinf 7.1e-07  (897s)
+    pd it 25  pobj +2.81665618e-06  dobj -1.94546693e-06  mu 2.0e-09  pinf 1.9e-11  dinf 9.6e-07  (932s)
+    pd it 26  pobj +9.91009487e-07  dobj -5.07273799e-07  mu 6.8e-10  pinf 5.6e-12  dinf 1.3e-06  (968s)
+    pd it 27  pobj +3.21249980e-07  dobj -2.19582604e-07  mu 2.2e-10  pinf 1.2e-12  dinf 2.0e-06  (1005s)
+    pd it 28  pobj +1.54671485e-07  dobj -3.74070953e-07  mu 1.1e-10  pinf 3.6e-13  dinf 4.1e-06  (1042s)
+    pd it 29  pobj +7.38522328e-08  dobj +1.82880477e-06  mu 5.1e-11  pinf 1.3e-13  dinf 5.6e-06  (1080s)
+    pd it 30  pobj +2.76528901e-08  dobj +4.03774816e-06  mu 2.0e-11  pinf 1.5e-14  dinf 7.5e-06  (1119s)
+    pd it 31  pobj +1.51471775e-08  dobj +1.65545177e-05  mu 8.1e-12  pinf 1.7e-15  dinf 1.0e-05  (1157s)
+    pd it 32  pobj +1.31030936e-08  dobj +6.11469969e-05  mu 1.7e-12  pinf 4.0e-16  dinf 3.4e-05  (1195s)
+    pd it 33  pobj +1.26323488e-08  dobj +1.45938423e-04  mu 8.3e-13  pinf 1.1e-16  dinf 8.0e-05  (1232s)
+    pd it 34  pobj +1.25623023e-08  dobj +2.81794427e-04  mu 2.2e-13  pinf 8.2e-17  dinf 1.4e-04  (1270s)
+    pd it 35  pobj +1.24796348e-08  dobj +5.69741336e-04  mu 2.5e-14  pinf 1.0e-16  dinf 2.3e-04  (1311s)
+    pd it 36  pobj +1.24704639e-08  dobj +6.09819100e-04  mu 2.7e-15  pinf 7.4e-17  dinf 2.4e-04  (1348s)
+    pd it 37  pobj +1.24693685e-08  dobj +6.02896032e-04  mu 3.0e-16  pinf 8.0e-17  dinf 2.2e-04  (1383s)
+    pd it 38  pobj +1.24692334e-08  dobj +5.95098403e-04  mu 3.5e-17  pinf 8.1e-17  dinf 2.1e-04  (1420s)
+    pd it 39  pobj +1.24692171e-08  dobj +5.91431992e-04  mu 5.1e-18  pinf 8.5e-17  dinf 2.2e-04  (1457s)
+    pd it 40  pobj +1.24692143e-08  dobj +5.91851000e-04  mu 3.1e-18  pinf 8.1e-17  dinf 2.2e-04  (1492s)
+    stop: Cholesky failure
+ROUND 1 RESULT: upper bound (moment) 1.24692143e-08  certificate t 5.91851000e-04  pinf 8.1e-17 dinf 2.2e-04  (2926s)
+    PT lam (2, 2, 2, 2) site 0 (j=2): min eig -2.661e+03  max 7.482e+03  #viol 70
+    PT lam (2, 2, 2, 1) site 0 (j=2): min eig -2.638e+03  max 6.403e+03  #viol 101
+    PT lam (2, 2, 2, 1) site 3 (j=1): min eig -3.275e+03  max 8.938e+03  #viol 56
+    PT lam (2, 2, 1, 1) site 0 (j=2): min eig -2.492e+03  max 6.690e+03  #viol 77
+    PT lam (2, 2, 1, 1) site 2 (j=1): min eig -3.100e+03  max 6.548e+03  #viol 66
+    PT lam (2, 1, 1, 1) site 0 (j=2): min eig -3.103e+03  max 8.873e+03  #viol 55
+    PT lam (2, 1, 1, 1) site 1 (j=1): min eig -2.397e+03  max 6.632e+03  #viol 80
+    PT lam (1, 1, 1, 1) site 0 (j=1): min eig -2.516e+03  max 6.067e+03  #viol 45
+ROUND 2: added 550 cuts (total 2946) in 3s
+  pd: 6361 variables (3415 moments + 2946 cut), 3006 blocks
+    pd it  0  pobj +4.82068473e-01  dobj +4.49953722e-01  mu 1.0e+00  pinf 1.0e+00  dinf 8.3e-01  (0s)
+    pd it  1  pobj +1.06588817e+01  dobj +4.11902846e-01  mu 1.0e+00  pinf 1.0e+00  dinf 8.1e-01  (41s)
+    pd it  2  pobj +4.67363635e+01  dobj +3.08538345e-01  mu 1.0e+00  pinf 9.2e-01  dinf 7.5e-01  (86s)
+    pd it  3  pobj +5.24377535e+01  dobj +2.82839885e-02  mu 9.6e-01  pinf 7.3e-01  dinf 4.8e-01  (125s)
+    pd it  4  pobj +2.68251732e+01  dobj -2.77087028e-01  mu 3.7e-01  pinf 2.3e-01  dinf 2.4e-02  (166s)
+    pd it  5  pobj +1.51499060e+00  dobj -2.87822953e-01  mu 2.0e-02  pinf 1.2e-02  dinf 1.2e-03  (205s)
+    pd it  6  pobj +2.01895998e-01  dobj -2.54554370e-01  mu 2.1e-03  pinf 1.2e-03  dinf 6.0e-05  (246s)
