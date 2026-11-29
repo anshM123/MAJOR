@@ -3,13 +3,14 @@ import numpy as np, sys, json
 from multiprocessing import Pool
 from core import Ctx
 k=int(sys.argv[1]); nst=int(sys.argv[2]); d=3; ctx=Ctx(d,k)
+PAIR=len(sys.argv)>3 and sys.argv[3]=='pair'
 MINS=np.load(f'data/min_k{k}_d{d}.npy')
 def variants(C,rng):
     out={}
     out['strong_single']=ctx.best_comp(C,'single',False,False,nst,rng)[0]
     out['a_PeqQ']=ctx.best_comp(C,'single',True,False,nst,rng)[0]
     out['b_unit']=ctx.best_comp(C,'single',False,True,nst,rng)[0]
-    out['d_pair']=ctx.best_comp(C,'pair',False,False,nst,rng)[0]
+    if PAIR: out['d_pair']=ctx.best_comp(C,'pair',False,False,nst,rng)[0]
     out['adapted_only']=ctx.best_comp(C,'single',False,False,0,rng)[0]
     return out
 def work(job):
@@ -25,14 +26,17 @@ def work(job):
     return dict(idx=idx,eps=eps,r=r,ranks=ctx.local_support_ranks(C),**res)
 if __name__=='__main__':
     jobs=[(i,e,s) for i in range(len(MINS)) for e in [0,1e-3,1e-2,1e-1] for s in range(2 if e>0 else 1)]
-    with Pool(4) as p: out=p.map(work,jobs)
+    out=[]
+    with Pool(4) as p:
+        for o in p.imap_unordered(work,jobs):
+            out.append(o); print('done',len(out),'/',len(jobs),flush=True)
     json.dump(out,open(f'results/hard_k{k}.json','w'),default=float)
     tol=1e-9
     print(f"k={k} nstart={nst}: {len(out)} cases")
     for e in [0,1e-3,1e-2,1e-1]:
         rows=[o for o in out if o['eps']==e]
         line=f" eps={e:g} r-range [{min(o['r'] for o in rows):.2e},{max(o['r'] for o in rows):.2e}] "
-        for key in ['strong_single','a_PeqQ','b_unit','d_pair','adapted_only']:
+        for key in [kk for kk in ['strong_single','a_PeqQ','b_unit','d_pair','adapted_only'] if kk in rows[0]]:
             g=np.array([o[key]-o['r'] for o in rows])
             line+=f"| {key}: holds {np.mean(g<=tol):.2f} worst {g.max():.2e} "
         print(line)
