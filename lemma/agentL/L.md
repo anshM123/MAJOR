@@ -199,3 +199,77 @@ Observations:
 | `omega01.py` | α₁(d) at z = \|01⟩ for d = 3…12 |
 | `schur01.py`, `alpha1_exact.py`, `alpha1_poly.py` | exact Schur-complement eigenvalues; the exact threshold and its quartic |
 | `alt.py` | non-covariant alternating SDP search; log in `alt_runs.log` |
+
+## Sum-of-products (added after the Pullagurla and Eriksson records)
+
+### S1. Unflagged sums: the SDP for (2a)–(2d) **[num]**
+
+Setup (`sdp_sum.py`):
+- Each product of covariant CP maps L_t ⊗ M_t has Choi matrix in the tensor product of two 2-dimensional simplicial cones.
+- So every sum Σ_t L_t ⊗ M_t is a nonnegative combination of the four extreme products L_± ⊗ M_r, where:
+  - L_± = Tr·I ± T, with Choi I ± F;
+  - M_1 = id, with Choi uuᵀ;
+  - M_2 = d·Tr·I − id, with Choi dI − uuᵀ.
+- The SDP over (λ ∈ ℝ⁴₊, Q) is jointly convex. It is normalised by C(uuᵀ) = I + αF.
+
+Results:
+- **d = 3: feasible down to α = −0.34480** (α·d = −1.034). This is in the NPT region, which confirms Remark 9(c) of Pullagurla.
+  - The solution has λ ≈ (0, 0.287, 0.063, 0.005), so it is dominated by L₋ ⊗ id.
+- **d = 4: feasible down to α = −0.28056** (α·d = −1.122).
+- At α = −½ (d = 3) the best margin is −0.229, so the SDP is infeasible.
+
+### S2. The one-copy obstruction for sums
+
+- Lemma 4 does not use the product form. Moreover G_n(|01⟩ ⊗ u_{n−1}) = G_1(|01⟩) ⊗ ρ^{⊗(n−1)} still holds for C_n = C^{⊗n}.
+- So G_1(z) ⪰ 0 for all z remains *necessary*, for every certificate type.
+- What changes is the cone of C: G_1(|01⟩) is linear in λ, and the LMI threshold over sums is
+  **α = −0.39538 (d = 3) and −0.34064 (d = 4)** (`g01_sum.py`) **[num]**. For single products it was −0.18361 and −0.17187.
+- Consequently **α = −½ is excluded for every sum-of-covariant-products certificate** (unflagged, hence also flagged).
+  - This is numerical LMI infeasibility; an exact dual certificate has not been written.
+
+### S3. Lemma 5 for sums: what breaks, and the flag dilation
+
+**What breaks.**
+- With C_n = Σ_τ L_τ ⊗ M_τ (τ a string of n term labels), identity (11) becomes
+  Tr(D_ij C_n(|x⟩⟨y|)) = ⟨y|Ê_ij|x⟩, where Ê_ij = Σ_τ E_i^τ ⊗ F_j^τ.
+- Appendix B needs one split u_n = v + w that kills ⟨w|Ê_ij|v⟩ for all four (i, j), with ordered populations.
+- That needs a single Alice-side projection commuting with every E_i^τ, which does not exist in general. So Lemma 5 does
+  not follow from the unflagged certificate.
+- Whether Ω ⪰ 0 for a common v implies undistillability by some other route is **[not checked]**; I found no argument.
+
+**Flag dilation (the right replacement).** **[read; proof below]**
+- Definitions:
+  - middle space C^T ⊗ C^d for each party;
+  - L̃(|t⟩⟨s| ⊗ X) = δ_ts L_t(X) and M̃(|t⟩⟨s| ⊗ Y) = δ_ts M_t(Y). These are CP, being sums of L_t ∘ Ad(⟨t| ⊗ I).
+  - ũ = Σ_t |t⟩_A|t⟩_B ⊗ u.
+- Then (L̃ ⊗ M̃)(ũũ†) = Σ_{t,s} δ_ts δ_ts (L_t ⊗ M_t)(uu†) = C(uu†) ∝ ρ **exactly**.
+- So ρ^{⊗n} ∝ (L̃ ⊗ M̃)^{⊗n}(ũ^{⊗n} ũ^{⊗n†}). This is Lemma 2, with ũ in place of u.
+- ũ is a vector in the factorisation, not a physical state. The flag t is a summation index of the factorisation of the
+  *same* physical ρ on ℂ^d ⊗ ℂ^d. No step gives t to Alice or Bob, and no step measures it.
+- So this is **not** the Shor–Smolin–Terhal flagged-mixture situation, where the label is readable and can activate
+  distillation.
+
+Checks, lemma by lemma:
+- **Lemma 4** uses only J̃, Q̃, the anchor ũ and Hermiticity. Its transposition step uses (S∘T)((ũũ†)ᵀ) = S(ũũ†), which
+  holds for any ũ. It holds verbatim.
+- **Lemma 5 / Appendix B** uses the product C̃_n = L̃_n ⊗ M̃_n and the vector ũ_n only through v = (NPN⁻¹ ⊗ I)ũ_n. No
+  property of ũ (maximal entanglement, reality) is used. It holds verbatim.
+- **Lemma 6** and the rank-2 projection corollary act on the outputs ℂ^d ⊗ ℂ^d only and are unchanged. The bound
+  F ≤ (1+√2)/4 < 1 is still independent of d and T.
+
+**Flagged conditions are stricter than unflagged ones** **[read; proof below]**
+- After the flag-phase twirl (D ⊗ D̄ on the input flags, a symmetry of J̃ and ũ), Q̃ splits into flag sectors:
+  - off-diagonal sectors |tt′⟩ (t ≠ t′), where J̃ = J_{L_t} ⊗ J_{M_t′} ⪰ 0 and Q = 0 works;
+  - the diagonal sector span{|tt⟩}, where Q̂ = [Q̂_ts] is a T × T block matrix.
+- Conditions on the diagonal sector:
+  - diag(λ_t J_t) ± Q̂ ⪰ 0;
+  - the block matrix with (s, t) entry Q̂_ts^{Γin} is ⪰ 0;
+  - λ_t J_t(u ⊗ ·) = Σ_s Q̂_ts(u ⊗ ·) for each t.
+- Summing all blocks (Q = 𝟙ᵀQ̂𝟙) gives an unflagged certificate, so **flagged ⇒ unflagged**. The converse fails.
+  - The single-flag direction z̃ = |tt⟩ ⊗ |01⟩ gives [[ρ, λ_t X_t], [λ_t X_tᵀ, λ_t Z_t]] ⪰ 0, which needs
+    range(X_tᵀ) ⊆ range(Z_t).
+  - This **forbids any flag term with L_t = P₋map = Tr·I − ·ᵀ or with M_t = id** ((1 − P_Z)X_tᵀ ≠ 0, `g01_flag.py`
+    check). Those are exactly the terms that dominate the unflagged optimum.
+  - Hence **Eriksson's d = 4 certificate C = ½(P₊⊗M₁ + P₋⊗M₂) does not dilate as written**: the P₋ term is forbidden
+    whatever Q is.
+  - Another product decomposition of the same C might dilate; that was not tested.
