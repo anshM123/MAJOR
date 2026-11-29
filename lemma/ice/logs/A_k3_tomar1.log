@@ -7,3 +7,11 @@ equalities: 406 rows after per-block reduction (3.0s)
   class F=() rows=['bbba'] : 88 PSD pieces, max 10, svec rows 577, 0.4s
   class F=(3,) rows=['aaab'] : 88 PSD pieces, max 10, svec rows 577, 3.2s
   class F=(3,) rows=['bbba'] : 88 PSD pieces, max 10, svec rows 577, 3.0s
+  class F=(0,) rows=['aaab'] : 100 PSD pieces, max 28, svec rows 4390, 4.7s
+  class F=(0,) rows=['bbba'] : 100 PSD pieces, max 28, svec rows 4390, 4.8s
+  class F=(0, 1) rows=['aaab'] : 132 PSD pieces, max 30, svec rows 4390, 6.7s
+  class F=(0, 1) rows=['bbba'] : 132 PSD pieces, max 30, svec rows 4390, 5.3s
+  class F=() rows=['aabb'] : 94 PSD pieces, max 15, svec rows 1220, 0.6s
+  class F=(0,) rows=['aabb'] : 100 PSD pieces, max 28, svec rows 4390, 7.4s
+  class F=(2,) rows=['aabb'] : 100 PSD pieces, max 28, svec rows 4390, 7.1s
+  class F=(0, 1) rows=['aabb'] : 109 PSD pieces, max 15, svec rows 1220, 13.8s
