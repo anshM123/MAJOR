@@ -44,17 +44,26 @@ class Problem:
         self.B2 = [np.array([[[Bent(p, (c[0], c[1], r[2], r[3]), (r[0], r[1], c[2], c[3])) for c in blk] for r in blk]
                              for p in PERMS]) for blk in self.bl2]
         # equality (J-Q)(u x I)=0: entries <r| X |u x o> = sum_i <r|X|(i,i,o1,o2)>
-        outs = list(itertools.product(range(d), repeat=2))
-        rows = list(itertools.product(range(d), repeat=4))
-        self.Eq = np.array([[sum(Bent(p, r, (i, i) + o) for i in range(d)) for r in rows for o in outs] for p in PERMS]).T
-        self.rows, self.outs = rows, outs
+        # u x |o> has charge -e_o1 - e_o2; only rows of that charge can be nonzero.
+        # by S_d symmetry o in {(0,0),(0,1),(1,0)} suffices.
+        outs = [(0, 0), (0, 1), (1, 0)]
+        def ch(r):
+            v = [0]*d
+            for s, x in enumerate(r): v[x] += 1 if s == 1 else -1
+            return v
+        pairs = []
+        for o in outs:
+            tgt = [0]*d; tgt[o[0]] -= 1; tgt[o[1]] -= 1
+            pairs += [(r, o) for r in itertools.product(range(d), repeat=4) if ch(r) == tgt]
+        self.pairs = pairs
+        self.Eq = np.array([[sum(Bent(p, r, (i, i) + o) for i in range(d)) for (r, o) in pairs] for p in PERMS]).T
 
     def Jblocks(self, a, b, c, e):
         return [np.array([[Jent(r, s, a, b, c, e) for s in blk] for r in blk]) for blk in self.bl1]
 
     def Jeq(self, a, b, c, e):
         d = self.d
-        return np.array([sum(Jent(r, (i, i) + o, a, b, c, e) for i in range(d)) for r in self.rows for o in self.outs])
+        return np.array([sum(Jent(r, (i, i) + o, a, b, c, e) for i in range(d)) for (r, o) in self.pairs])
 
     def solve(self, a, b, c, e, verbose=False, solver='CLARABEL'):
         q = cp.Variable(24); t = cp.Variable()
