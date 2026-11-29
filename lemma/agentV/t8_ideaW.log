@@ -1,0 +1,4 @@
+counterexample_fullsupport_k2_d0.02_r0.1.npz: k=2 r=1.0015e-01 D_file=+0.0213 adapted min_i r-r=+0.0213 | optimised: P!=Q -8.8022e-02 (ratio 0.121), P=Q -8.7797e-02, one-sided(L) -3.8661e-02
+counterexample_fullsupport_k2_d0.05.npz: k=2 r=7.2280e-02 D_file=+0.0047 adapted min_i r-r=+0.0047 | optimised: P!=Q -4.9026e-02 (ratio 0.322), P=Q -4.8796e-02, one-sided(L) -1.5946e-02
+counterexample_fullsupport_k2_d0.1.npz: k=2 r=1.2755e-01 D_file=+0.0448 adapted min_i r-r=+0.0448 | optimised: P!=Q -5.2718e-02 (ratio 0.587), P=Q -5.2590e-02, one-sided(L) +4.2165e-03
+counterexample_fullsupport_k2_d0.1_gapped.npz: k=2 r=1.2758e-01 D_file=+0.0497 adapted min_i r-r=+0.0497 | optimised: P!=Q -4.1062e-02 (ratio 0.678), P=Q -3.6328e-02, one-sided(L) +3.0898e-03
