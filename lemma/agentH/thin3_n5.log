@@ -11,3 +11,4 @@ theta 0.589 sign 1 herm err 3.5e-17
 theta 0.785 sign -1 herm err 1.6e-19
 theta 0.785 sign 1 herm err 8.7e-19
 localizers built 287s
+plain: -2.204474e-03

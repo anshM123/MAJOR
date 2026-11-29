@@ -172,7 +172,20 @@ Reading.
 | **λ ∈ {1,2}⁴ only** (5 sorted λ: 1111, 2111, 2211, 2221, 2222) | +9.5e−7 | −2.2e−6 | **0** |
 | λ ∈ {1,2}⁴, only the Stab(λ)-trivial (fully site-symmetric) GT components | diverges (primal → −2.7e6) | | fails |
 
-(Further λ-drop ablations inside {1,2}⁴ are listed in §6 if they finished.)
+Dropping one sorted λ inside {1,2}⁴ (zzzb, Q⁺_4, all x):
+
+| dropped λ | result |
+|---|---|
+| 2222 | diverges (infeasible) |
+| 2221 | diverges (infeasible) |
+| 2211 | −1.54e−2 (primal = dual) |
+| 2111 | −8.1e−5 (primal −8.31e−5, dual −8.10e−5, dual residual 8e−8; still iterating when stopped, but clearly below 0) |
+| 1111 | 0 (+1.9e−6 / −2.0e−6) |
+
+So the **minimal pattern** is: the zzzb block, with λ ∈ {2222, 2221, 2211, 2111} (every site j ∈ {1,2}, at least one
+site j = 2), and with the non-trivial S_n-isotypic GT components. It is only numerical: I did no exact rounding.
+The n = 4 zzzb block formulas were also validated on the exact moments of a random generic z (relations residual
+1e−15, objectives exact, minimum block eigenvalue −3e−20; `mom4.py`, `val4_zzzb.log`).
 
 **The same language for F's certificate.** F's three-replica certificate of Q_4 (n = 4, block zz z̄) needs:
 - the j = 0 (ε) sectors: dropping them gives −1.24e−2;
@@ -232,3 +245,65 @@ work), seen from the certificate side.
 
 I did not find an explicit entangling formula reproducing 3 → 4 exactly, so step 3 (an all-n proof) was not
 reached.
+
+## 6. Summary
+
+**Recursion found?** No. The natural candidates are excluded at the first step, and the obstruction is
+localised.
+- **Product-law / transfer recursions** Y_{n+1} = Σ L_m(Y_n) ⊗ R_m are separable across the new cut. At 3 → 4
+  (minimal degree, three replicas) no certificate is even PPT across 123 | 4: margin −1.84e−4. Across 12 | 34 the
+  margin is −1.08e−3, and with PPT at every site −5.8e−3.
+- **Where the entanglement sits.** The whole defect is in the j = 1 (pair-contraction K12/K13/K23) channel of the
+  appended site (−1.87e−4). PPT on the j = 2 channel costs nothing.
+- At n ≤ 3 the certificates are product-separable (D's is a sum of products of per-site projectors). Q⁺_3, the
+  Lemma-R shadow of Q_4, also has a PPT-everywhere certificate.
+- **Black-box recursions** that feed letter-resolved evaluations of Y_n into a PSD weight are separable by
+  construction, so they are excluded too.
+- An entangling recursion needs an O(3)-equivariant replica lift V^{⊗k} → V^{⊗(k+1)} on the old sites. Such a lift
+  exists only through ε, and it maps ψ_{k+1}(z) out of the set {ψ_k(x)} on which Y_n is known to be nonnegative.
+  So positivity of the appended blocks is not inherited. This is where the attempt breaks.
+
+**n = 5.** I did not solve Q⁻_5 itself.
+- Estimated size: about 6×10⁴ free moment parameters, a dense Schur complement of 20–40 GB, against 15 GB of RAM.
+  The coordinator dropped it.
+- Its affordable necessary condition (C⁺_4) holds: by Lemma R, four replicas must certify Q⁺_4|x|⁴ on all x with
+  no ideal. They do: value 0 to about 3e−6 (primal/dual), with the zzzb block alone. Three replicas give
+  −1.12e−3 (F).
+- Four replicas also certify Q⁻_4|z|⁴ on all z without the ideal (0 to 8e−6).
+- So the ladder law holds through level 5 on the Q⁺ side.
+- By the product law and the two one-site Gram forms Q⁺_1|y|⁴ = ½⟨ψ|D₁₂⊗I|ψ⟩ and
+  Q⁻_1|y|⁴ = ¼⟨ψ|I − F₃₄|ψ⟩ (both charge 2), the n = 5 Conjecture therefore holds on every product slice
+  x ⊗ y (1 | 4 cuts). That is the product law only, not the entangled part.
+
+**Proved (exact or elementary).**
+- Lemma R and its corollary: the Conjecture at n + 1 implies (C⁺_n), a ladder-level certificate of
+  Q⁺_n|x|^{2(n−2)} on all x with no ideal. Hence F's exact n = 4 certificate contains an exact level-3 certificate
+  of Q⁺_3|x|² by compression. This was not extracted explicitly.
+- The letter identity 2^{n+2}Q_{n+1} = ⟨ξ₀|3A⁻−2A⁺|ξ₀⟩ − ⟨ξ₁|2A⁻+A⁺|ξ₁⟩ + ⟨ξ₂|A⁺|ξ₂⟩, checked numerically to
+  1e−15.
+- D's n = 3 certificate is product-separable.
+
+**Numerical (floating point, primal and dual reported).** Everything else:
+- the PPT tests (Clarabel);
+- the four-replica n = 3 values (Clarabel);
+- the four-replica n = 4 values and ablations (`pdsolve`).
+
+**Not done.**
+- Exact rounding of the four-replica n = 4 certificate.
+- PPT tests with more replicas than the minimum. A separable transfer at higher degree is not excluded.
+- An all-n proof.
+
+## Scripts
+- `cut3.py`: three-replica certificates with partial site symmetry, with PPT across cuts (`NOISO`, `PPTJ`).
+- `site4.py`: per-site four-replica data (105 matchings, 14 relations, A_4 matrix units).
+- `orbits4.py`, `save_orb4.py`: orbits; `orb4_n4.npz`.
+- `rep4.py`: four-replica relaxation (relations, isotropy, objectives Q^±|z|⁴, GT block splitting, validation).
+  Caches `lin4_n4.npz`, `site4_data.pkl`.
+- `fastblocks4.py`, `build4.py`: coset-sum block assembly. `blk4_n4_zzzb_p*.pkl` is kept (2.2 GB). The zzzz and
+  zzbb pickles were deleted for disk space; `build4.py` rebuilds them.
+- `barrier.py`: dense LMI solvers (`LMI.solve` barrier, `pdsolve` primal-dual).
+- `solve4s.py`: n = 4 driver with block filters.
+- `solve4b.py`, `run4.py`: n ≤ 3 drivers.
+- `mom4.py`, `val4.py`: validation on true moments. `check_letters.py`: the letter identity.
+- `anal_dual.py`: dual block ranks. `gtsizes.py`, `sizes4.py`: block sizes.
+- Logs: `pd4_*.log`, `cut3_*.log`, `mom4.log`, `val4_zzzb.log`.
