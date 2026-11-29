@@ -8,3 +8,4 @@ wt_0.1 raw margins [-0.01239 -0.09121 -0.     ]
 wt_0.1 FINAL t3 >= 0.000745 margins [0.000941 0.015583 0.000745] nfev 1277  458s
 wt_0.03 k=4 torus dim 7; 357 rep1 sectors (max 152), 419 rep2 sectors (max 203)  (setup 8s)
 wt_0.03 raw margins [-0.01469 -0.09247 -0.     ]
+   beta=100 best=-0.011826 margins=[ 0.002142  0.001106 -0.011826] (118s)
