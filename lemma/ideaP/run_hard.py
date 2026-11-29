@@ -1,0 +1,39 @@
+# Hard cases: near-minimisers (r~0) and perturbations; all variants. usage: run_hard.py k nstart
+import numpy as np, sys, json
+from multiprocessing import Pool
+from core import Ctx
+k=int(sys.argv[1]); nst=int(sys.argv[2]); d=3; ctx=Ctx(d,k)
+MINS=np.load(f'data/min_k{k}_d{d}.npy')
+def variants(C,rng):
+    out={}
+    out['strong_single']=ctx.best_comp(C,'single',False,False,nst,rng)[0]
+    out['a_PeqQ']=ctx.best_comp(C,'single',True,False,nst,rng)[0]
+    out['b_unit']=ctx.best_comp(C,'single',False,True,nst,rng)[0]
+    out['d_pair']=ctx.best_comp(C,'pair',False,False,nst,rng)[0]
+    out['adapted_only']=ctx.best_comp(C,'single',False,False,0,rng)[0]
+    return out
+def work(job):
+    idx,eps,s=job
+    rng=np.random.default_rng(1000*idx+s)
+    C=MINS[idx].copy()
+    if eps>0:
+        Z=rng.standard_normal(C.shape)+1j*rng.standard_normal(C.shape)
+        C=C+eps*np.linalg.norm(C)*Z/np.linalg.norm(Z)
+    C=C/np.linalg.norm(C)
+    r=ctx.r(C)
+    res=variants(C,rng)
+    return dict(idx=idx,eps=eps,r=r,ranks=ctx.local_support_ranks(C),**res)
+if __name__=='__main__':
+    jobs=[(i,e,s) for i in range(len(MINS)) for e in [0,1e-3,1e-2,1e-1] for s in range(2 if e>0 else 1)]
+    with Pool(4) as p: out=p.map(work,jobs)
+    json.dump(out,open(f'results/hard_k{k}.json','w'),default=float)
+    tol=1e-9
+    print(f"k={k} nstart={nst}: {len(out)} cases")
+    for e in [0,1e-3,1e-2,1e-1]:
+        rows=[o for o in out if o['eps']==e]
+        line=f" eps={e:g} r-range [{min(o['r'] for o in rows):.2e},{max(o['r'] for o in rows):.2e}] "
+        for key in ['strong_single','a_PeqQ','b_unit','d_pair','adapted_only']:
+            g=np.array([o[key]-o['r'] for o in rows])
+            line+=f"| {key}: holds {np.mean(g<=tol):.2f} worst {g.max():.2e} "
+        print(line)
+    print(' full local rank 3 at all copies:', np.mean([all(x==(3,3) for x in o['ranks']) for o in out]))

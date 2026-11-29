@@ -117,14 +117,13 @@ def min_ratio(model, t, r=2, restarts=30, rng=None, maxiter=4000, use_seeds=True
     N = model.N
     best, bestC = np.inf, None
     xs = []
-    for F in seeds_product(model.d, model.k):
-        # real x: [Re z, Im z], z = [F.ravel(), A.ravel()] with A = F (C = F F^dag)
-        z = np.concatenate([F.ravel(), F.ravel()]).astype(complex)
-        xs.append(np.concatenate([z.real, z.imag]) + 1e-3 * rng.standard_normal(4 * N * r))
+    if use_seeds and r == 2:
+        for F in seeds_product(model.d, model.k):
+            # C = F F^dagger: copy-i rank-2 projector times a product pure state on the other copies
+            z = np.concatenate([F.ravel(), F.ravel()]).astype(complex)
+            xs.append(np.concatenate([z.real, z.imag]) + 1e-3 * rng.standard_normal(4 * N * r))
     for _ in range(restarts):
         xs.append(rng.standard_normal(4 * N * r))
-    if not use_seeds:
-        xs = xs[len(seeds_product(model.d, model.k)):]
     for x0 in xs:
         res = minimize(fg, x0, args=(model, N, r), jac=True, method='L-BFGS-B',
                        options={'maxiter': maxiter, 'gtol': 1e-12, 'ftol': 1e-15})
