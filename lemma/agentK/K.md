@@ -95,3 +95,109 @@ SDP `t2_span_sdp.py` was not run to convergence; K1 makes it unnecessary.)
 - Sharp value (numerical, k ≤ 4, real and complex, d = 2, 3, `t15_rcs.py`): c_k = (1 − 2^{−k} − (−2)^{−k}) /
   (1 + 2^{−k} − (−2)^{−k}), attained at GHZ±. That is exactly 2/g_GHZ(k+1). The LP over swap-test overlaps
   t_V = Tr(ρ_X^V ρ_Y^V) with the sector constraints is too weak from k = 3 on (`t16_rcs_lp.py`).
+
+## I.3 Where this leaves the box induction (task 1, second half; task 4)
+
+- The thin threshold of the vector channel is exactly the GHZ value (conjecture K1; upper bound proved), so the
+  slack available on the thin u-side at level n is δ_n = g*(n) − 2 ≤ 4/(2^{n−1} − 1 + (−1)^n) ≈ 2^{3−n}: it halves
+  at each level, and it is carried by a configuration (one isotropic copy ⊗ real GHZ on the other copies) on which
+  the inequality reduces to the sharp real crossed Cauchy–Schwarz inequality RCS_{n−1} (K4).
+- Any inductive proof of L_g must therefore (i) use the reality of x, y (K2), (ii) be n-dependent (K3), and
+  (iii) prove RCS_{n−1} with constant c_{n−1} = 1 − 2/(2^{n−1} + 1 − (−1)^{n−1}) or better (K4). I did not prove
+  L_g for any g > 2 at all n. The obstruction is precise: proving g*(n) > 2 at a given n needs q(S) ≥ 0 on the whole
+  zero set of L_2 (which contains the EP_n-zeros of all contractions of X), plus second-order control there.
+- "The boxes shrink to {I}": not on the thin upper side, where u_n → 2 (not 1). A thick-site λ₊ search was started
+  (`t17_thick.py`) but stopped when the coordinator redirected; whether thick λ₊(n) = g*(n) is open.
+- Merging/filtering inductions with thin generators only cannot work at all: all filtered thin weights σ_g are PSD,
+  while the merged target W ⊗ σ_{g'} is not, so the thick (W-type, EP_{n+1}) generators are unavoidable. This is N1's
+  setting, and the halving of δ_n is the quantitative form of N1's budget problem on the thin side.
+
+---------------------------------------------------------------------------------------------------------------
+
+# Part II. The minimal-counterexample route (Tomar, Theorem 6.3), d = 3, general complex rank-2 C
+
+Notation (Tomar): q_k(t,C) = Σ_J (−t)^{|J|}‖Tr_J C‖² = ⟨ψ_C|(I − tΦ)^{⊗k}|ψ_C⟩; EP_k(t) means q_k(t,·) ≥ 0 on
+rank ≤ 2; μ_k(t) = min{q_k(t,C) : rank C ≤ 2, ‖C‖_F = 1}. Theorem 6.3: given EP_{k−1}, EP_k fails iff there is a
+"critical zero": t* ∈ (0,½), C of rank 2 with q_k(t*,C) = 0, EP_k(t*), equal full local supports at every copy, and
+∂_t q_k(t,C)|_{t*} < 0.
+
+## II.1 Small proved facts about a critical zero at d = 3
+
+- **t* > 1/3** (any k). Per copy I − tΦ = (1 − 3t)I + 3t(I − ⅓Φ), and I − ⅓Φ is separable (Gurvits–Barnum,
+  ‖Ω‖²/3 = 1). So q_k(t,C) ≥ (1 − 3t)^k‖C‖² for *every* C (any rank) when t ≤ 1/3. For 1/3 ≤ t ≤ ½ the exact
+  interpolation is I − tΦ = (3 − 6t)(I − ⅓Φ) + (6t − 2)(I − ½Φ), so q_k(t,C) = Σ_T (3−6t)^{k−|T|}(6t−2)^{|T|} R_T,
+  where every R_T with T ≠ [k] is a sum of q_{|T|}(½, ·) over rank-≤2 contractions (≥ 0 by EP_{k−1}) and R_{[k]} =
+  q_k(½, C). (At k = 4 Tomar's α ≥ −0.4979 already gives t* ≥ 0.4979.)
+- **Channel form at general t** (J's Lemma 1, redone for arbitrary complex C). Peeling copy i:
+  q_k(t,C) = c₂ + c₁ + ((1 − 3t)/3)·c₀, with c₀ = q_{k−1}(t, Tr_i C), c₁ = Σ_ab q_{k−1}(t, ½(C_ab − C_ba)),
+  c₂ = Σ_ab q_{k−1}(t, S⁰_ab) (traceless-symmetric part). Proof as in J: the ab-symmetric/antisymmetric cross terms
+  cancel in Σ_ab for any C, and Σ_ab q(S⁰_ab, δ_ab T) = 0. The trace weight (1 − 3t)/3 changes sign exactly at
+  t = 1/3. With J's black-box cone (twirled rank-2 contractions, valid for complex C), the weights (1 − 3t, 1, 1) are
+  in the cone iff 1 − 3t ≥ 0: the same threshold 1/3. So the black-box channel route sees nothing above t = 1/3.
+- **Quantitative support condition** (proved). Let ‖C‖_F = 1, fix a copy i, and let ν, ν′ be the third eigenvalues
+  (trace-2 normalisation) of the copy-i reduced operators of the projectors onto ran C* and ran C. Put
+  δ = √ν + √ν′. Then, given EP_{k−1}(½),
+
+      q_k(t, C) ≥ (1 − 2t)^k (1 − δ)² − 2δ − δ².
+
+  *Proof.* Compress copy i to the top-two eigenspaces Π′ (range) and Π (co-range): C_in = (Π′⊗I)C(Π⊗I) has rank ≤ 2
+  and τ_i ≤ 2, so q_k(t, C_in) ≥ (1 − 2t)^k‖C_in‖² by Tomar (6.1). ‖C − C_in‖ ≤ ‖C((I−Π)⊗I)‖ + ‖((I−Π′)⊗I)C‖
+  ≤ √ν + √ν′, because ‖C((I−Π)⊗I)‖² ≤ ‖C‖²_op Tr(P_{ran C*}((I−Π)⊗I)) ≤ ν. Finally ‖(I − tΦ)^{⊗k}‖ ≤ 1 for
+  t ≤ ½ (eigenvalues are products of 1 and 1 − 3t ∈ [−½, 1]). ∎
+  So at a critical zero, √ν₃^{(i)} + √ν₃′^{(i)} ≳ (1 − 2t*)^k / 2 at *every* copy. Since t* ≥ 0.4979 at k = 4, this
+  margin is tiny there (≈ 1.5e−10); it is a qualitative, not a useful quantitative, exclusion.
+
+## II.2 Numerics: no full-support near-zero minimisers at k = 3, 4 (d = 3, general complex rank 2)
+
+`mc_lib.py` minimises q_k(t,C)/‖C‖²_F over C = UV† (U, V ∈ ℂ^{3^k × 2}, L-BFGS with analytic gradient) and
+reports the third local eigenvalue ν₃ of the range and co-range projectors at every copy.
+
+| run | t | local minima found (value: count) | local supports |
+|---|---|---|---|
+| k = 3, 30 starts (`mc2_k3_t045.log`) | 0.45 | 0.030250: 22, 0.0550: 2, 0.07525: 6 | ν₃ = 0 at every copy, every minimum |
+| k = 4, 30 starts (`mc2_k4_t045.log`) | 0.45 | 0.0166375: 29, 0.0505: 1 | ν₃ = 0 at every copy |
+| k = 4, 30 starts (`mc2_k4_t049.log`) | 0.49 | 0.00265302: 22, 0.0052: 2, 0.010004: 6 | ν₃ = 0 at every copy |
+
+Every local minimum found from random starts is **qubit-supported at every copy** (range and co-range); no
+full-support local minimum was found, let alone a near-zero one. The global values are exactly the product value
+below. (Numerical; random starts only.)
+
+A constrained run (`mc4.py`: minimise q_k(t,C)/‖C‖² subject to ν₃^{(l)} ≥ ε for range and co-range at every copy,
+SLSQP with analytic Jacobians) gives at k = 2, t = ½: min ≈ 0.79ε (ε = 0.02), 0.72ε (ε = 0.05), consistent with
+Tomar's Conjecture 7.1 (≥ 2^{−k}ε). The k = 3 runs are in `mc4_k3_*.log`.
+
+## II.3 The product law for the minimum (Conjecture M) — proved at k = 2
+
+**Conjecture M.** For every d, k and 0 ≤ t ≤ ½:
+
+    μ_k(t) = (1 − 2t)(1 − t)^{k−1},
+
+attained at C = Π₂ ⊗ |e⟩⟨e|^{⊗(k−1)} (Π₂ a rank-2 projector on one copy). At t = ½ this is EP_k.
+
+Numerics (`mc3.py`, `mc3_*.log`): equality to 8 digits for (d,k) = (3,2) at t ∈ {0.2, 0.34, 0.4, 0.45, 0.48,
+0.495}; (3,3) at t ≤ 0.45; (4,2) at t ≤ 0.48; (2,5) at t ≤ 0.4; **(3,4) at t = 0.4, 0.47, 0.49**. No run went
+below the product value.
+
+Why it matters for the minimal-counterexample route: a critical zero at t* < ½ is a point where M_k fails
+(μ_k(t*) = 0 < (1−2t*)(1−t*)^{k−1}). M_k is a rigid statement (the minimiser is known exactly at every t < ½), so
+its own first failure point t_M (if any) is where a *second*, non-product global minimiser appears, with value
+exactly (1−2t)(1−t)^{k−1} > 0. That is a margin-carrying version of Tomar's first zero.
+
+**Proposition M₂ (proved, every d).** μ₂(t) = (1 − 2t)(1 − t) for 0 ≤ t ≤ ½.
+
+*Proof.* q₂(t,C) − (1−2t)(1−t)‖C‖² = t·[(3 − 2t)‖C‖² − ‖Tr₁C‖² − ‖Tr₂C‖² + t|Tr C|²]. The bracket is affine in
+t, so it suffices to check t = ½ (this is EP₂, Song–Chen) and t = 0, i.e.
+
+    ‖Tr₁C‖² + ‖Tr₂C‖² ≤ 3‖C‖²   for rank C ≤ 2.
+
+Write C = Σ_{j=1,2} s_j |f_j⟩⟨a_j| (SVD, Σ s_j² = ‖C‖² = 1) and view f_j, a_j as d × d matrices F_j, A_j
+(orthonormal in Hilbert–Schmidt). Then Tr₂C = Σ_j s_j F_j A_j† = 𝔽Z with 𝔽 = [F₁ F₂], ‖Z‖_F = 1, so
+‖Tr₂C‖² ≤ λ_max(F₁F₁† + F₂F₂†) = λ_max(ρ₁), ρ₁ the copy-1 reduced operator of the projector P onto span(f₁, f₂).
+Likewise ‖Tr₁C‖² ≤ λ_max(ρ₂). Finally λ_max(ρ₁) + λ_max(ρ₂) = Tr P(|u⟩⟨u| ⊗ I + I ⊗ |w⟩⟨w|) for the top
+eigenvectors u, w, and the operator in brackets has eigenvalues 2, 1, 1, …, 0, so by Ky Fan the trace against a
+rank-2 projector is at most 2 + 1 = 3. ∎
+
+For k ≥ 3, q_k(t,C) − μ-product is a polynomial of degree k in t, so the two-endpoint argument does not apply. The
+first-order (t → 0) part of M_k is Σ_i ‖Tr_i C‖² ≤ (k+1)‖C‖² for rank 2, which reduces in the same way to
+Σ_i λ_max(Tr_i P_V) ≤ k + 1 for a plane V; I did not prove this for k ≥ 3 (conjectured; it holds at the product
+minimiser with equality).
