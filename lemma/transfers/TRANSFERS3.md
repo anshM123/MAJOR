@@ -200,7 +200,7 @@ Title and authors checked on the PDF.
 
 ---
 
-## 6. Costa Rico, "New partial trace inequalities and distillability of Werner states," LMP 115:47 (2025), arXiv:2310.05726 (v5, 21 Jul 2025)
+## 6. Costa Rico, "New partial trace inequalities and distillability of Werner states," LMP 115:47 (2025), arXiv:2310.05726 (v5)
 
 Fetched because Wu–Zou and Costa Rico–Wolf cite it as [24] and [Ric25] (see §0.1.1 and §0.1.2). Title and author checked on the PDF.
 
