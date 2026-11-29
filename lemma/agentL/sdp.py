@@ -65,25 +65,46 @@ class Problem:
         d = self.d
         return np.array([sum(Jent(r, (i, i) + o, a, b, c, e) for i in range(d)) for (r, o) in self.pairs])
 
-    def solve(self, a, b, c, e, verbose=False, solver='CLARABEL'):
-        q = cp.Variable(24); t = cp.Variable()
-        cons = [q[k] == q[INV[k]] for k in range(24) if INV[k] > k]
-        cons.append(self.Eq @ q == self.Jeq(a, b, c, e))
+    def affine(self, a, b, c, e):
+        """q = S y (symmetric), Eq S y = Jeq  ->  y = y0 + N z. Returns (q0, Nq, resid)."""
+        import scipy.linalg as sl
+        S = np.zeros((24, 0)); cols = []
+        for k in range(24):
+            if INV[k] >= k:
+                v = np.zeros(24); v[k] = 1; v[INV[k]] = 1; cols.append(v)
+        S = np.array(cols).T
+        A = self.Eq @ S; rhs = self.Jeq(a, b, c, e)
+        y0 = np.linalg.lstsq(A, rhs, rcond=None)[0]
+        resid = np.abs(A @ y0 - rhs).max()
+        N = sl.null_space(A)
+        return S @ y0, S @ N, resid
+
+    def solve(self, a, b, c, e, verbose=False, solver='CLARABEL', cap=1.0):
+        q0, Nq, resid = self.affine(a, b, c, e)
+        if resid > 1e-8:
+            return -np.inf, None, 'eq-infeasible %.2e' % resid
+        z = cp.Variable(Nq.shape[1]); t = cp.Variable()
+        q = q0 + Nq @ z
+        cons = []
         for Jb, Bb in zip(self.Jblocks(a, b, c, e), self.B1):
-            Qb = sum(q[k]*Bb[k] for k in range(24))
             n = Jb.shape[0]
+            Bq0 = np.tensordot(q0, Bb, 1); BN = np.tensordot(Nq.T, Bb, 1)
+            Qb = Bq0 + sum(z[k]*BN[k] for k in range(Nq.shape[1])) if Nq.shape[1] else Bq0
             S1 = Jb + Qb; S2 = Jb - Qb
             cons += [(S1+S1.T)/2 >> t*np.eye(n), (S2+S2.T)/2 >> 0]
         for Bb in self.B2:
-            Qb = sum(q[k]*Bb[k] for k in range(24)); n = Bb.shape[1]
+            n = Bb.shape[1]
+            Bq0 = np.tensordot(q0, Bb, 1); BN = np.tensordot(Nq.T, Bb, 1)
+            Qb = Bq0 + sum(z[k]*BN[k] for k in range(Nq.shape[1])) if Nq.shape[1] else Bq0
             cons += [(Qb+Qb.T)/2 >> t*np.eye(n)]
-        cons.append(t <= 1)
+        cons.append(t <= cap)
         pr = cp.Problem(cp.Maximize(t), cons)
         try:
             pr.solve(solver=solver, verbose=verbose)
         except Exception as ex:
             return None, None, str(ex)
-        return t.value, q.value, pr.status
+        qv = None if z.value is None else q0 + Nq @ z.value
+        return (None if t.value is None else float(t.value)), qv, pr.status
 
 def params(d, alpha, b):
     """a=c=1, solve alpha = b e/(d+e+b) for e."""
