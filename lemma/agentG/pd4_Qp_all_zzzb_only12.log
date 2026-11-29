@@ -20,3 +20,7 @@
     pd it 18  pobj +2.08820068e-04  dobj -2.69163750e-04  mu 7.0e-07  pinf 2.9e-09  dinf 3.9e-08  (250s)
     pd it 19  pobj +1.24792206e-04  dobj -7.83408607e-05  mu 2.9e-07  pinf 3.1e-10  dinf 8.8e-09  (264s)
     pd it 20  pobj +4.18922067e-05  dobj -3.70099648e-05  mu 1.1e-07  pinf 1.5e-11  dinf 3.7e-09  (277s)
+    pd it 21  pobj +1.30758137e-05  dobj -1.39862552e-05  mu 3.8e-08  pinf 7.7e-13  dinf 4.6e-09  (291s)
+    pd it 22  pobj +3.73875383e-06  dobj -6.28173352e-06  mu 1.4e-08  pinf 3.9e-14  dinf 8.2e-09  (305s)
+    pd it 23  pobj +9.47048564e-07  dobj -2.24737957e-06  mu 4.3e-09  pinf 2.9e-15  dinf 8.8e-09  (318s)
+RESULT n=4 4-replica Qp iso=False blocks=zzzb filter=only12: primal 9.47048564e-07  dual -2.24737957e-06

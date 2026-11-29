@@ -20,6 +20,12 @@ def keep(bl):
         return 0 not in bl[1]
     if filt == 'no4':
         return 4 not in bl[1]
+    if filt.startswith('o12x'):      # only {1,2}, and drop lambdas with given #(j=1) counts, e.g. o12x04
+        return set(bl[1]) <= {1, 2} and str(bl[1].count(1)) not in filt[4:]
+    if filt == 'o12sym':             # only {1,2}, only Stab-trivial (fully symmetric) GT components
+        return set(bl[1]) <= {1, 2} and all(len(sh) == 1 for sh in bl[2])
+    if filt == 'o12nosym':
+        return set(bl[1]) <= {1, 2} and not all(len(sh) == 1 for sh in bl[2])
     if filt.startswith('drop'):
         return not (set(int(c) for c in filt[4:]) & set(bl[1]))
     if filt.startswith('only'):
