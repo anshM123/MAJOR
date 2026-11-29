@@ -96,13 +96,17 @@ if __name__ == '__main__':
         else:
             base = zs[run % len(zs)]
             U0, V0 = unpackUV(base, N); s0 = np.linalg.norm(U0); t0 = np.linalg.norm(V0)
+            S = np.sqrt(s0 ** 2 + t0 ** 2)
             def Cof(y):
-                U1, V1 = unpackUV(y, N)
+                U1, V1 = unpackUV(y * S / np.linalg.norm(y), N)
                 return (U0 + eps * U1) @ (V0 + eps * V1).conj().T
             def dCof(y, HR):
-                U1, V1 = unpackUV(y, N)
+                yn = y * S / np.linalg.norm(y)
+                U1, V1 = unpackUV(yn, N)
                 gU = 2 * eps * HR @ (V0 + eps * V1); gV = 2 * eps * HR.conj().T @ (U0 + eps * U1)
-                g = np.concatenate([gU.ravel(), gV.ravel()]); return np.concatenate([g.real, g.imag])
+                g = np.concatenate([gU.ravel(), gV.ravel()]); g = np.concatenate([g.real, g.imag])
+                yh = y / np.linalg.norm(y)
+                return (S / np.linalg.norm(y)) * (g - yh * (yh @ g))
             y0 = rng.standard_normal(8 * N)
             y0 *= np.sqrt(s0 ** 2 + t0 ** 2) / np.linalg.norm(y0)
         f = lambda y: tuple(-np.array(RandGrad(y, mm, Cof, dCof), dtype=object))
