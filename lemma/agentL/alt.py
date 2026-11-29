@@ -71,11 +71,16 @@ if __name__ == '__main__':
     if k == d and seed == 0:
         JL, JM = covariant_start(-0.545)
     else:
-        G = rng.normal(size=(k*d, k*d)); JM = G@G.T + np.eye(k*d)
+        b0 = rng.uniform(-0.9, max(-0.3, alpha-0.05)); JL0, JM0 = covariant_start(b0)
+        if k > d:
+            E = np.zeros((k*d, d*d)); E[:d*d, :] = np.eye(d*d)  # embed M_d -> M_k (first d basis states)
+            JM0 = np.zeros((k*d, k*d)); JM0[:d*d, :d*d] = covariant_start(b0)[1]
+        G = rng.normal(size=(k*d, k*d)); JM = JM0 + 0.3*G@G.T/(k*d)
         JL = None
     if JL is None:
         # first solve for L given random M
         t, JL, Q, st = step(JM, 'L'); print("init L-step", t, st, flush=True)
+        if JL is None: print("init infeasible"); sys.exit()
     for it in range(iters):
         t, JM, Q, st = step(JL, 'M'); print(it, "M-step t=%s %s" % (t, st), flush=True)
         if JM is None: break
