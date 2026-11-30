@@ -1,0 +1,1 @@
+support ['0000', '0002', '0021', '1102', '1220', '2101', '2202', '2220']  torus dim 4; 15 rep1 sectors (max 1188), 15 rep2 sectors (max 1485)
