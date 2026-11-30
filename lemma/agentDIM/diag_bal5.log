@@ -1,0 +1,15 @@
+bal_n5_s2.npy ratio 0.43766867157024736
+ site 0 range marg [0.6667 0.6667 0.6667] corange marg [0.6667 0.6667 0.6667] Keff (3, 3, np.float64(-0.19999999999999996))
+ site 1 range marg [0.6667 0.6667 0.6667] corange marg [0.6667 0.6667 0.6667] Keff (3, 3, np.float64(-0.19999999999999998))
+ site 2 range marg [0.6667 0.6667 0.6667] corange marg [0.6667 0.6667 0.6667] Keff (3, 3, np.float64(-0.19999999999999984))
+ site 3 range marg [0.6667 0.6667 0.6667] corange marg [0.6667 0.6667 0.6667] Keff (3, 3, np.float64(-0.1999999999999999))
+ site 4 range marg [0.6667 0.6667 0.6667] corange marg [0.6667 0.6667 0.6667] Keff (3, 3, np.float64(-0.19999999999999984))
+ block (0, 1) range marg [0.278  0.2649 0.2605 0.2103 0.2094] Keff (dA,dB,lmin) (9, 9, np.float64(-0.20000000000000068))
+ block (1, 2) range marg [0.2752 0.2719 0.2629 0.2093 0.2074] Keff (dA,dB,lmin) (9, 9, np.float64(-0.20000000000000065))
+ EXTRACTION on (0, 1) diag weight 0.3333 diagWnorm 0.4258 q 0.4377 ET defect 0.1131
+   branch 0 1 w 0.1111 ratio 0.4947 Wnorm 0.7622 flagspec [0.3662 0.3308 0.3029 0.    ] co [0.3816 0.3111 0.3073 0.    ] dims 3 3 Kmin 0.4799 ent 1.581
+   branch 0 2 w 0.1111 ratio 0.4732 Wnorm 0.7501 flagspec [0.3662 0.3308 0.3029 0.    ] co [0.3722 0.3272 0.3006 0.    ] dims 3 3 Kmin 0.4735 ent 1.581
+   branch 1 0 w 0.1111 ratio 0.4947 Wnorm 0.7622 flagspec [0.3816 0.3111 0.3073 0.    ] co [0.3662 0.3308 0.3029 0.    ] dims 3 3 Kmin 0.4799 ent 1.578
+   branch 1 2 w 0.1111 ratio 0.4928 Wnorm 0.7611 flagspec [0.3816 0.3111 0.3073 0.    ] co [0.3722 0.3272 0.3006 0.    ] dims 3 3 Kmin 0.5404 ent 1.578
+   branch 2 0 w 0.1111 ratio 0.4732 Wnorm 0.7501 flagspec [0.3722 0.3272 0.3006 0.    ] co [0.3662 0.3308 0.3029 0.    ] dims 3 3 Kmin 0.4735 ent 1.579
+   branch 2 1 w 0.1111 ratio 0.4928 Wnorm 0.7611 flagspec [0.3722 0.3272 0.3006 0.    ] co [0.3816 0.3111 0.3073 0.    ] dims 3 3 Kmin 0.5404 ent 1.579

@@ -1,0 +1,21 @@
+bal_n4_s0.npy ratio 0.5670096747441619
+ site 0 range marg [0.6667 0.6667 0.6666] corange marg [0.6667 0.6667 0.6666] Keff (3, 3, np.float64(-0.19999999999999996))
+ site 1 range marg [0.6667 0.6667 0.6666] corange marg [0.6667 0.6667 0.6666] Keff (3, 3, np.float64(-0.20000000000000018))
+ site 2 range marg [0.6667 0.6667 0.6666] corange marg [0.6667 0.6667 0.6666] Keff (3, 3, np.float64(-0.19999999999999996))
+ site 3 range marg [0.6667 0.6667 0.6667] corange marg [0.6667 0.6667 0.6667] Keff (3, 3, np.float64(-0.20000000000000018))
+ block (0, 1) range marg [0.2797 0.2652 0.2512 0.2411 0.2164] Keff (dA,dB,lmin) (9, 9, np.float64(-0.20000000000000073))
+ block (1, 2) range marg [0.2629 0.2565 0.2507 0.2389 0.2269] Keff (dA,dB,lmin) (9, 9, np.float64(-0.2000000000000015))
+ EXTRACTION on (0, 1) diag weight 0.3333 diagWnorm 0.4613 q 0.5670 ET defect 0.1709
+   branch 0 1 w 0.1111 ratio 0.5697 Wnorm 0.8045 flagspec [0.3629 0.3218 0.3153 0.    ] co [0.3771 0.3307 0.2922 0.    ] dims 3 3 Kmin 0.4691 ent 1.582
+   branch 0 2 w 0.1111 ratio 0.6186 Wnorm 0.8295 flagspec [0.3629 0.3218 0.3153 0.    ] co [0.3668 0.3378 0.2955 0.    ] dims 3 3 Kmin 0.5329 ent 1.582
+   branch 1 0 w 0.1111 ratio 0.5697 Wnorm 0.8045 flagspec [0.3771 0.3307 0.2922 0.    ] co [0.3629 0.3218 0.3153 0.    ] dims 3 3 Kmin 0.4691 ent 1.577
+   branch 1 2 w 0.1111 ratio 0.5941 Wnorm 0.8170 flagspec [0.3771 0.3307 0.2922 0.    ] co [0.3668 0.3378 0.2955 0.    ] dims 3 3 Kmin 0.4922 ent 1.577
+   branch 2 0 w 0.1111 ratio 0.6186 Wnorm 0.8295 flagspec [0.3668 0.3378 0.2955 0.    ] co [0.3629 0.3218 0.3153 0.    ] dims 3 3 Kmin 0.5329 ent 1.579
+   branch 2 1 w 0.1111 ratio 0.5941 Wnorm 0.8170 flagspec [0.3668 0.3378 0.2955 0.    ] co [0.3771 0.3307 0.2922 0.    ] dims 3 3 Kmin 0.4922 ent 1.579
+ EXTRACTION on (2, 3) diag weight 0.3333 diagWnorm 0.4585 q 0.5670 ET defect 0.1686
+   branch 0 1 w 0.1111 ratio 0.5888 Wnorm 0.8149 flagspec [0.3647 0.3424 0.2929 0.    ] co [0.3668 0.3245 0.3087 0.    ] dims 3 3 Kmin 0.5054 ent 1.579
+   branch 0 2 w 0.1111 ratio 0.5834 Wnorm 0.8111 flagspec [0.3647 0.3424 0.2929 0.    ] co [0.3925 0.3286 0.279  0.    ] dims 3 3 Kmin 0.5488 ent 1.579
+   branch 1 0 w 0.1111 ratio 0.5888 Wnorm 0.8149 flagspec [0.3668 0.3245 0.3087 0.    ] co [0.3647 0.3424 0.2929 0.    ] dims 3 3 Kmin 0.5054 ent 1.581
+   branch 1 2 w 0.1111 ratio 0.6207 Wnorm 0.8304 flagspec [0.3668 0.3245 0.3087 0.    ] co [0.3925 0.3286 0.279  0.    ] dims 3 3 Kmin 0.5212 ent 1.581
+   branch 2 0 w 0.1111 ratio 0.5834 Wnorm 0.8111 flagspec [0.3925 0.3286 0.279  0.    ] co [0.3647 0.3424 0.2929 0.    ] dims 3 3 Kmin 0.5488 ent 1.571
+   branch 2 1 w 0.1111 ratio 0.6207 Wnorm 0.8304 flagspec [0.3925 0.3286 0.279  0.    ] co [0.3668 0.3245 0.3087 0.    ] dims 3 3 Kmin 0.5212 ent 1.571
