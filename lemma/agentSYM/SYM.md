@@ -111,7 +111,31 @@ Evidence that this is the global rank-2 minimum for n ≥ 4 [numerical]:
 
 ## 4. s = ½
 
-LOG_HALF_PLACEHOLDER
+**Full float search [numerical].** `opt_sym.py`: L-BFGS over complex rank-2 C = YZ† in End(Sym^n ℂ³), seeds as in §3.
+Best values: |min| ≤ 3e−15 for n ≤ 12, 2.6e−14 (n = 16), 1.7e−15 (n = 20), +2.7e−11 (n = 24, slow convergence to 0),
+HALF_BIG_PLACEHOLDER. Every best point is a qubit-supported zero (one-site marginal (½, ½, 0), equal singular values),
+and every best point was re-evaluated **exactly** at a nearby rational rank-2 point (factors rounded, so the rank stays 2):
+all exact values are ≥ 0 (`verify_best.log`; e.g. n = 24: +3.0e−11).
+
+**Precision [numerical].** The partial-trace sum Σ_k C(n,k)(−s)^k‖Tr_[k]C‖² loses up to n·log₁₀((1+s)/(1−s)) digits.
+Measured float64 error vs exact (`prec_test.log`): 1e−15 (n = 10), 1e−12 (20), 4e−10 (30), 1e−9 (40), 1e−4 (60), and
+useless at n = 80 (errors 1e−3 to 0.4, and overflow). Long double (`q_grad_ld`) gains three digits (2.5e−10 at n = 60,
+`prec_test2.log`). Hence float searches stop at n = 40, and everything at n ≥ 60 below is done in exact arithmetic.
+The exact route (integer coefficients in the unnormalised Dicke basis, Tr₁|d_a⟩⟨d_b| = Σ_i |d_{a−e_i}⟩⟨d_{b−e_i}|) costs
+1.5 s at n = 40 and 30 s at n = 80 for a dense C.
+
+**Exact structured searches at n = 40, 60, 80 [numerical; every value exact].** `sparse_gram.py`: exact Gram of q on
+span{|a⟩⟨b| : a ∈ S_Y, b ∈ S_Z} for Dicke supports of size 7–14, rank-2 minimisation on it, exact re-evaluation:
+- 'zero': |0^n⟩, |1^n⟩, W-type states and letter-2 leakage (n−j,0,j), (0,n−j,j), (n−2,1,1), …: **any-rank minimum −1/(2n)
+  exactly** (= γ_{n,n−1}(½)), **rank-2 minimum ≥ 0** (6.0e−19 at n = 80, approaching the zero |0^n⟩⟨0^n| ∓ |1^n⟩⟨1^n|);
+- 'spin': balanced qubit Dicke states D(n, n/2 ± 2) and their letter-2 neighbours: any-rank minimum down to −3.2e−3,
+  rank-2 minimum ≥ 0 (1.9e−23 at n = 40, 1.5e−16 at n = 80);
+- 'rand': random qutrit occupations plus one-step letter-2 shifts: everything positive.
+So on every support tested the indefiniteness is real (any rank) and the rank-2 restriction removes it.
+
+**Near |0^n⟩ (`lowexc.py`, exact).** With ≤ 3 excitations the form is positive even at any rank at s = ½ (scaled
+minimum 0.098–0.109·(½)^{n−2} for n = 12–80), and the rank-2 minimum is again λ_min(M_n)(½)^{n−2} (`lowexc_half.log`).
+The negative eigenvalues of the s = ½ form sit away from the product vector, at the balanced and two-cluster supports above.
 
 ## 5. Symmetric range with arbitrary co-range
 
@@ -125,7 +149,18 @@ n ≤ 6 (`val_symrange.log`, to 1e−12) and with UA's independent code on span{
 **Search [numerical]** (`run_symrange.py`, alternating exact eigen-steps over range plane and co-range; 10 starts for
 n ≤ 7, 6 for n = 8):
 
-SYMRANGE_PLACEHOLDER
+| n | s = 2/5: min over sym. range × all co-ranges | bosonic rank-2 min (§3) | s = ½: min |
+|---|---|---|---|
+| 3 | 0.15200 | 0.15200 | −3.0e−16 |
+| 4 | 0.099293 | 0.099293 | — |
+| 5 | 0.060480 | 0.060480 | −6.8e−16 |
+| 6 | 0.036624 | 0.036624 | −3.4e−16 |
+| 7 | 0.022111 | 0.022111 | −4.7e−16 |
+| 8 | 0.013326 | 0.013326 | −9.9e−16 |
+
+Also: for the plane span{|0^n⟩, W_n} itself the minimum over all co-ranges equals the bosonic value for n = 4, 6, 8, 9, 10
+to 9 digits (`plane_allco.log`). Starts that stay inside a letter sector (span{D(n,a), D(n,b)}) are invariant under the
+alternation and end higher (e.g. 0.0167 at n = 8), consistent with UA's 0.0165 at n = 12.
 
 So for n ≤ 8, letting the co-range be arbitrary does not lower the minimum below the bosonic one at s = 2/5, and does not
 make it negative at s = ½. **[conjecture]** For symmetric range the minimum over co-ranges is attained in the trivial
