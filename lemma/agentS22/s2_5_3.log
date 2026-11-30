@@ -1,0 +1,4 @@
+start 0: ratio 2.00000000 pen 1.1e-10 sv2/sv1 1.0000 localunion [2, 2, 2, 2, 2] prod(ranC) 0.999142 prod(ranC*) 0.999142 minsv[EF] 1.000
+start 1: ratio 2.00000000 pen 4.6e-12 sv2/sv1 1.0000 localunion [2, 2, 2, 2, 2] prod(ranC) 0.993419 prod(ranC*) 0.993419 minsv[EF] 1.000
+start 2: ratio 2.00000000 pen -1.4e-16 sv2/sv1 1.0000 localunion [3, 3, 2, 3, 2] prod(ranC) 1.000000 prod(ranC*) 0.762363 minsv[EF] 1.000
+start 3: ratio 2.00000000 pen 6.4e-11 sv2/sv1 1.0000 localunion [2, 2, 2, 2, 2] prod(ranC) 0.994185 prod(ranC*) 0.994185 minsv[EF] 1.000
