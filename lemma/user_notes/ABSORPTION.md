@@ -140,3 +140,30 @@ Assume no traces over three or more sites, e.g. a triangle-free cancellation gra
    then S₁(C) ≤ 2S − 2S_B.
    - Quantitative form, when there are no traces over four or more sites: S₁ ≤ 2S − 2S_B + ½R_bad, where R_bad is the norm of the uncovered sectors. So the endpoint holds if R_bad ≤ 4S_B, and the s = 2/5 sign holds if R_bad ≤ 4S_B + S.
 5. **Corrected target:** control the norm of the forbidden sector patterns using the shared rank-2 factorisation.
+
+# Addendum (18): simpler TF-budget counterexamples, spectral compensation, higher-click identity (taken as given)
+
+## TF-budget counterexamples
+1. **n = 2.** z = (√99|00⟩ + |22⟩)/10, a = |11⟩, C = zz† − aa†.
+   - On the slice, t = 1 and τ = 3 in both directions.
+   - S_B = 99/2500 < 2/3, while q_{2,1/2} = 99/5000 > 0.
+2. **Product-free family.** Take u = ε² and z, b, a, v built from |00⟩, |11⟩, |22⟩ (cyclic, with ε weights). Set R = zb† and T = av†/(1−2u).
+   - The singular values are distinct.
+   - S_B/t = 4u + 4u²/(1−2u)² → 0.
+
+## Spectral compensation (SC)
+- Setting: no traces over three or more sites. Let Y_i = Σ_{j∼i} (I_j/3) ⊗ Tr_ij D and L_i = ‖Y_i‖² = (4/3)Σ_j t_ij.
+- Let K_i be the top-6 Ky Fan sum of σ(Y_i)², and η_i = K_i/L_i.
+- **Theorem.** Δ ≥ Σ_i L_i/η_i. (Proof: rank D_i ≤ 6, then von Neumann's trace inequality and Cauchy–Schwarz.)
+- **Sufficient condition (SC-budget):** 2S_B + Σ_i L_i(1/η_i − 1) ≥ (4/3)t. In particular it suffices that η_i ≤ 2/3 for every i.
+- **Disjoint edges:** the endpoint holds if σ₁(E_ij)² + σ₂(E_ij)² ≤ (2/3)‖E_ij‖² for every edge, where E_ij = Tr_ij R.
+
+## Exact higher-click identity (H)
+- Let h_k = ‖P_k D‖² and D = R − T. Then P_k D = 2P_k R for k ≥ 2, and
+  **q_{n,1/2}(C) = S_B + (3/2)h₁ + ½ Σ_{k≥2} [1 − (−2)^k] h_k.**
+- The coefficients are +3/2, −3/2, +9/2, −15/2, +33/2, … . Three-click sectors therefore help positivity.
+- **(TC)**, with no four-click sectors: h₂ ≤ h₁ + 3h₃ + (2/3)S_B. The endpoint holds whenever h₃ ≥ h₂/3.
+- At s = 2/5, (TC) weakens to h₂ ≤ h₁ + 3h₃ + (2/3)S_B + S/6.
+- **Spectral version up to three clicks:** 2S_B + Σ_i L_i(1/η_i − 1) + 9h₃ ≥ 3h₂.
+
+Open: universal spectral compensation, and the full single-click endpoint.
