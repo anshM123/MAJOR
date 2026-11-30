@@ -1,0 +1,8 @@
+n=30 eps=0.1 start 0: perturbed 8.729050e-03 -> 1.80764377e-07 (998 its);  target 1.79052710e-07;  ratio 1.00955957
+n=30 eps=0.1 start 1: perturbed 8.035026e-03 -> 1.81460434e-07 (904 its);  target 1.79052710e-07;  ratio 1.01344701
+n=30 eps=0.1 start 2: perturbed 8.506742e-03 -> 1.81431385e-07 (896 its);  target 1.79052710e-07;  ratio 1.01328477
+n=30 eps=0.1 start 3: perturbed 8.928245e-03 -> 1.81014041e-07 (893 its);  target 1.79052710e-07;  ratio 1.01095393
+n=40 eps=0.1 start 0: perturbed 6.535995e-03 -> 1.11930726e-08 (263 its);  target 1.08451179e-09;  ratio 10.32083991
+n=40 eps=0.1 start 1: perturbed 6.229675e-03 -> 1.26139574e-08 (246 its);  target 1.08451179e-09;  ratio 11.63100070
+n=40 eps=0.1 start 2: perturbed 6.154706e-03 -> 1.02143569e-08 (264 its);  target 1.08451179e-09;  ratio 9.41839172
+n=40 eps=0.1 start 3: perturbed 6.597674e-03 -> 9.68478411e-09 (263 its);  target 1.08451179e-09;  ratio 8.93008650

@@ -1,0 +1,4 @@
+LD polish n=40 s=1/2 start 0: +5.993739e-08 -> +5.322860e-08 (200 its)
+LD polish n=40 s=1/2 start 1: +2.032355e-05 -> +5.591574e-08 (200 its)
+LD polish n=40 s=1/2 start 2: +4.998375e-02 -> +2.945996e-06 (200 its)
+LD polish n=40 s=1/2 start 3: +5.128249e-02 -> +3.739996e-06 (200 its)

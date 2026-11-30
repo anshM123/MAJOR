@@ -21,3 +21,7 @@ best_n24_s1o2_d3.npy: n=24 s=1/2: EXACT q/||C||^2 at rounded rank-2 point = +3.0
 best_n30_s1o2_d3.npy: n=30 s=1/2: EXACT q/||C||^2 at rounded rank-2 point = +2.858929e-09 (sign +); float at same point +2.814e-09
 best_n24_s2o5_d3.npy: n=24 s=2/5: EXACT q/||C||^2 at rounded rank-2 point = +3.831175e-06 (sign +); float at same point +3.831e-06
 best_n40_s1o2_d3.npy: n=40 s=1/2: EXACT q/||C||^2 at rounded rank-2 point = +5.993743e-08 (sign +); float at same point +6.009e-08
+best_n4_s1o2_d3.npy: n=4 s=1/2: EXACT q/||C||^2 at rounded rank-2 point = +2.086035e-18 (sign +); float at same point -1.665e-15
+best_n30_s2o5_d3.npy: n=30 s=2/5: EXACT q/||C||^2 at rounded rank-2 point = +2.333798e-07 (sign +); float at same point +2.333e-07
+best_n40_s2o5_d3.npy: n=40 s=2/5: EXACT q/||C||^2 at rounded rank-2 point = +6.198029e-08 (sign +); float at same point +6.249e-08
+bestLDpolish0_n40_s1o2_d3.npy: n=40 s=1/2: EXACT q/||C||^2 at rounded rank-2 point = +5.322861e-08 (sign +); float at same point +5.338e-08

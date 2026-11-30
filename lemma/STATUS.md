@@ -53,3 +53,29 @@ Target: q_k(½,C) = Σ_J (−½)^{|J|}‖Tr_J C‖² ≥ 0 for every rank-≤2 C
 
 ## Ready for the GT cluster
 lemma/ice/README.md has Job A (site-reduced relaxation for EP_4(3)), validated at k = 1, 2.
+
+## Update, 1 Dec 2026 (session continued)
+
+### New all-n result: the symmetric (bosonic) sector at s = 2/5
+- **Claim** (lemma/agentSYM/SYM.md; proved by the agent, not yet independently checked): q_{n,2/5}(C) ≥ 0 for every C with range and co-range in Sym^n(ℂ³), for every n and EVERY rank.
+  - Exceptions: n = 1 and n = 3, where rank ≤ 2 is needed. There the bounds are S/5 and (17/375)S.
+  - Bound: q ≥ ≈0.36·0.6^n ‖C‖².
+- **Proof idea:** decompose into SU(3) components; then γ_{n,k}(s) = B(n+1,k+2)^{−1}∫₀¹(u−s)^{n−k}u^k(1−u)^{k+1}du.
+  - A reflection lemma covers k ≥ 2.
+  - k = 0 and k = 1 are handled in closed form.
+- **s = ½:** the form is indefinite, so rank 2 is essential. No negative value up to n = 80 (float searches to 40, exact sparse searches at 40/60/80).
+- **Related results:** a reduction of symmetric range with arbitrary co-range to balanced Sym⊗Sym⊗Sym co-ranges; and the conjecture that symmetric co-ranges are worst.
+
+### Routes closed overnight (details in the agent folders)
+- **TF-budget and thick-charge** (agentTK, user): false.
+- **CP** (agentCP): false. Exact n = 3 counterexample.
+- **DCP** (agentDCP): the odd case is proved; the even case contains SC.
+- **G1 → Lemma L → U(n)** (agentG1, agentLL, agentUN): the natural induction needs C₂ = endpoint undistillability.
+- **Multi-click** (agentMC): rank-preserving lifts are impossible; exact slice statements give no bound on ℓ; robust TB_M give −σ^{M+1}.
+- **Strategy** (agentSTRAT): every convex all-n route is dead.
+- **Universal anchors at s = 2/5** (agentUA): false from n = 9 (exact at n = 12).
+- **Literature** (TRANSFERS50/51): no all-n non-convex mechanism exists for NPT states at d = 3.
+
+### Open
+- **Single-click endpoint:** the balanced, genuinely qutrit even case.
+- **All-M step:** needs a new non-convex idea.

@@ -1,0 +1,7 @@
+n=40 d=3 s=0.4 start   0 (rand  ): q/||C||^2 = +2.223996e-07  its 1200
+n=40 d=3 s=0.4 start   1 (qubit ): q/||C||^2 = +9.366867e-08  its 1200
+n=40 d=3 s=0.4 start   2 (zero  ): q/||C||^2 = +6.091115e-08  its 110
+n=40 d=3 s=0.4 start   3 (dplane): q/||C||^2 = +1.054226e-07  its 693
+BEST n=40 d=3 s=0.4: +6.091115e-08 (zero); singular values [0.70888981 0.70531924]
+   one-site marginal spectrum of (P_ran+P_co)/4: [5.00529003e-01 4.99131697e-01 3.39299973e-04]
+time 774s

@@ -21,8 +21,9 @@ in Sym^n(ℂ³), D_n = (n+1)(n+2)/2.
      SU(3) spectrum, not an anchor.
 2. **At s = ½ the bosonic form is genuinely indefinite** (γ_{n,k}(½) has sign (−1)^{n−k}; infinitely many negative
    eigenvalues), so the rank-2 condition is essential. Numerically the rank-2 minimum is **0** (qubit-supported zeros)
-   for every n tested: full float search to n = 40, exact re-evaluation of every minimiser, exact structured searches
-   at n = 60, 80 (§4). No negative value was found anywhere [numerical].
+   for every n tested: full float search to n = 40 (converged to 0 within 3e−14 for n ≤ 20; for n = 24–40 the search
+   stalls at +3e−11 … +6e−8 because of float noise, never below 0), exact re-evaluation of every minimiser, exact
+   structured searches at n = 40, 60, 80 (§4). No negative value was found anywhere [numerical].
 3. **Rank-2 minimiser at s = 2/5 [numerical, value exact]:** for every n ≥ 4 the minimiser lives in
    End(span{|0^n⟩, W_n}) (one-site marginal (1 − 1/2n, 1/2n, 0), unequal singular values ≈ 0.96 : 0.28), and
 
@@ -30,7 +31,8 @@ in Sym^n(ℂ³), D_n = (n+1)(n+2)/2.
        M_n = [[(1−s)², −s(1−s)], [−s(1−s), ((1−s)² + (n−1)(1+s²))/n]],
 
    → (1 − s + s² − s√(1 + (1−s)²))·(1−s)^{n−2} = 0.29352·0.6^{n−2} [the formula is proved for the family; that it is the
-   global rank-2 minimum is numerical: float search n ≤ 40 with exact re-check, exact low-excitation search to n = 200].
+   global rank-2 minimum is numerical: float search n ≤ 24 with exact re-check, perturbation test at n = 30, 40, exact
+   low-excitation search at n = 12–200].
    n = 2, 3 are exceptions (0.2 and 0.152, equal singular values, marginal (½, ½, 0)).
 4. **Letter sectors [proved, trivial]:** range over letters {0,1} and co-range over {1,2} (symmetric or not) gives
    q ≥ (1 − s)^n ‖C‖² for every rank, since on Hom(span{1,2}, span{0,1}) the one-site form is diag(1, 1, 1 − s, 1) ⪰ 0.
@@ -44,7 +46,36 @@ in Sym^n(ℂ³), D_n = (n+1)(n+2)/2.
 
 ## 1. Table: min q/‖C‖² over rank-2 bosonic C
 
-TABLE_PLACEHOLDER
+Columns: **search** = best of the float L-BFGS search (number of starts), re-evaluated exactly at a rational rank-2 point;
+**family** = exact value of the span{|0^n⟩, W_n} family, λ_min(M_n)(1−s)^{n−2}; **g_n** = min_k γ_{n,k}(2/5), the proved
+all-rank lower bound; **exact L-exc.** = exact rank-2 minimum over the ≤ 3- or ≤ 4-excitation subspace (`lowexc.py`).
+At s = ½ the minimum is 0 (qubit zeros); the column gives the search value (float noise ~1e−15 for n ≤ 20).
+
+| n | s = 2/5 search (starts) | s = 2/5 family | s = 2/5 exact L-exc. | g_n (all ranks) | s = ½ search (starts) |
+|---|---|---|---|---|---|
+| 2 | 0.20000 (28) | (0.2476; not min) | — | 0 | −1.4e−15 → exact +3.9e−18 (28) |
+| 3 | 0.15200 (28) | (0.1607; not min) | — | −0.04 (rank ≤ 2: ≥ 17/375) | +3.9e−16 (28) |
+| 4 | 0.099293 (14) | 0.099293 | — | 0.0200 | −2.6e−15 → exact +2.1e−18 (28) |
+| 5 | 0.060480 (28) | 0.060480 | — | 9.6e−4 | +2.3e−15 (28) |
+| 6 | 0.036624 (28) | 0.036624 | — | 0.01216 | −1.9e−15 (28) |
+| 8 | 0.013326 (28) | 0.013326 | — | 5.42e−3 | +1.4e−15 (28) |
+| 10 | 4.8261e−3 (28) | 4.8261e−3 | — | 2.15e−3 | −1.1e−15 (28) |
+| 12 | 1.7441e−3 (28) | 1.7441e−3 | 1.7441e−3 | 8.10e−4 | +1.1e−14 (28) |
+| 16 | 2.2708e−4 (28) | 2.2708e−4 | — | 1.05e−4 | −2.6e−14 (28) |
+| 20 | 2.9509e−5 (28) | 2.9509e−5 | 2.9509e−5 | 1.33e−5 | −1.7e−15 (28) |
+| 24 | 3.8312e−6 (7) | 3.8311e−6 | — | 1.71e−6 | +2.7e−11 (20) |
+| 30 | 2.33e−7 (4, not converged) | 1.7905e−7 | 1.7905e−7 | 7.96e−8 | +2.8e−9 (12) |
+| 40 | 6.1e−8 (4, float stalls) | 1.0845e−9 | 1.0845e−9 | 4.81e−10 | +6.0e−8 (8, float stalls); long-double polish +5.3e−8 (4, exact ✓) |
+| 60 | — | 3.9718e−14 | — | 1.76e−14 | exact structured: ≥ +7.0e−18 |
+| 80 | — | 1.4534e−18 | 1.4534e−18 | 6.43e−19 | exact structured: ≥ +6.0e−19 |
+| 200 | — | 0.29324·0.6^198 | same | > 0 | — |
+
+Every search value was re-evaluated exactly and is ≥ 0 (`verify_best.log`). Negative float values (≈ −1e−15) are float
+noise: the exact values at the same (rounded, still rank-2) points are positive. At n ≥ 30 the float64 search no longer
+converges at s = 2/5 (noise 1e−11–1e−9 against values 1e−7–1e−9); there the exact low-excitation search and the local
+test below carry the evidence. Local test (`local_test.py`, `local_test.log`): from the family optimum plus a random qutrit
+perturbation of relative size 0.1 in all of (Y, Z) (q jumps to ≈ 8e−3), L-BFGS returns to 1.010–1.013× the family value at
+n = 30 (4 starts) and stalls at 9–12× it at n = 40 (float noise); no start goes below the family value.
 
 ## 2. The moment form of the bosonic spectrum and positivity at s = 2/5
 
@@ -91,7 +122,7 @@ At s = 2/5, s/(1−2s) = 2: every k ≥ 2 is covered.
 ### 2.4 Other s [proved for k ≥ s/(1−2s); exact scan otherwise]
 For every s < ½ only the finitely many columns k < s/(1−2s) can be negative, and each only for finitely many odd m
 (the mass of U − s near u = 1 wins: ((1−s)/s)^m/m → ∞). Exact scan to n = 120: last negative entry at n = 15 for s = 9/20,
-at n = 9 for s = 3/7, at n = 3 for s = 2/5; none for d = 2 at any s ≤ ½. At s = ½ the threshold s/(1−2s) is infinite
+at n = 9 for s = 3/7, at n = 3 for s = 2/5; none for d = 2 (proved: there the one-site form P₀ + (1−2s)P_I is ⪰ 0). At s = ½ the threshold s/(1−2s) is infinite
 and γ_{n,k}(½) alternates in sign: this is exactly why the s = ½ bosonic problem needs the rank and s < ½ does not
 (for n ≥ n₀(s)).
 
@@ -113,7 +144,9 @@ Evidence that this is the global rank-2 minimum for n ≥ 4 [numerical]:
 
 **Full float search [numerical].** `opt_sym.py`: L-BFGS over complex rank-2 C = YZ† in End(Sym^n ℂ³), seeds as in §3.
 Best values: |min| ≤ 3e−15 for n ≤ 12, 2.6e−14 (n = 16), 1.7e−15 (n = 20), +2.7e−11 (n = 24, slow convergence to 0),
-HALF_BIG_PLACEHOLDER. Every best point is a qubit-supported zero (one-site marginal (½, ½, 0), equal singular values),
++2.8e−9 (n = 30), +6.0e−8 (n = 40; float noise ≈ 1e−9 makes L-BFGS stall; 200 long-double
+iterations from 4 starts reach +5.3e−8, still positive). For n ≤ 30 every best point is (close to) a qubit-supported zero
+(one-site marginal (½, ½, 0), equal singular values); the stalled n = 40 point still has 3.5% third-letter weight,
 and every best point was re-evaluated **exactly** at a nearby rational rank-2 point (factors rounded, so the rank stays 2):
 all exact values are ≥ 0 (`verify_best.log`; e.g. n = 24: +3.0e−11).
 
@@ -152,7 +185,7 @@ n ≤ 7, 6 for n = 8):
 | n | s = 2/5: min over sym. range × all co-ranges | bosonic rank-2 min (§3) | s = ½: min |
 |---|---|---|---|
 | 3 | 0.15200 | 0.15200 | −3.0e−16 |
-| 4 | 0.099293 | 0.099293 | — |
+| 4 | 0.099293 | 0.099293 | −1.9e−16 |
 | 5 | 0.060480 | 0.060480 | −6.8e−16 |
 | 6 | 0.036624 | 0.036624 | −3.4e−16 |
 | 7 | 0.022111 | 0.022111 | −4.7e−16 |
@@ -176,8 +209,9 @@ S_n-isotypic component (symmetric co-range); then §2 would give EP at s = 2/5 f
 - At s = ½ the rank condition is essential (indefinite spectrum); the zeros are qubit-supported and the evidence
   (n ≤ 40 full search, exact structured searches to n = 80) is that 0 is the minimum.
 - Next steps: (i) prove the conjecture of §5 (G_λ ⪰ min G_(n)?) — it would extend §2 to symmetric range with arbitrary
-  co-range; (ii) at s = ½, analyse the one-leakage model of bosonic-sector-notes §4 (2×2 Sym^N(B_T) blocks; only N = 1 is
-  indefinite) with the rank-2 constraint.
+  co-range; (ii) at s = ½, analyse the one-leakage model of bosonic-sector-notes §4 with the rank-2 constraint: in the
+  blocks span{f^N, f^{N−1}g} of Sym^N(B_T) at s = ½ only N = 1 is indefinite (direct computation, B_ff = 0), so the rank
+  condition has to control a single 2×2 interference per spectator configuration.
 
 ## 7. Files (all in `lemma/agentSYM/`)
 - `sym_core.py`: bases, bosonic annihilators, float/long-double q and gradient, exact integer route (unnormalised Dicke
@@ -187,6 +221,9 @@ S_n-isotypic component (symmetric co-range); then §2 would give EP at s = 2/5 f
 - `opt_sym.py`, `run_big.sh`, logs `opt_small.log`, `opt_mid.log`, `opt_n*_s*.log`; minimisers `best_n*_s*_d3.npy`;
   `verify_best.py` (+ `.log`): exact rank-2-preserving re-evaluation.
 - `lowexc.py` (+ `lowexc*.log`): exact L-excitation analysis, any n.
-- `sparse_gram.py`, `sparse_exact.py` (+ logs): exact Dicke-sparse searches at n = 40–80.
-- `symrange.py`, `val_symrange.py`, `run_symrange.py`, `ua_plane12.py` (+ logs): §5.
+- `sparse_gram.py`, `run_sparse.sh` (+ `sparse_gram_half.log`, `sparse_gram_25.log`): exact Dicke-sparse searches at
+  n = 40–80. `sparse_exact.py`: an earlier Nelder–Mead variant (superseded, no results used).
+- `local_test.py` (+ `local_test.log`), `polish_ld.py` (+ `polish_ld.log`, `bestLDpolish*.npy`): §1 local test, n = 40
+  long-double polish.
+- `symrange.py`, `val_symrange.py`, `run_symrange.py`, `run_sr.sh`, `ua_plane12.py`, `plane_allco.py` (+ logs): §5.
 - `ua_copy/`: unmodified copies of the UA scripts.
