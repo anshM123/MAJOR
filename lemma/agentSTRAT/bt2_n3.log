@@ -14,3 +14,7 @@ n=3 L2+pptA max P1 on V1 = 0.78380 (optimal) 27s
 n=3 L2+pptA min r_2/5 on V1 = 0.05945 (optimal)
 n=3 L2+pptA min r_2/5 on V2 = -0.06661 (optimal)
 n=3 L2+pptA min r_1/2 (all) = -0.28284 (optimal)
+n=3 L2+ppt max P1 on V1 = 0.67748 (optimal) 39s
+n=3 L2+ppt min r_2/5 on V1 = 0.18702 (optimal)
+n=3 L2+ppt min r_2/5 on V2 = 0.08929 (optimal)
+n=3 L2+ppt min r_1/2 (all) = -0.07000 (optimal)
