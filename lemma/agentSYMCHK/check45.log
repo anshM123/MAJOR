@@ -11,3 +11,5 @@ n=2 D=6 min eig (any rank) = -0.000000
    rank<=5: min q/||C||^2 = -0.000000
    rank<=6: min q/||C||^2 = 0.000000
 n=3 D=10 min eig (any rank) = -0.040000
+   rank<=1: min q/||C||^2 = 0.216000
+   rank<=2: min q/||C||^2 = 0.152000
