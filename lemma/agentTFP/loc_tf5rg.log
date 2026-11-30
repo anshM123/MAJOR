@@ -1,0 +1,8 @@
+[tf n=5 seed=1200 st=0 orth=True gap=0.5] pen 3.1e-04 ov 2.3e-08 s2/s1 0.5003 | (S1-2NR)/NR -1.307e+00  SB/NR 0.32403 t/NR 0.01912 H1/NR 0.22822 H2/NR 0.00850 (H2-H1)/NR -0.2197  q25/C2 +0.7229
+  NR 8.394030 pen 2.9e-04 tri 4.0e-05 | S1-2NR -1.307e+00 q12/NR +6.5362e-01 q25/C2 +0.7229 SB/NR 0.32399 h/NR [0.76325 0.22829 0.00846 0.      0.      0.     ]
+  TC margin h1+3h3+(2/3)SB-h2 = +4.3583e-01   per-vertex m_i/NR [0.1728 0.1424 0.1208 0.1219 0.1016]
+  eta [0.9859 0.975  0.9672 0.9901 0.9791]  SC-budget margin/NR +0.6236  even-hypergraph |E|=15 chi_f=5.000  s=[2.5911 1.2963]
+[tf n=5 seed=1201 st=0 orth=True gap=0.5] pen 1.2e-04 ov 8.0e-07 s2/s1 0.5000 | (S1-2NR)/NR -1.262e+00  SB/NR 0.27188 t/NR 0.01660 H1/NR 0.24687 H2/NR 0.00738 (H2-H1)/NR -0.2395  q25/C2 +0.7049
+  NR 3.354071 pen 1.1e-04 tri 2.2e-05 | S1-2NR -1.262e+00 q12/NR +6.3112e-01 q25/C2 +0.7049 SB/NR 0.27186 h/NR [0.74573 0.2469  0.00736 0.      0.      0.     ]
+  TC margin h1+3h3+(2/3)SB-h2 = +4.2078e-01   per-vertex m_i/NR [0.1224 0.1126 0.1111 0.1756 0.197 ]
+  eta [0.9987 0.9987 0.9987 0.9989 0.9983]  SC-budget margin/NR +0.5217  even-hypergraph |E|=15 chi_f=5.000  s=[1.6381 0.819 ]

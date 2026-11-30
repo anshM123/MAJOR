@@ -1,3 +1,8 @@
 [h n=4 seed=13 st=0 orth=True gap=None] pen 3.0e-06 ov 3.6e-08 s2/s1 0.0021 | (S1-2NR)/NR -1.803e+00  SB/NR 0.80295 t/NR 0.00000 H1/NR 0.06567 H2/NR 0.00000 (H2-H1)/NR -0.0657  q25/C2 +0.9212
 [h n=4 seed=13 st=1 orth=True gap=None] pen 2.3e-06 ov 2.4e-09 s2/s1 397.9272 | (S1-2NR)/NR -1.812e+00  SB/NR 0.81231 t/NR 0.00000 H1/NR 0.06254 H2/NR 0.00000 (H2-H1)/NR -0.0625  q25/C2 +0.9249
 [h n=4 seed=13 st=2 orth=True gap=None] pen 1.1e-05 ov 9.4e-09 s2/s1 0.0150 | (S1-2NR)/NR -1.826e+00  SB/NR 0.82719 t/NR 0.00008 H1/NR 0.05720 H2/NR 0.00004 (H2-H1)/NR -0.0572  q25/C2 +0.9303
+[h n=4 seed=13 st=3 orth=True gap=None] pen 4.5e-06 ov 5.2e-09 s2/s1 0.0048 | (S1-2NR)/NR -1.906e+00  SB/NR 0.90577 t/NR 0.00001 H1/NR 0.03140 H2/NR 0.00000 (H2-H1)/NR -0.0314  q25/C2 +0.9623
+[h n=4 seed=13 st=4 orth=True gap=None] pen 2.7e-06 ov 3.3e-08 s2/s1 0.0068 | (S1-2NR)/NR -1.963e+00  SB/NR 0.96292 t/NR 0.00001 H1/NR 0.01229 H2/NR 0.00001 (H2-H1)/NR -0.0123  q25/C2 +0.9851
+[h n=4 seed=13 st=5 orth=True gap=None] pen 9.8e-07 ov 7.4e-10 s2/s1 0.0033 | (S1-2NR)/NR -1.772e+00  SB/NR 0.77252 t/NR 0.00000 H1/NR 0.07576 H2/NR 0.00000 (H2-H1)/NR -0.0758  q25/C2 +0.9089
+[h n=4 seed=13 st=6 orth=True gap=None] pen 6.8e-06 ov 1.6e-07 s2/s1 222.4353 | (S1-2NR)/NR -1.752e+00  SB/NR 0.75249 t/NR 0.00001 H1/NR 0.08243 H2/NR 0.00001 (H2-H1)/NR -0.0824  q25/C2 +0.9009
+[h n=4 seed=13 st=7 orth=True gap=None] pen 2.7e-07 ov 7.6e-11 s2/s1 4.1371 | (S1-2NR)/NR -1.829e+00  SB/NR 0.89793 t/NR 0.00424 H1/NR 0.01278 H2/NR 0.00188 (H2-H1)/NR -0.0109  q25/C2 +0.9314

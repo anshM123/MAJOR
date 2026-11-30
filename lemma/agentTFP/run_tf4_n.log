@@ -2,3 +2,4 @@
 [tf n=4 seed=12 st=1 orth=False gap=None] pen 1.7e-05 ov 1.0e-01 s2/s1 1.0640 | (S1-2NR)/NR -1.503e-01  SB/NR 0.03827 t/NR 0.06902 H1/NR 0.05527 H2/NR 0.03067 (H2-H1)/NR -0.0246  q25/C2 +0.2675
 [tf n=4 seed=12 st=2 orth=False gap=None] pen 1.1e-06 ov 8.5e-03 s2/s1 1.0467 | (S1-2NR)/NR -2.707e-01  SB/NR 0.02810 t/NR 0.19422 H1/NR 0.15781 H2/NR 0.08632 (H2-H1)/NR -0.0715  q25/C2 +0.3078
 [tf n=4 seed=12 st=3 orth=False gap=None] pen 1.1e-06 ov 2.9e-04 s2/s1 0.9949 | (S1-2NR)/NR -2.811e-02  SB/NR 0.00406 t/NR 0.25783 H1/NR 0.12125 H2/NR 0.11459 (H2-H1)/NR -0.0067  q25/C2 +0.2113
+[tf n=4 seed=12 st=4 orth=False gap=None] pen 1.5e-07 ov 5.1e-03 s2/s1 1.0027 | (S1-2NR)/NR -9.981e-03  SB/NR 0.00339 t/NR 0.25756 H1/NR 0.11554 H2/NR 0.11447 (H2-H1)/NR -0.0011  q25/C2 +0.2020

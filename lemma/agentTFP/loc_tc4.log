@@ -1,0 +1,16 @@
+[tf n=4 seed=500 st=0 orth=True gap=None] pen 7.8e-07 ov 2.9e-09 s2/s1 189.4417 | (S1-2NR)/NR -1.214e+00  SB/NR 0.21429 t/NR 0.00001 H1/NR 0.26181 H2/NR 0.00000 (H2-H1)/NR -0.2618  q25/C2 +0.6856
+  NR 1.911873 pen 7.7e-07 tri 1.1e-06 | S1-2NR -1.214e+00 q12/NR +6.0700e-01 q25/C2 +0.6856 SB/NR 0.21429 h/NR [0.73818 0.26181 0.      0.      0.     ]
+  TC margin h1+3h3+(2/3)SB-h2 = +4.0467e-01   per-vertex m_i/NR [0.2345 0.2124 0.1906 0.1479]
+  eta [0.9268 0.8882 0.9285 0.9011]  SC-budget margin/NR +0.4286  even-hypergraph |E|=6 chi_f=4.000  s=[1.3827 0.0073]
+[tf n=4 seed=501 st=0 orth=True gap=None] pen 2.3e-06 ov 1.5e-07 s2/s1 0.0025 | (S1-2NR)/NR -1.264e+00  SB/NR 0.26364 t/NR 0.00000 H1/NR 0.24553 H2/NR 0.00000 (H2-H1)/NR -0.2455  q25/C2 +0.7055
+  NR 1.994340 pen 2.3e-06 tri 9.3e-07 | S1-2NR -1.264e+00 q12/NR +6.3193e-01 q25/C2 +0.7055 SB/NR 0.26364 h/NR [0.75447 0.24553 0.      0.      0.     ]
+  TC margin h1+3h3+(2/3)SB-h2 = +4.2129e-01   per-vertex m_i/NR [0.2033 0.1248 0.2149 0.1937]
+  eta [0.7795 0.8152 0.7819 0.7755]  SC-budget margin/NR +0.5273  even-hypergraph |E|=6 chi_f=4.000  s=[1.4122 0.0035]
+[tf n=4 seed=502 st=0 orth=True gap=None] pen 2.8e-07 ov 6.9e-11 s2/s1 0.0025 | (S1-2NR)/NR -1.013e+00  SB/NR 0.01329 t/NR 0.00000 H1/NR 0.32885 H2/NR 0.00000 (H2-H1)/NR -0.3289  q25/C2 +0.6053
+  NR 2.003652 pen 2.8e-07 tri 4.3e-07 | S1-2NR -1.013e+00 q12/NR +5.0657e-01 q25/C2 +0.6053 SB/NR 0.01329 h/NR [0.67115 0.32885 0.      0.      0.     ]
+  TC margin h1+3h3+(2/3)SB-h2 = +3.3771e-01   per-vertex m_i/NR [0.5286 0.0075 0.3072 0.1432]
+  eta [0.911  0.8296 0.9156 0.9   ]  SC-budget margin/NR +0.0266  even-hypergraph |E|=6 chi_f=4.000  s=[1.4155 0.0036]
+[tf n=4 seed=503 st=0 orth=True gap=None] pen 3.2e-06 ov 2.3e-07 s2/s1 0.0038 | (S1-2NR)/NR -1.318e+00  SB/NR 0.31779 t/NR 0.00001 H1/NR 0.22744 H2/NR 0.00000 (H2-H1)/NR -0.2274  q25/C2 +0.7272
+  NR 2.041009 pen 3.2e-06 tri 2.5e-06 | S1-2NR -1.318e+00 q12/NR +6.5895e-01 q25/C2 +0.7272 SB/NR 0.31779 h/NR [0.77255 0.22744 0.      0.      0.     ]
+  TC margin h1+3h3+(2/3)SB-h2 = +4.3930e-01   per-vertex m_i/NR [0.1358 0.3376 0.0861 0.1227]
+  eta [0.79   0.7786 0.8113 0.7742]  SC-budget margin/NR +0.6356  even-hypergraph |E|=6 chi_f=4.000  s=[1.4286 0.0054]

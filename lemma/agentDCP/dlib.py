@@ -1,6 +1,7 @@
 # DCP library (agentDCP). Sector tools + DCP 2x2 block.
 import torch, itertools, numpy as np
 from cplib import *
+torch.set_num_threads(1)
 def site_apply(C,n,ops):
     """ops[i] in {'P','Q'}: P = trace direction Tr(c)I/3, Q = 1-P, applied at site i of operator C (3^n x 3^n)."""
     T=C.reshape((3,)*(2*n))
@@ -31,3 +32,34 @@ def dcp_stats(C,n):
     S=(s**2).sum(); Ct=C.reshape((3,)*(2*n))
     sl=max(((ptrace(Ct,J,n).abs()**2).sum()/S).item() for r in range(2,n+1) for J in itertools.combinations(range(n),r)) if n>=2 else 0
     return dict(s=s.tolist(),ratio=(s[1]/s[0]).item(),slice=sl,M=M,eig=e.tolist(),detn=(torch.linalg.det(M).real/(torch.trace(M).real/2)**2).item())
+def sector_coords_high(C,n):
+    """independent complex coordinates of all sector components C_K, |K|>=2 (vanish iff C on slice)."""
+    Ct=C.reshape((3,)*(2*n)); out=[]
+    mask1=torch.ones(3,3,dtype=torch.bool); mask1[2,2]=False
+    for r in range(2,n+1):
+        for K in itertools.combinations(range(n),r):
+            T=ptrace(Ct,K,n); m=n-r
+            if m==0: out.append(T.reshape(1)); continue
+            for i in range(m):
+                tr=torch.diagonal(T,dim1=i,dim2=m+i).sum(-1)
+                Pt=torch.movedim(torch.einsum('...,ab->...ab',tr,torch.eye(3,dtype=T.dtype))/3,(-2,-1),(i,m+i))
+                T=T-Pt
+            # permute to (a1,b1,a2,b2,...) and mask
+            perm=[k for i in range(m) for k in (i,m+i)]
+            T=T.permute(perm).reshape((9,)*m)
+            mk=mask1.reshape(9)
+            for i in range(m): T=T.index_select(i,mk.nonzero().squeeze(1))
+            out.append(T.reshape(-1))
+    return torch.cat(out)
+def sector_data(C,n):
+    """h_k(D1), g_k(D2), m1 = <P1 D1,P1 D2>, H1 = sum_{k>=2}(1-(-2)^k)h_k, MA = Gram of 2||Z||^2-3||P1 Z||^2 on span{D1,D2}."""
+    x,y,s=svdframe(C); rho=(s[1]/s[0]).item()
+    D1=torch.outer(x[:,0],y[:,0].conj()); D2=torch.outer(x[:,1],y[:,1].conj())
+    S1s=sectors(D1,n); S2s=sectors(D2,n)
+    h=[0.]*(n+1); g=[0.]*(n+1); m=[0j]*(n+1)
+    for K in S1s:
+        k=len(K); h[k]+=(S1s[K].abs()**2).sum().item(); g[k]+=(S2s[K].abs()**2).sum().item(); m[k]+=complex(torch.vdot(S1s[K].reshape(-1),S2s[K].reshape(-1)))
+    H1=sum((1-(-2)**k)*h[k] for k in range(2,n+1)); H2=sum((1-(-2)**k)*g[k] for k in range(2,n+1))
+    MA=np.array([[2-3*h[1],-3*m[1]],[-3*np.conj(m[1]),2-3*g[1]]])
+    P1g=np.array([[h[1],m[1]],[np.conj(m[1]),g[1]]])
+    return dict(rho=rho,h=h,g=g,m=m,H1=H1,H2=H2,MA=MA,eigMA=np.linalg.eigvalsh(MA),FO1=np.linalg.eigvalsh(P1g)[-1])

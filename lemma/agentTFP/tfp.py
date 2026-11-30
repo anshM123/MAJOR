@@ -10,6 +10,8 @@ usage: python tfp.py n mode nstart seed [orth 0/1] [gap]
 import sys, torch, itertools, numpy as np
 torch.set_default_dtype(torch.float64); torch.set_num_threads(1)
 CD = torch.complex128
+import os
+CLASS = os.environ.get('TFCLASS', 'tf')
 
 
 def trJ(x, y, J, n):
@@ -34,8 +36,13 @@ def quantities(z, b, a, v, n, full=True):
     pairs = list(itertools.combinations(range(n), 2))
     trip = list(itertools.combinations(range(n), 3))
     NR = n2(z) * n2(b) + n2(a) * n2(v)
-    pen2 = sum(n2(trJ(z, b, J, n) + trJ(a, v, J, n)) for J in pairs)
-    pen3 = sum(n2(trJ(z, b, J, n)) + n2(trJ(a, v, J, n)) for J in trip)
+    if CLASS == 'tc':   # TC class: C on slice (pairs, triples cancel), no traces of R,T over >=4 sites
+        quad = list(itertools.combinations(range(n), 4))
+        pen2 = sum(n2(trJ(z, b, J, n) + trJ(a, v, J, n)) for J in pairs + trip)
+        pen3 = sum(n2(trJ(z, b, J, n)) + n2(trJ(a, v, J, n)) for J in quad)
+    else:
+        pen2 = sum(n2(trJ(z, b, J, n) + trJ(a, v, J, n)) for J in pairs)
+        pen3 = sum(n2(trJ(z, b, J, n)) + n2(trJ(a, v, J, n)) for J in trip)
     out = dict(NR=NR, pen=(pen2 + pen3) / NR)
     if not full:
         return out
@@ -50,7 +57,8 @@ def quantities(z, b, a, v, n, full=True):
     H2 = 4 * t / 9
     H1 = Dl / 3 - 2 * H2
     m0 = n2(trJ(z, b, (0,), n) - trJ(a, v, (0,), n)) - sum(n2(trJ(z, b, (0, j), n)) + n2(trJ(a, v, (0, j), n)) for j in range(1, n))
-    out.update(m0=m0, S1=S1, Delta=Dl, r1=r1, r2=r2, t=t, SB=SB, H1=H1, H2=H2, C2=C2,
+    h3 = sum(n2(trJ(z, b, J, n) - trJ(a, v, J, n)) for J in trip) / 27
+    out.update(h3=h3, m0=m0, S1=S1, Delta=Dl, r1=r1, r2=r2, t=t, SB=SB, H1=H1, H2=H2, C2=C2,
                ov=torch.abs(torch.vdot(z, a)) ** 2 / (n2(z) * n2(a)) + torch.abs(torch.vdot(b, v)) ** 2 / (n2(b) * n2(v)),
                s1=torch.sqrt(n2(z) * n2(b)), s2=torch.sqrt(n2(a) * n2(v)))
     return out
@@ -64,6 +72,8 @@ def objective(q, mode):
     if mode == 'q25': return (0.4 * q['S1'] - q['C2']) / q['C2']          # q_{2/5} >= 0 says <= 0
     if mode == 'v0': return -q['m0'] / NR                                # per-vertex m_0 >= 0 ?
     if mode == 'v2': return (-q['m0'] - 2 * q['SB']) / NR                 # per-vertex m_0 >= -2 S_B ?
+    if mode == 'tch3': return (q['S1'] - 2 * NR) / NR - 1e3 * torch.relu(float(os.environ.get('H3MIN', '0.03')) - q['h3'] / NR) ** 2
+    if mode == 'vk': return (-q['m0'] - float(os.environ.get('KAPPA', '0.5')) * q['SB']) / NR   # m_0 >= -kappa S_B ?
     if mode == 'sb': return (q['H2'] - q['H1']) / NR - 10 * q['SB'] / NR
     raise ValueError(mode)
 
