@@ -63,3 +63,19 @@ def sector_data(C,n):
     MA=np.array([[2-3*h[1],-3*m[1]],[-3*np.conj(m[1]),2-3*g[1]]])
     P1g=np.array([[h[1],m[1]],[np.conj(m[1]),g[1]]])
     return dict(rho=rho,h=h,g=g,m=m,H1=H1,H2=H2,MA=MA,eigMA=np.linalg.eigvalsh(MA),FO1=np.linalg.eigvalsh(P1g)[-1])
+from math import comb
+def sector_weights(X,Y,n):
+    """w_k = sum_{|K|=k} ||(XY^dag)_K||^2, differentiable, via all partial-trace norms."""
+    T=[sum(fK(X,Y,n,J) for J in itertools.combinations(range(n),j)) for j in range(n+1)]
+    return [sum((-1)**(k-j)*comb(k,j)*T[k]/3**k for k in range(j,n+1)) for j in range(n+1)]
+def pencil_data(x,y,n):
+    """differentiable: h (sector weights of D1), g (of D2), m1 = <P1D1,P1D2>, H1."""
+    h=sector_weights(x[:,:1],y[:,:1],n); g=sector_weights(x[:,1:],y[:,1:],n)
+    Xp=torch.cat([x[:,:1],x[:,1:]],1)
+    wp=sector_weights(x,y,n)[1]                       # ||P1(D1+D2)||^2
+    wm=sector_weights(x*torch.tensor([1,-1],dtype=CD),y,n)[1]
+    wi=sector_weights(x*torch.tensor([1,1j],dtype=CD),y,n)[1]   # D1 + i D2
+    wmi=sector_weights(x*torch.tensor([1,-1j],dtype=CD),y,n)[1]
+    m1=((wp-wm)+1j*(wmi-wi))/4   # <P1D1,P1D2> with <A,B>=Tr A^dag B ... sign conv checked numerically
+    H1=sum((1-(-2)**k)*h[k] for k in range(2,n+1))
+    return h,g,m1,H1

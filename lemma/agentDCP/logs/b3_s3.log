@@ -1,0 +1,5 @@
+0 absg ABS sec1 (n4) rho 1.0000 slice/s2^2 1.2e-13 eig/tr 0.000066 0.999934 gamma -1.00000+0.00000i |g| 1.00000 beta 0.00013 0.00013 S1/S 1.99987 H1 -0.1671 lmaxP1 0.6666 (21s)
+1 absg ABS sec1 (n4) rho 1.0000 slice/s2^2 3.9e-14 eig/tr 0.000000 1.000000 gamma -1.00000-0.00000i |g| 1.00000 beta 0.00000 0.00000 S1/S 2.00000 H1 -0.1689 lmaxP1 0.6667 (41s)
+0 absg K4 base rho 1.0000 slice/s2^2 1.9e-14 eig/tr -0.000000 1.000000 gamma -1.00000-0.00000i |g| 1.00000 beta 0.00000 0.00000 S1/S 2.00000 H1 -0.2467 lmaxP1 0.6667 (27s)
+1 absg K4 base rho 1.0000 slice/s2^2 1.1e-15 eig/tr 0.000000 1.000000 gamma -1.00000-0.00000i |g| 1.00000 beta 0.00000 0.00000 S1/S 2.00000 H1 -0.2205 lmaxP1 0.6667 (17s)
+0 absg F3 saturated rho 1.0000 slice/s2^2 6.8e-11 eig/tr 0.000432 0.999568 gamma 0.99915+0.00001i |g| 0.99915 beta 0.00001 0.00001 S1/S 0.00084 H1 +0.2328 lmaxP1 0.5112 (98s)
