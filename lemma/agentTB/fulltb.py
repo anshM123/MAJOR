@@ -46,12 +46,12 @@ if __name__ == "__main__":
     g = [(-sig)**k if k <= M else 0.0 for k in range(n+1)]; a = coeffs(g, n)
     for st in range(starts):
         x = torch.randn(2, r, 3**n, 2).requires_grad_(True)
-        opt = torch.optim.LBFGS([x], lr=1, max_iter=2500, tolerance_grad=1e-11, tolerance_change=1e-15, history_size=40, line_search_fn='strong_wolfe')
+        opt = torch.optim.LBFGS([x], lr=1, max_iter=1200, tolerance_grad=1e-11, tolerance_change=1e-15, history_size=40, line_search_fn='strong_wolfe')
         def unpack():
             z = torch.complex(x[..., 0], x[..., 1]); return z[0].reshape([r]+[3]*n), z[1].reshape([r]+[3]*n)
         def closure():
             opt.zero_grad(); U, V = unpack(); f, _ = Eg(U, V, n, a); f.backward(); return f
-        for _ in range(3): opt.step(closure)
+        for _ in range(2): opt.step(closure)
         with torch.no_grad():
             U, V = unpack(); f, t = Eg(U, V, n, a); P = law(t, n)
             p = [float(t[(i,)]/t[()])/3 for i in range(n)]
