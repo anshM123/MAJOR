@@ -95,7 +95,62 @@ def solve(N, flags=(), solver="CLARABEL", verbose=False):
     if 'nocap' not in flags:
         Mt = md.trace3_matrix()
         fams.append(('cap', Mt - np.eye(M)))
+    extra_blocks = []
+    if 'pt' in flags or 'cov' in flags:
+        import walled as W, algblocks as AB
+        cache = f'walled_N{N}.pkl'
+        if os.path.exists(cache):
+            with open(cache, 'rb') as fh:
+                wbl, perm_idx = pickle.load(fh)
+        else:
+            maps = AB.site_maps(W.OPS_PT, W.cartan_pt())
+            Pw, wbl = AB.sym_blocks(N, maps, 6)
+            perm_idx = [md.idx[tuple(n)] for n in Pw.mons[N]]  # Pw monomial order -> md index
+            with open(cache, 'wb') as fh:
+                pickle.dump((wbl, perm_idx), fh)
+        Pm = np.zeros((M, M))
+        for i, j in enumerate(perm_idx):
+            Pm[i, j] = 1
+        kap = W.kappa()['ABC']
+        Km = np.zeros((M, M))
+        for i, n in enumerate(md.mons):
+            c = [0] * 6
+            for k in range(6):
+                c[kap[k]] += n[k]
+            Km[i, md.idx[tuple(c)]] = 1
+        wf = []
+        if 'pt' in flags:
+            wf.append(('PT', Pm))
+            if 'nocap' not in flags:
+                wf.append(('PTcap', Pm @ (md.trace3_matrix() - np.eye(M))))
+        if 'cov' in flags:
+            wf.append(('COV', Pm @ Km))
+            # (I - Pi) (x) |vec Pi><vec Pi| : trace out replica 0 (conjugate of trace3 by the transposition (0 2))
+            if 'nocap' not in flags:
+                cm = md.conj_map(2)
+                Cj = np.zeros((M, M))
+                for i in range(M):
+                    Cj[i, cm[i]] = 1
+                tr0 = Cj @ md.trace3_matrix() @ Cj
+                wf.append(('COVcap', Pm @ Km @ (tr0 - np.eye(M))))
+        for mu, C, info in wbl:
+            for name, L in wf:
+                extra_blocks.append((C, L))
     nb = 0
+    for C, L in extra_blocks:
+        s = C.shape[0]
+        Am = C.reshape(s * s, M) @ L
+        if abs(Am.imag).max() > 1e-12:
+            Re = Am.real; Im = Am.imag
+            sc_ = 1.0 / max(1e-300, abs(Am).max())
+            ReM = cp.reshape((sc_ * Re) @ T, (s, s), order='C'); ImM = cp.reshape((sc_ * Im) @ T, (s, s), order='C')
+            X = cp.bmat([[ReM, -ImM], [ImM, ReM]])
+        else:
+            sc_ = 1.0 / max(1e-300, abs(Am).max())
+            if s == 1:
+                cons.append((sc_ * Am.real) @ T >= 0); continue
+            X = cp.reshape((sc_ * Am.real) @ T, (s, s), order='C')
+        cons.append((X + X.T) / 2 >> 0); nb += 1
     for mu, C, info in blocks:
         s = C.shape[0]
         Cf = C.reshape(s * s, M)
