@@ -167,3 +167,26 @@ Assume no traces over three or more sites, e.g. a triangle-free cancellation gra
 - **Spectral version up to three clicks:** 2S_B + Σ_i L_i(1/η_i − 1) + 9h₃ ≥ 3h₂.
 
 Open: universal spectral compensation, and the full single-click endpoint.
+
+# Addendum (19): hypergraph removal, pure odd-sector theorem, weighted budget (WB), Gram-relaxation obstruction (taken as given)
+
+1. **Hypergraph removal theorem.**
+   - Definition: let 𝓗 be the hypergraph with a hyperedge T (|T| ≥ 2) whenever P_T(x_a y_b†) ≠ 0 for some a, b ∈ {1,2}. This includes the cross dyads.
+   - Statement: S₁/‖C‖² ≤ 6χ_f(𝓗)/(1 + 2χ_f(𝓗)). Hence χ_f ≤ 5/2 implies q_{n,2/5} ≥ 0, for every n.
+   - Proof idea: apply no-click removal of the complement of an independent set A. All four contracted dyads are pair-traceless on A, so one may re-SVD and get Σ_{i∈A} p_i ≤ 2p₀. Then use a fractional cover.
+   - Consequences: bipartite gives ≥ 1/25; a 5-cycle gives ≥ 0; tripartite transversal triples give χ_f ≤ 3/2 and hence ≥ 1/10.
+2. **Sector expansion of t.**
+   - 4t = Σ_{k≥2} ((−2)^k − 1 + 3k) H_k. The coefficients are 9, 0, 27, −18, 81, −108, …
+   - Three-click sectors contribute zero to t.
+3. **Pure odd-sector theorem.** If the singular dyads have no even-click sectors of order ≥ 2, then S₁ ≤ 2S, for all n.
+   - (TF3), valid when there are no sectors above order 3: H₂ ≤ H₁ + 3H₃ + (2/3)S_B. This is the same as (TC) in Addendum (18).
+   - So it is enough to put only the EVEN-order sectors in 𝓗.
+4. **Weighted budget.** Let F_ab = √(s_as_b) x_a y_b† and 𝓔(A) = Σ_{ab} Σ_{T⊆A, |T|≥2 even} (2^{|T|} − 1)‖P_T F_ab‖².
+   - Then Σ_{i∈A} p_i ≤ 2p₀ + 2𝓔(A).
+   - **(WB)** For any weighted cover with total weight Λ, the condition 2Λ + 12Σλ_A𝓔(A) ≤ 5 gives the s = 2/5 sign.
+5. **Obstruction to the Gram relaxation.**
+   - Construction: 21 sites, φ = (|00⟩+|11⟩)/√2, P = |φ⟩⟨φ|, Q = I₄ − P. Take G_∅ = I, G_i = (13/105)P + (1/7)Q, G_ij = (3/140)Q, and G_J = 0 for |J| ≥ 3.
+   - Constraints satisfied: Gram positivity, the slice condition, click-sector positivity, and swap-sign positivity.
+   - Formal score: −1/25.
+   - Consequence: any proof needs tensor-factorisation identities beyond these constraints. This is consistent with agentCP's SDP finding.
+6. **Priority:** control the EVEN-sector mass.
