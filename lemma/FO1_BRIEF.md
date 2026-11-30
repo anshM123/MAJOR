@@ -49,7 +49,10 @@ i.e. P(exactly one click) ≤ 2/3.
 
 ## Suggested lines of attack
 - **(a) Matrix form plus rank 2.** Write the top-2 singular subspace as a rank-2 projector Π_L on the left and Π_R on the right. Then s₁² + s₂² = ‖Π_L Z Π_R‖². Expand Z = Σ_i I_{(i)} ⊗ X_i and bound the cross terms ⟨I_{(i)}⊗X_i, Π_L(I_{(j)}⊗X_j)Π_R⟩ for i ≠ j. Full tracelessness of X_i kills many of them. Check whether the i ≠ j cross terms vanish after compression, or are bounded by the diagonal ones.
-- **(b) Single-site lemma.** For a traceless 3×3 matrix X, the top-two singular values satisfy s₁² + s₂² ≤ (2/3)·... is false in general (s₃ can be 0), so d = 3 must enter differently. Find the right one-site inequality that combines rank 2 with the identity factor on site i: ‖(Π_L)(I_i ⊗ X)(Π_R)‖² ≤ (2/3)‖X‖² when Π_L, Π_R have rank 2 on the full space. This is the case where Z has a single term, and it is tight for P₂ ⊗ |0…0⟩⟨1…1|.
+- **(b) One term is trivial; the content is the interference.**
+  - If Z = I_{(i)} ⊗ X has a single term, its singular values are those of X, each with multiplicity 3. So s₁² + s₂² = 2s₁(X)², while ‖Z‖² = 3‖X‖². The ratio 2s₁(X)²/(3‖X‖²) is ≤ 2/3, with equality when X has rank 1; this is the P₂ ⊗ |0…0⟩⟨1…1| family.
+  - With several terms the factor 3 can be shared, and the W-type family attains 2/3 with every site contributing equally.
+  - The lemma therefore says the interference between the i and j terms can never push the rank-2 capture above the one-term value. A Gram-matrix or Cauchy–Schwarz argument over sites i, using full tracelessness to control ⟨I_{(i)}⊗X_i, A(I_{(j)}⊗X_j)B⟩, is the natural shape. The d = 3 failure at d = 5 says the factor (d−1)/… bookkeeping matters.
 - **(c) Induction on n.** Use the one-site recursion. Split on site 1 and write C = Σ_{ab}|a⟩⟨b| ⊗ C_ab. Express P(K=1) as (click at site 1, none elsewhere) + (no click at 1, one click elsewhere), and use the separable decomposition of the no-click projector Q = I − Φ to reduce the second term to FO1_{n−1} for rank-2 residuals.
 - **(d) Extend the n = 2 proof.** Adapt the Bharti–Gajjala–Haug / Song–Chen argument to n copies on the single-click slice, version 4. That slice is the case the endgame actually needs.
 
