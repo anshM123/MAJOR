@@ -1,0 +1,50 @@
+setup 0s
+wt_0.3 k=3 torus dim 5; 88 rep1 sectors (max 44), 97 rep2 sectors (max 51)  (setup 0s)
+wt_0.3 raw margins [ 0.00188 -0.07132 -0.     ]
+   beta=100 best=0.004539 margins=[0.010777 0.033079 0.004539] (9s)
+   beta=300 best=0.007545 margins=[0.009521 0.035378 0.007545] (9s)
+   beta=1000 best=0.008342 margins=[0.008946 0.028089 0.008342] (10s)
+   beta=3000 best=0.008661 margins=[0.008854 0.028554 0.008661] (9s)
+wt_0.3 FINAL t3 >= 0.008661 margins [0.008854 0.028554 0.008661] nfev 1265  38s
+wt_0.1 k=3 torus dim 5; 88 rep1 sectors (max 44), 97 rep2 sectors (max 51)  (setup 0s)
+wt_0.1 raw margins [-0.02068 -0.08615 -0.     ]
+   beta=100 best=-0.002969 margins=[ 0.002917  0.037085 -0.002969] (10s)
+   beta=300 best=0.000289 margins=[0.002456 0.030687 0.000289] (9s)
+   beta=1000 best=0.000802 margins=[0.001464 0.029335 0.000802] (9s)
+   beta=3000 best=0.000955 margins=[0.00117  0.031264 0.000955] (10s)
+wt_0.1 FINAL t3 >= 0.000955 margins [0.00117  0.031264 0.000955] nfev 1280  39s
+wt_0.03 k=3 torus dim 5; 88 rep1 sectors (max 44), 97 rep2 sectors (max 51)  (setup 0s)
+wt_0.03 raw margins [-0.0236  -0.08785 -0.     ]
+   beta=100 best=-0.004310 margins=[ 0.004414  0.028251 -0.00431 ] (11s)
+   beta=300 best=-0.000671 margins=[ 0.001607  0.030708 -0.000671] (13s)
+   beta=1000 best=-0.000132 margins=[ 0.000526  0.028798 -0.000132] (12s)
+   beta=3000 best=0.000034 margins=[2.1100e-04 2.9892e-02 3.4000e-05] (11s)
+wt_0.03 FINAL t3 >= 0.000034 margins [2.1100e-04 2.9892e-02 3.4000e-05] nfev 1294  47s
+ghz k=3 torus dim 6; 163 rep1 sectors (max 27), 205 rep2 sectors (max 33)  (setup 0s)
+ghz raw margins [ 0.06667  0.04858 -0.     ]
+   beta=100 best=0.022392 margins=[0.037764 0.101355 0.022392] (4s)
+   beta=300 best=0.037588 margins=[0.041947 0.105137 0.037588] (9s)
+   beta=1000 best=0.042717 margins=[0.043561 0.107482 0.042717] (12s)
+   beta=3000 best=0.044007 margins=[0.044204 0.102328 0.044007] (14s)
+ghz FINAL t3 >= 0.044007 margins [0.044204 0.102328 0.044007] nfev 971  39s
+dicke2 k=3 torus dim 7; 108 rep1 sectors (max 24), 135 rep2 sectors (max 45)  (setup 0s)
+dicke2 raw margins [-0.02389 -0.08802 -0.     ]
+   beta=100 best=-0.004327 margins=[ 0.004182  0.039108 -0.004327] (13s)
+   beta=300 best=-0.000769 margins=[ 0.001525  0.029847 -0.000769] (12s)
+   beta=1000 best=-0.000231 margins=[ 0.00046   0.030014 -0.000231] (13s)
+   beta=3000 best=-0.000060 margins=[ 1.1500e-04  3.0096e-02 -6.0000e-05] (4s)
+dicke2 FINAL t3 >= -0.000060 margins [ 1.1500e-04  3.0096e-02 -6.0000e-05] nfev 1071  41s
+dicke2t k=3 torus dim 5; 88 rep1 sectors (max 44), 97 rep2 sectors (max 51)  (setup 0s)
+dicke2t raw margins [ 0.07082  0.03464 -0.     ]
+   beta=100 best=0.020425 margins=[0.036438 0.08078  0.020425] (4s)
+   beta=300 best=0.035612 margins=[0.038098 0.086278 0.035612] (13s)
+   beta=1000 best=0.039785 margins=[0.040495 0.084864 0.039785] (12s)
+   beta=3000 best=0.040744 margins=[0.040908 0.086255 0.040744] (12s)
+dicke2t FINAL t3 >= 0.040744 margins [0.040908 0.086255 0.040744] nfev 1041  41s
+w012 k=3 torus dim 2; 7 rep1 sectors (max 240), 7 rep2 sectors (max 245)  (setup 0s)
+w012 raw margins [-0.02389 -0.08802 -0.     ]
+   beta=100 best=-0.004302 margins=[ 0.003763  0.028855 -0.004302] (76s)
+   beta=300 best=-0.000759 margins=[ 0.001427  0.03053  -0.000759] (55s)
+   beta=1000 best=-0.000229 margins=[ 0.000454  0.028508 -0.000229] (49s)
+   beta=3000 best=-0.000060 margins=[ 1.1500e-04  3.0158e-02 -6.0000e-05] (15s)
+w012 FINAL t3 >= -0.000060 margins [ 1.1500e-04  3.0158e-02 -6.0000e-05] nfev 1067  195s

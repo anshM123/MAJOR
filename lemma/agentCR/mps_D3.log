@@ -1,2 +1,4 @@
 D=3 starts=2 seed=33
   rand     : max rho(E_B)/rho(E_A) = 0.9999999691   start->end values: 0.454->1.000000, 0.575->1.000000   [835s]
+  near_real: max rho(E_B)/rho(E_A) = 0.9999999780   start->end values: 0.891->1.000000, 0.908->1.000000   [1902s]
+  near_iso : max rho(E_B)/rho(E_A) = 0.9999999950   start->end values: 0.632->1.000000, 0.732->1.000000   [2942s]

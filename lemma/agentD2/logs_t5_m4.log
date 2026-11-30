@@ -1,0 +1,11 @@
+m=2 random plane   admissibility 3.60e-01  tau-defect 2.55e-01
+m=2 GHZ3           admissibility 0.00e+00  tau-defect 0.00e+00
+m=3 random plane   admissibility 1.58e-01  tau-defect 1.19e-01
+m=3 GHZ3           admissibility 0.00e+00  tau-defect 0.00e+00
+m=3 found plane: admissibility 1.94e-14  tau-defect 1.61e-14
+m=4 random plane: hull dim 81 of 81
+m=4 random plane: hull dim 81 of 81
+m=4 plane spanned by two generic product vectors: hull dim 16
+m=4 span{u^m, v^m}: hull dim 5
+m=4 span{0^m, (0+.5*1)^m} (qubit support): hull dim 5
+m=4 real random plane: hull dim 81

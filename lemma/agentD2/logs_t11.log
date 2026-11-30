@@ -1,0 +1,13 @@
+(1) string-code formula and distance-parity collapse (random C of full rank):
+  GHZ_3(3) -> 1 qutrit               |R|=0  q=11.246739  formula diff 1.8e-15  collapse diff 1.8e-15
+  GHZ_3(3) -> 1 qutrit               |R|=1  q=94.122405  formula diff 0.0e+00  collapse diff 0.0e+00
+  GHZ_3(4) -> 2 qutrits              |R|=0  q=14.805521  formula diff 5.3e-15  collapse diff 0.0e+00
+  GHZ_3(4) -> 2 qutrits              |R|=1  q=96.371006  formula diff 1.4e-14  collapse diff 1.4e-14
+  {000,111,012} -> {00,10,22}        |R|=0  q=3.258751  formula diff 4.4e-16  collapse diff 0.0e+00
+  {000,111,012} -> {00,10,22}        |R|=1  q=79.819685  formula diff 2.8e-14  collapse diff 0.0e+00
+  {00000,11100,22211} -> 1 qutrit    |R|=0  q=9.437203  formula diff 1.8e-15  collapse diff 1.8e-15
+  {000,111,012} |R|=0: one-sided gap min 0.00e+00, one-sided q min 3.52e-16, two-sided q min -9.16e-18, two-sided RANK-3 q min -0.125
+  {000,111,012} |R|=1: one-sided gap min 3.18e-16, one-sided q min 3.18e-16, two-sided q min 2.57e-16, two-sided RANK-3 q min -0.500
+(2) Sym^3 |R|=0: adm 7.9e-16  one-sided gap min 2.73e-16  one-sided q min 3.22e-16  two-sided q min 2.30e-16
+(2) Sym^3 |R|=1: adm 7.9e-16  one-sided gap min 6.51e-15  one-sided q min 1.36e-16  two-sided q min 7.47e-16
+(3) code [(np.int64(1), np.int64(2), np.int64(0), np.int64(2)), (np.int64(0), np.int64(0), np.int64(1), np.int64(2)), (np.int64(1), np.int64(1), np.int64(2), np.int64(0)), (np.int64(2), np.int64(0), np.int64(2), np.int64(1))] adm 0.0e+00 one-sided gap min 9.39e-17 one-sided q min 1.31e-15

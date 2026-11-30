@@ -1,0 +1,28 @@
+GHZ3               m=2 |R|=0 n=2  adm 0.0e+00   min[q(C)-q(CQ)]/|C|^2 = +0.0000   min q(C)/|C|^2 = +0.00000
+GHZ3               m=2 |R|=1 n=3  adm 0.0e+00   min[q(C)-q(CQ)]/|C|^2 = +0.0000   min q(C)/|C|^2 = +0.00000
+GHZ3               m=2 |R|=2 n=4  adm 0.0e+00   min[q(C)-q(CQ)]/|C|^2 = +0.0000   min q(C)/|C|^2 = +0.00000
+nonorth rep code   m=2 |R|=0 n=2  adm 4.3e-01   min[q(C)-q(CQ)]/|C|^2 = -0.1967   min q(C)/|C|^2 = +0.00000
+nonorth rep code   m=2 |R|=1 n=3  adm 4.3e-01   min[q(C)-q(CQ)]/|C|^2 = -0.1967   min q(C)/|C|^2 = +0.00000
+nonorth rep code   m=2 |R|=2 n=4  adm 4.3e-01   min[q(C)-q(CQ)]/|C|^2 = -0.1967   min q(C)/|C|^2 = +0.00000
+span{u^m,v^m}      m=2 |R|=0 n=2  adm 4.7e-01   min[q(C)-q(CQ)]/|C|^2 = -0.2791   min q(C)/|C|^2 = +0.00000
+span{u^m,v^m}      m=2 |R|=1 n=3  adm 4.7e-01   min[q(C)-q(CQ)]/|C|^2 = -0.2791   min q(C)/|C|^2 = +0.00000
+span{u^m,v^m}      m=2 |R|=2 n=4  adm 4.7e-01   min[q(C)-q(CQ)]/|C|^2 = -0.2791   min q(C)/|C|^2 = +0.00000
+random plane       m=2 |R|=0 n=2  adm 3.6e-01   min[q(C)-q(CQ)]/|C|^2 = -0.1836   min q(C)/|C|^2 = +0.17481
+random plane       m=2 |R|=1 n=3  adm 3.6e-01   min[q(C)-q(CQ)]/|C|^2 = -0.1836   min q(C)/|C|^2 = +0.00000
+random plane       m=2 |R|=2 n=4  adm 3.6e-01   min[q(C)-q(CQ)]/|C|^2 = -0.1836   min q(C)/|C|^2 = +0.00000
+GHZ3               m=3 |R|=0 n=3  adm 0.0e+00   min[q(C)-q(CQ)]/|C|^2 = +0.0000   min q(C)/|C|^2 = +0.00000
+GHZ3               m=3 |R|=1 n=4  adm 0.0e+00   min[q(C)-q(CQ)]/|C|^2 = +0.0000   min q(C)/|C|^2 = +0.00000
+nonorth rep code   m=3 |R|=0 n=3  adm 3.1e-01   min[q(C)-q(CQ)]/|C|^2 = -0.1235   min q(C)/|C|^2 = +0.00000
+nonorth rep code   m=3 |R|=1 n=4  adm 3.1e-01   min[q(C)-q(CQ)]/|C|^2 = -0.1235   min q(C)/|C|^2 = +0.00000
+span{u^m,v^m}      m=3 |R|=0 n=3  adm 3.2e-01   min[q(C)-q(CQ)]/|C|^2 = -0.1245   min q(C)/|C|^2 = +0.00000
+span{u^m,v^m}      m=3 |R|=1 n=4  adm 3.2e-01   min[q(C)-q(CQ)]/|C|^2 = -0.1245   min q(C)/|C|^2 = +0.00000
+random plane       m=3 |R|=0 n=3  adm 1.7e-01   min[q(C)-q(CQ)]/|C|^2 = -0.0539   min q(C)/|C|^2 = +0.25752
+random plane       m=3 |R|=1 n=4  adm 1.7e-01   min[q(C)-q(CQ)]/|C|^2 = -0.0539   min q(C)/|C|^2 = +0.00000
+Alt^2              m=2 |R|=0 n=2  adm 2.4e-16   min[q(C)-q(CQ)]/|C|^2 = +0.0000   min q(C)/|C|^2 = +0.25000
+Alt^2              m=2 |R|=1 n=3  adm 2.4e-16   min[q(C)-q(CQ)]/|C|^2 = +0.0000   min q(C)/|C|^2 = +0.00000
+Alt^2              m=2 |R|=2 n=4  adm 2.4e-16   min[q(C)-q(CQ)]/|C|^2 = +0.0000   min q(C)/|C|^2 = +0.00000
+Sym^2              m=2 |R|=0 n=2  adm 5.5e-16   min[q(C)-q(CQ)]/|C|^2 = +0.0000   min q(C)/|C|^2 = +0.00000
+Sym^2              m=2 |R|=1 n=3  adm 5.5e-16   min[q(C)-q(CQ)]/|C|^2 = +0.0000   min q(C)/|C|^2 = +0.00000
+Sym^2              m=2 |R|=2 n=4  adm 5.5e-16   min[q(C)-q(CQ)]/|C|^2 = -0.0000   min q(C)/|C|^2 = +0.00000
+found adm. plane   m=3 |R|=0 n=3  adm 1.9e-14   min[q(C)-q(CQ)]/|C|^2 = -0.0000   min q(C)/|C|^2 = +0.32320
+found adm. plane   m=3 |R|=1 n=4  adm 1.9e-14   min[q(C)-q(CQ)]/|C|^2 = +0.0000   min q(C)/|C|^2 = +0.00000

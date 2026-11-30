@@ -1,0 +1,13 @@
+parity code {sum = 0 mod 3} (9 strings)    |R|=0 adm 0.0e+00  min[q(C)-q(CQ)]/|C|^2 +7.79e-17  two-sided min +5.91e-17
+parity code {sum = 0 mod 3} (9 strings)    |R|=1 adm 0.0e+00  min[q(C)-q(CQ)]/|C|^2 +5.39e-16  two-sided min +2.10e-16
+repetition code (GHZ_3)                    |R|=0 adm 0.0e+00  min[q(C)-q(CQ)]/|C|^2 +0.00e+00  two-sided min +1.75e-17
+repetition code (GHZ_3)                    |R|=1 adm 0.0e+00  min[q(C)-q(CQ)]/|C|^2 +6.93e-17  two-sided min +3.72e-17
+code span{(1,2,0)} (3 strings)             |R|=0 adm 0.0e+00  min[q(C)-q(CQ)]/|C|^2 +0.00e+00  two-sided min -6.50e-18
+code span{(1,2,0)} (3 strings)             |R|=1 adm 0.0e+00  min[q(C)-q(CQ)]/|C|^2 +1.33e-16  two-sided min +1.62e-16
+NONLINEAR {000,111,012} (control)          |R|=0 adm 0.0e+00  min[q(C)-q(CQ)]/|C|^2 +0.00e+00  two-sided min +2.29e-17
+NONLINEAR {000,111,012} (control)          |R|=1 adm 0.0e+00  min[q(C)-q(CQ)]/|C|^2 +0.00e+00  two-sided min +1.09e-16
+NONLINEAR {000,011,101,110} (control)      |R|=0 adm 0.0e+00  min[q(C)-q(CQ)]/|C|^2 +0.00e+00  two-sided min -1.20e-17
+NONLINEAR {000,011,101,110} (control)      |R|=1 adm 0.0e+00  min[q(C)-q(CQ)]/|C|^2 +2.36e-16  two-sided min +4.16e-16
+(b) max |q_4(|j^4><w|) - 2^{-|A|}| = 0
+(c) range in Alt^2 (x) GHZ_3(2), any co-range, n=4: min q/|C|^2 = +1.71e-16
+(c) range in Alt^2 (x) GHZ_3(3), any co-range, n=5: min q/|C|^2 = +9.20e-16

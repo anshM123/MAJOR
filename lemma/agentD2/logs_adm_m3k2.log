@@ -1,0 +1,4 @@
+grad check -4.98934577125576e-08 -4.9893457700097314e-08
+m=3 k=2 start  0: ||(i)|| = 2.37e-08  marg ranks [3, 3, 3]  stab dim 0  scalar True  weight-space dim 27
+m=3 k=2 start  1: ||(i)|| = 1.49e-08  marg ranks [3, 3, 3]  stab dim 0  scalar True  weight-space dim 27
+m=3 k=2 start  2: ||(i)|| = 6.03e-09  marg ranks [3, 3, 3]  stab dim 0  scalar True  weight-space dim 27
