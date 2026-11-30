@@ -65,3 +65,44 @@ Correction to the brief: arXiv:1712.01722 is NOT Demianowicz–Augusiak. ar5iv s
 - Demianowicz–Augusiak PRA 98, 012313 arXiv ID. Bhat IJQI 4, 325. Not fetched.
 - Fuchs–van de Graaf (Schmidt vs trace distance). Not fetched.
 - Yang, Vértesi, Bancal, Scarani, Navascués arXiv:1307.7053. Snippet only.
+
+## Follow-up
+
+Method: WebSearch for IDs, then WebFetch. PDF URLs returned binary (FlateDecode) and gave no text, so the HTML/ar5iv renderings were used where they existed. The WebFetch results are model summaries of the page text, so exact strings should be spot-checked before a citation is final.
+
+**F1. Demianowicz & Augusiak, PRA 98, 012313 (2018). Correct arXiv ID: 1712.08916 (VERIFIED title, ar5iv).**
+- Title confirmed: "From unextendible product bases to genuinely entangled subspaces" (Demianowicz, Augusiak). The journal reference is not printed in the fetched text, so PRA 98, 012313 is taken from the search snippet only.
+- Read ar5iv pages 0–100000 and 100000–end. No quantitative statement on distance from product vectors or on geometric measure of entanglement appears.
+- Quantitative content found is dimension-only: Eq. (10) (maximal GES dimension, unequal local dimensions), Eq. (11) (equal d: (d^(N−1) − 1)(d − 1)), Theorems 1–4 (dimensions (d−1)², d^N − (2d^(N−1) − 1), d^(N−2)(d−1)², and a bound for subspaces orthogonal to a given form), and Fact 8 with Eqs. (73)–(74) (witness W_GES, with ε defined as a minimum over biproduct pure states; no value evaluated).
+- Correction to the brief's ID: arXiv:1712.08916 is the paper. Entry 1907.12463 (Section 3a above) is the entanglement-measure source.
+
+**F2. Wedin sin Θ theorem: restatement with constants (Cai–Zhang, arXiv:1605.00353, ar5iv) (VERIFIED as a model summary of ar5iv, Sec. 2.3 and Theorem 1).**
+- Wedin's theorem as restated, under gap δ = σ_min(Σ̂₁) − σ_max(Σ₂) > 0, with Z the perturbation:
+  max{‖sin Θ(V, V̂)‖, ‖sin Θ(U, Û)‖} ≤ max{‖Z V̂‖, ‖Û^T Z‖} / δ
+  and the Frobenius analogue with ‖·‖_F. No further constants are stated. Theorem numbering for this restatement is not given (stated in prose, Sec. 2.3).
+- Cai–Zhang's own Theorem 1, with α := σ_min(U^T X̂ V), β := ‖U_⊥^T X̂ V_⊥‖, z_ij = ‖Z_ij‖, and α² > β² + z₁₂² ∧ z₂₁²:
+  Eq. (2.4) right: ‖sin Θ(V,V̂)‖ ≤ (α z₁₂ + β z₂₁)/(α² − β² − z₂₁² ∧ z₁₂²) ∧ 1
+  Eq. (2.5) left: ‖sin Θ(U,Û)‖ ≤ (α z₂₁ + β z₁₂)/(α² − β² − z₂₁² ∧ z₁₂²) ∧ 1
+  (Frobenius versions with ∧ √r.)
+- Original Wedin (1972, BIT 12): BLOCKED (see list).
+
+**F3. Fuchs–van de Graaf (quant-ph/9712042, title "Cryptographic Distinguishability Measures for Quantum Mechanical States") (PARTIAL, arXiv HTML v2 summary).**
+- The fetched text gives, as Theorem 1, Eq. (46): with B(ρ₀,ρ₁) = Tr √(√ρ₀ ρ₁ √ρ₀) (Eq. 24) and D = ½‖ρ₀ − ρ₁‖₁,
+  1 − B(ρ₀,ρ₁) ≤ D(ρ₀,ρ₁) ≤ √(1 − B(ρ₀,ρ₁)²).
+- Convention: B is the root fidelity (not squared). Writing F = B² gives 1 − √F ≤ D ≤ √(1 − F), but that substitution is mine, not the paper's.
+- Corollary on reduced states close to pure ⇒ global close to product (√ε scaling): NOT FOUND in the fetched text. BLOCKED for that item. The only other result is Eq. (27), multiplicativity of B under tensor products.
+
+**F4. Approximate tensor factorisation from an approximate operator identity (Van Loan–Pitsianis / nearest Kronecker product): NOT FOUND.**
+- WebSearch returned background only: the NKP problem reduces to a rank-one SVD of a rearranged matrix (Van Loan–Pitsianis, 1993). The source arXiv:1912.02392 was unreadable as PDF, and no stability or perturbation theorem for NKP or for approximate Kronecker structure was found.
+- Van Loan–Pitsianis (1993) is not open-access and was not fetched.
+
+## BLOCKED / not verified
+- Wedin 1972, BIT 12: no open copy located; original not fetched.
+- Stewart–Sun, Matrix Perturbation Theory: not fetched (not open access located).
+- Demianowicz–Augusiak PRA 98, 012313: journal page not fetched; arXiv:1712.08916 read via ar5iv only.
+- Bhat, IJQI 4, 325 (2006): still not fetched.
+- Fuchs–van de Graaf PDF: https://arxiv.org/pdf/quant-ph/9712042 (binary, unreadable). HTML used: https://arxiv.org/html/quant-ph/9712042v2
+- Cai–Zhang PDF: https://arxiv.org/pdf/1605.00353 (binary). arxiv.org/html/1605.00353 returned 404. ar5iv used: https://ar5iv.labs.arxiv.org/html/1605.00353
+- Chen et al. monograph (open access): https://arxiv.org/pdf/2012.08496 (only the abstract page was read).
+- Van Loan–Pitsianis (1993) "Approximation with Kronecker products": no open URL located.
+- Corollary "reduced ε-close to pure ⇒ global √ε-close to product": not found in any fetched source.

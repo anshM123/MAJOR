@@ -8,3 +8,21 @@
 1 dcp F3 saturated rho 0.5271 slice/s2^2 1.5e-16 eig/tr 0.333333 0.666667 gamma 0.00000-0.00000i |g| 0.00000 beta 1.00000 0.00000 S1/S 0.21741 H1 -0.0000 lmaxP1 0.3333 (10s)
 0 dcp thick n4 (+-+-) rho 1.0000 slice/s2^2 1.6e-14 eig/tr 0.000000 1.000000 gamma -1.00000+0.00000i |g| 1.00000 beta 0.00000 0.00000 S1/S 2.00000 H1 -0.1744 lmaxP1 0.6667 (79s)
 1 dcp thick n4 (+-+-) rho 1.0000 slice/s2^2 8.1e-15 eig/tr -0.000000 1.000000 gamma -1.00000+0.00000i |g| 1.00000 beta 0.00000 0.00000 S1/S 2.00000 H1 -0.1974 lmaxP1 0.6667 (12s)
+0 dcp ABS sec1 thick 1/2 rho 1.0000 slice/s2^2 9.7e-18 eig/tr 0.000000 1.000000 gamma -1.00000+0.00000i |g| 1.00000 beta 0.00000 0.00000 S1/S 2.00000 H1 -0.1712 lmaxP1 0.6667 (85s)
+Traceback (most recent call last):
+  File "/home/user/MAJOR/lemma/agentDCP/psearch.py", line 37, in <module>
+    torch.save(C,'pts/ps_%s_%s_n%d_%g_%g_%d_%d.pt'%(mode,seedname.replace(' ','_'),n,rlo,rhi,seed,k))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/torch/serialization.py", line 1003, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+         ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/site-packages/torch/serialization.py", line 865, in _open_zipfile_writer
+    return container(name_or_buffer)  # type: ignore[arg-type]
+  File "/usr/local/lib/python3.13/site-packages/torch/serialization.py", line 829, in __init__
+    torch._C.PyTorchFileWriter(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.name, get_crc32_options(), _get_storage_alignment()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+RuntimeError: Parent directory pts/ps_dcp_ABS_sec1_thick_1 does not exist.
