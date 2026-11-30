@@ -194,3 +194,29 @@ def full_analysis(s, x1, y1, x2, y2, n, verbose=True, doB=True):
         print(f"S={S:.6f} S1={S1:.6f} S1/S={S1/S:.6f} SB={SB:.6f} sum int q={Q:.6f} identity(D) resid={R['idD']:.2e}")
         print(f"  2SB={2*SB:.6f}  -sum int q={-Q:.6f}  negPQ={R['negPQ']:.6f}  negV={R['negV']:.6f}  Theta(c_k)={R['thetaPQ']:.6f}")
     return R
+
+
+def budget(s, x1, y1, x2, y2, n, per):
+    """user's (TF-budget) RHS 2 sum_{i<j} t_ij (1 - 1/tau_{i->j} - 1/tau_{j->i})_+ , t_ij=||Tr_ij R||^2, R=s1 x1 y1^dag.
+    per = list of analyse_T results for T_i (PQ taus indexed by remaining sites)."""
+    def tau(i, j):
+        jj = j if j < i else j - 1
+        return per[i]['PQ']['taus'][jj]
+    X = x1.reshape((3,) * n); Y = y1.reshape((3,) * n)
+    tot = 0.; tsum = 0.; rows = []
+    for i, j in itertools.combinations(range(n), 2):
+        a = np.moveaxis(X, [i, j], [0, 1]).reshape(9, -1); b = np.moveaxis(Y, [i, j], [0, 1]).reshape(9, -1)
+        tij = s[0] ** 2 * np.linalg.norm(a.T @ b.conj()) ** 2
+        ti, tj = tau(i, j), tau(j, i)
+        inv = lambda t: 1 / t if t > 1e-9 else np.inf
+        c = max(0., 1 - inv(ti) - inv(tj))
+        tot += 2 * tij * c; tsum += tij; rows.append((i, j, tij, ti, tj))
+    return tot, tsum, rows
+
+
+def triple_norm(s, x1, y1, n):
+    X = x1.reshape((3,) * n); Y = y1.reshape((3,) * n); tot = 0.
+    for J in itertools.combinations(range(n), 3):
+        a = np.moveaxis(X, list(J), [0, 1, 2]).reshape(27, -1); b = np.moveaxis(Y, list(J), [0, 1, 2]).reshape(27, -1)
+        tot += s[0] ** 2 * np.linalg.norm(a.T @ b.conj()) ** 2
+    return tot

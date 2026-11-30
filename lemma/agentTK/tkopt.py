@@ -86,7 +86,9 @@ def quantities(p, n, need=('all',)):
     WE = wA(opT(Xc @ Ye.conj().T, n))
     cnt = torch.tensor(np.indices((2,) * n).sum(axis=0))
     Hk = torch.stack([torch.sum(WE * (cnt == k)) for k in range(n + 1)])
-    return dict(Hk=Hk, S=S, pen=pen, S1=S1, Q=Q, N=Ng, Th=Th, SB=SB, s=s, Xs=Xs, Ys=Ys)
+    R1 = (Xs[:, :1] * s[0]).to(CD); Y1 = Ys[:, :1]
+    tri = sum(torch.sum(torch.abs(trJ(R1, Y1, J, n)) ** 2) for J in itertools.combinations(range(n), 3)) / S
+    return dict(tri=tri, Hk=Hk, S=S, pen=pen, S1=S1, Q=Q, N=Ng, Th=Th, SB=SB, s=s, Xs=Xs, Ys=Ys)
 
 
 def objective(q, mode):
@@ -96,6 +98,7 @@ def objective(q, mode):
     if mode == 'neg': return (q['N'] - 2 * q['SB']) / S
     if mode == 'theta': return (q['Th'] - 2 * q['SB']) / S
     if mode == 'true': return (-q['Q'] - 2 * q['SB']) / S
+    if mode == 'budget': return (q['Th'] / 2 - q['SB']) / S
     if mode == 'tf': return (q['Hk'][2] - q['Hk'][1] - 2 * q['SB'] / 3) / S
 
 
@@ -109,7 +112,7 @@ def search(n, mode, nstart, seed, lams=(3., 30., 300., 3e3, 3e4, 3e5), iters=300
                                     tolerance_grad=1e-11, tolerance_change=1e-14)
             def closure():
                 opt.zero_grad(); q = quantities(p, n)
-                loss = -objective(q, mode) + lam * q['pen']
+                loss = -objective(q, mode) + lam * (q['pen'] + (q['tri'] if mode in ('budget', 'tf') else 0.))
                 loss.backward(); return loss
             try:
                 opt.step(closure)
@@ -118,10 +121,10 @@ def search(n, mode, nstart, seed, lams=(3., 30., 300., 3e3, 3e4, 3e5), iters=300
         with torch.no_grad():
             q = quantities(p, n)
         S = q['S'].item()
-        rec = dict(pen=q['pen'].item(), R=q['S1'].item() / S, twoSB=2 * q['SB'].item() / S,
+        rec = dict(tri=q['tri'].item(), pen=q['pen'].item(), R=q['S1'].item() / S, twoSB=2 * q['SB'].item() / S,
                    negsumq=-q['Q'].item() / S, N=q['N'].item() / S, Th=q['Th'].item() / S,
                    idD=(2 * S - 2 * q['SB'] - q['Q'] - q['S1']).item() / S, Hk=(q['Hk'] / S).numpy().tolist(), s2s1=(q['s'][1] / q['s'][0]).item())
-        print(f"[{mode} n={n} st={st}] pen {rec['pen']:.1e} R {rec['R']:.6f} 2SB/S {rec['twoSB']:.6f} -sumq/S {rec['negsumq']:.6f} "
+        print(f"[{mode} n={n} st={st}] pen {rec['pen']:.1e} tri {rec['tri']:.1e} R {rec['R']:.6f} 2SB/S {rec['twoSB']:.6f} -sumq/S {rec['negsumq']:.6f} "
               f"N/S {rec['N']:.6f} Th/S {rec['Th']:.6f} idD {rec['idD']:.1e} Hk/S {np.round(rec['Hk'],5)} s2/s1 {rec['s2s1']:.3f}", flush=True)
         out.append((rec, q['Xs'].numpy(), q['Ys'].numpy(), q['s'].numpy()))
     if dump:

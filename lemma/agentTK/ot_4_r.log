@@ -1,3 +1,8 @@
 [theta n=4 st=0] pen 7.3e-09 R 0.136294 2SB/S 0.000646 -sumq/S -1.863060 N/S 0.704283 Th/S 1.342100 idD -6.9e-09 s2/s1 1.000
 [theta n=4 st=1] pen 1.7e-09 R 0.677364 2SB/S 0.000296 -sumq/S -1.322341 N/S 0.885096 Th/S 1.434604 idD -1.6e-09 s2/s1 1.000
 [theta n=4 st=2] pen 5.6e-09 R 0.246378 2SB/S 0.000276 -sumq/S -1.753346 N/S 0.737347 Th/S 1.356624 idD -5.2e-09 s2/s1 1.000
+[theta n=4 st=3] pen 7.6e-09 R 0.626267 2SB/S 0.000396 -sumq/S -1.373337 N/S 0.855595 Th/S 1.407544 idD -7.1e-09 s2/s1 1.000
+RESULT theta n=4 seed=1 rand k=0 pen=7.3e-09 R=0.13629 2SB/S=0.00065 -sumI/S=-1.86306 ThetaPQ/S=1.34210 negPQ/S=0.70428 thicksites=12/12 kappa=4.816e-04 (2SB+S/2-Theta)/S=-0.8415
+RESULT theta n=4 seed=1 rand k=1 pen=1.7e-09 R=0.67736 2SB/S=0.00030 -sumI/S=-1.32234 ThetaPQ/S=1.43460 negPQ/S=0.88510 thicksites=12/12 kappa=2.062e-04 (2SB+S/2-Theta)/S=-0.9343
+RESULT theta n=4 seed=1 rand k=2 pen=5.6e-09 R=0.24638 2SB/S=0.00028 -sumI/S=-1.75335 ThetaPQ/S=1.35662 negPQ/S=0.73735 thicksites=12/12 kappa=2.036e-04 (2SB+S/2-Theta)/S=-0.8563
+RESULT theta n=4 seed=1 rand k=3 pen=7.6e-09 R=0.62627 2SB/S=0.00040 -sumI/S=-1.37334 ThetaPQ/S=1.40754 negPQ/S=0.85560 thicksites=12/12 kappa=2.812e-04 (2SB+S/2-Theta)/S=-0.9071

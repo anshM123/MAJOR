@@ -48,3 +48,6 @@ def S1(X,Y,n):
     return sum(fK(X,Y,n,(i,)) for i in range(n))
 def S0(X,Y,n):
     return fK(X,Y,n,())
+def Xi(x,y,n):
+    K=Kten(x,y,n).reshape(3**n,4)  # columns b_{kl}
+    return K.conj().T@K
