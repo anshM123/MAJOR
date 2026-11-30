@@ -134,7 +134,7 @@ Strongly balanced, all families (`cert_rep3.py`: exact data, Clarabel, then rati
 | 5 | 5/8 | 5/8 | certificate: q_5 ≥ 0.624998 |
 | 6 | 9/16 | 9/16 | numerical (SCS) |
 | 7 | 0.231849 | 0.298212 | **certificate: q_7 ≥ 0.297967** [exact, computer-assisted] |
-| 9 | −0.245962 | **+0.154780** | numerical only (Clarabel "optimal_inaccurate", float data, `solve_rep3.py 9 pt cov`); certificate run stopped during the exact build, ready-to-run job in `ice/` |
+| 9 | −0.245962 | **+0.1276 … +0.1548** | numerical only. Float data (`solve_rep3.py 9 pt cov`): 0.154780. Exact data (`cert_rep3.py 9`): 0.127580. Both Clarabel "optimal_inaccurate". Rounded dual: dual value 0.132199, but residual penalty 0.157, so the rigorous bound is only q_9 ≥ −0.0246, which is **not a certificate**. See §6. |
 
 The certificate is a rational dual (λ free, μ ≥ 0, Y_b ⪰ 0 checked by exact LDLᵀ with positive pivots) and the
 exact residual r = c − Eᵀλ − Gᵀμ − ΣF_b*(Y_b); for every genuine projector q_N ≥ λ·e − Σ|r_i|u_i with
@@ -172,8 +172,18 @@ the three-replica balance identities nothing beyond the LP's A_1 = B_1 = 0.
 
 - [exact] RI_7 with margin 0.297967 (vs Prop 19's 0.2318), by a rational dual certificate of the three-replica
   relaxation with covariance block.
-- [numerical] RI_9: the same relaxation gives min q_9 ≥ 0.1548 > 0 (Clarabel, inaccurate flag). Turning this into a
-  certificate needs only the exact build + rounding (`ice/run_cert9.sh`), which ran out of local time/memory.
+- [numerical] RI_9: the same relaxation gives a positive value, 0.128–0.155 (two Clarabel runs, both flagged
+  inaccurate).
+  - The full exact pipeline did finish (`run_cert.log`, 15 min).
+  - The rounded dual has value 0.132 but an exact residual penalty of 0.157, so the rigorous bound is
+    q_9 ≥ −0.0246. This is not yet a certificate.
+  - The penalty is dominated by the box bounds u(A_j) ≤ C(9,j)8^j on the enumerator coordinates.
+  - **Fix, not run (stopped by the coordinator):**
+    - eliminate A through the two-replica link (A is a triangular function of T), so that only |T| ≤ 8 enters;
+    - solve to higher accuracy (Clarabel tolerances, or SCS at eps 1e−9);
+    - shift the dual PSD blocks by a margin before rounding.
+
+    The margin of 0.13 against a penalty of order 1e−3 at N = 7 suggests that this will succeed.
 - [numerical] Two-replica and U(3)-three-replica (Rains k = 3) relaxations equal the LP at N ≤ 9; the LP fails at every
   t > 1/3 for N ≥ 14.
 - No all-N or infinite-family result. The relaxation's size grows like C(N+5,5); whether its value stays positive for
@@ -194,3 +204,12 @@ K(π^m(X′)K⁻¹)K = Kπ^m(X′). Hence π^on(X)·det^i ⪰ 0 ⟺ D⁻²π^m(Q
 `walled.py`, `algblocks.py`, `test_walled.py`, `test_fams.py` (PT/COV); `exact_blocks.py`, `test_exact_blocks.py`,
 `cert_rep3.py`, `check_bal3.py`, `check_bal4.py`, `check_genuine.py` (exact pipeline and checks);
 `ice/` (N = 9 certificate job). Logs: `run_ptcov*.log`, `run_cert.log`.
+
+## 7. Retarget (30 Nov): hybrid extraction
+
+The N = 9 certificate run finished, with a bound that does not certify (§6). The coordinator stopped further N = 9
+work. The extraction work for the all-N target is in `HYBRID.md`.
+- Theorem H1 [proved, given Brandão–Harrow Lemma 19]: an exact, interference-free branch decomposition by conditioning
+  on o(N) sites. It moves any negative margin onto a low-click-density rank-two residual.
+- Lemmas H2 and H3 [proved]: orthogonal-support collapse and cheap removal.
+- Gaps H4 and H5 [conjectured]. H5 asks for low-density weight < 2/3; the proved bound is 5/6.
