@@ -1,0 +1,8 @@
+s=0.35 n=24 span(D12,D13): min over 36-pt grid of SS-Ritz top = 1.9163 -> anchor-free: True
+s=0.35 n=24 span(D10,D14): min over 36-pt grid of SS-Ritz top = 2.1780 -> anchor-free: True
+s=0.35 n=30 span(D15,D16): min over 36-pt grid of SS-Ritz top = 5.0173 -> anchor-free: True
+s=0.35 n=30 span(D13,D17): min over 36-pt grid of SS-Ritz top = 5.2564 -> anchor-free: True
+s=0.3 n=30 span(D15,D16): min over 36-pt grid of SS-Ritz top = 1.1562 -> anchor-free: True
+s=0.3 n=30 span(D13,D17): min over 36-pt grid of SS-Ritz top = 1.3193 -> anchor-free: True
+s=0.3 n=40 span(D20,D21): min over 36-pt grid of SS-Ritz top = 2.8111 -> anchor-free: True
+s=0.3 n=40 span(D18,D22): min over 36-pt grid of SS-Ritz top = 2.9376 -> anchor-free: True

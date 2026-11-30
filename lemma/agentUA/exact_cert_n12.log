@@ -1,0 +1,2 @@
+float: best sector c=16, Ritz top 1.087324
+EXACT: <x|M^G|x> = 2.8586986923e-02, <x|R|x> = 2.6291142846e-02, ratio = 1.08732386;  <x|(R - M^G)|x> < 0 exactly: True

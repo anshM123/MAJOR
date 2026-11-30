@@ -1,0 +1,5 @@
+qutrit n=3 D(1, 1, 1): min -0.36343 top(defl) 0.24047 [0s]
+qutrit n=4 D(2, 1, 1): min -0.43367 top(defl) 0.31416 [1s]
+qutrit n=4 D(2, 2, 0): min -0.61125 top(defl) 0.49832 [1s]
+qutrit n=5 D(2, 2, 1): min -0.51572 top(defl) 0.33533 [69s]
+qutrit n=5 D(3, 1, 1): min -0.47318 top(defl) 0.35551 [75s]

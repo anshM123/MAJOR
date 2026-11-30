@@ -1,0 +1,16 @@
+s=0.4 n=12 plane span(D6,D7): min_theta SS-Ritz top = 0.8828  (anchor-free certified: False)
+s=0.4 n=12 plane span(D5,D7): min_theta SS-Ritz top = 0.9420  (anchor-free certified: False)
+s=0.4 n=12 plane span(D4,D8): min_theta SS-Ritz top = 1.0425  (anchor-free certified: True)
+s=0.4 n=12 20 Haar-random symmetric v: SS-Ritz top min/median/max = 0.560/0.638/0.783; certified non-anchors: 0/20
+s=0.4 n=16 plane span(D8,D9): min_theta SS-Ritz top = 1.7502  (anchor-free certified: True)
+s=0.4 n=16 plane span(D7,D9): min_theta SS-Ritz top = 1.9853  (anchor-free certified: True)
+s=0.4 n=16 plane span(D6,D10): min_theta SS-Ritz top = 2.0730  (anchor-free certified: True)
+s=0.4 n=16 20 Haar-random symmetric v: SS-Ritz top min/median/max = 0.718/0.924/1.149; certified non-anchors: 8/20
+s=0.4 n=20 plane span(D10,D11): min_theta SS-Ritz top = 4.1439  (anchor-free certified: True)
+s=0.4 n=20 plane span(D9,D11): min_theta SS-Ritz top = 4.9168  (anchor-free certified: True)
+s=0.4 n=20 plane span(D8,D12): min_theta SS-Ritz top = 4.5072  (anchor-free certified: True)
+s=0.4 n=20 20 Haar-random symmetric v: SS-Ritz top min/median/max = 0.941/1.638/2.272; certified non-anchors: 19/20
+s=0.4 n=24 plane span(D12,D13): min_theta SS-Ritz top = 10.7617  (anchor-free certified: True)
+s=0.4 n=24 plane span(D11,D13): min_theta SS-Ritz top = 11.3848  (anchor-free certified: True)
+s=0.4 n=24 plane span(D10,D14): min_theta SS-Ritz top = 11.2474  (anchor-free certified: True)
+s=0.4 n=24 20 Haar-random symmetric v: SS-Ritz top min/median/max = 1.608/2.398/4.670; certified non-anchors: 20/20

@@ -1,0 +1,5 @@
+n=12 span(D4,D8) SS-Ritz top over 180-pt theta grid: min 1.0425 max 1.0897
+n=10 span(D3,D7) SS-Ritz top over 60-pt theta grid: min 0.6842 max 0.7101
+n=10 span(D2,D8) SS-Ritz top over 60-pt theta grid: min 0.5003 max 0.5177
+n=11 span(D3,D8) SS-Ritz top over 60-pt theta grid: min 0.7691 max 0.7868
+n=11 span(D4,D7) SS-Ritz top over 60-pt theta grid: min 0.8836 max 0.9505

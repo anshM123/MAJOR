@@ -1,0 +1,8 @@
+s=0.4 n=10 D(n,5) SS-Ritz: top(defl) 0.77242  min -0.93620  cond(RS)=2.8e+02 [0.2s]
+s=0.4 n=12 D(n,6) SS-Ritz: top(defl) 1.08732  min -1.13052  cond(RS)=7.7e+02 [0.1s]
+s=0.4 n=14 D(n,7) SS-Ritz: top(defl) 1.49479  min -1.36663  cond(RS)=2.1e+03 [0.2s]
+s=0.4 n=16 D(n,8) SS-Ritz: top(defl) 2.01374  min -2.05422  cond(RS)=5.9e+03 [0.2s]
+s=0.4 n=18 D(n,9) SS-Ritz: top(defl) 2.92727  min -3.01283  cond(RS)=1.6e+04 [0.4s]
+s=0.4 n=20 D(n,10) SS-Ritz: top(defl) 4.56150  min -4.32407  cond(RS)=4.6e+04 [0.6s]
+s=0.4 n=24 D(n,12) SS-Ritz: top(defl) 10.76173  min -11.07642  cond(RS)=3.5e+05 [1.7s]
+s=0.4 n=28 D(n,14) SS-Ritz: top(defl) 28.24299  min -28.04310  cond(RS)=2.7e+06 [2.9s]

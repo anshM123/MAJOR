@@ -1,0 +1,18 @@
+n= 24 Dhalf: SS-Ritz at 2/5 [-11.0764, top 10.7617]  s_up* <= 0.3131  s_two* <= 0.3022 [9s]
+n= 24 D2   : SS-Ritz at 2/5 [-1.0931, top 0.6324]  s_up* <= 0.4196  s_two* <= 0.3927 [8s]
+Traceback (most recent call last):
+  File "/home/user/MAJOR/lemma/agentUA/ss_thresholds.py", line 22, in <module>
+    t = time.time(); lo, hi = vals(name, n, 0.4)
+                              ~~~~^^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentUA/ss_thresholds.py", line 14, in vals
+    MS, RS, F = ss_pencil4(n, coeffs(name, n), tensors4(n, s)); ev, evd = ritz4(MS, RS, F); return ev.min(), evd.max()
+                                                                          ~~~~~^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentUA/ss_fast.py", line 69, in ritz4
+    evd = eigh(C.conj().T @ MS @ C, C.conj().T @ RS @ C, eigvals_only=True)
+  File "/usr/local/lib/python3.13/site-packages/scipy/_lib/_util.py", line 1138, in wrapper
+    return f(*arrays, *other_args, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/scipy/linalg/_decomp.py", line 621, in eigh
+    raise LinAlgError(f'The leading minor of order {info-n} of B is not '
+    ...<2 lines>...
+                      'or eigenvectors were computed.')
+numpy.linalg.LinAlgError: The leading minor of order 780 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.

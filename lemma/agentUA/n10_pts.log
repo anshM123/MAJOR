@@ -1,0 +1,8 @@
+n=10 Dhalf s=0.37: min -0.90997 top(defl) 0.79818 [19s]
+n=10 Dhalf s=0.38: min -0.98655 top(defl) 0.93005 [18s]
+n=10 D2 s=0.42: min -1.13845 top(defl) 0.88231 [17s]
+n=10 D2 s=0.43: min -1.25138 top(defl) 1.04978 [18s]
+n=10 W s=0.444: min -0.99081 top(defl) 0.68034 [19s]
+n=10 W s=0.487: min -1.66915 top(defl) 1.00138 [18s]
+n=10 GHZ2 s=0.425: min -0.90590 top(defl) 0.86312 [18s]
+n=10 GHZ2 s=0.432: min -1.09002 top(defl) 1.03072 [18s]

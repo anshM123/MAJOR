@@ -1,0 +1,4 @@
+qubit n=7 D(n,1): min -0.62776 top(defl) 0.47740  4.9s
+qubit n=7 D(n,2): min -0.83009 top(defl) 0.58794  3.9s
+qubit n=7 D(n,3): min -0.88738 top(defl) 0.75440  3.5s
+qubit n=8 D(n,1): min -0.62689 top(defl) 0.49280  56.9s

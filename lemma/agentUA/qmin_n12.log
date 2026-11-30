@@ -1,0 +1,4 @@
+  z=10 (co-sites with letter 2): lambda_min = 5.345455e-01
+  z=11 (co-sites with letter 2): lambda_min = 7.333333e-01
+  z=12 (co-sites with letter 2): lambda_min = 1.000000e+00
+n=12 plane span(D4,D8) s=0.4: min_C q/||C||^2 = 1.647048e-02 (at z=0);  2^(1-n) = 4.883e-04

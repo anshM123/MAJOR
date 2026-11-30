@@ -1,0 +1,51 @@
+n=  9 Dhalf: SS-Ritz at 2/5 [-0.8729, top 0.6723]  s_up* <= 0.4250  s_two* <= 0.4165 [0s]
+n=  9 D2   : SS-Ritz at 2/5 [-0.7564, top 0.4993]  s_up* <= 0.4474  s_two* <= 0.4297 [0s]
+n=  9 D3   : SS-Ritz at 2/5 [-0.8676, top 0.6302]  s_up* <= 0.4276  s_two* <= 0.4161 [0s]
+n=  9 GHZ2 : SS-Ritz at 2/5 [-0.5153, top 0.4335]  s_up* <= 0.4700  s_two* <= 0.4694 [0s]
+n=  9 W    : SS-Ritz at 2/5 [-0.5073, top 0.4996]  s_up* <= nan  s_two* <= 0.4607 [0s]
+n= 10 Dhalf: SS-Ritz at 2/5 [-0.9362, top 0.7724]  s_up* <= 0.4163  s_two* <= 0.4081 [0s]
+n= 10 D2   : SS-Ritz at 2/5 [-0.7954, top 0.5177]  s_up* <= 0.4431  s_two* <= 0.4235 [0s]
+n= 10 D3   : SS-Ritz at 2/5 [-0.9417, top 0.7101]  s_up* <= 0.4197  s_two* <= 0.4065 [0s]
+n= 10 GHZ2 : SS-Ritz at 2/5 [-0.5522, top 0.4424]  s_up* <= 0.4605  s_two* <= 0.4601 [0s]
+n= 10 W    : SS-Ritz at 2/5 [-0.5143, top 0.5095]  s_up* <= nan  s_two* <= 0.4583 [0s]
+n= 12 Dhalf: SS-Ritz at 2/5 [-1.1305, top 1.0873]  s_up* <= 0.3950  s_two* <= 0.3856 [1s]
+n= 12 D2   : SS-Ritz at 2/5 [-0.8617, top 0.5461]  s_up* <= 0.4364  s_two* <= 0.4145 [1s]
+n= 12 D3   : SS-Ritz at 2/5 [-1.0731, top 0.8603]  s_up* <= 0.4081  s_two* <= 0.3928 [1s]
+n= 12 GHZ2 : SS-Ritz at 2/5 [-0.6165, top 0.5001]  s_up* <= 0.4454  s_two* <= 0.4452 [0s]
+n= 12 W    : SS-Ritz at 2/5 [-0.5256, top 0.5249]  s_up* <= nan  s_two* <= 0.4545 [0s]
+n= 16 Dhalf: SS-Ritz at 2/5 [-2.0542, top 2.0137]  s_up* <= 0.3607  s_two* <= 0.3503 [1s]
+n= 16 D2   : SS-Ritz at 2/5 [-0.9622, top 0.5836]  s_up* <= 0.4281  s_two* <= 0.4035 [2s]
+n= 16 D3   : SS-Ritz at 2/5 [-1.2873, top 1.1239]  s_up* <= 0.3942  s_two* <= 0.3766 [2s]
+n= 16 GHZ2 : SS-Ritz at 2/5 [-0.7475, top 0.6485]  s_up* <= 0.4215  s_two* <= 0.4215 [2s]
+n= 16 W    : SS-Ritz at 2/5 [-0.5412, top 0.5456]  s_up* <= nan  s_two* <= 0.4495 [1s]
+n= 20 Dhalf: SS-Ritz at 2/5 [-4.3241, top 4.5615]  s_up* <= 0.3343  s_two* <= 0.3234 [5s]
+n= 20 D2   : SS-Ritz at 2/5 [-1.0359, top 0.6075]  s_up* <= 0.4230  s_two* <= 0.3970 [5s]
+n= 20 D3   : SS-Ritz at 2/5 [-1.4577, top 1.3469]  s_up* <= 0.3861  s_two* <= 0.3673 [4s]
+n= 20 GHZ2 : SS-Ritz at 2/5 [-0.9357, top 0.9219]  s_up* <= 0.4027  s_two* <= 0.4027 [6s]
+n= 20 W    : SS-Ritz at 2/5 [-0.5516, top 0.5588]  s_up* <= nan  s_two* <= 0.4464 [3s]
+n= 24 Dhalf: SS-Ritz at 2/5 [-11.0764, top 10.7617]  s_up* <= 0.3131  s_two* <= 0.3022 [13s]
+n= 24 D2   : SS-Ritz at 2/5 [-1.0931, top 0.6324]  s_up* <= 0.4196  s_two* <= 0.3927 [19s]
+n= 24 D3   : SS-Ritz at 2/5 [-1.5983, top 1.5381]  s_up* <= 0.3809  s_two* <= 0.3612 [19s]
+n= 24 GHZ2 : SS-Ritz at 2/5 [-2.2270, top 2.2235]  s_up* <= 0.3865  s_two* <= 0.3863 [26s]
+n= 24 W    : SS-Ritz at 2/5 [-0.5591, top 0.5681]  s_up* <= nan  s_two* <= 0.4442 [10s]
+n= 30 Dhalf: SS-Ritz at 2/5 [-46.0599, top 44.4384]  s_up* <= 0.2880  s_two* <= 0.2772 [33s]
+n= 30 D2   : SS-Ritz at 2/5 [-1.1587, top 0.6730]  s_up* <= 0.4162  s_two* <= 0.3885 [37s]
+n= 30 D3   : SS-Ritz at 2/5 [-1.7702, top 1.7798]  s_up* <= 0.3757  s_two* <= 0.3553 [26s]
+n= 30 GHZ2 : SS-Ritz at 2/5 [-12.0455, top 12.0437]  s_up* <= 0.3666  s_two* <= 0.3665 [57s]
+n= 30 W    : SS-Ritz at 2/5 [-0.5670, top 0.5778]  s_up* <= 0.4910  s_two* <= 0.4420 [92s]
+Traceback (most recent call last):
+  File "/home/user/MAJOR/lemma/agentUA/ss_thresholds.py", line 21, in <module>
+    t = time.time(); lo, hi = vals(name, n, 0.4)
+                              ~~~~^^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentUA/ss_thresholds.py", line 14, in vals
+    MS, RS, F = ss_pencil4(n, coeffs(name, n), tensors4(n, s)); ev, evd = ritz4(MS, RS, F); return ev.min(), evd.max()
+                                                                          ~~~~~^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentUA/ss_fast.py", line 69, in ritz4
+    evd = eigh(C.conj().T @ MS @ C, C.conj().T @ RS @ C, eigvals_only=True)
+  File "/usr/local/lib/python3.13/site-packages/scipy/_lib/_util.py", line 1138, in wrapper
+    return f(*arrays, *other_args, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/scipy/linalg/_decomp.py", line 621, in eigh
+    raise LinAlgError(f'The leading minor of order {info-n} of B is not '
+    ...<2 lines>...
+                      'or eigenvectors were computed.')
+numpy.linalg.LinAlgError: The leading minor of order 780 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.
