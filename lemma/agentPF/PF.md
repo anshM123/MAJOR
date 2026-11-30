@@ -20,7 +20,7 @@ Notation as in DCP.md: C = s₁D₁ + s₂D₂ on the slice, ρ = s₂/s₁, h_k
 4. **Extremal structure [proved family + numerical extremality].** The even-case maximisers of λ_max(𝒫) are an explicit **product family** (all four singular vectors are product vectors; §4):
    - λ_max(𝒫) = **Λ(η,κ) := (1/6)[2 + η + κ + √((η−κ)² + (1 + √(ηκ) + √((1−3η)(1−3κ)))²)]**.
    - Λ ≤ 2/3 is Cauchy–Schwarz for U = (1, √η, √(1−3η)) and V = (1, √κ, √(1−3κ)), with equality iff η = κ (ρ = 1).
-   - This family reproduces every even-forced optimum of the full searches (DCP's n = 3, 4 values to 5–6 digits, and ours at n = 2, 3, 4).
+   - For κ ≤ 0.3 this family reproduces every even-forced optimum of the full searches (DCP's n = 3, 4 values to 5–6 digits, and ours at n = 2, 3, 4, 5).
    - What FO1 "needs" at the extremum is an **angle triangle inequality** on the site vectors (Fubini–Study geometry of b_k, d_k). That is a tensor/geometric constraint, invisible to sector-Gram data.
    - Pencil FO1 holds on the whole family by the user's product-vector theorem.
 5. **The sharp bound Λ is n = 2-specific [numerical].**
@@ -29,7 +29,7 @@ Notation as in DCP.md: C = s₁D₁ + s₂D₂ on the slice, ρ = s₂/s₁, h_k
    - But near κ = 1/3 the bound is beaten, by +2.9e−3 (n = 3) and +5.4e−4 (n = 4), at points with β > 0 and a three-click sector (g₃ ≈ 0.005). Those points have λ_max ≈ 0.58–0.60, far below 2/3.
    - **[conjecture PF-Λ₀]** For κ ≤ κ₀ (κ₀ ≥ 0.2 numerically), λ_max(𝒫) ≤ Λ(η,κ) on the slice.
    - The coarse statement that does hold everywhere tested: **λ_max(𝒫) < 2/3 strictly whenever H₁ < 0 and ρ < 1**.
-6. **Numerics [numerical].** n = 3, 4, 5, even case forced: no X in the pencil with ‖P₁X‖² > (2/3)‖X‖². The sup is 2/3, approached only as ρ → 1 or η → 0. (Details in §5.)
+6. **Numerics [numerical].** n = 3, 4, 5, even case forced: no X in the pencil with ‖P₁X‖² > (2/3)‖X‖². The sup is 2/3, approached only as ρ → 1 or κ = −H₂ → 0. (Details in §5.)
 
 ## 1. The pencil in sector coordinates [proved]
 
@@ -85,7 +85,7 @@ So **pencil FO1 ⟺ λ_max(𝒫) ≤ 2/3**, and in every pencil direction the hi
 ### 3.2 The 21-site pseudomoment passes all of them [proved, exact]
 - Möbius inversion of G (Addendum 19) gives the sector data M_∅ = (2/15)P + ½Q, M_i = (13/315)P, M_ij = Q/420.
 - Under the U⊗Ū twirl the vertex condition for aP + bQ is a + b ≥ 0 and 3b ≥ a.
-- All 22 vertex classes (j sites at 4, 21−j at −2) pass, with minimum margin 5/42 (`relax.py`, exact fractions in the session; reproduced in `pseudo_check.py`).
+- All 22 vertex classes (j sites at 4, 21−j at −2) pass, with minimum margin 5/42 (`pseudo_check.py`, exact fractions).
 - On the pencil span{|00⟩,|11⟩}: 𝒫 = (13/15)·P|_span, so λ_max = 13/15. Also h₂ = 1/4, so H₁ = −3/4: the even case.
 - **So the pseudomoment does not violate the weight tests, and those tests (with Gram positivity, the slice, rank-one positivity and the even sign) do not suffice.**
 
@@ -150,7 +150,7 @@ All runs are even-forced (penalty H₂ ≤ −δ), with complex frames and final
 
 | run | n | window ρ | δ | max λ_max(𝒫) | remark |
 |---|---|---|---|---|---|
-| esearch fo1 | 2 | [0, 0.1] / [0.4, 0.5] | 0.05 | 0.66290 / 0.66539 | = Λ; product vectors exactly |
+| esearch fo1 (console only) | 2 | [0, 0.1] / [0.4, 0.5] | 0.05 | 0.66290 / 0.66539 | = Λ; all four singular vectors exactly product |
 | esearch fo1 | 3 | [0.5, 0.9] | 0.01 | 0.66666 (ρ = 0.9) | Λ(0.0081, 0.01) = 0.666658 |
 | esearch fo1 | 3 | [0.9, 1] | 0.01 | 2/3 at ρ = 1 | SC-tight |
 | DCP esearch fo1 | 3 | [0, 0.1], [0.1, 0.5] | 0.05 | 0.66290, 0.66539 | = Λ |
@@ -159,11 +159,21 @@ All runs are even-forced (penalty H₂ ≤ −δ), with complex frames and final
 | gap, cap κ ≤ 0.332 | 3 | [0, 1], [0, 0.5] | 0.01, 0.1 | **+2.9e−3** at κ = 0.332, β ≈ (0.06, 0.03), λ_max = 0.598 | Λ not universal |
 | gap, cap κ ≤ 0.2 / 0.1 | 3 | [0, 0.6] | 0.01 | gap ≤ −5e−8 (5 runs) | Λ holds |
 | gap, cap κ ≤ 0.332 | 4 | [0, 1], [0, 0.7], [0.05, 0.3] | 0.01, 0.05 | +5.4e−4 at κ = 0.332 (λ_max 0.579); otherwise ≤ 1e−7 | |
+| gap, cap κ ≤ 0.2 | 4 | [0, 0.6] | 0.01 | gap ≤ −5e−9 (2 runs) | Λ holds |
 | esearch fo1, seed ABS §1 | 4 | [0, 1] | 0.02 | 2/3 at ρ = 1 (H₂ = −0.174) | SC-tight, even |
+| esearch fo1, random | 5 | [0, 0.5] | 0.05 | 0.66204 at ρ = 0.037 (local; Λ there = 0.66240) | no violation |
+| esearch fo1, seed skew n5 | 5 | [0, 1] | 0.02 | 2/3 at ρ = 1 (H₂ = −0.223) | SC-tight, even |
+
+**Summary of §5.**
+- No pencil direction ever exceeded 2/3 (n = 2, 3, 4, 5). With ρ < 1 every value was strictly below 2/3.
+- The value 2/3 is reached only at ρ = 1, by SC-tight even-case points (ABS §1, skew, and the §4 family at η = κ).
+- Every extremum had β₁ = β₂ = 0 and an active even constraint.
+- n = 5 is thin: 2 runs of about 50 CPU-minutes each, on a shared machine.
 
 ## Files
 - `relax.py`, `relax2.py`: the SDP relaxation, with optional descent constraints and a b₁ floor. Logs: `logs/relax_rho.log`, `logs/relax_b1.log`.
 - `pseudo_check.py`: exact vertex-test check of the 21-site pseudomoment.
 - `exfam.py`: the explicit extremal family against the generic sector code. `prodfam.py`: optimisation over the reduced family.
-- `esearch2.py`: esearch with mode `gap` (max λ_max(𝒫) − Λ). `inspt.py`: sector and local-spectrum inspection of saved points.
+- `validate.py`: checks every relaxation constraint (vertex PT tests and descents) on physical slice points and random rank-2 operators. All hold to roundoff, and the extremal family saturates a vertex test.
+- `esearch2.py`: esearch with mode `gap` (env KCAP caps κ) (max λ_max(𝒫) − Λ). `inspt.py`: sector and local-spectrum inspection of saved points.
 - `esearch.py` and the other copied libraries are unmodified.
