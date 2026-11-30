@@ -1,0 +1,6 @@
+N=9: LP -0.245962   LP+audit family -0.245962
+N=11: LP -0.639537   LP+audit family -0.639537
+N=13: LP -0.769512   LP+audit family -0.769512
+N=17: LP -0.788862   LP+audit family -0.788862
+N=21: LP -0.771585   LP+audit family -0.771585
+AME(4,3) real state: q_4 = 0.39583333333333354  19/48 = 0.3958333333333333  one-site marginals I/3: True
