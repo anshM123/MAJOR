@@ -1,0 +1,1 @@
+n=3 seed=1 st=0 start=sf: violation -sum c_k b_k = +4.836e-02  pen 2.6e-16  f/S 0.8836  lam+ 0.5143  bk [0.9236, 0.014, 0.0624, 0.0]

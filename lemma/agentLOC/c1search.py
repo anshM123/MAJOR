@@ -17,9 +17,9 @@ def quantities(X,Y,n):
     for J in subsets:
         # ||Tr_J C||^2 = Tr(rho^X_{J E} rho^Y_{J E}^T) with coherent aux
         A=marg(TX,J,n,True); B=marg(TY,J,n,True)
-        FC[J]=torch.real(torch.sum(A*B))           # Tr(A B^T)
+        FC[J]=torch.real(torch.sum(A*B.T))         # Tr(A B)
         A2=marg(TW,J,n,False); B2=marg(TQ,J,n,False)
-        FW[J]=torch.real(torch.sum(A2*B2))
+        FW[J]=torch.real(torch.sum(A2*B2.T))
     def mob(F):
         return {T:sum((-1)**(len(J)-len(T))*3.0**(-len(J))*F[J] for J in subsets if set(T)<=set(J)) for T in subsets}
     hC=mob(FC); hW=mob(FW); S=FC[()]
