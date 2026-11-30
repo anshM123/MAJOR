@@ -1,0 +1,1 @@
+support ['001', '011', '020', '120', '121', '201', '202', '221', '222']  torus dim 0; 1 rep1 sectors (max 729), 1 rep2 sectors (max 729)
