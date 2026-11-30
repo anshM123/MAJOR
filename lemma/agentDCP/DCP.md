@@ -133,20 +133,30 @@ Let a = Σ_i‖Tr_iD₁‖², b = Σ_i‖Tr_iD₂‖², c = Σ_i⟨Tr_iD₁,Tr_i
 
 ## 6. Numerics [numerical]
 
-All searches use complex frames, verified slice residual ≤ 1e-11 (relative to s₂²), n = 3, 4, 5 (`psearch.py`, `esearch.py`, `slsqp.py`; logs in `logs/`).
+All searches use complex frames, with final slice residual ≤ 7e-11 (relative to s₂²), at n = 3, 4, 5 (`psearch.py`, `esearch.py`, `slsqp.py`; logs in `logs/`).
 
 1. **DCP minimum** (min λ_min(M)/tr M).
-   - Ratio windows s₂/s₁ ∈ [0,0.01], [0,0.03], [0,0.1], [0.1,0.3], [0.3,1] at n = 3 (4 starts each), n = 4 random and seeded, n = 5 (skew, PV seeds and random).
+   - Ratio windows s₂/s₁ ∈ [0,0.01], [0,0.03], [0,0.1], [0.1,0.3], [0.3,1] at n = 3 (4 starts each). At n = 4: windows [0,0.03], [0,0.1], [0.1,0.5] (random starts), plus 7 example seeds at noise 0.3. At n = 5: skew and PV seeds, and random starts with s₂/s₁ ≤ 0.1.
    - Seeds: CP counterexample, skew, K₄, 𝔽₃, ABSORPTION §1, thick families, PV.
-   - **Minimum = 0 in every window.** Nothing negative ever appeared.
+   - **Minimum = 0 in every window.** No value below −1e-6 appeared in about 90 runs. Some seeded runs stopped at local minima (e.g. eig/tr = 1/3).
    - At ρ < 1 the minimisers are degenerate "H₁ = 0" points: both dyads individually on the slice, β₁ = β₂ = 0, |γ| = 1, null vector D₁ + e^{iθ}D₂, with S₁/S ∈ (1, 1.6), **not** SC-tight. So the earlier claim "DCP is tight only at SC-tight points" is false. The extra zeros are the Theorem A equality cases.
    - At ρ = 1 the minimisers are SC-tight.
 2. **max |γ| = 1 and min Re γ = −1** in every run (n = 3 all windows; n = 4 seeded). This supports **G1**.
    - Odd-case near-maximisers (from the 𝔽₃ seed) have H₁ ≈ 0.23–0.33 and |γ| → 1 with β → 0, consistent with Theorem A's bound √((1−β₁)(1−β₂)).
-3. **Even case forced** (penalty H₂ ≤ −δ, δ = 0.05, 0.3; `esearch.py`): see the appendix for the run list.
-   - min λ_min(M)/tr > 0 for every δ > 0 (e.g. 0.0184 at ρ ≤ 0.03, δ = 0.05).
-   - max λ_max(𝒫) < 2/3 (0.662 at δ = 0.05).
-   - So the slack in the even case is strictly positive, and it closes only as H₁ → 0⁻ or at the SC-tight equality points.
+3. **Even case forced** (`esearch.py`). Each search constrains the case by a penalty H₂ = H₁/ρ² ≤ −δ, at n = 3 (3 starts per cell) and n = 4 (cross-checks).
+   - Three objectives were used: min λ_min(M)/tr M (dcp), max λ_max(𝒫) (fo1), and min λ_min(M_A) (ma). All three land on the **same** extremal point. The constraint is active there (H₂ = −δ), with β₁ ≈ β₂ ≈ 0.
+
+   | δ | s₂/s₁ window (optimum at upper edge) | min λ_min(M)/tr M | max λ_max(𝒫) | \|γ\| |
+   |---|---|---|---|---|
+   | 0.05 | ≤ 0.03 | 0.0184 | 0.6624 | 0.963 |
+   | 0.05 | ≤ 0.1 (n = 3 and n = 4: identical to 6 digits) | 0.015934 | 0.66290 | 0.968 |
+   | 0.05 | ≤ 0.5 | 0.00512 | 0.66539 | 0.990 |
+   | 0.1 (n = 4) | [0.3, 0.7] | 0.00432 | 0.66540 | 0.991 |
+   | 0.3 | ≤ 0.03 / ≤ 0.1 | 0.164 / 0.149 | 0.609 / 0.613 | 0.67 / 0.70 |
+   | any | [0.5, 1] | 0 (at s₁ = s₂, SC-tight, H₂ ≈ −0.16) | 2/3 | 1 |
+
+   - So in the even case FO1-on-span holds with strict slack whenever s₂ < s₁, and M_A ⪰ 0 always. The (−H₁)vvᵀ term was never needed [numerical].
+   - The slack closes only as H₁ → 0⁻ or at s₁ = s₂ (the SC-equality families).
 4. **ρ → 0 limit problem** (`limit0.py`). D₁ is a rank-one slice operator and D₂ ranges over orthonormal frames, without the tangent condition. The value max[|γ|² − (1+β₁)(1+β₂)] = 0 is attained at a = 1, β = 0, |γ| = 1 (n = 2, 3). So **no ρ₀ threshold**, unlike CP: DCP's ρ → 0 limit is itself a valid inequality.
 
 ## 7. Summary of status

@@ -26,3 +26,7 @@ Traceback (most recent call last):
     )
     ^
 RuntimeError: Parent directory pts/ps_dcp_ABS_sec1_thick_1 does not exist.
+0 dcp K4 thick (1,1) rho 1.0000 slice/s2^2 4.1e-17 eig/tr 0.000000 1.000000 gamma -1.00000-0.00000i |g| 1.00000 beta 0.00000 0.00000 S1/S 2.00000 H1 -0.2011 lmaxP1 0.6667 (50s)
+1 dcp K4 thick (1,1) rho 1.0000 slice/s2^2 1.0e-15 eig/tr 0.000000 1.000000 gamma -1.00000+0.00000i |g| 1.00000 beta 0.00000 0.00000 S1/S 2.00000 H1 -0.2179 lmaxP1 0.6667 (23s)
+0 dcp K4 thick (3,0.5) rho 0.0458 slice/s2^2 6.8e-14 eig/tr 0.000000 1.000000 gamma -0.99810-0.06154i |g| 1.00000 beta 0.00000 0.00000 S1/S 1.09127 H1 -0.0000 lmaxP1 0.6667 (23s)
+1 dcp K4 thick (3,0.5) rho 0.0423 slice/s2^2 1.3e-12 eig/tr 0.000000 1.000000 gamma -0.99357+0.11323i |g| 1.00000 beta 0.00000 0.00000 S1/S 1.08398 H1 -0.0000 lmaxP1 0.6667 (20s)
