@@ -1,0 +1,4 @@
+pair identity vs brute force, n=2: max diff 1.67e-16
+pair identity vs brute force, n=3: max diff 1.94e-16
+n=6: range-only dim=20412 lowest eigs=[0.01216  0.01216  0.029248]; bosonic lowest eigs=[0.01216 0.01216 0.01216]
+n=7: range-only dim=78732 lowest eigs=[0.0044416  0.01205333 0.01531429]; bosonic lowest eigs=[0.0044416  0.01205333 0.01205333]

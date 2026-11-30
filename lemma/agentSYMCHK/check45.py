@@ -50,29 +50,30 @@ def min_rank_r(G, Do, Di, r, starts=20, maxiter=3000):
     return best
 
 
-s = 0.4
-print('=== check 4: bosonic rank-r minima at s=2/5 ===')
-for n in [1, 2, 3, 4]:
-    V, _ = sym_isometry(n); D = V.shape[1]
-    G = gram(n, s, V, V)
-    print(f'n={n} D={D} min eig (any rank) = {np.linalg.eigvalsh(G).min():.6f}')
-    for r in range(1, D + 1) if n <= 3 else [1, 2]:
-        m = min_rank_r(G, D, D, r, starts=12)
-        print(f'   rank<={r}: min q/||C||^2 = {m:.6f}', flush=True)
-print('claimed bounds: n=1: 1/5 = 0.2 ; n=3: 17/375 =', 17 / 375)
-
-print('\n=== check 5: range in Sym^n, co-range arbitrary (Hom((C^3)^n, Sym^n)) at s=2/5 ===')
-for n in [2, 3, 4, 5]:
-    V, _ = sym_isometry(n); D = V.shape[1]
-    I = np.eye(d ** n)
-    G = gram(n, s, V, I)
-    w, U = np.linalg.eigh(G)
-    vmin = U[:, 0].reshape(D, d ** n)
-    sv = np.linalg.svd(vmin, compute_uv=False)
-    rk = int((sv > 1e-9 * sv[0]).sum())
-    print(f'n={n}: dim={G.shape[0]} min eig = {w[0]:.6f}, #negative eigs = {(w < -1e-12).sum()}, '
-          f'rank of a min eigvec = {rk}  (bosonic min eig = {np.linalg.eigvalsh(gram(n, s, V, V)).min():.6f})', flush=True)
-    if n <= 4:
-        for r in [1, 2, 3]:
-            m = min_rank_r(G, D, d ** n, r, starts=8 if n < 4 else 4)
+if __name__ == '__main__':
+    s = 0.4
+    print('=== check 4: bosonic rank-r minima at s=2/5 ===')
+    for n in [1, 2, 3, 4]:
+        V, _ = sym_isometry(n); D = V.shape[1]
+        G = gram(n, s, V, V)
+        print(f'n={n} D={D} min eig (any rank) = {np.linalg.eigvalsh(G).min():.6f}')
+        for r in range(1, D + 1) if n <= 3 else [1, 2]:
+            m = min_rank_r(G, D, D, r, starts=12)
             print(f'   rank<={r}: min q/||C||^2 = {m:.6f}', flush=True)
+    print('claimed bounds: n=1: 1/5 = 0.2 ; n=3: 17/375 =', 17 / 375)
+
+    print('\n=== check 5: range in Sym^n, co-range arbitrary (Hom((C^3)^n, Sym^n)) at s=2/5 ===')
+    for n in [2, 3, 4, 5]:
+        V, _ = sym_isometry(n); D = V.shape[1]
+        I = np.eye(d ** n)
+        G = gram(n, s, V, I)
+        w, U = np.linalg.eigh(G)
+        vmin = U[:, 0].reshape(D, d ** n)
+        sv = np.linalg.svd(vmin, compute_uv=False)
+        rk = int((sv > 1e-9 * sv[0]).sum())
+        print(f'n={n}: dim={G.shape[0]} min eig = {w[0]:.6f}, #negative eigs = {(w < -1e-12).sum()}, '
+              f'rank of a min eigvec = {rk}  (bosonic min eig = {np.linalg.eigvalsh(gram(n, s, V, V)).min():.6f})', flush=True)
+        if n <= 4:
+            for r in [1, 2, 3]:
+                m = min_rank_r(G, D, d ** n, r, starts=8 if n < 4 else 4)
+                print(f'   rank<={r}: min q/||C||^2 = {m:.6f}', flush=True)

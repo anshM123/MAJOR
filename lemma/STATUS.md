@@ -79,3 +79,14 @@ lemma/ice/README.md has Job A (site-reduced relaxation for EP_4(3)), validated a
 ### Open
 - **Single-click endpoint:** the balanced, genuinely qutrit even case.
 - **All-M step:** needs a new non-convex idea.
+
+### Symmetric-sector theorem: VERIFIED (agentSYMCHK, independent code; user audited the scalar part)
+- q_{n,2/5}(C) ≥ 0 for bosonic C at any rank when n ∉ {1, 3}, and at rank ≤ 2 when n ∈ {1, 3}.
+- How it was checked:
+  - the decomposition, against brute-force partial traces for n ≤ 7;
+  - the γ formula, exactly for n ≤ 12;
+  - the signs, exactly for n ≤ 150, where the only negative values are γ_{1,0} and γ_{3,0} and the only zero is γ_{2,1}.
+- Corrections:
+  - "0.36·0.6^n" is a limit, not a bound;
+  - the k = 1 values should read γ = 1/50 and 38/3125.
+- Support for Lemma S (symmetric range, arbitrary co-range): the any-rank minimum equals the bosonic one for n = 2..7 (Lanczos) [numerical].
