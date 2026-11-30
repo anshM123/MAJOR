@@ -4,3 +4,6 @@
 1 absg K4 base rho 1.0000 slice/s2^2 1.1e-15 eig/tr 0.000000 1.000000 gamma -1.00000-0.00000i |g| 1.00000 beta 0.00000 0.00000 S1/S 2.00000 H1 -0.2205 lmaxP1 0.6667 (17s)
 0 absg F3 saturated rho 1.0000 slice/s2^2 6.8e-11 eig/tr 0.000432 0.999568 gamma 0.99915+0.00001i |g| 0.99915 beta 0.00001 0.00001 S1/S 0.00084 H1 +0.2328 lmaxP1 0.5112 (98s)
 1 absg F3 saturated rho 1.0000 slice/s2^2 9.6e-13 eig/tr 0.000487 0.999513 gamma 0.99950+0.00000i |g| 0.99950 beta 0.00048 0.00046 S1/S 0.00003 H1 +0.3306 lmaxP1 0.4459 (90s)
+0 absg thick n4 (+-+-) rho 1.0000 slice/s2^2 9.1e-14 eig/tr 0.000052 0.999948 gamma -1.00000-0.00000i |g| 1.00000 beta 0.00010 0.00010 S1/S 1.99990 H1 -0.1672 lmaxP1 0.6666 (33s)
+1 absg thick n4 (+-+-) rho 1.0000 slice/s2^2 2.7e-14 eig/tr 0.000029 0.999971 gamma -1.00000+0.00000i |g| 1.00000 beta 0.00006 0.00006 S1/S 1.99994 H1 -0.1667 lmaxP1 0.6666 (39s)
+0 dcp rand rho 0.0300 slice/s2^2 4.3e-12 eig/tr 0.000000 1.000000 gamma -1.00000-0.00181i |g| 1.00000 beta 0.00000 0.00000 S1/S 1.05995 H1 -0.0000 lmaxP1 0.6667 (21s)
