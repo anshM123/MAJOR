@@ -27,7 +27,7 @@ W^{⊗n} = ⊗(Q_i − σΦ_i).
 6. **Outside that regime no Frobenius-close rank-2 cut seems to exist** [conjecture; numerical, and proved for a
    restricted class]. In the
    *pair example* (E K = 1/3 fixed, clicks = coincidences of two independent ε-events) the distance from C to
-   rank-≤2 ∩ V_M grows with n (0.24 → 0.36 → … for rank 2, M = 1), while P(K > M) stays 0.07. For rank-one C' with
+   rank-≤2 ∩ V_M grows with n (rank 2, M = 1: 0.24, 0.36, 0.40 at n = 4, 6, 8; rank 1: 0.45 → 0.60 at n = 10), while P(K > M) stays 0.07. For rank-one C' with
    diagonal marginal supports (contains the natural span) dist² ≥ 1 − ((1+β)/2)² → 3/4 for every fixed M (§3.3).
    So the "cut adapted to the click measure" asked for does not exist as a perturbation; a valid truncation must move
    C by O(1) and use the Werner form, and §2 shows that the local ways of doing that localise.
@@ -155,14 +155,16 @@ violation ≤ 2e−10). L = mε² = 1/2, so E K = 1/3 and P(K>1) ≈ 0.07 throug
 |---|---|---|---|---|---|---|
 | 2 (4) | 0.500 | 0.067 | 1 | 0.449 | 0.244 | 3.6 |
 | 3 (6) | 0.408 | 0.070 | 1 | 0.511 | 0.362 | 5.2 |
-| 4 (8) | 0.354 | 0.071 | 1 | 0.561 | RANK2_M4 | |
-| 5 (10) | 0.316 | 0.072 | 1 | RANK1_M5 | — | |
+| 4 (8) | 0.354 | 0.071 | 1 | 0.561 | 0.401 | 5.6 |
+| 5 (10) | 0.316 | 0.072 | 1 | 0.602 | — | — |
+| 2 (4) | 0.500 | 0.0069 | 2 | — | 0.051 | 7.4 |
 | 3 (6) | 0.408 | 0.0092 | 2 | — | 0.113 | 12.3 |
 | 4 (8) | 0.354 | 0.0103 | 2 | — | M2_M4 | |
 
 Control (site-product uv†, u_i = (√(1−ε), √ε, 0), v_i = (0, √ε, √(1−ε)), nε² = 0.64, M = 1, rank 1):
-dist² = 0.0820, 0.0842, CTRL8 at n = 4, 6, 8. This is bounded and below the one-sided cut value P(Bin(n,ε²) > M).
+dist² = 0.0820, 0.0842, 0.0851 at n = 4, 6, 8. This is bounded and below the one-sided cut value P(Bin(n,ε²) > M).
 
+- Robustness: at m = 3, four random starts (rank 1) and three (rank 2) all hit the same value, 0.51148 and 0.36220.
 - At fixed click law, the pair distance increases with n, toward the analytic limit 1 of the optimiser's own ansatz:
   x a product of rotated pair states, and y in the sector of ≤ M "deviating" pairs with each deviation ⊥ x_p.
 - The product control does not increase.

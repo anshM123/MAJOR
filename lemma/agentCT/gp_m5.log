@@ -1,1 +1,4 @@
 m=5 n=10 eps=0.316 M=1 r=1  E K=0.333  P(K>M)=0.0718  span-rank1 bound=0.4412
+  start 0: dist^2=0.60222  viol(rel)=2.62e-10  ||C'||^2/||C||^2=0.3978  dist^2/P(K>M)=8.390  t=1410s
+BEST m=5 eps=0.316 M=1 r=1 dist^2=0.60222 P(K>M)=0.0718 ratio=8.390
+m=5 n=10 eps=0.316 M=1 r=2  E K=0.333  P(K>M)=0.0718  span-rank1 bound=0.4412
