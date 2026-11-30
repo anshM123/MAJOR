@@ -1,0 +1,6 @@
+delta=1e-01 k=8 r=19 ell=5 added copies=196  final margin=3.652e-08  retention=3.652e-07  log(margin)/log(delta)=7.437
+delta=1e-02 k=11 r=26 ell=6 added copies=243  final margin=5.385e-10  retention=5.385e-08  log(margin)/log(delta)=4.634
+delta=1e-03 k=14 r=33 ell=7 added copies=290  final margin=7.940e-12  retention=7.940e-09  log(margin)/log(delta)=3.700
+delta=1e-04 k=18 r=40 ell=8 added copies=338  final margin=1.171e-13  retention=1.171e-09  log(margin)/log(delta)=3.233
+delta=1e-06 k=24 r=55 ell=11 added copies=464  final margin=6.326e-18  retention=6.326e-12  log(margin)/log(delta)=2.866
+theta (flag exponent)= 0.2732308291192311  asymptotic margin exponent 1+th+(15/8)th(1+th)= 1.9255169199325066

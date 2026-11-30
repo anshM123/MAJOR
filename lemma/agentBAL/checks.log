@@ -6,3 +6,14 @@
  r=6 ratio=0.682292 formula=0.682292  W0=Pr(K=0)=0.696845  Pr(K)= [ 0.6968  0.0823  0.1235  0.0549  0.0412 -0.      0.0014]
  r=7 ratio=0.664063 formula=0.664062  W0=Pr(K=0)=0.685871  Pr(K)= [6.859e-01 7.040e-02 9.600e-02 9.600e-02 3.200e-02 1.920e-02 0.000e+00
  5.000e-04]
+ r=8 ratio=0.670573 formula=0.670573  W0=Pr(K=0)=0.679774  Pr(K)= [ 6.798e-01  5.120e-02  9.390e-02  8.540e-02  6.400e-02  1.710e-02
+  8.500e-03 -0.000e+00  2.000e-04]
+== flag constants h0,h1 (a,b,c)
+ a= 0.9166666666666671  b= -0.08333333333333338  c= 0.6666666666666671  law of h0h0* [0.8889 0.     0.1111]  law of h0h1* [ 0.7778  0.2222 -0.    ]
+== per-site click prob of random rank-2 PSD and projectors (should be >= 1/9)
+ min over 200 random PSD rank-2, n=3: 0.12087983516631351  (1/9=0.111111)
+ non-PSD example |0><1| x P: site-1 click 0.0
+== 3-branch click-free flag dilation identity: Pi=sum_ab L_a L_b^dag x |a^k><b^k|
+ q(Pi)=0.9928679183  offdiag+diag=0.9928679183   offdiag share of norm 0.6480
+ q(Pi)=0.9682567515  offdiag+diag=0.9682567515   offdiag share of norm 0.6378
+ q(Pi)=0.9540537850  offdiag+diag=0.9540537850   offdiag share of norm 0.5892
