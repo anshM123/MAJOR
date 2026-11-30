@@ -39,24 +39,25 @@ def lam(v,s,b,WR=None):
     MG=ptco(to_paired(Mg,b),b)
     ev=eigh((MG+MG.conj().T)/2,Rp,eigvals_only=True)
     return ev.min(),ev.max(),np.linalg.eigvalsh(D).min()
-rng=np.random.default_rng(3)
-for s in (0.4,0.5):
-    for b in (1,2):
-        WR=Wb(s,b); best=-1; bestlo=1
-        def f(x,sign):
-            v=x[:3**b]+1j*x[3**b:]
-            lo,hi,_=lam(v,s,b,WR); return -hi if sign>0 else lo
-        for t in range(12 if b==2 else 30):
-            x0=rng.normal(size=2*3**b)
-            r=minimize(f,x0,args=(1,),method='Nelder-Mead' if b==1 else 'BFGS',options={'maxiter':3000})
-            best=max(best,-r.fun)
-            r2=minimize(f,x0,args=(-1,),method='Nelder-Mead' if b==1 else 'BFGS',options={'maxiter':3000})
-            bestlo=min(bestlo,r2.fun)
-        # structured: maximally entangled v on 2 sites
-        extra=""
-        if b==2:
-            phi=np.zeros(9);phi[0]=phi[4]=phi[8]=1
-            lo,hi,dm=lam(phi.astype(complex),s,b,WR); extra="  maxent v: [%.4f, %.4f] minD=%.4f"%(lo,hi,dm)
-            ps=np.zeros(9);ps[1]=1;ps[3]=-1
-            lo,hi,dm=lam(ps.astype(complex),s,b,WR); extra+="  singlet01: [%.4f, %.4f]"%(lo,hi)
-        print("s=%.2f b=%d: sup_v lambda_max(M^G rel R) = %.6f ; inf_v lambda_min = %.6f%s"%(s,b,best,bestlo,extra),flush=True)
+if __name__=='__main__':
+  rng=np.random.default_rng(3)
+  for s in (0.4,0.5):
+      for b in (1,2):
+          WR=Wb(s,b); best=-1; bestlo=1
+          def f(x,sign):
+              v=x[:3**b]+1j*x[3**b:]
+              lo,hi,_=lam(v,s,b,WR); return -hi if sign>0 else lo
+          for t in range(12 if b==2 else 30):
+              x0=rng.normal(size=2*3**b)
+              r=minimize(f,x0,args=(1,),method='Nelder-Mead' if b==1 else 'BFGS',options={'maxiter':3000})
+              best=max(best,-r.fun)
+              r2=minimize(f,x0,args=(-1,),method='Nelder-Mead' if b==1 else 'BFGS',options={'maxiter':3000})
+              bestlo=min(bestlo,r2.fun)
+          # structured: maximally entangled v on 2 sites
+          extra=""
+          if b==2:
+              phi=np.zeros(9);phi[0]=phi[4]=phi[8]=1
+              lo,hi,dm=lam(phi.astype(complex),s,b,WR); extra="  maxent v: [%.4f, %.4f] minD=%.4f"%(lo,hi,dm)
+              ps=np.zeros(9);ps[1]=1;ps[3]=-1
+              lo,hi,dm=lam(ps.astype(complex),s,b,WR); extra+="  singlet01: [%.4f, %.4f]"%(lo,hi)
+          print("s=%.2f b=%d: sup_v lambda_max(M^G rel R) = %.6f ; inf_v lambda_min = %.6f%s"%(s,b,best,bestlo,extra),flush=True)

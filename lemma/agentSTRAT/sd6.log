@@ -1,0 +1,7 @@
+W_3 s=0.46 spec T=[-0.9863, 1.0000] ANCHOR
+W_3 s=0.47 spec T=[-1.0652, 1.0000] ANCHOR
+W_3 s=0.48 spec T=[-1.1505, 1.0000] ANCHOR
+W_3 s=0.49 spec T=[-1.2425, 1.0147] not anchor
+W_4 s=0.44 spec T=[-0.8742, 1.0000] ANCHOR
+W_4 s=0.46 spec T=[-1.0362, 1.0000] ANCHOR
+W_4 s=0.48 spec T=[-1.2343, 1.0000] ANCHOR
