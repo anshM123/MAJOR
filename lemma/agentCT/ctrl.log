@@ -1,0 +1,6 @@
+    start 0 dist^2=0.08418 viol=2.3e-11 t=6s
+    start 1 dist^2=0.08418 viol=2.3e-11 t=12s
+CTRL n=6 eps=0.327 M=1 r=1 P(K>M)=0.01724 one-sided cut dist^2=0.12762 optimiser dist^2=0.08418
+    start 0 dist^2=0.08511 viol=2.0e-11 t=102s
+    start 1 dist^2=0.08511 viol=2.0e-11 t=208s
+CTRL n=8 eps=0.283 M=1 r=1 P(K>M)=None one-sided cut dist^2=0.12976 optimiser dist^2=0.08511

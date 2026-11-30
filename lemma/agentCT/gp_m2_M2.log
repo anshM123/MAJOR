@@ -1,0 +1,4 @@
+m=2 n=4 eps=0.500 M=2 r=2  E K=0.333  P(K>M)=0.0069  span-rank1 bound=0.0000
+  start 0: dist^2=0.05114  viol(rel)=1.35e-12  ||C'||^2/||C||^2=0.9488  dist^2/P(K>M)=7.364  t=15s
+  start 1: dist^2=0.05114  viol(rel)=1.35e-12  ||C'||^2/||C||^2=0.9488  dist^2/P(K>M)=7.364  t=19s
+BEST m=2 eps=0.500 M=2 r=2 dist^2=0.05114 P(K>M)=0.0069 ratio=7.364
