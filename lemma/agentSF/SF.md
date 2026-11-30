@@ -66,7 +66,7 @@ Notation:
   - min 0 at n = 4 and n = 5 (every maximiser);
   - user's n = 4 example: 0 exactly;
   - fully thick family: n = 4 gives 1.375 or 1.0, n = 6 gives 1.25 or 1.0 (both sign choices) (`exact_ex.py`);
-  - the n = 8 run is in `exact8.log` if it finished.
+  - n = 8 (sign choice (1,−1), which reproduces the user's t = 27/64 and S_B = 13/64): target = 1.1875 > 0. CP and TF also hold there (G min eigenvalue 0.594; TF slack 0.396). The second sign choice was not run; `exact8.log`.
 - **Identity check.** The identity S₁ = 2S + 4t − 2S_B − Δ is confirmed to 1e-9 at every point.
 - **Structure of all maximisers found [numerical].** S_B = 0, s₁ = s₂, 4t = Δ, and Ω^Γ has an exact zero eigenvalue. These are the same necessary conditions as the product-case bound 2S − S₁ ≥ (s₁−s₂)² + S_B.
 - **(TF) sanity checks [numerical].**
