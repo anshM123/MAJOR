@@ -1,0 +1,6 @@
+M=3 s=0 rand0: min F = 5.50977820  (q_M = 1.500000, sum_a q_(M-1)(<a|Pi|a>) = 0.490222, 4q/diag = 12.2394) |grad_tan| 8.1e-05 (9s)
+M=3 s=0 rand1: min F = 5.48457850  (q_M = 1.500000, sum_a q_(M-1)(<a|Pi|a>) = 0.515422, 4q/diag = 11.6410) |grad_tan| 1.0e-01 (8s)
+M=3 s=0 rand2: min F = 5.50656387  (q_M = 1.499998, sum_a q_(M-1)(<a|Pi|a>) = 0.493428, 4q/diag = 12.1598) |grad_tan| 2.7e-12 (1s)
+M=3 s=0 rand3: min F = 5.50663581  (q_M = 1.500000, sum_a q_(M-1)(<a|Pi|a>) = 0.493364, 4q/diag = 12.1614) |grad_tan| 4.9e-02 (9s)
+
+[exited with code 0]
