@@ -1,0 +1,13 @@
+=== check 4: bosonic rank-r minima at s=2/5 ===
+n=1 D=3 min eig (any rank) = -0.200000
+   rank<=1: min q/||C||^2 = 0.600000
+   rank<=2: min q/||C||^2 = 0.200000
+   rank<=3: min q/||C||^2 = -0.200000
+n=2 D=6 min eig (any rank) = -0.000000
+   rank<=1: min q/||C||^2 = 0.360000
+   rank<=2: min q/||C||^2 = 0.200000
+   rank<=3: min q/||C||^2 = 0.000000
+   rank<=4: min q/||C||^2 = -0.000000
+   rank<=5: min q/||C||^2 = -0.000000
+   rank<=6: min q/||C||^2 = 0.000000
+n=3 D=10 min eig (any rank) = -0.040000

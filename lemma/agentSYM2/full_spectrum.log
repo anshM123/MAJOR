@@ -1,0 +1,12 @@
+n=1 s=2/5: lambda_min(all ranks, sym range, any co-range) = -2.000000e-01; #neg = 1 of 3
+n=1 s=1/2: lambda_min(all ranks, sym range, any co-range) = -5.000000e-01; #neg = 1 of 3
+n=2 s=2/5: lambda_min(all ranks, sym range, any co-range) = -2.526726e-16; #neg = 0 of 9
+n=2 s=1/2: lambda_min(all ranks, sym range, any co-range) = -2.500000e-01; #neg = 2 of 9
+n=3 s=2/5: lambda_min(all ranks, sym range, any co-range) = -4.000000e-02; #neg = 1 of 27
+n=3 s=1/2: lambda_min(all ranks, sym range, any co-range) = -2.500000e-01; #neg = 4 of 27
+n=4 s=2/5: lambda_min(all ranks, sym range, any co-range) = +2.000000e-02; #neg = 0 of 81
+n=4 s=1/2: lambda_min(all ranks, sym range, any co-range) = -1.250000e-01; #neg = 6 of 81
+n=5 s=2/5: lambda_min(all ranks, sym range, any co-range) = +9.600000e-04; #neg = 0 of 243
+n=5 s=1/2: lambda_min(all ranks, sym range, any co-range) = -1.000000e-01; #neg = 9 of 243
+n=6 s=2/5: lambda_min(all ranks, sym range, any co-range) = +1.216000e-02; #neg = 0 of 729
+n=6 s=1/2: lambda_min(all ranks, sym range, any co-range) = -8.333333e-02; #neg = 12 of 729
