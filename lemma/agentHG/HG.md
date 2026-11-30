@@ -14,7 +14,24 @@ Conventions:
 
 ## 0. Verdict (short)
 
-SEE_VERDICT
+- **(a) [proved].** Theorem H (§1) is Theorem G around ANY reference ρ⁰ in the convex set 𝓡 of "frame states":
+  - Statement: λ_min(G_P) ≥ λ_min(Φ(ρ⁰)) − min{d_J, d₁}.
+  - Here d_J = Σ_{J≠∅} s^{|J|}‖Tr_{J^c}(ρ_P − ρ⁰)‖ is Theorem G's distance, now with a sharper block norm, and d₁ = ‖ρ_P − ρ⁰‖₁.
+  - Theorem G is the case ρ⁰ = I₂ ⊗ I/3ⁿ.
+- **Reference margins** (§2):
+  - every reference has c_ref ≤ (13/15)ⁿ, with equality only for Theorem G's reference [proved];
+  - product and product-ray references: c_ref ≤ 0.6ⁿ [proved]; product planes: c_ref ≥ (1−2s)^k(1−s)^{n−k} by a Khatri–Rao/Schur-product argument [proved], with inf μ_n = 0.2·0.6^{n−1} at k = 1;
+  - qubit references: c_ref ≤ 0.8ⁿ [proved];
+  - symmetric references: the proved margin from Lemma S is only 0 at s = 2/5, but numerically the margins reach 0.47 at n = 2 and 0.60 at n = 3, close to the ceiling (13/15)ⁿ.
+- **(b) [numerical].** Of the 62 PROBE "middle" points, **55 are certified** (positive slack with the structural distances d_J or d₁), using product-ray or qubit references on the range or the co-range.
+  - BUT the "middle" census is mostly a tolerance artefact. **53/62 lie within 1e−3 (in weight) of a proved class:** qubit-supported, or containing a product vector, on the range or the co-range.
+  - **All three "exact q_{1/2} zeros with no removable pair" are qubit-supported on BOTH sides,** with site eigenvalue λ₃ ≤ 5e−14. They are in the proved qubit class. PROBE's "pair rank 9 / local rank 3" came from its 1e−8 singular-value tolerance.
+  - Of the 9 points farther than 1e−3 from every class, 5 are certified, all at distance 1–2e−3. **The 3 points at distance ≥ 1e−2 (b1_n4, loc_tf_5_onex_0.3_9, one loc_v2_4) are NOT certified.** Their d_J-distance to the best reference is 0.2–0.8, against c_ref ≈ 0.08–0.2.
+  - Every certification is "near a proved class". **No point that is O(1)-far from all proved classes is certified.**
+- **(c) [proved].** Any set certified by one reference satisfies ‖R_i(P) − R_i(ρ⁰)‖ ≤ c_ref/s ≤ 2.5(13/15)ⁿ for every site i (2.5·0.6ⁿ for product references).
+  - So the perturbative radius shrinks EXPONENTIALLY. The numerical radii (§4.2) shrink like μ_n around the product minimiser, while the true margin there does not drop at all.
+  - **The method cannot cover a fixed-size neighbourhood.** It certifies exponentially thin tubes around the proved classes, plus the Theorem G region, which is useful only for n ≳ 20.
+  - It is a tool for points that are numerically near a proved class, not a route to the exceptional planes.
 
 ---
 
@@ -157,7 +174,74 @@ Further facts:
 
 ## 3. Numerical test on stored minimisers and the "middle" (task b)
 
-SEE_SECTION3
+### 3.1 Data and method
+
+**Test points:**
+- the t1 minimisers (n = 3, 4, 5; the n = 6 minimiser has m = μ₆ = 0.01555 and was not re-optimised; §4.2 uses the exact product minimiser);
+- the 62 PROBE "middle" points (n = 4: 46, n = 5: 16), selected exactly as in `agentPROBE/t3.py`. The loader is copied in `load_pts.py`.
+
+**Per point (`t_ref.py`)**, for each class (prod2 = two product vectors, pray = product ray, sym = (⊗U_i)Sym^n, qubit = ⊗V_i):
+- Maximise c_ref − d_J over class members and the mixing weight t of ρ⁰ = tρ_{P₀} + (1−t)ρ_mm.
+- Use Adam, initialised at:
+  - best product approximations (prod2, pray);
+  - the local-unitary-optimised symmetric projection (sym);
+  - the top-2 local eigenspaces (qubit).
+- Do this for the range plane and, via q(C) = q(C†), for the co-range plane.
+- At the optimum, d₁ and the ideal exact-norm slack are also recorded.
+- Local unitaries and GL filters are covered implicitly: every class is LU-invariant (prod2, pray and qubit are even GL-invariant), so optimising over class members includes them.
+- Logs: `t_ref_[abc]*.log` (range side; early runs also optimised d₁) and `t_ref_adj*.log` (co-range side). The table is in `t_final.log`.
+
+**True margins m(P) (`t_margin.log`):**
+- all positive;
+- middle points: 0.05–0.35 at n = 4 and 0.026–0.21 at n = 5;
+- λ_max(G) ≈ 1 for almost all, i.e. far from "typical" spectra.
+
+**Distance to the classes (`t_struct2.log`, `t_prodov.log`, `t_classify.log`):**
+- qubit leakage := max_i λ₃(site-i reduction of the plane projector / 2);
+- product defect := 1 − max over product x of ‖P x‖²;
+- both measured on range and co-range. "distcls" is the minimum of the four.
+- `t_pairsym.log`: for the 9 far points, the numerically rank-6 pair supports are NOT local-unitary images of Sym² (residual ≈ 4–5). So no hidden removable symmetric pair exists.
+
+### 3.2 Results [numerical]
+
+| group | certified (best of d_J, d₁) | certified by d₁ alone |
+|---|---|---|
+| minimisers n = 3, 4, 5 | 3/3 (themselves product planes; c_ref = μ_n) | 3/3 |
+| near-class middle (distcls ≤ 1e−3), n = 4 | 38/39 | 34/39 |
+| near-class middle, n = 5 | 12/14 | 3/14 |
+| far middle (distcls > 1e−3), n = 4 | 4/7 | 0/7 |
+| far middle, n = 5 | 1/2 | 0/2 |
+
+**Which references win:**
+- The winning references are ALWAYS product-ray or qubit, with t ≈ 1 (pure plane references).
+- Symmetric references have the largest c_ref (up to 0.6), but they are never best: their d_J to every test point is ≥ 0.8.
+- Mixing in ρ_mm never helps by more than noise at n ≤ 5.
+
+**The uncertified far points:**
+
+| point | distcls | m(P) | best c_ref | d_J |
+|---|---|---|---|---|
+| b1_n4_r0.03 | 0.2 | 0.19 | 0.20 | 0.53 |
+| loc_tf_5_onex_0.3_9 | 0.1 | 0.10 | 0.08 | 0.77 |
+| loc_v2_4 (#1) | 2e−2 | 0.08 | 0.08 | 0.20 |
+| loc_v2_4 (#2) | 2e−3 | 0.08 | 0.08 | 0.10 |
+
+**The certified "far" points** all have distcls ≈ 1–2e−3 and d_J = 0.04–0.08.
+
+**Ideal exact-norm slack.** It is positive at every point. This is uninformative: it only reflects m(P) > 0 and a spectrum of G inside [0, 2c_ref + …]. Evaluating it costs as much as m(P) itself.
+
+**Answer to (b).** Middle points ARE certified, but only those that are numerically adjacent to a proved class. Most of the PROBE middle is such points. **No point at class distance ≥ 1e−2 is certified.**
+
+### 3.3 Correction to PROBE §3 [numerical]
+
+**The three q_{1/2}-zero points** (middle_qhalf_zeros_n5.pt) have range AND co-range site spectra (λ₁, λ₂, λ₃) ≈ (1.5, 0.5, ≤ 5e−14).
+- So they are qubit-supported on both sides, which is a proved class.
+- Their pair-flattening "rank 9" was counted with relative tolerance 1e−8 on singular values ~1e−7.
+
+**More generally,** 53/62 middle points have qubit leakage or product defect < 1e−3 on some side. The genuinely exceptional set is the 9 far points, and the 3 with distcls ≥ 1e−2 are the cleanest representatives:
+- DCP b1_n4_r0.03_13_0;
+- TFP loc_tf_5_onex_0.3_9 (the point with m = 0.1036);
+- TFP loc_v2_4_onex_0.1_3 (the point with m = 0.0836).
 
 ---
 
@@ -233,8 +317,11 @@ Observations:
 | `t_margin.py` / `.log` / `.pt` | m(P) for all test points |
 | `t_struct.py` / `.log` / `.pt` | qubit leakage and pair-flattening tails |
 | `t_prodov.py` / `.log` / `.pt` | 1 − max_x‖P x‖² over product x (range and co-range) |
-| `t_ref.py`, `t_ref_*.log`, `t_ref_a*.log`, `t_ref_*.pt` | reference optimisation (classes prod2, pray, sym, qubit, each mixed with ρ_mm) |
-| `t_summary.py` | summary table |
+| `t_ref.py`, `t_ref_[abc]?.log`, `t_ref_adj?.log`, `t_ref_*.pt` | reference optimisation (classes prod2, pray, sym, qubit, each mixed with ρ_mm; range side and co-range side) |
+| `t_struct2.py`, `t_classify.py` / `.log` / `.pt` | distances to the classes, both sides |
+| `t_pairsym.py` / `.log` | test for hidden removable symmetric pairs |
+| `t_final.py` / `.log` | final table |
+| `t_summary.py` | interim summary (superseded by `t_final.py`) |
 | `t_class.py`, `t_class_*.log` | class inf/sup of c_ref |
 | `t_schur.py` | check of the Khatri–Rao bound |
 | `t_radius.py`, `t_radius.log` | radius scan |

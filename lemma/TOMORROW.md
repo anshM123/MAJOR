@@ -55,3 +55,14 @@
 - **Sharp conjecture:** q_{n,s} ≥ (1−2s)(1−s)^{n−1}‖C‖², with equality only on M_n.
   - This is the repo's sharp-margin conjecture M_k, which is equivalent to EP (agent M).
   - Proving it needs a one-site removal inequality q_n ≥ (1−s)·min q_{n−1}(C_α) for rank-≤2 pieces.
+
+## agentHG results (hybrid Theorem G)
+- **Theorem H [proved].** λ_min G_P ≥ λ_min Φ(ρ⁰) − min{d_J, d₁} for any reference frame state ρ⁰. The maximally mixed reference recovers Theorem G.
+- **Reference margins c_ref:**
+  - every reference: ≤ (13/15)^n;
+  - product: inf μ_n;
+  - product-ray: ≤ 0.6^n;
+  - qubit: ≤ 0.8^n.
+- **Coverage [proved]:** certified regions are tubes of radius ≤ 2.5·(13/15)^n around the proved classes, i.e. EXPONENTIALLY thin. The route is dead as a global argument.
+- **Census correction:** 53 of the 62 middle points are within 1e−3 of the qubit or product-ray class. The 9 far points have no hidden removable pair, and 3 of them (class distance ≥ 1e−2) are not certified by any reference.
+- **Status after today:** every perturbative or certificate route covers only proved classes plus thin tubes, or Haar-typical planes at n ≳ 20. The remaining open step is the one-site multiplicative removal q_n ≥ (1−s)·min q_{n−1}(C_α), which is equivalent to the full problem (sharp-margin M_k).
