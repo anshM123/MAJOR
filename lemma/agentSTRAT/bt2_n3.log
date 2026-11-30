@@ -1,0 +1,16 @@
+TFP n=3 L2 optimal dist 1.143e-09 34s
+TFP n=3 L2+pptB optimal dist 3.300e-01 30s
+TFP n=3 L2+pptA optimal dist 1.252e-01 30s
+TFP n=3 L2+ppt optimal dist 5.300e-01 41s
+n=3 L2 max P1 on V1 = 0.85715 (optimal_inaccurate) 19s
+n=3 L2 min r_2/5 on V1 = -0.02857 (optimal_inaccurate)
+n=3 L2 min r_2/5 on V2 = -0.17242 (optimal)
+n=3 L2 min r_1/2 (all) = -0.42484 (optimal)
+n=3 L2+pptB max P1 on V1 = 0.74751 (optimal) 29s
+n=3 L2+pptB min r_2/5 on V1 = 0.10299 (optimal)
+n=3 L2+pptB min r_2/5 on V2 = 0.03277 (optimal)
+n=3 L2+pptB min r_1/2 (all) = -0.17038 (optimal)
+n=3 L2+pptA max P1 on V1 = 0.78380 (optimal) 27s
+n=3 L2+pptA min r_2/5 on V1 = 0.05945 (optimal)
+n=3 L2+pptA min r_2/5 on V2 = -0.06661 (optimal)
+n=3 L2+pptA min r_1/2 (all) = -0.28284 (optimal)
