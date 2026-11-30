@@ -50,7 +50,8 @@ Notation follows `support-and-projector-notes/NOTES.md` §7:
    - From N ≈ 14 on, the optimal LP points put 70–80 % of the Bell (Weyl) mass of vec Π at exactly one identity site
      (A_{N−1} ≈ 0.35–0.4·3^N) and none at zero identity sites (A_N = 0).
    - A_N = 0 violates the valid bound q_N(1/3, Π) ≥ 2·3^{−N}, i.e. A_N ≥ ½. So these points are not realisable.
-   - Restoring A_N = ½ changes q_N by O(3^{−N}), so the exclusion is worthless at t = ½.
+   - Restoring A_N = ½ changes q_N by O(3^{−N}), so the exclusion is worthless at t = ½. With A_N ≥ ½ added, the LP optimum at t = ½ is unchanged to 8 digits at
+     N = 9, 13, 21, 31, 41.
    - The audit family Σ_j C(j,s)A_j ≥ C(N,s)3^{N−s}/2, for every s, changes nothing at t = ½ (§4).
    - True codes have q_N(t, Π) ≈ (4/3^N)[A_N − ½A_{N−1}] at the top. Any constraint that removes the fake points has
      to bound A_{N−1} by A_N at scale 3^N, which is the NPT question itself.
@@ -139,7 +140,7 @@ q_N(t, ·) is linear. Assume:
 **Proposition RIA1 [proved].** Let R be tensor stable, and put r_N(t) = min_{R_N} q_N(t, ·)/2. For every t ∈ [0, ½] and
 every r ≥ 2:
 
-    r_{N+r}(t) ≤ q_r(t, g_r g_r*) · r_N(t),   q_r(t, g_r g_r*) = (2/3)(1 + (−t)^r) + (1 − t)^r/3 ∈ [5/8, 1).
+    r_{N+r}(t) ≤ q_r(t, g_r g_r*) · r_N(t),   q_r(t, g_r g_r*) = (2/3)(1 + (−t)^r) + (1 − t)^r/3 > 0.
 
 Here g_r = (|0^r⟩ + |1^r⟩ + |2^r⟩)/√3 (real and strongly balanced for r ≥ 2). At t = ½ the factor is 11/12, 5/8,
 35/48, 21/32, 131/192, 85/128 for r = 2, …, 7, tends to 2/3, and its minimum over r ≥ 2 is 5/8 at r = 3 (exact,
@@ -149,14 +150,14 @@ Here g_r = (|0^r⟩ + |1^r⟩ + |2^r⟩)/√3 (real and strongly balanced for r 
 A_r = that + 2·3^{r−1}. ∎
 
 **Corollary RIA2 [proved].** For R tensor stable, or for R = the true class (r_N = β_N):
-- (a) If r_{N₀}(t) ≤ −δ < 0, then r_N(t) ≤ −(5/8)δ for every N ≥ N₀ + 2. If r_{N₀} ≤ 0, then r_N ≤ 0 for every
+- (a) If r_{N₀}(t) ≤ −δ < 0, then r_N(t) ≤ −q_{N−N₀}(t, g)·δ for every N ≥ N₀ + 2. At t = ½ this is ≤ −(5/8)δ. If r_{N₀} ≤ 0, then r_N ≤ 0 for every
   N ≥ N₀ + 2.
 - (b) Suppose r_N ≥ −ε_N along an unbounded set of N, with ε_N → 0. Then r_M ≥ 0 for every M ≥ 3. Likewise, strict
   positivity at infinitely many N implies strict positivity at every M.
 - (c) Every valid R has r_N ≤ β_N. Padding with the real AME(4,3) vector ψ = Σ_{a,b} |a, b, a+b, a+2b⟩/3 (2-uniform,
   q_4 = 19/48, checked in `audit_family.log`) and with g_2 gives
   β_{N+4} ≤ (19/48) β_N and β_{N+2} ≤ (11/12) β_N. With β_3 = 3/4 and β_5 = 5/16 this is
-  β_N ≤ (3/4)(19/48)^{⌊(N−3)/4⌋}, roughly C·0.793^N.
+  β_N ≤ (3/4)(19/48)^{⌊(N−3)/4⌋} for every odd N, roughly C·0.793^N.
 - (d) The LP threshold t*_N is nonincreasing along N → N + r for r ≥ 2.
 
 So the brief's two relaxations of the target do not weaken it for any argument of this type:
@@ -199,8 +200,11 @@ means RI_N is not implied.
   sums, spread over weights 3 to ≈ N/2 (at N = 41 the largest F-terms are near j = 11–13, of size 5·10⁴, alternating).
 - Additions that change nothing at t = ½ (`audit_family.py`, log): the audit family
   Σ_j C(j,s)A_j ≥ C(N,s)3^{N−s}/2 for every s (from ‖(Q^{⊗S} ⊗ id)Π‖² ≥ 3^{−|S|}‖Π‖², valid for rank two).
-- Earlier repo checks also add nothing: Schmidt-ratio bounds p_{S^c} ≤ 2p_S follow from B ≥ A on cumulative sums
-  [proved: c, c′ ≤ √(p₁p₂) in the two-vector decomposition], and so do the dimension bounds.
+- Two more valid families add nothing:
+  - The Schmidt-ratio bounds p_{S^c} ≤ 2p_S follow from B ≥ A on cumulative sums [proved: c, c′ ≤ √(p₁p₂) in the
+    two-vector decomposition].
+  - The rank (dimension) bounds ‖Tr_{S^c}Π‖² ≥ 4/min(3^s, 2·3^{N−s}) leave the optimum unchanged at N = 9, 13, 21, 31,
+    41 [exact, `audit_family.log`].
 
 **Below the endpoint** (`lp_t.py`, `tstar_exact.py`; logs `lp_t.log`, `lp_t_AN.log`, `tstar_exact.log`):
 
@@ -241,8 +245,8 @@ failure at N = 11 (t*_11 = 0.3726 < 0.4).
   where J(E) is the set of identity sites of E.
 - The rest of the mass sits at |J| ≈ N/4 to N/2, because E|J| = N/9 is forced by balance (Σ jA_j = 4N·3^{N−2}).
 - So the identity-count law is bimodal: Var|J| = 35.1 against the binomial 8N/81 = 4.05 at N = 41.
-- [proved] Var|J| = 8N/81 + (4/81)B_2 for strongly balanced Π (from ‖Tr_{ik}Π‖² = (2 + b_{ik})/9). So the fake points
-  carry B_2 ≈ 0.75N², large pairwise correlations, while staying inside the crude true bounds
+- [proved] Var|J| = 8N/81 + (2/81)B_2 for strongly balanced Π (from ‖Tr_{ik}Π‖² = (2 + b_{ik})/9). This was checked on
+  the N = 41 vertex: 4.05 + 31.08 = 35.13. So the fake points carry B_2 ≈ 0.75N², large pairwise correlations, while staying inside the crude true bounds
   B_j ≤ ½ C(N,j)(4·3^j − 2).
 - The negativity is −(2/3^N)A_{N−1} + O(3^{−N}): q is decided by the top two weights.
 
@@ -251,12 +255,12 @@ failure at N = 11 (t*_11 = 0.3726 < 0.4).
   q_N(1/3, Π) = 4A_N/3^N ≥ 2·3^{−N} (`NOTES.md` l. 1163), and also the conjectured sharp bound TN_N
   (A_N ≥ 2^N/4). So they are fake [proved].
 - The perturbation A_N → ½ (rescale and mix with any true balanced point) restores every constraint at a cost
-  O(3^{−N}) in q. So the fake points are fake only at an exponentially small scale, and the corrected LP is still
-  ≤ −0.69 [exact for the LP with A_N ≥ ½ at N ≤ 22, `lp_t_AN.log`; it agrees with the plain LP at t = ½ to 6 digits].
+  O(3^{−N}) in q. So the fake points are fake only at an exponentially small scale. The LP with A_N ≥ ½ has the same
+  t = ½ optimum to 8 digits at N = 9, 13, 21, 31, 41 [exact vertices, `audit_family.log`].
 - At N = 9 … 13 the optimal points have A_N in the thousands. Nothing cheap excludes them. Whether they are realisable
   is the open question at N = 9, which agent RI is testing with three-replica constraints.
 - B_3 and B_5 at the N = 9 optimum (319.5, 794.3) are an order of magnitude below the true termwise ceilings
-  (4452, 34 020). Termwise caps on odd B_j cannot work.
+  (4452 and 61 110). Termwise caps on odd B_j cannot work.
 
 **Why no cheap constraint can remove them.** On true planes the top of the A-profile decides the sign:
 q_N ≈ (4/3^N)[A_N − ½A_{N−1} + ¼A_{N−2} − …]. A valid constraint that excludes the fake points uniformly in N must

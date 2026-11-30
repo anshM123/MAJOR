@@ -29,3 +29,19 @@ for J in itertools.product([0, 1], repeat=4):
     q += (-0.5) ** len(T) * np.sum(rho * rho)
 print('AME(4,3) real state: q_4 =', q, ' 19/48 =', 19 / 48,
       ' one-site marginals I/3:', all(np.allclose(np.tensordot(psi, psi, axes=([j for j in range(4) if j != i],) * 2), np.eye(3) / 3) for i in range(4)))
+
+# (2) LP at t = 1/2 with the valid bound A_N >= 1/2, and with the rank/dimension bounds on marginal purities:
+#     ||Tr_{S^c} Pi||^2 >= 4 / min(3^s, 2*3^{N-s})  <=>  sum_j C(N-j, s-j) A_j >= C(N,s) 3^s / min(3^s, 2 3^{N-s})
+def AN(N):
+    e = [fmpq(1) if i == N else fmpq(0) for i in range(N + 1)]
+    return [(e, fmpq(1, 2), 'ge', 'AN>=1/2')]
+def dim(N):
+    out = []
+    for s in range(1, N + 1):
+        m = min(3 ** s, 2 * 3 ** (N - s))
+        out.append(([fmpq(comb(N - j, s - j)) if j <= s else fmpq(0) for j in range(N + 1)],
+                    fmpq(comb(N, s) * 3 ** s, m), 'ge', f'dim{s}'))
+    return out
+for N in (9, 13, 21, 31, 41):
+    a = L.run(N)[0]; b = L.run(N, extra=AN)[0]; c = L.run(N, extra=dim)[0]
+    print(f'N={N}: LP {a:+.8f}  LP+(A_N>=1/2) {b:+.8f}  LP+dimension bounds {c:+.8f}')

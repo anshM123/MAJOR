@@ -4,3 +4,8 @@ N=13: LP -0.769512   LP+audit family -0.769512
 N=17: LP -0.788862   LP+audit family -0.788862
 N=21: LP -0.771585   LP+audit family -0.771585
 AME(4,3) real state: q_4 = 0.39583333333333354  19/48 = 0.3958333333333333  one-site marginals I/3: True
+N=9: LP -0.24596236  LP+(A_N>=1/2) -0.24596236  LP+dimension bounds -0.24596236
+N=13: LP -0.76951172  LP+(A_N>=1/2) -0.76951172  LP+dimension bounds -0.76951172
+N=21: LP -0.77158535  LP+(A_N>=1/2) -0.77158535  LP+dimension bounds -0.77158535
+N=31: LP -0.72900359  LP+(A_N>=1/2) -0.72900359  LP+dimension bounds -0.72900359
+N=41: LP -0.70542561  LP+(A_N>=1/2) -0.70542561  LP+dimension bounds -0.70542561
