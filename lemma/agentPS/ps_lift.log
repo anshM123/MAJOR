@@ -1,0 +1,39 @@
+N=9: q = -5515759/22425216 = -0.245962358; Werner lift feasible: True
+   Gram PSD: True
+   C_1 = 0: True
+   opMacW triplet (T F = +T): True
+   opMacW singlet (T F = -T): True
+   op shadow triplet: True
+   op shadow singlet: True
+   pure: A0=1,A1=0,sum=3^N: True
+   pure: A^psi >= 0: True
+   pure: self-dual MacW: True
+   pure: shadow >= 0: True
+   odd pure shadows vanish: True
+   A^psi = (2A+B)/3 = ['1', '0', '74376/5309', '9724416/58399', '25667658/58399', '15462288/58399', '280140/5309', '185837112/58399', '513762192/58399', '395055776/58399']
+N=11: q = -517138239035/808613908992 = -0.639536661; Werner lift feasible: True
+   Gram PSD: True
+   C_1 = 0: True
+   opMacW triplet (T F = +T): True
+   opMacW singlet (T F = -T): True
+   op shadow triplet: True
+   op shadow singlet: True
+   pure: A0=1,A1=0,sum=3^N: True
+   pure: A^psi >= 0: True
+   pure: self-dual MacW: True
+   pure: shadow >= 0: True
+   odd pure shadows vanish: True
+   A^psi = (2A+B)/3 = ...
+N=13: q = -3094853555743781/4021840696965120 = -0.769511721; Werner lift feasible: True
+   Gram PSD: True
+   C_1 = 0: True
+   opMacW triplet (T F = +T): True
+   opMacW singlet (T F = -T): True
+   op shadow triplet: True
+   op shadow singlet: True
+   pure: A0=1,A1=0,sum=3^N: True
+   pure: A^psi >= 0: True
+   pure: self-dual MacW: True
+   pure: shadow >= 0: True
+   odd pure shadows vanish: True
+   A^psi = (2A+B)/3 = ...

@@ -1,0 +1,14 @@
+N=3: PS-SDP min q_N = +1.50000000 [optimal]   LP+shadow = +1.50000000
+   A = 1 0 1.5 11
+N=5: PS-SDP min q_N = +0.62500000 [optimal]   LP+shadow = +0.62500000
+   A = 1 0 3.2455 0.13174 52.5 64.623
+N=7: PS-SDP min q_N = +0.23184880 [optimal]   LP+shadow = +0.23184880
+   A = 1 0 4.1497 23.096 46.15 7.6775e-08 591.92 427.19
+/home/user/MAJOR/lemma/agentPS/ps_sdp.py:68: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob.solve(solver='CLARABEL', verbose=verbose)
+N=8: PS-SDP min q_N = +0.14286029 [optimal_inaccurate]   LP+shadow = +0.14286029
+   A = 1 0 16.103 46.676 174.98 1.3417e-07 9.753e-07 1878.1 1163.6
+N=9: PS-SDP min q_N = -0.24596236 [optimal]   LP+shadow = -0.24596236
+   A = 1 0 14.009 90.048 439.52 3.8889e-08 7.039e-07 5.446e-07 6996.5 2300.4
+N=11: PS-SDP min q_N = -0.63953536 [optimal_inaccurate]   LP+shadow = -0.63953666
+   A = 1 0 21.78 141.04 1243.8 1466.7 3105 0.0011198 0.00042727 0.0010052 73889 8705
