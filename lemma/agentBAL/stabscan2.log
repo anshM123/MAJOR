@@ -1,0 +1,5 @@
+b=3 balanced codes 93: min lam_I/mean(lam_tl)=1.7500 (lam_I=0.8750, tl in [0.5000,0.5000], d=2); max traceless eig seen 0.5000
+b=4 balanced codes 325: min lam_I/mean(lam_tl)=1.1364 (lam_I=0.5208, tl in [0.3333,0.5000], d=2); max traceless eig seen 0.8333
+b=5 balanced codes 457: min lam_I/mean(lam_tl)=0.5547 (lam_I=0.2465, tl in [0.4444,0.4444], d=3); max traceless eig seen 0.6667
+b=6 balanced codes 549: min lam_I/mean(lam_tl)=0.7311 (lam_I=0.2691, tl in [0.3472,0.3750], d=3); max traceless eig seen 0.5625
+b=7 balanced codes 146: min lam_I/mean(lam_tl)=0.5688 (lam_I=0.1913, tl in [0.3171,0.3588], d=3); max traceless eig seen 0.3588
