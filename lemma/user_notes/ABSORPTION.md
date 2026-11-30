@@ -89,3 +89,30 @@
    - At s = 2/5 it suffices that s₂²/S ≤ (7 − 2√10)/4.
 6. **Nonedge rank bound (NR).** If ij is not an edge, then rank Z_ij + rank B_ij ≤ 9 and rank A_ij + rank V_ij ≤ 9.
 7. **Next target:** the balanced bipartite case, i.e. Δ ≥ 4t − 2S_B.
+
+# Addendum (16): pairwise compensation, vertex-cover collapse, saturated edges (taken as given)
+Assume no traces over three or more sites, e.g. a triangle-free cancellation graph. Let R = s₁zb†, T = s₂av†, D = R − T (this D is the earlier E), and t_ij = ‖Tr_ij R‖².
+1. **Exact reduction.** ‖D⁽²⁾‖² = (4/9)t, Δ = 3‖D⁽¹⁾‖² + (8/3)t, and
+   q_{n,1/2}(C) = S_B + (3/2)‖D⁽¹⁾‖² − (2/3)t.
+   - Missing inequality **(TF′)**: S_B + (3/2)‖D⁽¹⁾‖² ≥ (2/3)Σ_edges t_ij.
+2. **Weighted intersection compensation.**
+   - Statement: Δ ≥ 4 Σ_edges t_ij (1/τ_{i→j} + 1/τ_{j→i}), where τ_{i→j} = Tr(P Q) is the local overlap at j of the supports of D_i = Tr_i D.
+   - Proof: the compressed factor I − (1/τ)|ω⟩⟨ω| is PSD, and Tr_j D_i = 2Tr_ij R.
+   - **Endpoint** holds if 1/τ_{i→j} + 1/τ_{j→i} ≥ 1 on every edge, e.g. when both overlaps are ≤ 2.
+   - **Remaining (TF-budget):** S_B ≥ 2Σ t_ij(1 − 1/τ_{i→j} − 1/τ_{j→i})₊. Each coefficient is ≤ 1/3.
+3. **No double spending (computational supports).** If the agreement graph on the supports U × V is triangle-free, all admissible charges to a fixed mismatched entry lie in a single pair.
+4. **Pair-to-triple rank transport.**
+   - Statement: r_X(K) + r_Y(K) + 3 rank Tr_J R ≤ 3[r_X(J) + r_Y(J)] + rank Tr_K R.
+   - Triangle-free consequence: r_X(J∪k) + r_Y(J∪k) ≤ 54 − 3 rank Tr_J R.
+5. **Graph realisation.** Every simple graph with at least two edges is the cancellation graph of some rank-2 slice operator with no triple traces, built from edge-indexed words with root-of-unity phases. These operators are positive witnesses, so the graph alone cannot force rigidity.
+6. **Weighted cut at s = 2/5.** For bipartite graphs, q_{2/5} ≥ S/5 − (8/15) min s_k², so the sign holds if s₂/s₁ ≤ √(3/5).
+7. **Zero-trace vertex-cover theorem (any graph).** If the cancellation graph has a vertex cover A with Tr_i C = 0 for every i ∈ A, then S₁ ≤ 2‖C‖².
+   - Proof: run the Q_A separable contraction; the residual dyads are pair-traceless; then use rank-one positivity and Minkowski.
+8. **Saturated edges.**
+   - If rank Tr_ij X = 9, then a = O_J z and v = −(s₁/s₂)O_J^{−†} b, so C = X − O_J X O_J^{−1}.
+   - **Two saturated edges meeting at i** (triangle-free): if supp ρ^z_{ijk} = ℂ³_i ⊗ U and the intertwiner space of U is trivial, then Tr_i C = 0. Combined with item 7, this proves (TF) for structured stars.
+   - **A nontrivial intertwiner space** gives a simultaneous invariant-subspace structure, which is still open.
+9. **Saturated triangles** force rank ρ^x_{ijk} ≤ 24 for x = z, a, b, v.
+10. **Example.** Over 𝔽₃, take words w(a,b) = (a, b, a+b, a+2b), f_r = (1/3)Σ ζ^{r(3a+b)}|w(a,b)⟩ with ζ = e^{2πi/9}, and C = f₀f₂† − f₁f₃†. Every edge is saturated, the graph is K₄, and S₁ = ‖C‖² = 2. This is positive, with slack.
+
+**Open:** the general triangle-free case (low-rank edges and nontrivial intertwiners), and triangles in general.
