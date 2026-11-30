@@ -1,0 +1,8 @@
+0 sc
+  S1/S=2.000000 S2/S=1.1e-16 | 4t/S=1.4189 2SB/S=0.0000 Delta/S=1.4189 id-err=6.1e-10 | min eig Om^G/TrOm=0.0000 singlet frac=0.5000 sv=[1.0, 0.999999999622082]
+1 sc
+  S1/S=2.000000 S2/S=-1.3e-18 | 4t/S=1.0918 2SB/S=0.0000 Delta/S=1.0918 id-err=1.2e-10 | min eig Om^G/TrOm=0.0000 singlet frac=0.5000 sv=[1.0, 0.9999999994304298]
+2 sc
+  S1/S=2.000000 S2/S=1.1e-16 | 4t/S=0.7745 2SB/S=0.0000 Delta/S=0.7745 id-err=3.1e-10 | min eig Om^G/TrOm=0.0000 singlet frac=0.5000 sv=[1.0, 0.9999999972705144]
+3 sc
+  S1/S=2.000000 S2/S=1.3e-16 | 4t/S=1.0802 2SB/S=0.0000 Delta/S=1.0802 id-err=1.8e-09 | min eig Om^G/TrOm=0.0000 singlet frac=0.5000 sv=[1.0, 0.9999999985041345]
