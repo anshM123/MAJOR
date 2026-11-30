@@ -17,10 +17,10 @@ for (lam, cas), V in sorted(B[n].items()):
     row = {}
     for j in range(1, n):
         for J in [tuple(range(n - j, n))]:
-            M = MJ(n, J); w = M @ v
+            M = MJ(n, J); W = M @ V
             from math import comb
             for mu, P in lamP[n - j].items():
-                val = comb(n, j) * float(w @ P @ w)
+                val = comb(n, j) * float(np.trace(W.T @ P @ W)) / V.shape[1]
                 if abs(val) > 1e-10: row[(j, mu)] = Fraction(val).limit_denominator(100000)
     res[(lam, beta)] = row
     print(lam, 'beta=', beta, {k: str(x) for k, x in row.items()})
