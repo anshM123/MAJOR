@@ -13,7 +13,7 @@ pr=torch.zeros(1,requires_grad=True)
 def run(p0):
     p=p0.clone().requires_grad_(True); params=[p]+([pr] if rho<=0 else [])
     for lam in [1.,10.,1e2,1e3,1e4,1e5,1e6,1e7,1e8]:
-        opt=torch.optim.LBFGS(params,max_iter=300,line_search_fn='strong_wolfe',tolerance_grad=1e-13,tolerance_change=1e-16)
+        opt=torch.optim.LBFGS(params,max_iter=1500,line_search_fn='strong_wolfe',tolerance_grad=1e-13,tolerance_change=1e-16)
         def closure():
             opt.zero_grad(); x,y,r=build(p)
             sv=torch.stack([torch.ones((),dtype=torch.float64),r]).to(CD)
