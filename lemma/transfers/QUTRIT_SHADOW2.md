@@ -1,6 +1,6 @@
 # Published constraints on qudit quantum weight enumerators beyond LP + shadow
 
-Scope: literature extraction only. No calculations were performed. All quotations are copied from text pulled with `pdftotext -layout` from the arXiv PDFs. Downloads are in `/tmp/claude-0/-home-user-MAJOR/60eea3a7-07d6-5453-af55-c4346d86f9b5/scratchpad/lit41/`. Layout-garbled formulas are flagged "verify in PDF".
+Scope: literature extraction only. No calculations were performed. All quotations are copied from text pulled with `pdftotext -layout` from the arXiv PDFs. Downloads are in `/tmp/claude-0/-home-user-MAJOR/60eea3a7-07d6-5453-af55-c4346d86f9b5/scratchpad/lit41/`. Layout-garbled formulas are flagged "verify in PDF". Three of them were later checked against page images rendered from the arXiv PDFs and are marked "verified against the rendered PDF": Okada Lemma 3.5.1 (with Lemma 3.5.3), Grassl–Huber–Winter Theorem 7 (with Corollary 9), and Shi et al. Lemma 6. Zeng–Zhang Theorem 1.4 and the Kubischta–Teixeira Appendix B-E scope are still unverified.
 
 Target: ((N, 2, 2))_3, i.e. qutrit codes with K = 2 codewords and distance 2, not necessarily pure and not necessarily stabilizer.
 
@@ -18,7 +18,8 @@ Important framing: most of the k-uniform literature (Ning et al., Zeng–Zhang, 
 Shadow enumerator (their Eq. 10): S_{MN}(x, y) = Σ_j S_j(M, N) x^{n−j} y^j. For M = N = ρ, the S_j are linear in the Shor–Laflamme coefficients A_j. There are no products of enumerator entries.
 
 **Shi, Ning, Zhao, Zhang, arXiv:2310.06378 (the q = 3 shadow bound that Ning et al. improve).**
-- Lemma 6: c_i = (−1)^i 2^{2i−N} d_i × (a binomial-type sum over j), for 0 ≤ i ≤ N. The layout garbled the sum limits; verify in PDF before use.
+- Lemma 6 (verified against the rendered PDF, p. 5): "c_i = (−1)^i 2^{2i−N} d^i Σ_{j=0}^{⌊N/2⌋−i} C(⌊N/2⌋−j, i) b_j, for 0 ≤ i ≤ ⌊N/2⌋." Here d is the local dimension (d^i is a power, not a subscript), and the b_j are shadow coefficients. On p. 4: "S(x, y) = Σ_{j=0}^{⌊N/2⌋} b_j x^{N−(2j+t)} y^{2j+t}, t ≡ N (mod 2), where b_j = s_{2j+t} ≥ 0 for 0 ≤ j ≤ ⌊N/2⌋." The c_i are defined by their Lemma 4 / Eq. (13): "A(x, y) = Σ_{i=0}^{⌊N/2⌋} c_i (x + (d − 1)y)^{N−2i} (y(x − y))^i." The paper uses Lemma 6 only for signs, as stated in the proof of Lemma 7: "By Lemma 6, we know that c_i ≤ 0 when i is odd; c_i ≥ 0 when i is even."
+- Lemma 5 (p. 5), which defines the α_i(N) = α_{i0} used in Lemma 7: "α_0(N) = 1, and α_i(N) = −(N(d−1)/i) Σ_{j=0}^{i−1} (1 − d)^j C(N−2i+j, N−2i) C(2i−2−j, i−1), for 1 ≤ i ≤ ⌊N/2⌋."
 - Lemma 7: "For a k-uniform state in (C_d)^{⊗N}, we have k ≤ i − 1 if (−1)^i α_i(N) < 0 with 1 ≤ i ≤ N/2."
 - Theorem 8, for k-uniform states in (C_3)^{⊗N}, where m ≥ 1 except N = 23, 37, 51:
   k ≤ 6m − 1 for N ∈ [14m−4, 14m−1]; k ≤ 6m + 1 for N ∈ [14m, 14m+4]; k ≤ 6m + 3 for N ∈ [14m+5, 14m+9].
@@ -91,7 +92,17 @@ n > 2(l + 1)q² + 2(l − 1) (n even), or n > 2(l + 1)q² + 2(l + 1)q + (2l − 
 **Which spaces are self-dual (text, Section 3.3.3).** "Among the quantum metric spaces listed in Section 3.1, the ones that are self-dual quantum metric G-spaces are binary quantum Hamming space, the su(2) quantum metrics, the nth exterior power quantum metric of su(2n), the Cl(m) quantum metrics, the so(2n + 1) spinorial quantum metrics, and the so(4n) semispinorial quantum metrics."
 - q-ary Hamming space for q ≥ 3 is not in this list, and the text gives no self-dual isomorphism for it. So the shadow generalization does not apply to qutrit Hamming space as stated in the text.
 
-**Distance-2 analytic bound (Section 3.5, Lemma 3.5.1).** An LP consequence for d = 2 codes, stated for each metric space in the chapter. The bound is K ≤ max{...} in terms of m = min_j W_1(j). The exact expression is garbled in the layout. Verify in PDF. It is pure LP with no shadow content.
+**Distance-2 analytic bound (Section 3.5, Lemma 3.5.1).** Verified against the rendered PDF: PDF page 97, printed page 93.
+
+> "**Lemma 3.5.1** (Distance 2 Bound). Let m = min_{0≤j≤r} W_1(j) and J_m ⊆ {0, . . . , r} the values at which m is attained. If 1 ∉ J_m then the distance distribution of any quantum code of distance 2 has value
+> K ≤ max( −m dim(H) / (W_1(0) − m) , 1 / (W_1(1) − m) ).
+> Moreover, if there is a distance distribution with value K = −m dim(H) / (W_1(0) − m) then A_0 = K, Σ_{j∈J_m} A_j = dim(H) − K, and A_t = 0 otherwise."
+
+It is pure LP with no shadow content. The specialization to q-ary Hamming space is Lemma 3.5.3 (PDF page 100, printed page 96):
+
+> "**Lemma 3.5.3** (Quantum Hamming Space Distance 2 Bound). Let (H, E_t) be the q-ary quantum Hamming metric where n ≥ 2. If C is a quantum code of distance 2 then dim(C) ≤ q^{n−2}. Moreover, any distance distribution with value K = q^{n−2} is given by A_0 = q^{n−2}, A_t = 0 for 1 ≤ t ≤ n − 1, and A_n = q^n − q^{n−2}."
+
+Its proof uses "W_1(j) = (1/q^n)((q² − 1)n − q² j) which is decreasing in j the minimum is W_1(n) = −n/q^n", so J_m = {n} and 1 ∉ J_m for n ≥ 2. The proof evaluates the two terms as 1/(W_1(1) − m) = q^{n−2}/(n − 1) and −m dim(H)/(W_1(0) − m) = q^{n−2}, so the max is q^{n−2}. For q = 3 this reads dim(C) ≤ 3^{n−2}. It does not exclude K = 2 for any n ≥ 3. That last point is my direct substitution, not a statement in the text.
 
 **Scope and classification.**
 - K = 2, d = 2? The LP (Theorem 3.2.2) and Lemma 3.5.1 cover general codes of any K and d = 2.
@@ -108,7 +119,21 @@ n > 2(l + 1)q² + 2(l − 1) (n even), or n > 2(l + 1)q² + 2(l + 1)q + (2l − 
 
 **Theorem 1 (entropic quantum Singleton bound), applied to unassisted codes (Eq. 1 in the introduction).** "log_q K ≤ n − 2d + 2." For ((N, 2, 2))_3: log_3 2 ≤ N − 2. This is the standard Singleton bound, not an enumerator constraint.
 
-**Theorem 7 (pure EAQECC).** Layout-garbled in pdftotext; verify in PDF. As far as legible, it contains "k ≤ c + max{0, n − 2d + 2}", "k ≤ n − d + 1", and a third bound "k ≤ (n − d + 1)(c + 2d − 2 − n)/(3d − 3 − n)" for d − 1 ≤ n/2. Here k is log_q of the dimension, and c is the entanglement consumption. Pure codes only.
+**Theorem 7 (Singleton bound for pure codes).** Verified against the rendered PDF (pp. 6–7). The earlier note mixed this up with Corollary 9. Theorem 7 is a single inequality:
+
+> "**Theorem 7** (Singleton bound for pure codes) Consider a pure EAQECC with minimum distance d that encodes a K-dimensional quantum system into n q-ary quantum systems and whose net entanglement consumption is ℓ ebits. Then
+> log_2 K ≤ (n − 2d + 2) log_2 q + ℓ. (37)"
+
+With no entanglement assistance (ℓ = 0) this is the ordinary quantum Singleton bound, restricted to pure codes.
+
+**Corollary 9 (the three-line bound previously attributed to Thm 7).** The paper introduces it as "we rephrase Theorem 6 in this coding theoretic context". Theorem 6 is the general (not pure-only) qubit-ebit Singleton bound, so Corollary 9 is not restricted to pure codes.
+
+> "**Corollary 9** Consider an EAQECC [[n, k, d; c]]_q with minimum distance d that encodes k qudits into n qudits with a net consumption of c maximally entangled pairs of qudits. Then the following holds:
+> k ≤ c + max{0, n − 2d + 2}, (39)
+> k ≤ n − d + 1, (40)
+> k ≤ (n − d + 1)(c + 2d − 2 − n)/(3d − 3 − n) if d − 1 ≥ n/2. (41)"
+
+Corrections to the earlier note: the condition on (41) is d − 1 **≥** n/2, not ≤. The "pure codes only" label belongs to Theorem 7, not to (39)–(41). Here K = q^k, and c is the net number of consumed maximally entangled qudit pairs (ℓ = c log_2 q). For ((N, 2, 2))_3 with c = 0: (41) needs N ≤ 2, and (39) gives log_3 2 ≤ N − 2. Both statements are my substitution.
 
 **Scope and classification.**
 - K = 2, d = 2? Theorem 1 applies to any K > 1. For d = 2 it is weak (log_3 2 ≤ N − 2).
@@ -198,7 +223,7 @@ Scope: d ≥ 3, so not applicable to d = 2. It is LP-based, so not beyond LP + s
 | 1 | Ning et al. 2503.02222, Prop V.2 (q = 3 shadow refinement) | (k+1)(2q−1) − (q−1)n ≥ 0 and ((k+1)(2q−1) − (q−1)n) α_{k+1,0} < α_{k+2,0} | No (pure k-uniform, K = 1) | Yes (any pure state) | No, linear in A_j | No; contained in LP + shadow |
 | 2 | Zeng–Zhang 2606.01943, Thm 1.3 | AME defect-l nonexistence threshold | No (K = 1) | Yes | No, linear | No (LP only) |
 | 3 | Okada 2502.14165, Thm 3.2.2 (LP); Thm 3.3.1 (self-dual shadow) | Σ_j λ_j W_t(j) A_j ≥ 0 with λ_j ∈ {±1} | LP: yes, general K, d = 2 included. Shadow generalization: not for q ≥ 3 Hamming (not in the self-dual list) | Yes | No, linear | Shadow-type, but the text does not claim it for qutrit Hamming space |
-| 4 | Grassl–Huber–Winter 2010.07902, Thm 1 / Thm 7 | log_q K ≤ n − 2d + 2; pure-code entropic bounds | Yes (any K); weak for d = 2 | Yes | No (entropic, not enumerator) | Not an enumerator constraint |
+| 4 | Grassl–Huber–Winter 2010.07902, Thm 1 / Thm 7 / Cor 9 | log_q K ≤ n − 2d + 2 (Thm 1); Thm 7: log_2 K ≤ (n − 2d + 2) log_2 q + ℓ for pure EA codes; Cor 9: (39)–(41) for general EA codes | Yes (any K); weak for d = 2 | Yes | No (entropic, not enumerator) | Not an enumerator constraint |
 | 5 | Lai 2610.37894, Sec. VI refined LP | Refined (split, RX/RY) enumerator LP constraints | Not shown for d = 2; demonstrated for d = 4, 5 | No, stabilizer only | No, linear (integer LP) | Yes, for stabilizer codes |
 | 6 | Kubischta–Teixeira 2604.16023, Thm 2 (SDP) | Matrix KL inequality A_ξ ⪯ K B_ξ with PSD constraints and matrix MacWilliams | Yes; K = 5 bound for (2,2) four-qutrit sector; ((4,5,2))_3 | Yes | Quadratic in P (enumerators), linear in unknowns, PSD (SDP) | Yes when multiplicities present; reduces to LP for multiplicity-free (incl. full qutrit Hamming, my inference) |
 | 7 | González-Lociga–Ball 2604.25790, Cor 24 | K ≤ dim N / (dim s)² | Vacuous for d = 2; pure only | Pure only | No | No |
