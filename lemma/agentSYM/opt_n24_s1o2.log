@@ -1,0 +1,23 @@
+n=24 d=3 s=0.5 start   0 (rand  ): q/||C||^2 = +1.395649e-07  its 3000
+n=24 d=3 s=0.5 start   1 (qubit ): q/||C||^2 = +2.659813e-11  its 1025
+n=24 d=3 s=0.5 start   2 (zero  ): q/||C||^2 = +2.916322e-09  its 275
+n=24 d=3 s=0.5 start   3 (dplane): q/||C||^2 = +8.406717e-08  its 3000
+n=24 d=3 s=0.5 start   4 (qdicke): q/||C||^2 = +1.244417e-07  its 3000
+n=24 d=3 s=0.5 start   5 (ghz   ): q/||C||^2 = +1.914404e-07  its 3000
+n=24 d=3 s=0.5 start   6 (coh   ): q/||C||^2 = +1.364194e-07  its 3000
+n=24 d=3 s=0.5 start   7 (rand  ): q/||C||^2 = +1.075065e-07  its 3000
+n=24 d=3 s=0.5 start   8 (qubit ): q/||C||^2 = +8.039791e-11  its 1201
+n=24 d=3 s=0.5 start   9 (zero  ): q/||C||^2 = +5.833605e-09  its 680
+n=24 d=3 s=0.5 start  10 (dplane): q/||C||^2 = +3.797495e-07  its 3000
+n=24 d=3 s=0.5 start  11 (qdicke): q/||C||^2 = +1.434131e-07  its 3000
+n=24 d=3 s=0.5 start  12 (ghz   ): q/||C||^2 = +1.255529e-07  its 758
+n=24 d=3 s=0.5 start  13 (coh   ): q/||C||^2 = +1.357070e-07  its 3000
+n=24 d=3 s=0.5 start  14 (rand  ): q/||C||^2 = +1.198826e-07  its 3000
+n=24 d=3 s=0.5 start  15 (qubit ): q/||C||^2 = +1.759438e-10  its 1515
+n=24 d=3 s=0.5 start  16 (zero  ): q/||C||^2 = +8.740854e-10  its 334
+n=24 d=3 s=0.5 start  17 (dplane): q/||C||^2 = +2.545184e-10  its 906
+n=24 d=3 s=0.5 start  18 (qdicke): q/||C||^2 = +1.533934e-07  its 3000
+n=24 d=3 s=0.5 start  19 (ghz   ): q/||C||^2 = +1.243219e-07  its 2422
+BEST n=24 d=3 s=0.5: +2.659813e-11 (qubit); singular values [0.70727041 0.70694311]
+   one-site marginal spectrum of (P_ran+P_co)/4: [5.00140367e-01 4.99859630e-01 2.29008212e-09]
+time 1296s

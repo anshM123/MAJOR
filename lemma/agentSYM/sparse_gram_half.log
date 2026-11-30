@@ -1,0 +1,45 @@
+n=40 s=1/2 fam=zero support 0 (14x14): any-rank lambda_min = -1.250000e-02   rank-2 min (float) = +2.554099e-12   EXACT at rational rank-2 point = +2.554099e-12
+n=40 s=1/2 fam=zero support 1 (14x14): any-rank lambda_min = -1.250000e-02   rank-2 min (float) = +9.250566e-12   EXACT at rational rank-2 point = +9.250566e-12
+n=40 s=1/2 fam=zero support 2 (14x14): any-rank lambda_min = -1.250000e-02   rank-2 min (float) = +3.234816e-11   EXACT at rational rank-2 point = +3.234816e-11
+n=40 s=1/2 fam=zero support 3 (14x14): any-rank lambda_min = -1.250000e-02   rank-2 min (float) = +5.214829e-12   EXACT at rational rank-2 point = +5.214829e-12
+BEST n=40 s=1/2 fam=zero: rank-2 min over supports = +2.554099e-12
+n=40 s=1/2 fam=spin support 0 (9x9): any-rank lambda_min = -3.242533e-03   rank-2 min (float) = +1.419812e-16   EXACT at rational rank-2 point = +1.432390e-16
+n=40 s=1/2 fam=spin support 1 (9x9): any-rank lambda_min = -2.235818e-03   rank-2 min (float) = +1.374555e-15   EXACT at rational rank-2 point = +1.383847e-15
+n=40 s=1/2 fam=spin support 2 (9x9): any-rank lambda_min = -3.242533e-03   rank-2 min (float) = +2.433014e-22   EXACT at rational rank-2 point = +2.488375e-22
+n=40 s=1/2 fam=spin support 3 (9x9): any-rank lambda_min = -3.242533e-03   rank-2 min (float) = +1.888317e-23   EXACT at rational rank-2 point = +1.928275e-23
+BEST n=40 s=1/2 fam=spin: rank-2 min over supports = +1.888317e-23
+n=40 s=1/2 fam=rand support 0 (8x7): any-rank lambda_min = +1.240298e-10   rank-2 min (float) = +2.334483e-05   EXACT at rational rank-2 point = +2.334483e-05
+n=40 s=1/2 fam=rand support 1 (7x8): any-rank lambda_min = +1.196690e-09   rank-2 min (float) = +1.196953e-09   EXACT at rational rank-2 point = +1.196953e-09
+n=40 s=1/2 fam=rand support 2 (8x7): any-rank lambda_min = +4.566116e-10   rank-2 min (float) = +4.566139e-10   EXACT at rational rank-2 point = +4.566139e-10
+n=40 s=1/2 fam=rand support 3 (8x8): any-rank lambda_min = +1.091516e-10   rank-2 min (float) = +1.123006e-10   EXACT at rational rank-2 point = +1.123006e-10
+BEST n=40 s=1/2 fam=rand: rank-2 min over supports = +1.123006e-10
+n=60 s=1/2 fam=zero support 0 (14x14): any-rank lambda_min = -8.333333e-03   rank-2 min (float) = +2.891281e-13   EXACT at rational rank-2 point = +2.891281e-13
+n=60 s=1/2 fam=zero support 1 (14x14): any-rank lambda_min = -8.333333e-03   rank-2 min (float) = +2.703954e-13   EXACT at rational rank-2 point = +2.703954e-13
+n=60 s=1/2 fam=zero support 2 (14x14): any-rank lambda_min = -8.333333e-03   rank-2 min (float) = +3.167471e-13   EXACT at rational rank-2 point = +3.167471e-13
+n=60 s=1/2 fam=zero support 3 (14x14): any-rank lambda_min = -8.333333e-03   rank-2 min (float) = +2.072930e-11   EXACT at rational rank-2 point = +2.072930e-11
+BEST n=60 s=1/2 fam=zero: rank-2 min over supports = +2.703954e-13
+n=60 s=1/2 fam=spin support 0 (9x9): any-rank lambda_min = -3.248870e-04   rank-2 min (float) = +1.091254e-06   EXACT at rational rank-2 point = +1.091254e-06
+n=60 s=1/2 fam=spin support 1 (9x9): any-rank lambda_min = -9.774033e-04   rank-2 min (float) = +5.759618e-16   EXACT at rational rank-2 point = +5.841324e-16
+n=60 s=1/2 fam=spin support 2 (9x9): any-rank lambda_min = -9.863723e-04   rank-2 min (float) = +4.444111e-15   EXACT at rational rank-2 point = +4.448075e-15
+n=60 s=1/2 fam=spin support 3 (9x9): any-rank lambda_min = -3.248870e-04   rank-2 min (float) = +1.091254e-06   EXACT at rational rank-2 point = +1.091254e-06
+BEST n=60 s=1/2 fam=spin: rank-2 min over supports = +5.759618e-16
+n=60 s=1/2 fam=rand support 0 (7x8): any-rank lambda_min = +2.036427e-18   rank-2 min (float) = +7.003175e-18   EXACT at rational rank-2 point = +7.003175e-18
+n=60 s=1/2 fam=rand support 1 (7x8): any-rank lambda_min = +9.110341e-15   rank-2 min (float) = +1.000696e-14   EXACT at rational rank-2 point = +1.000696e-14
+n=60 s=1/2 fam=rand support 2 (8x8): any-rank lambda_min = +6.505557e-12   rank-2 min (float) = +6.506069e-12   EXACT at rational rank-2 point = +6.506069e-12
+n=60 s=1/2 fam=rand support 3 (7x8): any-rank lambda_min = +6.249593e-14   rank-2 min (float) = +8.572832e-14   EXACT at rational rank-2 point = +8.572832e-14
+BEST n=60 s=1/2 fam=rand: rank-2 min over supports = +7.003175e-18
+n=80 s=1/2 fam=zero support 0 (14x14): any-rank lambda_min = -6.250000e-03   rank-2 min (float) = +6.007632e-19   EXACT at rational rank-2 point = +6.007632e-19
+n=80 s=1/2 fam=zero support 1 (14x14): any-rank lambda_min = -6.250000e-03   rank-2 min (float) = +2.153512e-14   EXACT at rational rank-2 point = +2.153512e-14
+n=80 s=1/2 fam=zero support 2 (14x14): any-rank lambda_min = -6.250000e-03   rank-2 min (float) = +1.387973e-15   EXACT at rational rank-2 point = +1.387973e-15
+n=80 s=1/2 fam=zero support 3 (14x14): any-rank lambda_min = -6.250000e-03   rank-2 min (float) = +1.087859e-12   EXACT at rational rank-2 point = +1.087859e-12
+BEST n=80 s=1/2 fam=zero: rank-2 min over supports = +6.007632e-19
+n=80 s=1/2 fam=spin support 0 (9x9): any-rank lambda_min = -2.317350e-04   rank-2 min (float) = +4.045123e-07   EXACT at rational rank-2 point = +4.045123e-07
+n=80 s=1/2 fam=spin support 1 (9x9): any-rank lambda_min = -5.373548e-04   rank-2 min (float) = +1.748546e-12   EXACT at rational rank-2 point = +1.748547e-12
+n=80 s=1/2 fam=spin support 2 (9x9): any-rank lambda_min = -2.246209e-04   rank-2 min (float) = +4.045123e-07   EXACT at rational rank-2 point = +4.045123e-07
+n=80 s=1/2 fam=spin support 3 (9x9): any-rank lambda_min = -6.722456e-04   rank-2 min (float) = +1.465899e-16   EXACT at rational rank-2 point = +1.491366e-16
+BEST n=80 s=1/2 fam=spin: rank-2 min over supports = +1.465899e-16
+n=80 s=1/2 fam=rand support 0 (8x7): any-rank lambda_min = -3.470713e-17   rank-2 min (float) = +5.961890e-15   EXACT at rational rank-2 point = +5.961890e-15
+n=80 s=1/2 fam=rand support 1 (7x8): any-rank lambda_min = +3.397521e-10   rank-2 min (float) = +3.435791e-10   EXACT at rational rank-2 point = +3.435791e-10
+n=80 s=1/2 fam=rand support 2 (7x7): any-rank lambda_min = +3.903636e-16   rank-2 min (float) = +4.932951e-14   EXACT at rational rank-2 point = +4.932951e-14
+n=80 s=1/2 fam=rand support 3 (8x8): any-rank lambda_min = +5.317747e-08   rank-2 min (float) = +5.317747e-08   EXACT at rational rank-2 point = +5.317747e-08
+BEST n=80 s=1/2 fam=rand: rank-2 min over supports = +5.961890e-15

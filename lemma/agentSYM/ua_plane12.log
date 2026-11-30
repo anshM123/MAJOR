@@ -1,0 +1,2 @@
+n=12 span(D(12,4),D(12,8)) s=0.4: min over all co-ranges (Young blocks (4, 4, 4)) = 1.647048e-02
+n=12 span(D(12,4),D(12,8)) s=0.5: min over all co-ranges (Young blocks (4, 4, 4)) = 2.973506e-15

@@ -1,0 +1,32 @@
+d=2 n=1 s=0.4: brute +6.630531454446e-01 float +6.630531454446e-01 | rounded: exact +1.911120573463e+17 float +1.911120573463e+17 | grad rel err 4.2e-10
+d=2 n=1 s=0.5: brute +4.115512492812e+01 float +4.115512492812e+01 | rounded: exact +7.413848218427e+17 float +7.413848218427e+17 | grad rel err 6.7e-10
+d=2 n=2 s=0.4: brute +2.259087168279e+01 float +2.259087168279e+01 | rounded: exact +1.627843859907e+18 float +1.627843859907e+18 | grad rel err 2.0e-10
+d=2 n=2 s=0.5: brute +2.221969675320e+01 float +2.221969675320e+01 | rounded: exact +1.601097887331e+18 float +1.601097887331e+18 | grad rel err 2.3e-10
+d=2 n=3 s=0.4: brute +2.548277005681e+01 float +2.548277005681e+01 | rounded: exact +1.836227100766e+18 float +1.836227100766e+18 | grad rel err 3.5e-10
+d=2 n=3 s=0.5: brute +3.325065763563e+01 float +3.325065763563e+01 | rounded: exact +9.583849563631e+18 float +9.583849563631e+18 | grad rel err 3.9e-09
+d=2 n=4 s=0.4: brute +1.036169719264e+02 float +1.036169719264e+02 | rounded: exact +1.866597427023e+18 float +1.866597427023e+18 | grad rel err 2.2e-10
+d=2 n=4 s=0.5: brute +5.499266935050e+01 float +5.499266935050e+01 | rounded: exact +9.906598575790e+17 float +9.906598575790e+17 | grad rel err 2.8e-11
+d=3 n=1 s=0.4: brute +7.041888780243e+01 float +7.041888780243e+01 | rounded: exact +1.268553906952e+18 float +1.268553906952e+18 | grad rel err 3.7e-10
+d=3 n=1 s=0.5: brute +8.489706687323e+01 float +8.489706687323e+01 | rounded: exact +1.529369595240e+18 float +1.529369595240e+18 | grad rel err 1.0e-09
+d=3 n=2 s=0.4: brute +2.416429923293e+02 float +2.416429923293e+02 | rounded: exact +4.353053159961e+18 float +4.353053159961e+18 | grad rel err 1.6e-09
+d=3 n=2 s=0.5: brute +2.710649546712e+02 float +2.710649546712e+02 | rounded: exact +4.883072119509e+18 float +4.883072119509e+18 | grad rel err 1.3e-09
+d=3 n=3 s=0.4: brute +4.742132322536e+02 float +4.742132322536e+02 | rounded: exact +8.542666140162e+18 float +8.542666140162e+18 | grad rel err 2.8e-10
+d=3 n=3 s=0.5: brute +3.258279816156e+02 float +3.258279816156e+02 | rounded: exact +5.869595098869e+18 float +5.869595098869e+18 | grad rel err 1.8e-10
+d=3 n=4 s=0.4: brute +1.651905302846e+03 float +1.651905302846e+03 | rounded: exact +1.190323216930e+20 float +1.190323216930e+20 | grad rel err 2.6e-09
+d=3 n=4 s=0.5: brute +8.244551228587e+02 float +8.244551228587e+02 | rounded: exact +1.485206312798e+19 float +1.485206312798e+19 | grad rel err 7.7e-09
+spectrum d=2 n=2 s=2/5: max|ev - gamma| = 8.0e-16
+spectrum d=2 n=2 s=1/2: max|ev - gamma| = 1.0e-15
+spectrum d=2 n=3 s=2/5: max|ev - gamma| = 1.4e-15
+spectrum d=2 n=3 s=1/2: max|ev - gamma| = 2.1e-15
+spectrum d=2 n=4 s=2/5: max|ev - gamma| = 1.4e-15
+spectrum d=2 n=4 s=1/2: max|ev - gamma| = 2.0e-15
+spectrum d=2 n=5 s=2/5: max|ev - gamma| = 5.9e-15
+spectrum d=2 n=5 s=1/2: max|ev - gamma| = 9.8e-15
+spectrum d=3 n=2 s=2/5: max|ev - gamma| = 1.1e-15
+spectrum d=3 n=2 s=1/2: max|ev - gamma| = 1.1e-15
+spectrum d=3 n=3 s=2/5: max|ev - gamma| = 2.1e-15
+spectrum d=3 n=3 s=1/2: max|ev - gamma| = 2.9e-15
+spectrum d=3 n=4 s=2/5: max|ev - gamma| = 1.9e-15
+spectrum d=3 n=4 s=1/2: max|ev - gamma| = 2.9e-15
+spectrum d=3 n=5 s=2/5: max|ev - gamma| = 8.2e-15
+spectrum d=3 n=5 s=1/2: max|ev - gamma| = 1.4e-14

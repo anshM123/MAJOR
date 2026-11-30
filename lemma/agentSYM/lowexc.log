@@ -1,0 +1,5 @@
+n=40 s=2/5 L=2 (dim 6^2): scaled by (1-s)^(n-2):  any-rank min = 0.21012094   rank-2 min (real, 30 starts) = 0.29206987   span{0^n,W} value = 0.29206987   limit 1-s+s^2-s*sqrt(1+(1-s)^2) = 0.29352385
+n=40 s=2/5 L=4 (dim 15^2): scaled by (1-s)^(n-2):  any-rank min = 0.17747504   rank-2 min (real, 30 starts) = 0.29206987   span{0^n,W} value = 0.29206987   limit 1-s+s^2-s*sqrt(1+(1-s)^2) = 0.29352385
+n=80 s=2/5 L=2 (dim 6^2): scaled by (1-s)^(n-2):  any-rank min = 0.21199602   rank-2 min (real, 30 starts) = 0.29280415   span{0^n,W} value = 0.29280415   limit 1-s+s^2-s*sqrt(1+(1-s)^2) = 0.29352385
+n=80 s=2/5 L=4 (dim 15^2): scaled by (1-s)^(n-2):  any-rank min = 0.17973203   rank-2 min (real, 30 starts) = 0.29280415   span{0^n,W} value = 0.29280415   limit 1-s+s^2-s*sqrt(1+(1-s)^2) = 0.29352385
+n=200 s=2/5 L=3 (dim 10^2): scaled by (1-s)^(n-2):  any-rank min = 0.19323146   rank-2 min (real, 30 starts) = 0.29323770   span{0^n,W} value = 0.29323770   limit 1-s+s^2-s*sqrt(1+(1-s)^2) = 0.29352385

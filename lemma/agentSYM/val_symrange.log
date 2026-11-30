@@ -1,0 +1,10 @@
+n=2 s=0.4: full-space lambda_min = +0.376025521160  Young-reduced (1, 1, 0) = +0.376025521160;  form check |lhs-rhs| = 3.6e-15
+n=2 s=0.5: full-space lambda_min = +0.066747143572  Young-reduced (1, 1, 0) = +0.066747143572;  form check |lhs-rhs| = 3.6e-15
+n=3 s=0.4: full-space lambda_min = +0.309384010644  Young-reduced (1, 1, 1) = +0.309384010644;  form check |lhs-rhs| = 0.0e+00
+n=3 s=0.5: full-space lambda_min = +0.222376183737  Young-reduced (1, 1, 1) = +0.222376183737;  form check |lhs-rhs| = 1.4e-14
+n=4 s=0.4: full-space lambda_min = +0.330206098036  Young-reduced (2, 1, 1) = +0.330206098036;  form check |lhs-rhs| = 8.5e-14
+n=4 s=0.5: full-space lambda_min = +0.229509048170  Young-reduced (2, 1, 1) = +0.229509048170;  form check |lhs-rhs| = 0.0e+00
+n=5 s=0.4: full-space lambda_min = +0.330526127576  Young-reduced (2, 2, 1) = +0.330526127576;  form check |lhs-rhs| = 1.1e-12
+n=5 s=0.5: full-space lambda_min = +0.201298522459  Young-reduced (2, 2, 1) = +0.201298522459;  form check |lhs-rhs| = 1.1e-13
+n=6 s=0.4: full-space lambda_min = +0.258709888339  Young-reduced (2, 2, 2) = +0.258709888339;  form check |lhs-rhs| = 3.3e-11
+n=6 s=0.5: full-space lambda_min = +0.192563506666  Young-reduced (2, 2, 2) = +0.192563506666;  form check |lhs-rhs| = 1.0e-11
