@@ -83,7 +83,10 @@ def quantities(p, n, need=('all',)):
         W = wA(T)
         Q = Q + torch.sum(W * I); Ng = Ng + torch.sum(W * NG); Th = Th + torch.sum(W * TH)
     SB = s[0] ** 2 * Bn2(Xs[:, 0], Ys[:, 0], n) + s[1] ** 2 * Bn2(Xs[:, 1], Ys[:, 1], n)
-    return dict(S=S, pen=pen, S1=S1, Q=Q, N=Ng, Th=Th, SB=SB, s=s, Xs=Xs, Ys=Ys)
+    WE = wA(opT(Xc @ Ye.conj().T, n))
+    cnt = torch.tensor(np.indices((2,) * n).sum(axis=0))
+    Hk = torch.stack([torch.sum(WE * (cnt == k)) for k in range(n + 1)])
+    return dict(Hk=Hk, S=S, pen=pen, S1=S1, Q=Q, N=Ng, Th=Th, SB=SB, s=s, Xs=Xs, Ys=Ys)
 
 
 def objective(q, mode):
@@ -93,6 +96,7 @@ def objective(q, mode):
     if mode == 'neg': return (q['N'] - 2 * q['SB']) / S
     if mode == 'theta': return (q['Th'] - 2 * q['SB']) / S
     if mode == 'true': return (-q['Q'] - 2 * q['SB']) / S
+    if mode == 'tf': return (q['Hk'][2] - q['Hk'][1] - 2 * q['SB'] / 3) / S
 
 
 def search(n, mode, nstart, seed, lams=(3., 30., 300., 3e3, 3e4, 3e5), iters=300, dump=None, p0=None, eps=0.):
@@ -116,9 +120,9 @@ def search(n, mode, nstart, seed, lams=(3., 30., 300., 3e3, 3e4, 3e5), iters=300
         S = q['S'].item()
         rec = dict(pen=q['pen'].item(), R=q['S1'].item() / S, twoSB=2 * q['SB'].item() / S,
                    negsumq=-q['Q'].item() / S, N=q['N'].item() / S, Th=q['Th'].item() / S,
-                   idD=(2 * S - 2 * q['SB'] - q['Q'] - q['S1']).item() / S, s2s1=(q['s'][1] / q['s'][0]).item())
+                   idD=(2 * S - 2 * q['SB'] - q['Q'] - q['S1']).item() / S, Hk=(q['Hk'] / S).numpy().tolist(), s2s1=(q['s'][1] / q['s'][0]).item())
         print(f"[{mode} n={n} st={st}] pen {rec['pen']:.1e} R {rec['R']:.6f} 2SB/S {rec['twoSB']:.6f} -sumq/S {rec['negsumq']:.6f} "
-              f"N/S {rec['N']:.6f} Th/S {rec['Th']:.6f} idD {rec['idD']:.1e} s2/s1 {rec['s2s1']:.3f}", flush=True)
+              f"N/S {rec['N']:.6f} Th/S {rec['Th']:.6f} idD {rec['idD']:.1e} Hk/S {np.round(rec['Hk'],5)} s2/s1 {rec['s2s1']:.3f}", flush=True)
         out.append((rec, q['Xs'].numpy(), q['Ys'].numpy(), q['s'].numpy()))
     if dump:
         np.save(dump, np.array([(o[1], o[2], o[3]) for o in out], dtype=object), allow_pickle=True)
