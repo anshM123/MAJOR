@@ -72,3 +72,42 @@ No source found computing the logical action of the reduction map (or M = id - (
 - Byrd et al. (arXiv:2007.11083): https://arxiv.org/abs/2007.11083
 - Shi-Chen (arXiv:2305.01301): https://arxiv.org/abs/2305.01301
 - Quantum Lego (arXiv:2308.05152): https://arxiv.org/abs/2308.05152
+
+## Full-text extraction
+
+Source: arXiv PDFs fetched from https://arxiv.org/pdf/<id> and extracted with pdftotext into /tmp/claude-0/-home-user-MAJOR/60eea3a7-07d6-5453-af55-c4346d86f9b5/scratchpad/lit37/. Equation numbers are the paper's own. The unversioned quant-ph/0610028 PDF URL returned 404; https://arxiv.org/pdf/quant-ph/0610028v1 worked. No derivations beyond the one-line identity below.
+
+**Correction to the sections above.** The map M(X) = X - (1/2)Tr(X) I is NOT positive. For X = |0><0| it gives diag(1/2, -1/2, -1/2). It is Hermitian-preserving with real Kraus-type coefficients (+1 for id, -1/2 for each |a><b|·|b><a|), so it is a non-positive, non-CP Hermitian map. The "positive, not CP" wording in sections 4 and Assessment should be read this way.
+
+**Identity (one line, from the paper's definitions).** M_s^{⊗n}(X) = Σ_J (-s)^{|J|} Tr_J(X) ⊗ I_J, so <P, M_s^{⊗n}(P)> = Σ_J (-s)^{|J|} Tr[(Tr_J P)^2] with no extra dimension factor. With S = J^c this is Σ_S (-s)^{n-|S|} A'_S(P,P), where A'_S is Rains' unitary enumerator (Rains 9612015, Sec. 3, definition after "Enumerators for codes of block size greater than 2": A'_S(M1,M2) = Tr_S(Tr_{S^c}(M1) Tr_{S^c}(M2))).
+
+**1. Rains, quant-ph/9612015 (qudit-capable).**
+- Shor-Laflamme enumerators (Sec. 1, unnormalized): A_d(M1,M2) = Σ_{wt E=d} Tr(E M1) Tr(E M2); B_d = Σ_{wt E=d} Tr(E M1 E M2); A(x,y) = Σ_d A_d x^{n-d} y^d.
+- Qudit MacWilliams, Thm 18 (uniform local dim D): A(x,y) = B((x+(D^2-1)y)/D, (x-y)/D). Qubit case D=2 is Thm 7.
+- Positivity: Thm 2, K B_d(P,P) ≥ A_d(P,P) ≥ 0.
+- Depolarizing: no formula in the paper (grep for "depolar" is empty).
+- Verdict: gives the enumerator machinery for A'_S and A_d, but no formula for M_s^{⊗n} and no logical action.
+
+**2. Rains, quant-ph/9611001 (qubit only).**
+- Shadow enumerator (Thm 4, Thm 8): S(x,y) = A((x+3y)/2, (y-x)/2). Defined via the shadow of an additive code over Pauli errors, and via σ_y^{⊗n} conjugation for general codes.
+- Positivity (Thm 3, Cor 7): for PSD M, N, S_d(M,N) = B_d(M, Ñ) ≥ 0, where Ñ = σ_y^{⊗n} N σ_y^{⊗n}.
+- Qudit shadow: only a conjecture (Rains 9612015, Sec. 4). Not usable for qutrits here.
+
+**3. Rahn, Doherty, Mabuchi, quant-ph/0206061 (qubit, Pauli basis).**
+- Recovery-to-decoder form: D_σ = 2 Σ_j A_j E_σ A_j† (Eq. 13), and for projective recovery D_σ = 2 Σ_j R_j E_σ R_j† (Eq. 16).
+- Logical matrix: G_{σσ'} = tr(D_σ N[E_{σ'}]) (Eq. 15), where E_σ = B σ B†/2 is the encoding of the logical Pauli σ, so E[σ] = 2E_σ.
+- Eq. (15) uses only linearity and trace, so it is a valid definition for a non-CP linear N such as M^{⊗n}. CP is needed only for the recovery to be physical. This is my inference, not the paper's claim.
+- Symmetric depolarizing (Sec. V, Eqs. 32-36) gives explicit results for bit-flip and Shor codes only.
+- Verdict: the exact logical-matrix recipe is Eq. (15) with Eq. (13)/(16) for D_σ. It is Pauli-only, and the qutrit Weyl analogue is not in the paper.
+
+**4. Scott, quant-ph/0310137 (qudit).**
+- Weyl-basis Shor-Laflamme enumerators: Eqs. (28)-(29). Rains-type relation: A'_m = D^{-m} Σ_{i≤m} [(n-i)!/((m-i)!(n-m)!)] A_i (Eq. 32), and the B-analogue (Eq. 33).
+- m-uniform (k-uniform) state: all m-party marginals equal D^{-m} 1 (Def. before Prop. 2; Prop. 2).
+- Entanglement from weights: Q_m(ψ) = 1 - (m/(D-1)) Σ_{i=1}^{m} [m!(n-i)!/(n!(m-i)!)] A_i (Eq. 38, final form). Eq. (30) prefactor is garbled in pdftotext; check before use.
+- Verdict: gives the exact route from weight enumerators to flat marginals. It does not give M^{⊗n} eigenvalues or logical action.
+
+**5. Shabani-Lidar, quant-ph/0610028, and Byrd-Gonzales-Dilley, arXiv:2007.11083.**
+- Shabani-Lidar: Thm 3 (necessary): P E'_i† E_j P = γ_ij P (Eq. 5). Thm 4 (sufficient): P E_i† E_j P = α_ij P and the primed analogue (Eq. 6). Cor. 1 (Hermitian maps, Φ = Σ c_i E_i ρ E_i† with real c_i): necessary and sufficient P E_i† E_j P = λ_ij P with λ Hermitian (Eq. 8). M is of this form, so Cor. 1 applies. The paper states that recovery may need a non-CP R, but gives no logical-action formula.
+- Byrd et al.: Thm 1 and Cor. 1 (Eqs. 23-30). If an NCP map has a negative η_i and the CP code conditions hold, the code space can leave the domain of the map (non-positive output), unless error and recovery are applied jointly. This applies to M, since M(|0><0|) is not positive.
+
+**BLOCKED / not fetched in this pass:** Huber-Grassl arXiv:1907.07733, Shi-Chen arXiv:2305.01301, Quantum Lego arXiv:2308.05152, AME table https://huberfe.github.io/ame. All five requested papers were fetched.
