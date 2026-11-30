@@ -12,3 +12,43 @@ n=8 sig=0.500 M=2 rank=1 TB=0.0292638 r=0.0039063 P0..4=[0.039  0.1561 0.2731 0.
 n=8 sig=0.500 M=2 rank=1 TB=0.0292638 r=0.0039063 P0..4=[0.039  0.1561 0.2731 0.2731 0.1707]
 n=10 sig=0.500 M=2 rank=1 TB=0.0227608 r=0.0009766 P0..4=[0.0173 0.0867 0.1951 0.2601 0.2276]
 n=10 sig=0.500 M=2 rank=1 TB=0.0227608 r=0.0009766 P0..4=[0.0173 0.0867 0.1951 0.2601 0.2276]
+n=10 sig=0.500 M=2 rank=1 TB=0.0227608 r=0.0009766 P0..4=[0.0173 0.0867 0.1951 0.2601 0.2276]
+n=10 sig=0.500 M=2 rank=1 TB=0.0227608 r=0.0009766 P0..4=[0.0173 0.0867 0.1951 0.2601 0.2276]
+Traceback (most recent call last):
+  File "/home/user/MAJOR/lemma/agentTB/symtb.py", line 63, in <module>
+    for _ in range(3): opt.step(closure)
+                       ~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/torch/optim/optimizer.py", line 567, in wrapper
+    out = func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/torch/optim/lbfgs.py", line 342, in step
+    orig_loss = closure()
+  File "/usr/local/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 158, in enable_grad
+    return func(*args, **kwargs)
+  File "/home/user/MAJOR/lemma/agentTB/symtb.py", line 62, in closure
+    opt.zero_grad(); U, V = unpack(x); P = law(tvec(U, V, n, ann, alphas), n); f = (g*P).sum(); f.backward(); return f
+                                               ~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentTB/symtb.py", line 41, in tvec
+    t = torch.einsum('i,j,ji,ij->', W, W, Gx, Gy).real / math.perm(n, j)**2
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
+OverflowError: int too big to convert
+Traceback (most recent call last):
+  File "/home/user/MAJOR/lemma/agentTB/symtb.py", line 63, in <module>
+    for _ in range(3): opt.step(closure)
+                       ~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/torch/optim/optimizer.py", line 567, in wrapper
+    out = func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/torch/optim/lbfgs.py", line 342, in step
+    orig_loss = closure()
+  File "/usr/local/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 158, in enable_grad
+    return func(*args, **kwargs)
+  File "/home/user/MAJOR/lemma/agentTB/symtb.py", line 62, in closure
+    opt.zero_grad(); U, V = unpack(x); P = law(tvec(U, V, n, ann, alphas), n); f = (g*P).sum(); f.backward(); return f
+                                               ~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentTB/symtb.py", line 41, in tvec
+    t = torch.einsum('i,j,ji,ij->', W, W, Gx, Gy).real / math.perm(n, j)**2
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
+OverflowError: int too big to convert

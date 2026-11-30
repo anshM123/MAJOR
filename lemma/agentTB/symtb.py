@@ -38,7 +38,7 @@ def tvec(U, V, n, ann, alphas):
         W = w.repeat_interleave(r).to(torch.complex128)
         Xs = torch.cat([X[al][0] for al in alphas[j]], 1); Ys = torch.cat([X[al][1] for al in alphas[j]], 1)
         Gx = Xs.conj().T @ Xs; Gy = Ys.conj().T @ Ys
-        t = torch.einsum('i,j,ji,ij->', W, W, Gx, Gy).real / math.perm(n, j)**2
+        t = torch.einsum('i,j,ji,ij->', W, W, Gx, Gy).real / float(math.perm(n, j))**2
         ts.append(t)
     return torch.stack(ts)
 
