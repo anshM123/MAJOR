@@ -1,0 +1,16 @@
+rho 0.0050 resid 5.4e-16 actual s2/s1 0.0050 lmin -0.043023
+rho 0.0060 resid 2.7e-16 actual s2/s1 0.0060 lmin -0.040868
+rho 0.0073 resid 3.1e-16 actual s2/s1 0.0073 lmin -0.038256
+rho 0.0089 resid 4.8e-14 actual s2/s1 0.0089 lmin -0.035094
+rho 0.0107 resid 1.2e-14 actual s2/s1 0.0107 lmin -0.031259
+rho 0.0130 resid 2.7e-15 actual s2/s1 0.0130 lmin -0.026615
+rho 0.0158 resid 6.7e-16 actual s2/s1 0.0158 lmin -0.020985
+rho 0.0191 resid 3.5e-16 actual s2/s1 0.0191 lmin -0.014166
+rho 0.0231 resid 2.2e-16 actual s2/s1 0.0231 lmin -0.005902
+rho 0.0280 resid 1.9e-16 actual s2/s1 0.0280 lmin 0.004111
+rho 0.0340 resid 2.2e-16 actual s2/s1 0.0340 lmin 0.016244
+rho 0.0412 resid 3.9e-16 actual s2/s1 0.0412 lmin 0.030943
+rho 0.0499 resid 3.0e-16 actual s2/s1 0.0499 lmin 0.048752
+rho 0.0604 resid 1.6e-16 actual s2/s1 0.0604 lmin 0.070326
+rho 0.0732 resid 6.1e-16 actual s2/s1 0.0732 lmin 0.096459
+rho 0.0887 resid 3.5e-16 actual s2/s1 0.0887 lmin 0.128108
