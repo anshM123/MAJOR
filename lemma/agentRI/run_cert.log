@@ -1,0 +1,11 @@
+N=7: 800 variables, 2009 equalities, 24 inequalities, 420 blocks (build 2s)
+  prob.solve(solver=solver)
+  solver CLARABEL: optimal_inaccurate, value 0.298212 (12s)
+  A = [  1.      0.      1.522  16.638  40.377  46.872 554.466 432.626]
+  certificate: dual value 0.298182, residual penalty 2.150e-04, rigorous lower bound q_N >= 0.297967  (0 PSD duals rejected; 51s)
+N=9: 2012 variables, 5286 equalities, 30 inequalities, 750 blocks (build 12s)
+  prob.solve(solver=solver)
+  solver CLARABEL: optimal_inaccurate, value 0.127580 (124s)
+  A = [ 1.000000e+00 -0.000000e+00  8.032000e+00  3.852600e+01  1.561140e+02
+  8.570600e+01  5.636970e+02  8.021180e+02  5.126402e+03  3.059905e+03]
+  certificate: dual value 0.132199, residual penalty 1.568e-01, rigorous lower bound q_N >= -0.024618  (0 PSD duals rejected; 790s)

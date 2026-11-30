@@ -1,0 +1,10 @@
+M = 7: q = 0.3926606325, |grad| = 1.111e+00, |grad_tan| = 1.40e-07, defect 7.9e-28
+   |T| = 2: D_T min 8.1544e-29 max 2.7171e-03
+   |T| = 3: D_T min 3.7037e-02 max 3.9153e-01
+   B_2 = 0.073025, B_3 = 40.756798   (dual-form terms 5^-2 B2 = 0.00292, 5^-3 B3 = 0.32605)
+   Gamma = [[0.196328, -8e-06], [-8e-06, 0.196333]], Tr Gamma - q = -3.33e-16; KKT residual 3.50e-08 (|Phi X| = 0.278)
+   ||H_s|| per site: [1e-05, 7e-05, 1e-05, 1e-05, 0.00028, 7e-05, 1e-05]
+   I1 check: lhs 0.0436277656  Tr[Gamma G] 0.0436289592  rest-site multiplier term -7.024e-07  pair-site term -4.911e-07  residual 4.04e-17
+   I1 check: lhs 0.0436288465  Tr[Gamma G] 0.0436289592  rest-site multiplier term -1.282e-07  pair-site term 1.545e-08  residual 2.97e-17
+   I1 check: lhs 0.0436294739  Tr[Gamma G] 0.0436289592  rest-site multiplier term 1.221e-08  pair-site term 5.025e-07  residual 4.93e-17
+   |(I-P) Phi X| = 1.6986e-04  vs |Phi X| = 2.7765e-01  (ratio 6.118e-04); eig(X^T Phi X) = [0.196322 0.196339]

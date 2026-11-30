@@ -1,0 +1,11 @@
+M = 5: r_M = 0.315821
+ pair (0,1): min defect over (om, A_s) = 1.680e-01; there r_N(P) = 0.71069; cond(A_s) = [2.27 1.83 1.51]
+ pair (0,2): min defect over (om, A_s) = 2.097e-01; there r_N(P) = 0.70093; cond(A_s) = [1.39 1.78 1.39]
+ pair (0,3): min defect over (om, A_s) = 2.471e-01; there r_N(P) = 0.69237; cond(A_s) = [1.34 2.48 1.78]
+ pair (0,4): min defect over (om, A_s) = 2.289e-01; there r_N(P) = 0.70252; cond(A_s) = [1.56 1.45 2.13]
+ pair (1,2): min defect over (om, A_s) = 2.996e-01; there r_N(P) = 0.68059; cond(A_s) = [2.45 2.34 2.19]
+ pair (1,3): min defect over (om, A_s) = 2.264e-01; there r_N(P) = 0.70047; cond(A_s) = [2.94 3.13 1.55]
+ pair (1,4): min defect over (om, A_s) = 2.332e-01; there r_N(P) = 0.69646; cond(A_s) = [1.79 2.11 1.66]
+ pair (2,3): min defect over (om, A_s) = 1.680e-01; there r_N(P) = 0.71069; cond(A_s) = [2.27 1.83 1.51]
+ pair (2,4): min defect over (om, A_s) = 2.466e-01; there r_N(P) = 0.69178; cond(A_s) = [2.56 2.71 2.63]
+ pair (3,4): min defect over (om, A_s) = 2.785e-01; there r_N(P) = 0.68723; cond(A_s) = [1.49 1.47 2.05]

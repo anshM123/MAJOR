@@ -1,0 +1,6 @@
+M = 5: q_M = 0.6316413306, r_M = 0.3158206653, defect 8.1e-29
+   random-plane defect on N = 3: median 1.286e+00
+ pair (0,1): pair-marginal spec [0.2106 0.1323 0.1269 0.0967]..; Omega: min r_N(C) 0.26503, min defect 4.648e-01 | general: min r_N(C) 0.01984 [ratio to r_M 0.063], min defect 4.154e-01 (eig ratio 0.957, r_N(P) 0.65894), min r_N(P_om) 0.01614 (defect 3.91e+00), min r_N(<om|Pi|om'>) 0.01560
+ pair (0,2): pair-marginal spec [0.1909 0.1426 0.1309 0.1038]..; Omega: min r_N(C) 0.26997, min defect 4.662e-01 | general: min r_N(C) 0.00619 [ratio to r_M 0.020], min defect 3.657e-01 (eig ratio 0.970, r_N(P) 0.66239), min r_N(P_om) 0.00608 (defect 3.97e+00), min r_N(<om|Pi|om'>) 0.00515
+ pair (0,3): pair-marginal spec [0.2106 0.1323 0.1269 0.0967]..; Omega: min r_N(C) 0.26503, min defect 5.053e-01 | general: min r_N(C) 0.01732 [ratio to r_M 0.055], min defect 3.626e-01 (eig ratio 0.963, r_N(P) 0.67418), min r_N(P_om) 0.01614 (defect 3.91e+00), min r_N(<om|Pi|om'>) 0.01560
+SUMMARY M=5 r_M=0.315821: over pairs  min r_N(C_om) = 0.00619 (ratio 0.020); min defect (general om) = 3.626e-01; min defect (Omega) = 4.648e-01; min r_N(P_om) = 0.00608; min nonHerm = 0.00515

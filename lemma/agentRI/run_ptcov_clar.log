@@ -1,0 +1,4 @@
+N=9 flags=('pt', 'cov'): optimal_inaccurate, min q = 0.154780 (484.0s, 570 PSD blocks)
+  A = [1.000000e+00 0.000000e+00 6.215000e+00 3.547200e+01 1.449190e+02
+N=8 flags=('pt', 'cov'): optimal_inaccurate, min q = 0.244017 (140.6s, 420 PSD blocks)
+  A = [1.000000e+00 0.000000e+00 2.019000e+00 2.716100e+01 7.808200e+01

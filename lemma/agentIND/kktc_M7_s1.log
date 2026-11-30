@@ -1,0 +1,15 @@
+M = 7: m = 0.2052905670 (q/2 = 0.2052905670), KKT residual 7.5e-08
+  copy 0: q(QPiQ) = 0.1746221929  rhs = 0.1746221929  (diff -2.2e-16);  r_(M-1)(3<e|Pi|e>) = 0.333051, h_e = -3.78e-04, e^T K e = -6.04e-04, defect(C_e) = 2.8e-02, Delta_s(e) = 0.235959
+  copy 0: q(QPiQ) = 0.1735645865  rhs = 0.1735645865  (diff 2.5e-16);  r_(M-1)(3<e|Pi|e>) = 0.346425, h_e = 8.94e-04, e^T K e = 1.43e-03, defect(C_e) = 1.1e-01, Delta_s(e) = 0.237017
+  copy 1: q(QPiQ) = 0.1738782094  rhs = 0.1738782094  (diff 7.8e-16);  r_(M-1)(3<e|Pi|e>) = 0.330299, h_e = -1.59e-04, e^T K e = -2.54e-04, defect(C_e) = 1.4e-02, Delta_s(e) = 0.236703
+  copy 1: q(QPiQ) = 0.1755302230  rhs = 0.1755302230  (diff -3.3e-16);  r_(M-1)(3<e|Pi|e>) = 0.337533, h_e = -5.83e-04, e^T K e = -9.32e-04, defect(C_e) = 5.2e-02, Delta_s(e) = 0.235051
+  copy 2: q(QPiQ) = 0.1731967117  rhs = 0.1731967117  (diff 5.6e-17);  r_(M-1)(3<e|Pi|e>) = 0.333024, h_e = 3.33e-04, e^T K e = 4.89e-04, defect(C_e) = 6.0e-03, Delta_s(e) = 0.237384
+  copy 2: q(QPiQ) = 0.1733392465  rhs = 0.1733392465  (diff -8.9e-16);  r_(M-1)(3<e|Pi|e>) = 0.332239, h_e = 2.18e-04, e^T K e = 3.20e-04, defect(C_e) = 5.0e-03, Delta_s(e) = 0.237242
+  copy 3: q(QPiQ) = 0.1737190444  rhs = 0.1737190444  (diff -9.7e-16);  r_(M-1)(3<e|Pi|e>) = 0.329231, h_e = -1.39e-04, e^T K e = -1.29e-04, defect(C_e) = 2.0e-02, Delta_s(e) = 0.236862
+  copy 3: q(QPiQ) = 0.1801843985  rhs = 0.1801843985  (diff -6.9e-16);  r_(M-1)(3<e|Pi|e>) = 0.327439, h_e = -3.47e-03, e^T K e = -3.22e-03, defect(C_e) = 5.2e-02, Delta_s(e) = 0.230397
+  copy 4: q(QPiQ) = 0.1777424022  rhs = 0.1777424022  (diff -5.6e-17);  r_(M-1)(3<e|Pi|e>) = 0.327259, h_e = -2.26e-03, e^T K e = -2.10e-03, defect(C_e) = 3.5e-02, Delta_s(e) = 0.232839
+  copy 4: q(QPiQ) = 0.1756684375  rhs = 0.1756684375  (diff 4.7e-16);  r_(M-1)(3<e|Pi|e>) = 0.327892, h_e = -1.19e-03, e^T K e = -1.10e-03, defect(C_e) = 2.5e-02, Delta_s(e) = 0.234913
+  copy 5: q(QPiQ) = 0.1677259769  rhs = 0.1677259769  (diff -3.9e-16);  r_(M-1)(3<e|Pi|e>) = 0.339943, h_e = 3.45e-03, e^T K e = 2.99e-03, defect(C_e) = 5.4e-02, Delta_s(e) = 0.242855
+  copy 5: q(QPiQ) = 0.1739050172  rhs = 0.1739050172  (diff -2.8e-17);  r_(M-1)(3<e|Pi|e>) = 0.330660, h_e = -1.52e-04, e^T K e = -1.32e-04, defect(C_e) = 2.1e-02, Delta_s(e) = 0.236676
+  copy 6: q(QPiQ) = 0.1792742527  rhs = 0.1792742527  (diff 3.9e-16);  r_(M-1)(3<e|Pi|e>) = 0.328114, h_e = -2.98e-03, e^T K e = -2.58e-03, defect(C_e) = 5.5e-02, Delta_s(e) = 0.231307
+  copy 6: q(QPiQ) = 0.1707004189  rhs = 0.1707004189  (diff -1.1e-15);  r_(M-1)(3<e|Pi|e>) = 0.334487, h_e = 1.66e-03, e^T K e = 1.44e-03, defect(C_e) = 2.7e-02, Delta_s(e) = 0.239881
