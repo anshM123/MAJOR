@@ -1,0 +1,2 @@
+[theta n=5 st=0] pen 4.8e-15 tri 2.0e+00 R 1.000000 2SB/S 0.000000 -sumq/S -1.000000 N/S 1.233364 Th/S 1.936767 idD -1.1e-15 Hk/S [0.25555 0.30764 0.28265 0.12205 0.0257  0.00642] s2/s1 0.800
+RESULT gap=0.8 s2/s1=0.8000 theta n=5 seed=51 rand k=0 pen=4.8e-15 R=1.00000 2SB/S=0.00000 -sumI/S=-1.00000 ThetaPQ/S=1.93677 negPQ/S=1.23336 thicksites=20/20 kappa=6.036e-10 (2SB+S/2-Theta)/S=-1.4368
