@@ -123,13 +123,13 @@ Let a = Σ_i‖Tr_iD₁‖², b = Σ_i‖Tr_iD₂‖², c = Σ_i⟨Tr_iD₁,Tr_i
 | K₄ base | 1 | 0, 0 | −1 | −0.327 | 2/3 | (0, 2) |
 | K₄ thick (1,1) / (3,½) | 0.5 / 0.283 | 0.31 / 0.73, 0 | −ρ | −0.042 / −0.013 | 0.47 / 0.41 | (0.63,1.68) / (0.90,1.82) |
 | 𝔽₃ saturated | 1 | 0, 0 | 0 | 0 (odd) | 1/3 | (1, 1) |
-| thick n=4, n=6 families | 1 | 0.14 / 0.11 | −0.45…−0.61 | < 0 | 0.44 | > 0.5 |
+| thick n=4, n=6 families | 1 | 0.14 / 0.11 | −0.45…−0.61 (frame-dependent, s₁ = s₂) | < 0 | 0.44 | λ_min ≥ 0.5 |
 | SLICE_PV §1 (r,s) = (2,1), (1,½), n=5 | 0.71, 0.87 | 0, 0 | −0.47, −0.77 | −0.11, −0.22 | 0.50, 0.59 | (0.53,1.47), (0.23,1.77) |
 | TK n=2 zz† − aa† | 1 | 0.04, 0 | −1 | −1/3 | 0.660 | (0.020, 2.02) |
 | CP counterexample τ = .05 | 0.005 | 0.87, 1.19 | −6e-4 | ≈ 0 | 0.05 | (1.87, 2.19) |
 
 - Every equality case (spin-flip/qubit, skew, K₄, ABSORPTION §1) lies in the **even** case with λ_max(𝒫) = 2/3 exactly and |γ| = 1. So FO1-on-span is tight exactly at SC-tight points.
-- Several families have γ = −ρ exactly (c₀ = 0, t̃ = s₂²). This is the (BP)/(WC) saturation t = min s_k².
+- Several families have γ = −ρ exactly: raw c = 0 and t = s₂², i.e. the (BP)/(WC) saturation t = min s_k².
 
 ## 6. Numerics [numerical]
 
