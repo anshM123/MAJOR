@@ -4,3 +4,7 @@ advFC M=3 start 2: min ratio = 1.000000 |grad_tan| 1.2e-16; there q_M/2 = 0.7500
 advFC M=3 start 3: min ratio = 1.000000 |grad_tan| 1.9e-19; there q_M/2 = 0.750000, D = 1.50000, O = 1.75000, O/D = 1.1667, D(e0) = 1.41623, O(e0) = 1.73604 (1s)
 advFC M=4 start 0: min ratio = 0.746414 |grad_tan| 1.8e-03; there q_M/2 = 0.472998, D = 1.26739, O = 1.15723, O/D = 0.9131, D(e0) = 1.22871, O(e0) = 1.15852 (8s)
 advFC M=4 start 1: min ratio = 0.750804 |grad_tan| 4.9e-07; there q_M/2 = 0.476516, D = 1.26935, O = 1.16459, O/D = 0.9175, D(e0) = 1.23647, O(e0) = 1.16037 (6s)
+advFC M=4 start 2: min ratio = 0.746389 |grad_tan| 4.1e-06; there q_M/2 = 0.470842, D = 1.26165, O = 1.15196, O/D = 0.9131, D(e0) = 1.23218, O(e0) = 1.13396 (7s)
+advFC M=4 start 3: min ratio = 0.750484 |grad_tan| 1.5e-03; there q_M/2 = 0.474229, D = 1.26380, O = 1.15909, O/D = 0.9172, D(e0) = 1.28469, O(e0) = 1.15215 (8s)
+advFC M=5 start 0: min ratio = 0.586657 |grad_tan| 2.0e-04; there q_M/2 = 0.339078, D = 1.15597, O = 0.87082, O/D = 0.7533, D(e0) = 1.14621, O(e0) = 0.87804 (20s)
+advFC M=5 start 1: min ratio = 0.588818 |grad_tan| 3.9e-04; there q_M/2 = 0.339383, D = 1.15276, O = 0.87089, O/D = 0.7555, D(e0) = 1.12876, O(e0) = 0.85558 (20s)

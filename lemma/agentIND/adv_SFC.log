@@ -1,1 +1,5 @@
 advSFC M=3 start 0: min ratio = 1.128503 |grad_tan| 1.8e-01; there q_M/2 = 0.750000, D = 1.50000, O = 1.75000, O/D = 1.1667, D(e0) = 1.55952, O(e0) = 1.75992 (17s)
+advSFC M=3 start 1: min ratio = 1.066667 |grad_tan| 7.8e-10; there q_M/2 = 0.750000, D = 1.50000, O = 1.75000, O/D = 1.1667, D(e0) = 1.66667, O(e0) = 1.77778 (18s)
+advSFC M=3 start 2: min ratio = 1.127953 |grad_tan| 2.2e-01; there q_M/2 = 0.750000, D = 1.50000, O = 1.75000, O/D = 1.1667, D(e0) = 1.56041, O(e0) = 1.76007 (16s)
+advSFC M=3 start 3: min ratio = 1.190070 |grad_tan| 4.3e-06; there q_M/2 = 0.750000, D = 1.50000, O = 1.75000, O/D = 1.1667, D(e0) = 1.46570, O(e0) = 1.74428 (19s)
+advSFC M=4 start 0: min ratio = 0.766461 |grad_tan| 9.0e-04; there q_M/2 = 0.507085, D = 1.25280, O = 1.22297, O/D = 0.9762, D(e0) = 1.47510, O(e0) = 1.13060 (15s)
