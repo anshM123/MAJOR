@@ -62,3 +62,4 @@ ADJMID:DCP:ps_dcp_rand_n4_0_0.1_44_0.pt            n=4 m=0.0720 prod2 obj=d_J c_
 ADJMID:DCP:ps_dcp_rand_n4_0_0.1_44_0.pt            n=4 m=0.0720 pray  obj=d_J c_ref=0.0728 d=0.0312 slack=+0.0417 t=0.998 d1@opt=0.0555 slack1=+0.0173 | exact ||dG||=0.0073 slackW=+0.0655 (3s)
 ADJMID:DCP:ps_dcp_rand_n4_0_0.1_44_0.pt            n=4 m=0.0720 sym   obj=d_J c_ref=0.2995 d=1.6771 slack=-1.3776 t=0.995 d1@opt=2.8165 slack1=-2.5169 | exact ||dG||=0.3888 slackW=-0.0893 (4s)
 ADJMID:DCP:ps_dcp_rand_n4_0_0.1_44_0.pt            n=4 m=0.0720 qubit obj=d_J c_ref=0.0727 d=0.0196 slack=+0.0531 t=0.999 d1@opt=0.0380 slack1=+0.0347 | exact ||dG||=0.0042 slackW=+0.0685 (3s)
+ADJMID:DCP:ps_dcp_skew_n5_n5_0_1_51_0.pt           n=5 m=0.1296 prod2 obj=d_J c_ref=0.0754 d=3.0327 slack=-2.9573 t=0.993 d1@opt=3.0201 slack1=-2.9447 | exact ||dG||=0.4624 slackW=-0.3871 (12s)
