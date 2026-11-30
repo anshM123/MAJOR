@@ -1,0 +1,12 @@
+n=3 dir=random  c_ref=mu_n=0.07200 largest certified angle: d_J 8.91e-02  d_1 2.51e-02  spectral-Weyl(upper bd) 3.98e-01   | true min_d m(P_d) on grid = 0.07200
+n=3 dir=W-type  c_ref=mu_n=0.07200 largest certified angle: d_J 5.62e-02  d_1 2.51e-02  spectral-Weyl(upper bd) 3.98e-01   | true min_d m(P_d) on grid = 0.07200
+n=3 dir=level-2 c_ref=mu_n=0.07200 largest certified angle: d_J 7.08e-02  d_1 2.51e-02  spectral-Weyl(upper bd) 3.98e-01   | true min_d m(P_d) on grid = 0.07200
+n=4 dir=random  c_ref=mu_n=0.04320 largest certified angle: d_J 3.98e-02  d_1 1.41e-02  spectral-Weyl(upper bd) 2.51e-01   | true min_d m(P_d) on grid = 0.04320
+n=4 dir=W-type  c_ref=mu_n=0.04320 largest certified angle: d_J 2.24e-02  d_1 1.41e-02  spectral-Weyl(upper bd) 3.98e-01   | true min_d m(P_d) on grid = 0.04320
+n=4 dir=level-2 c_ref=mu_n=0.04320 largest certified angle: d_J 3.16e-02  d_1 1.41e-02  spectral-Weyl(upper bd) 2.51e-01   | true min_d m(P_d) on grid = 0.04320
+n=5 dir=random  c_ref=mu_n=0.02592 largest certified angle: d_J 2.51e-02  d_1 8.91e-03  spectral-Weyl(upper bd) 1.58e-01   | true min_d m(P_d) on grid = 0.02592
+n=5 dir=W-type  c_ref=mu_n=0.02592 largest certified angle: d_J 8.91e-03  d_1 8.91e-03  spectral-Weyl(upper bd) 2.51e-01   | true min_d m(P_d) on grid = 0.02592
+n=5 dir=level-2 c_ref=mu_n=0.02592 largest certified angle: d_J 1.41e-02  d_1 8.91e-03  spectral-Weyl(upper bd) 2.51e-01   | true min_d m(P_d) on grid = 0.02592
+n=6 dir=random  c_ref=mu_n=0.01555 largest certified angle: d_J 1.41e-02  d_1 5.01e-03  spectral-Weyl(upper bd) 1.58e-01   | true min_d m(P_d) on grid = 0.01555
+n=6 dir=W-type  c_ref=mu_n=0.01555 largest certified angle: d_J 3.55e-03  d_1 5.01e-03  spectral-Weyl(upper bd) 2.51e-01   | true min_d m(P_d) on grid = 0.01555
+n=6 dir=level-2 c_ref=mu_n=0.01555 largest certified angle: d_J 6.31e-03  d_1 5.01e-03  spectral-Weyl(upper bd) 1.58e-01   | true min_d m(P_d) on grid = 0.01555

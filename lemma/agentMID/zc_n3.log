@@ -1,0 +1,16 @@
+n=3 s=0.5 run 0: q/|C|^2=1.284e-16 sv2/sv1=1.000 cls=LUqubit maxlam3=1.7e-15 min opSchmidt2=2.6e-01 S1=2.075 S2=2.26e-01
+n=3 s=0.5 run 1: q/|C|^2=1.735e-17 sv2/sv1=1.000 cls=LUqubit maxlam3=2.1e-16 min opSchmidt2=5.4e-01 S1=2.711 S2=2.13e+00
+n=3 s=0.5 run 2: q/|C|^2=3.469e-17 sv2/sv1=1.000 cls=LUqubit maxlam3=1.1e-16 min opSchmidt2=6.1e-01 S1=2.129 S2=3.86e-01
+n=3 s=0.5 run 3: q/|C|^2=6.939e-18 sv2/sv1=1.000 cls=P(x)D site 2 maxlam3=2.2e-01 min opSchmidt2=1.3e-08 S1=2.318 S2=6.47e-01
+n=3 s=0.5 run 4: q/|C|^2=3.123e-17 sv2/sv1=1.000 cls=LUqubit maxlam3=1.2e-16 min opSchmidt2=4.3e-01 S1=2.005 S2=1.62e-02
+n=3 s=0.5 run 5: q/|C|^2=2.500e-15 sv2/sv1=1.000 cls=P(x)D site 2 maxlam3=7.1e-03 min opSchmidt2=8.0e-07 S1=2.331 S2=9.81e-01
+n=3 s=0.5 run 6: q/|C|^2=7.806e-18 sv2/sv1=1.000 cls=LUqubit maxlam3=1.9e-16 min opSchmidt2=3.6e-01 S1=2.040 S2=1.20e-01
+n=3 s=0.5 run 7: q/|C|^2=6.061e-17 sv2/sv1=1.000 cls=P(x)D site 1 maxlam3=7.2e-02 min opSchmidt2=3.6e-08 S1=2.844 S2=1.88e+00
+n=3 s=0.5 run 8: q/|C|^2=9.415e-14 sv2/sv1=1.000 cls=LUqubit maxlam3=1.5e-10 min opSchmidt2=2.5e-02 S1=2.398 S2=1.19e+00
+n=3 s=0.5 run 9: q/|C|^2=5.551e-17 sv2/sv1=1.000 cls=P(x)D site 2 maxlam3=8.3e-02 min opSchmidt2=2.2e-08 S1=3.047 S2=2.57e+00
+n=3 s=0.5 run 10: q/|C|^2=1.735e-17 sv2/sv1=1.000 cls=LUqubit maxlam3=5.5e-17 min opSchmidt2=5.9e-01 S1=2.142 S2=4.26e-01
+n=3 s=0.5 run 11: q/|C|^2=1.749e-15 sv2/sv1=1.000 cls=P(x)D site 1 maxlam3=1.0e-03 min opSchmidt2=6.7e-07 S1=2.744 S2=2.19e+00
+n=3 s=0.5 run 12: q/|C|^2=1.388e-17 sv2/sv1=1.000 cls=LUqubit maxlam3=-1.2e-32 min opSchmidt2=7.3e-01 S1=2.624 S2=1.87e+00
+n=3 s=0.5 run 13: q/|C|^2=5.638e-17 sv2/sv1=1.000 cls=LUqubit maxlam3=2.0e-16 min opSchmidt2=3.0e-01 S1=2.053 S2=1.59e-01
+n=3 s=0.5 run 14: q/|C|^2=3.886e-16 sv2/sv1=1.000 cls=LUqubit maxlam3=3.7e-15 min opSchmidt2=2.6e-01 S1=2.106 S2=3.17e-01
+n=3 s=0.5 run 15: q/|C|^2=2.776e-17 sv2/sv1=1.000 cls=LUqubit maxlam3=5.2e-17 min opSchmidt2=7.2e-01 S1=2.230 S2=6.90e-01

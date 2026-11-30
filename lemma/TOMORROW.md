@@ -41,3 +41,17 @@
 - agentSTRAT (no-go table);
 - agentMC (robust slice bounds);
 - agentUA (anchor counterexample).
+
+## agentMID results (1 Dec, late)
+- **The three n = 5 "middle" zeros at s = ½ are qubit spin-flip operators A·σ_y^{⊗5} up to local unitaries.** PROBE's "pair flattening rank 9" was a tolerance artefact; the true rank is 4. So they are covered by a proved class.
+- **The 62 middle points have no genuinely new structure.**
+  - 3 are those zeros.
+  - 6 are qubit-supported.
+  - 9 contain a product vector.
+  - 19 are unconverged and drifting toward the spin-flip zeros.
+  - 25 are well positive.
+- **At s = 2/5 the minimiser set is M_n = {c·P_G ⊗ ⊗|a_j⟩⟨a_j|}** [numerical]. The Hessian kernel equals the tangent space of M_n, with gap (4/3)μ_n.
+- **There is NO n-independent absolute slack** [proved]. P_G ⊗ |x⟩⟨x| ⊗ |0⟩⟨0|^{⊗(n−3)} is product-free yet has q = (19/9)μ_n.
+- **Sharp conjecture:** q_{n,s} ≥ (1−2s)(1−s)^{n−1}‖C‖², with equality only on M_n.
+  - This is the repo's sharp-margin conjecture M_k, which is equivalent to EP (agent M).
+  - Proving it needs a one-site removal inequality q_n ≥ (1−s)·min q_{n−1}(C_α) for rank-≤2 pieces.

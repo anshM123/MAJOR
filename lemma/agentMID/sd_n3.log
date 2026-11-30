@@ -1,0 +1,8 @@
+   op-Schmidt sv2/sv1 per site [0.1089, 0.0007, 0.1089]  singular vals [0.7072, 0.707, 0.0]
+n=3 target d2>=0.05: q/|C|^2=0.076771 mu=0.072000 slack=0.00477 slack/mu=0.066 verified d2=0.0500 (135s)
+   op-Schmidt sv2/sv1 per site [0.3178, 0.0016, 0.3178]  singular vals [0.7072, 0.707, 0.0]
+n=3 target d2>=0.2: q/|C|^2=0.090082 mu=0.072000 slack=0.01808 slack/mu=0.251 verified d2=0.2000 (139s)
+   op-Schmidt sv2/sv1 per site [0.9995, 0.92, 0.9981]  singular vals [0.7071, 0.7071, 0.0]
+n=3 target d2>=0.5: q/|C|^2=0.152000 mu=0.072000 slack=0.08000 slack/mu=1.111 verified d2=0.7503 (43s)
+   op-Schmidt sv2/sv1 per site [0.0, 0.0, 0.0]  singular vals [0.7071, 0.7071, 0.0]
+n=3 target d2>=0.7: q/|C|^2=0.072000 mu=0.072000 slack=0.00000 slack/mu=0.000 verified d2=0.0000 (46s)

@@ -1,0 +1,9 @@
+n5_0_1_52_0.pt q at rotated, deleaked: 1.6755054062471792e-16 Sk [2.0, 0.0, 0.0, 0.0, 0.0]
+ eig min -1.78e-08  #|e|<1e-8: 146  smallest positive 0.0000  (26s)
+ C-space dims: kerH=142  LU+scale=36  qubit-sector kernel=122  span(LU,qubitker)=142  span(all)=142  leak-block zero modes=20  min leak-block eig 0.1113
+n5_0_1_52_1.pt q at rotated, deleaked: 7.276583209656091e-17 Sk [2.0, 0.0, 0.0, 0.0, 0.0]
+ eig min -1.15e-08  #|e|<1e-8: 146  smallest positive 0.0000  (65s)
+ C-space dims: kerH=142  LU+scale=36  qubit-sector kernel=122  span(LU,qubitker)=142  span(all)=142  leak-block zero modes=20  min leak-block eig 0.1110
+n5_0_1_51_0.pt q at rotated, deleaked: 1.1672066547415868e-12 Sk [1.999999999999, 0.0, 0.0, 0.0, 0.0]
+ eig min -1.08e-06  #|e|<1e-8: 126  smallest positive 0.0000  (57s)
+ C-space dims: kerH=124  LU+scale=36  qubit-sector kernel=124  span(LU,qubitker)=154  span(all)=154  leak-block zero modes=0  min leak-block eig 0.0000

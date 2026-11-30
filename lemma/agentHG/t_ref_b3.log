@@ -1,0 +1,5 @@
+MID:TFP:loc_tf_5_onex_0.03_21_None.pt              n=5 m=0.0739 prod2 obj=d_J c_ref=0.0773 d=2.2783 slack=-2.2009 t=0.967 | exact ||dG||=0.4299 slackW=-0.3526 (78s)
+MID:TFP:loc_tf_5_onex_0.03_21_None.pt              n=5 m=0.0739 prod2 obj=d_1 c_ref=0.0604 d=2.3272 slack=-2.2668 t=0.999 | exact ||dG||=0.4174 slackW=-0.3570 (35s)
+MID:TFP:loc_tf_5_onex_0.03_21_None.pt              n=5 m=0.0739 pray  obj=d_J c_ref=0.0742 d=0.5069 slack=-0.4327 t=0.983 | exact ||dG||=0.0762 slackW=-0.0020 (50s)
+MID:TFP:loc_tf_5_onex_0.03_21_None.pt              n=5 m=0.0739 pray  obj=d_1 c_ref=0.0672 d=0.6746 slack=-0.6074 t=0.999 | exact ||dG||=0.0783 slackW=-0.0111 (29s)
+MID:TFP:loc_tf_5_onex_0.03_21_None.pt              n=5 m=0.0739 sym   obj=d_J c_ref=0.1834 d=2.0326 slack=-1.8493 t=0.998 | exact ||dG||=0.4116 slackW=-0.2283 (67s)

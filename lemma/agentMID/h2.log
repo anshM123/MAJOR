@@ -1,0 +1,9 @@
+n5_0_1_52_0.pt |Sym M|/|M| before projection 9.82e-09
+  q1/2 after projection -3.20e-18  S_k [2.0, 0.0, 0.0, 0.0, 0.0]
+  #zero eig 150 (gauge 8 -> zero-set tangent 142); eigs around gap: [0.0, 0.0, 0.111259, 0.111259, 0.111259, 0.111259, 0.111586, 0.111586]  min eig -4.5e-15
+n5_0_1_52_1.pt |Sym M|/|M| before projection 6.28e-09
+  q1/2 after projection -1.98e-19  S_k [2.0, 0.0, 0.0, 0.0, 0.0]
+  #zero eig 150 (gauge 8 -> zero-set tangent 142); eigs around gap: [0.0, 0.0, 0.111027, 0.111027, 0.111027, 0.111027, 0.1118, 0.1118]  min eig -4.6e-15
+n5_0_1_51_0.pt |Sym M|/|M| before projection 7.64e-07
+  q1/2 after projection -6.48e-18  S_k [2.0, 0.0, 0.0, 0.0, 0.0]
+  #zero eig 150 (gauge 8 -> zero-set tangent 142); eigs around gap: [0.0, 0.0, 0.199411, 0.199411, 0.199411, 0.199411, 0.199492, 0.199492]  min eig -2.9e-15
