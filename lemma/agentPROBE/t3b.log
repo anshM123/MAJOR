@@ -1,0 +1,16 @@
+TFP:loc_tch3_4_onex_0.05_23_None.pt                n=4 q1/2=2.36e-03 q2/5=0.2019 sv2/sv1=0.999 S1/|C|^2=1.9953 local ranks range=[3, 3, 3, 3] corange=[3, 3, 3, 3] slack=-3.33
+TFP:loc_tch3_4_onex_0.05_23_None.pt                n=4 q1/2=1.29e-03 q2/5=0.2010 sv2/sv1=0.999 S1/|C|^2=1.9974 local ranks range=[3, 3, 3, 3] corange=[3, 3, 3, 3] slack=-3.35
+TFP:loc_tch3_4_onex_0.05_23_None.pt                n=4 q1/2=1.34e-03 q2/5=0.2011 sv2/sv1=0.997 S1/|C|^2=1.9973 local ranks range=[3, 3, 3, 3] corange=[3, 3, 3, 3] slack=-2.70
+TFP:loc_tf_4_onex_0.3_8_None.pt                    n=4 q1/2=1.44e-03 q2/5=0.2011 sv2/sv1=0.997 S1/|C|^2=1.9971 local ranks range=[3, 3, 3, 3] corange=[3, 3, 3, 3] slack=-3.81
+TFP:loc_tf_4_onex_0.3_8_None.pt                    n=4 q1/2=1.87e-06 q2/5=0.2000 sv2/sv1=1.000 S1/|C|^2=2.0000 local ranks range=[3, 3, 3, 3] corange=[3, 3, 3, 3] slack=-3.89
+TFP:loc_tf_5_onex_0.03_21_None.pt                  n=5 q1/2=2.49e-03 q2/5=0.2020 sv2/sv1=0.999 S1/|C|^2=1.9950 local ranks range=[3, 3, 3, 3, 3] corange=[3, 3, 3, 3, 3] slack=-5.73
+TFP:loc_tf_5_onex_0.03_21_None.pt                  n=5 q1/2=1.57e-03 q2/5=0.2013 sv2/sv1=1.000 S1/|C|^2=1.9969 local ranks range=[3, 3, 3, 3, 3] corange=[3, 3, 3, 3, 3] slack=-5.98
+TFP:loc_tf_5_onex_0.03_21_None.pt                  n=5 q1/2=1.13e-03 q2/5=0.2009 sv2/sv1=1.000 S1/|C|^2=1.9977 local ranks range=[3, 3, 3, 3, 3] corange=[3, 3, 3, 3, 3] slack=-5.79
+TFP:loc_v2_4_onex_0.1_3_None.pt                    n=4 q1/2=6.85e-03 q2/5=0.2055 sv2/sv1=0.978 S1/|C|^2=1.9863 local ranks range=[3, 3, 3, 3] corange=[3, 3, 3, 3] slack=-3.39
+DCP:ps_absg_ABS_sec1_(n4)_n4_0_1_43_0.pt           n=4 q1/2=6.55e-05 q2/5=0.2001 sv2/sv1=1.000 S1/|C|^2=1.9999 local ranks range=[3, 3, 3, 3] corange=[3, 3, 3, 3] slack=-2.18
+DCP:ps_absg_ABS_sec1_(n4)_n4_0_1_43_1.pt           n=4 q1/2=4.64e-07 q2/5=0.2000 sv2/sv1=1.000 S1/|C|^2=2.0000 local ranks range=[3, 3, 3, 3] corange=[3, 3, 3, 3] slack=-2.26
+DCP:ps_absg_thick_n4_(+-+-)_n4_0_1_43_0.pt         n=4 q1/2=5.21e-05 q2/5=0.2000 sv2/sv1=1.000 S1/|C|^2=1.9999 local ranks range=[3, 3, 3, 3] corange=[3, 3, 3, 3] slack=-2.20
+DCP:ps_absg_thick_n4_(+-+-)_n4_0_1_43_1.pt         n=4 q1/2=2.87e-05 q2/5=0.2000 sv2/sv1=1.000 S1/|C|^2=1.9999 local ranks range=[3, 3, 3, 3] corange=[3, 3, 3, 3] slack=-2.21
+DCP:ps_dcp_PV_sec1_r2_s1_n5_n5_0_1_52_0.pt         n=5 q1/2=1.16e-14 q2/5=0.2000 sv2/sv1=1.000 S1/|C|^2=2.0000 local ranks range=[3, 3, 3, 3, 3] corange=[2, 2, 2, 2, 2] slack=-4.43
+DCP:ps_dcp_PV_sec1_r2_s1_n5_n5_0_1_52_1.pt         n=5 q1/2=2.77e-15 q2/5=0.2000 sv2/sv1=1.000 S1/|C|^2=2.0000 local ranks range=[3, 3, 3, 3, 3] corange=[2, 2, 2, 3, 3] slack=-4.36
+DCP:ps_dcp_skew_n5_n5_0_1_51_0.pt                  n=5 q1/2=3.84e-12 q2/5=0.2000 sv2/sv1=1.000 S1/|C|^2=2.0000 local ranks range=[3, 3, 3, 3, 3] corange=[3, 3, 3, 3, 3] slack=-4.92

@@ -11,8 +11,14 @@
 
 **Open:** "exceptional" planes. These have no removable pair (pair flattening rank 9) and reductions that are not near maximally mixed. Equivalently, the parity-interference inequality (PI) is open. The multi-click / all-M step is separate and also open.
 
-## Results pending
-- lemma/agentPROBE/PROBE.md: numerical tests of (PI) (every pair / some pair / neither), Theorem G slack at near-minimisers, and a census of "middle" planes. Read this first.
+## Probe results (lemma/agentPROBE/PROBE.md)
+- **(PI) is EQUIVALENT to EP** [proved]: with U_θ = P₊ + e^{iθ}P₋ on a pair, Y − X = min_θ q(U_θC), and U_θ preserves rank and norm. So (PI) is NOT a reduction. Decision-tree branches 1–2 below are void.
+- **Numerical minima at s = 2/5:** μ_n = 0.2·0.6^{n−1}, the product value, at n = 3, 4, 5. Nothing negative anywhere.
+- **Theorem G:** the slack is very negative at minimisers and worsens with n. Random planes should start to pass it around n ≈ 18–21 (extrapolated).
+- **Middle census:** 62 stored points have no removable pair (flattening rank 9 on every pair). All have q_{2/5} ≥ 0.2‖C‖².
+  - Three at n = 5 are EXACT zeros of q at s = ½ with no removable pair, saved in agentPROBE/middle_qhalf_zeros_n5.pt.
+  - These are the sharpest test cases for any s = ½ argument.
+- **Consequence:** the remaining route needs a mechanism other than pair-parity splitting. The most concrete option left is the hybrid Theorem G (item 3); the other is a genuinely new idea.
 
 ## Decision tree for tomorrow
 1. **If PROBE shows (PI) holds for SOME pair in every C** (not every pair): the target is a pair-selection lemma. Pick the pair that maximises flattening deficiency or local support overlap, then prove (PI) for that pair using rank 2. Combined with exact pair removal, this gives an induction on n via a smallest counterexample, i.e. the single-click and all-M problem at once, since removal is exact for the full form, not just the slice.
