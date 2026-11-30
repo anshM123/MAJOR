@@ -31,3 +31,28 @@
 - Disproved: 2t ≤ S_B and its weak form, even on thick, product-free operators.
 - Proved: the absorption identity, and the TF equivalence.
 - Open: (A) in general.
+
+# Addendum (13): integrated charging identity and a thin-contraction theorem (taken as given)
+
+## Further counterexamples to 2t ≤ S_B
+- **Skew one-excitation family.** For n ≥ 4 even, take u_i = 1/√n and w_i = (−1)^i/√n. Set z = Σu_ie_i, a = Σw_ie_i, b = Σw_ih_i, v = −Σu_ih_i.
+  - Then t = 1 − 2/n and S_B = 0.
+  - The same-parity pairs are genuinely intersecting.
+- **Fully thick version.** Use α = √3/2, β = ½, e_i^± = 0…(α1 ± β2)…0 and h_i^± = 1…(α0 ± β2)…1.
+  - t = α⁴(1 − 2/n) and S_B = 2β⁴(1 − 1/n) + 4α²β²/n.
+  - At n = 8 (exact): t = 27/64, S_B = 13/64, 2t − S_B = 41/64 > S/4 = ½, while q_{8,2/5}(C) = 7/8.
+
+## Exact charging identity
+- Define T_i = Tr_i E with E = s₁D₁ − s₂D₂. On the slice, Tr_J E = 2s₁ Tr_J D₁ for |J| ≥ 2.
+- **(C)** 4t = Σ_i [ ‖T_i‖² − ∫₀¹ q_{n−1,x}(T_i) dx ].
+- **(D)** S₁(C) = 2S − 2S_B − Σ_i ∫₀¹ q_{n−1,x}(T_i) dx.
+
+## Thin-contraction theorem
+- **Hypothesis.** For each i and each j ≠ i, the local range and co-range supports P_ij, Q_ij of T_i satisfy Tr(P_ijQ_ij) ≤ 2.
+- **Conclusion.** S₁(C) ≤ 2‖C‖². C itself need not be thin.
+- **Proof idea.** Each integrated spectral coefficient ∫₀¹ ∏_{j∈L}(1 − xτ_ij) dx is ≥ 0 when τ ≤ 2: pair x with 1 − x and use 1 − xτ ≥ |1 − (1−x)τ| for x ≤ ½.
+
+## New targets
+- Full single-click EP: Σ_i ∫₀¹ q_{n−1,x}(T_i) dx ≥ −2S_B.
+- At s = 2/5: Σ_i ∫₀¹ q_{n−1,x}(T_i) dx ≥ −2S_B − S/2.
+- Remaining difficulty: the contracted pairs that are fully thick (τ = 3), which must be controlled jointly through the flattening relations.

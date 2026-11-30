@@ -16,12 +16,12 @@ def quant(X,Q):
     return f0,s1,s2,rho/f0
 for st in range(nstart):
     p=torch.randn(4,D,2); p.requires_grad_(True)
-    for lam in [3.,30.,300.,3000.,3e4,3e5]:
+    for lam in [None,30.,300.,3000.,3e4,3e5,3e6]:
         opt=torch.optim.LBFGS([p],max_iter=300,line_search_fn='strong_wolfe',tolerance_grad=1e-12,tolerance_change=1e-15)
         def closure():
             opt.zero_grad(); X,Q=build(p); f0,s1,s2,rho=quant(X,Q)
             o = rho if obj=='rho' else s1/f0
-            loss=-(o-lam*s2/f0); loss.backward(); return loss
+            loss=s2/f0 if lam is None else -(o-lam*s2/f0); loss.backward(); return loss
         opt.step(closure)
     with torch.no_grad():
         X,Q=build(p); f0,s1,s2,rho=quant(X,Q)
