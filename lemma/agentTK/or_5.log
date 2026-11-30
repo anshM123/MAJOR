@@ -1,1 +1,6 @@
 [rand n=5 st=0] pen 3.0e-09 tri 1.4e-03 R 0.296946 2SB/S 1.358988 -sumq/S -0.344066 N/S 0.014630 Th/S 0.015525 idD -2.9e-09 Hk/S [8.7597e-01 1.1897e-01 4.8600e-03 2.0000e-04 0.0000e+00 0.0000e+00] s2/s1 0.830
+[rand n=5 st=1] pen 5.8e-09 tri 2.9e-05 R 0.300605 2SB/S 1.342245 -sumq/S -0.357150 N/S 0.001590 Th/S 0.001609 idD -5.4e-09 Hk/S [8.7990e-01 1.1957e-01 5.3000e-04 0.0000e+00 0.0000e+00 0.0000e+00] s2/s1 0.263
+[rand n=5 st=2] pen 3.7e-09 tri 8.1e-05 R 0.284678 2SB/S 1.439877 -sumq/S -0.275446 N/S 0.000840 Th/S 0.000892 idD -3.4e-09 Hk/S [9.0765e-01 9.2060e-02 2.8000e-04 1.0000e-05 0.0000e+00 0.0000e+00] s2/s1 0.247
+RESULT rand n=5 seed=21 rand k=0 pen=3.0e-09 R=0.29695 2SB/S=1.35899 -sumI/S=-0.34407 ThetaPQ/S=0.01552 negPQ/S=0.01463 thicksites=20/20 kappa=8.754e+01 (2SB+S/2-Theta)/S=1.8435
+RESULT rand n=5 seed=21 rand k=1 pen=5.8e-09 R=0.30061 2SB/S=1.34225 -sumI/S=-0.35715 ThetaPQ/S=0.00161 negPQ/S=0.00159 thicksites=20/20 kappa=8.342e+02 (2SB+S/2-Theta)/S=1.8406
+RESULT rand n=5 seed=21 rand k=2 pen=3.7e-09 R=0.28468 2SB/S=1.43988 -sumI/S=-0.27545 ThetaPQ/S=0.00089 negPQ/S=0.00084 thicksites=20/20 kappa=1.615e+03 (2SB+S/2-Theta)/S=1.9390

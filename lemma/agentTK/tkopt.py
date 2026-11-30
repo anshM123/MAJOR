@@ -102,7 +102,7 @@ def objective(q, mode):
     if mode == 'tf': return (q['Hk'][2] - q['Hk'][1] - 2 * q['SB'] / 3) / S
 
 
-def search(n, mode, nstart, seed, lams=(3., 30., 300., 3e3, 3e4, 3e5), iters=300, dump=None, p0=None, eps=0.):
+def search(n, mode, nstart, seed, lams=(3., 30., 300., 3e3, 3e4, 3e5), iters=300, dump=None, p0=None, eps=0., gap=None):
     torch.manual_seed(seed); D = 3 ** n; out = []
     for st in range(nstart):
         p = torch.randn(4, D, 2) if p0 is None else p0.clone() + eps * torch.randn(4, D, 2)
@@ -113,6 +113,7 @@ def search(n, mode, nstart, seed, lams=(3., 30., 300., 3e3, 3e4, 3e5), iters=300
             def closure():
                 opt.zero_grad(); q = quantities(p, n)
                 loss = -objective(q, mode) + lam * (q['pen'] + (q['tri'] if mode in ('budget', 'tf') else 0.))
+                if gap is not None: loss = loss + lam * torch.relu(q['s'][1] / q['s'][0] - gap) ** 2
                 loss.backward(); return loss
             try:
                 opt.step(closure)
