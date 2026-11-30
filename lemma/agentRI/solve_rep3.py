@@ -77,7 +77,7 @@ def solve(N, flags=(), solver="CLARABEL", verbose=False):
             if abs(v).max() > 0:
                 cons.append(v @ T == 0)
     # strong balance
-    if 'nobal3' not in flags:
+    if 'nobal3' not in flags and 'nobal' not in flags:
         bv = balance_values()
         for (t, s), val in bv.items():
             c = [0] * 6; c[s] += N - 1; c[t] += 1
@@ -89,7 +89,9 @@ def solve(N, flags=(), solver="CLARABEL", verbose=False):
         cons.append(T[md.two_replica_index(k)] == np.array(coef) @ A)
     Bm = 2 / 3 ** N * E.transform(N, 1, 8, 1, -1)
     Sh = E.transform(N, 4, 2, 1, -1)
-    cons += [A[0] == 1, A[1] == 0, (Bm @ A)[1] == 0, A >= 0, Bm @ A - A >= 0, Sh @ A >= 0, cp.sum(A) == 3 ** N / 2]
+    if 'nobal' not in flags:
+        cons += [A[1] == 0, (Bm @ A)[1] == 0]
+    cons += [A[0] == 1, A >= 0, Bm @ A - A >= 0, Sh @ A >= 0, cp.sum(A) == 3 ** N / 2]
     # PSD blocks
     fams = [('Z', np.eye(M))]
     if 'nocap' not in flags:

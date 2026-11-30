@@ -1,0 +1,2 @@
+N=5 flags=('scs', 'pt', 'cov'): optimal, min q = 0.625000 (309.1s, 132 PSD blocks)
+  A = [ 1.     0.     0.796  3.806 52.5   63.398]

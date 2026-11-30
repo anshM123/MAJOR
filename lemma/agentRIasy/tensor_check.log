@@ -1,0 +1,21 @@
+r=2: q_r(g_r) = 11/12 = 0.916667
+r=3: q_r(g_r) = 5/8 = 0.625000
+r=4: q_r(g_r) = 35/48 = 0.729167
+r=5: q_r(g_r) = 21/32 = 0.656250
+r=6: q_r(g_r) = 131/192 = 0.682292
+r=7: q_r(g_r) = 85/128 = 0.664062
+N0=9 r=2: product feasible at N=11: True;  q = -0.225465 = q_N0*q_r(g) : True
+N0=9 r=3: product feasible at N=12: True;  q = -0.153726 = q_N0*q_r(g) : True
+N0=9 r=4: product feasible at N=13: True;  q = -0.179348 = q_N0*q_r(g) : True
+N0=9 r=5: product feasible at N=14: True;  q = -0.161413 = q_N0*q_r(g) : True
+N0=9 r=6: product feasible at N=15: True;  q = -0.167818 = q_N0*q_r(g) : True
+N0=10 r=2: product feasible at N=12: True;  q = -0.307120 = q_N0*q_r(g) : True
+N0=10 r=3: product feasible at N=13: True;  q = -0.209400 = q_N0*q_r(g) : True
+N0=10 r=4: product feasible at N=14: True;  q = -0.244300 = q_N0*q_r(g) : True
+N0=10 r=5: product feasible at N=15: True;  q = -0.219870 = q_N0*q_r(g) : True
+N0=10 r=6: product feasible at N=16: True;  q = -0.228595 = q_N0*q_r(g) : True
+N0=11 r=2: product feasible at N=13: True;  q = -0.586242 = q_N0*q_r(g) : True
+N0=11 r=3: product feasible at N=14: True;  q = -0.399710 = q_N0*q_r(g) : True
+N0=11 r=4: product feasible at N=15: True;  q = -0.466329 = q_N0*q_r(g) : True
+N0=11 r=5: product feasible at N=16: True;  q = -0.419696 = q_N0*q_r(g) : True
+N0=11 r=6: product feasible at N=17: True;  q = -0.436351 = q_N0*q_r(g) : True
