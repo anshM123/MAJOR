@@ -27,7 +27,7 @@ W^{⊗n} = ⊗(Q_i − σΦ_i).
 6. **Outside that regime no Frobenius-close rank-2 cut seems to exist** [conjecture; numerical, and proved for a
    restricted class]. In the
    *pair example* (E K = 1/3 fixed, clicks = coincidences of two independent ε-events) the distance from C to
-   rank-≤2 ∩ V_M grows with n (rank 2, M = 1: 0.24, 0.36, 0.40 at n = 4, 6, 8; rank 1: 0.45 → 0.60 at n = 10), while P(K > M) stays 0.07. For rank-one C' with
+   rank-≤2 ∩ V_M grows with n (rank 2, M = 1: 0.24, 0.36, 0.40 at n = 4, 6, 8; M = 2: 0.05, 0.11, 0.16; rank 1, M = 1: 0.45 → 0.60 at n = 10), while P(K>1) ≈ 0.07 and P(K>2) ≈ 0.01 stay flat. For rank-one C' with
    diagonal marginal supports (contains the natural span) dist² ≥ 1 − ((1+β)/2)² → 3/4 for every fixed M (§3.3).
    So the "cut adapted to the click measure" asked for does not exist as a perturbation; a valid truncation must move
    C by O(1) and use the Werner form, and §2 shows that the local ways of doing that localise.
@@ -159,7 +159,7 @@ violation ≤ 2e−10). L = mε² = 1/2, so E K = 1/3 and P(K>1) ≈ 0.07 throug
 | 5 (10) | 0.316 | 0.072 | 1 | 0.602 | — | — |
 | 2 (4) | 0.500 | 0.0069 | 2 | — | 0.051 | 7.4 |
 | 3 (6) | 0.408 | 0.0092 | 2 | — | 0.113 | 12.3 |
-| 4 (8) | 0.354 | 0.0103 | 2 | — | M2_M4 | |
+| 4 (8) | 0.354 | 0.0103 | 2 | — | 0.163 | 15.8 |
 
 Control (site-product uv†, u_i = (√(1−ε), √ε, 0), v_i = (0, √ε, √(1−ε)), nε² = 0.64, M = 1, rank 1):
 dist² = 0.0820, 0.0842, 0.0851 at n = 4, 6, 8. This is bounded and below the one-sided cut value P(Bin(n,ε²) > M).
@@ -188,7 +188,7 @@ dist² = 0.0820, 0.0842, 0.0851 at n = 4, 6, 8. This is bounded and below the on
 
 ## 5. Files
 - `ctlib.py`: torch library (t_J by reduced matrices, click law, nearest slice point `geo_dist`).
-- `geo_pair.py`: pair example. Logs: `gp_m3.log`, `gp_m3_starts.log`, `gp_m4.log`, `gp_m5.log`, `gp_M2.log`.
+- `geo_pair.py`: pair example. Logs: `gp_m3.log`, `gp_m3_starts.log`, `gp_m3_r2starts.log`, `gp_m4.log`, `gp_m5.log` (the m = 5 rank-2 run was stopped unfinished), `gp_M2.log`, `gp_m2_M2.log`.
 - `geo_ctrl.py`: product control. Log: `ctrl.log`.
 - `chk_pair.py`: check of the pair click law against the exact formula.
 - `insp_pair.py`: structure of the optimum (m = 2).

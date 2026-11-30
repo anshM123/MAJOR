@@ -2,3 +2,5 @@ m=3 n=6 eps=0.408 M=2 r=2  E K=0.333  P(K>M)=0.0092  span-rank1 bound=0.0669
   start 0: dist^2=0.11290  viol(rel)=1.44e-10  ||C'||^2/||C||^2=0.8870  dist^2/P(K>M)=12.277  t=167s
 BEST m=3 eps=0.408 M=2 r=2 dist^2=0.11290 P(K>M)=0.0092 ratio=12.277
 m=4 n=8 eps=0.354 M=2 r=2  E K=0.333  P(K>M)=0.0103  span-rank1 bound=0.1257
+  start 0: dist^2=0.16268  viol(rel)=7.19e-11  ||C'||^2/||C||^2=0.8370  dist^2/P(K>M)=15.810  t=1841s
+BEST m=4 eps=0.354 M=2 r=2 dist^2=0.16268 P(K>M)=0.0103 ratio=15.810
