@@ -1,0 +1,13 @@
+n=2 D=6 Casimir eigenvalues=[0.0, 6.0, 16.0] ranks=[1, 2, 3, 6] worst so far=7.77e-16 (0.4s)
+n=3 D=10 Casimir eigenvalues=[-0.0, 6.0, 16.0, 30.0] ranks=[1, 2, 3, 10] worst so far=1.11e-15 (0.0s)
+n=4 D=15 Casimir eigenvalues=[-0.0, 6.0, 16.0, 30.0, 48.0] ranks=[1, 2, 3, 15] worst so far=1.11e-15 (0.1s)
+n=5 D=21 Casimir eigenvalues=[0.0, 6.0, 16.0, 30.0, 48.0, 70.0] ranks=[1, 2, 3, 21] worst so far=1.67e-15 (0.1s)
+n=6 D=28 Casimir eigenvalues=[0.0, 6.0, 16.0, 30.0, 48.0, 70.0, 96.0] ranks=[1, 2, 3, 28] worst so far=1.67e-15 (0.6s)
+n=7 D=36 Casimir eigenvalues=[-0.0, 6.0, 16.0, 30.0, 48.0, 70.0, 96.0, 126.0] ranks=[1, 2, 3, 36] worst so far=3.69e-15 (4.7s)
+Gram n=2 s=2/5: max|G - sum gamma_k Pi_k| = 1.11e-15; eig min=-0.000000
+Gram n=2 s=1/2: max|G - sum gamma_k Pi_k| = 1.11e-15; eig min=-0.250000
+Gram n=3 s=2/5: max|G - sum gamma_k Pi_k| = 1.90e-15; eig min=-0.040000
+Gram n=3 s=1/2: max|G - sum gamma_k Pi_k| = 2.38e-15; eig min=-0.250000
+Gram n=4 s=2/5: max|G - sum gamma_k Pi_k| = 1.36e-15; eig min=0.020000
+Gram n=4 s=1/2: max|G - sum gamma_k Pi_k| = 1.67e-15; eig min=-0.125000
+WORST pointwise error 3.6914915568786455e-15
