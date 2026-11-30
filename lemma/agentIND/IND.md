@@ -282,10 +282,11 @@ randomized-measurement and pair-block pictures alike.
 ### 6.0 Summary
 - FC is exactly the one-site recursion q_N = S − ½q′(T) in frame variables [proved].
 - The closed forms are D = (3/4)(S + q′(T)) and O = (9S − 3q′(T))/8.
-- FC ⟺ ρ := q′(T)/S < 2 ⟺ κ₀ < 2κ_⊥, where κ₀ = q_{N−1}(UU†) is the value on the rank-six residual code projector and
-  κ_⊥ is the traceless trace of the residual form.
+- FC ⟺ ρ := q′(T)/S < 2 ⟺ κ₀ < 2κ_⊥, where κ₀ = ⟨Ω̂|K_U|Ω̂⟩ = q_{N−1}(UU†)/3 is the identity weight of the residual
+  form (UU† is the rank-six residual code projector) and κ_⊥ = Tr K_U − κ₀ is its traceless weight.
 - The Werner minimisers sit at ρ ≈ 0.6, far from 2. The user's L sits at ρ = 2.71.
-- Per-direction FC holds at KKT points up to a traceless multiplier term [proved].
+- Per-direction FC holds at KKT points up to a traceless multiplier term [proved]. Its strong form SFC (every
+  direction) loses margin fast: adversarial min O(e)/D(e) = 1.067, 0.765, 0.393 at M = 3, 4, 5, against 1/6.
 - A margin "O ≥ cD, c > 1/6" holds numerically for M ≤ 5 (c_M = 7/6, 0.913, 0.755) and shrinks with M.
 - No inductive (D, O) recursion was found that survives without pair-uniformity.
 
@@ -307,7 +308,7 @@ randomized-measurement and pair-block pictures alike.
 2. **Spectral form.** q_N(Π) = (1/9)Tr[K_U M], where M = I − ½|Ω⟩⟨Ω| is the one-copy Werner matrix, with eigenvalues
    1 (×8) and −½ on Ω̂. So
 
-       q_N(Π) = (κ_⊥ − ½κ₀)/9,   κ₀ = 3⟨Ω̂|K_U|Ω̂⟩ = q_{N−1}(UU†),   κ_⊥ = Tr K_U − κ₀/3 … (traceless sector),
+       q_N(Π) = (κ_⊥ − ½κ₀)/9,   κ₀ = ⟨Ω̂|K_U|Ω̂⟩ = q_{N−1}(UU†)/3 = 3q′(T),   κ_⊥ = Tr K_U − κ₀ = 9S − 3q′(T),
 
    and FC ⟺ ρ = q′(T)/S < 2.
    - In words: the pulled-back Werner form must put less than 2/3 of its trace on the identity direction.
@@ -333,14 +334,17 @@ randomized-measurement and pair-block pictures alike.
 | M = 7 best minimiser (r = 0.19633) | 0.652–0.674 | 0.501–0.505 | 0.749–0.769 | 0.583–0.602 | ≈ 0.6 | 0.645 (copy 1) |
 | M = 7 second minimiser (r = 0.20529) | 0.663–0.675 | 0.521–0.523 | 0.775–0.786 | 0.608–0.619 | ≈ 0.57 | 0.724 |
 | **adversarial inf q/D over 𝔅_M** (copy 0) | | | | M=3: **1.000** (every start; all of 𝔅₃ has D = 3/2, O = 7/4); M=4: **0.746**; M=5: **0.587** | sup ρ: 0.20, 0.41, 0.60 | |
-| **adversarial inf O(e₀)/D(e₀)** (SFC, e₀ = \|0⟩) | | | | | | M=3: **1.0667** (16/15); M=4: **0.766**; M=5: see `adv_SFC.log` |
+| **adversarial inf O(e₀)/D(e₀)** (SFC, e₀ = \|0⟩) | | | | | | M=3: **1.0667** (16/15); M=4: **0.765**; M=5: **0.393** (O(e₀) = 2/3, D(e₀) = 1.694) |
 
 Readings:
 - FC has large relative slack at every balanced plane found. The Werner residual forms keep the identity fraction
   near 0.2 of the trace (ρ/3), against the FC threshold 2/3. A random PSD form would give about 1/9. L sits at 0.9.
 - The strongest stable inductive form, O ≥ c_M D, holds with c_M = 1/6 + inf q/D = 1.167, 0.913, 0.754
   (M = 3, 4, 5). It decreases by a factor of about 0.79 per copy, comparable to β_M/β_{M−1}.
-- So a uniform c > 1/6 is plausible but not supported by these three sizes [conjectured, open]. Any statement
+- So a uniform c > 1/6 is plausible but not supported by these three sizes [conjectured, open].
+- The per-direction form SFC (needed with a fixed e, see §6.1 item 3) loses margin much faster: 1.067, 0.765, 0.393
+  against the threshold 1/6 (factors 0.72, 0.51). It may fail by M ≈ 7, so SFC is not a safe inductive target. FC is
+  safe only in its averaged form. Any statement
   "q ≥ κD on 𝔅_M with κ > 0" contains RI_M, so it is only useful if proved from level M − 1.
 
 ### 6.3 What Werner-specific property is used, and why it does not close [proved, except where marked]
@@ -359,7 +363,7 @@ Readings:
    - The same holds for the non-Hermitian version: the frame identity holds for transitions Σ_i l_ir_i† between two
      balanced frames, with X(A) = U_l(A ⊗ I)U_r†, but closure again needs uniformity.
 3. **Separable-Q (no-click) step.** It controls the no-click term, κ_⊥/9 = S − q′(T)/3, from below by ℓ times its
-   weight (user's step A). FC needs the click term κ₀ = q_{N−1}(UU†) bounded above by 2κ_⊥.
+   weight (user's step A). FC needs the click term κ₀ = q_{N−1}(UU†)/3 bounded above by 2κ_⊥.
    - An upper bound on q of a rank-six balanced projector by the traceless frame energy is the missing Werner-specific
      inequality.
    - At minimisers it holds with κ₀/κ_⊥ ≈ 0.25 against the allowed 2.
