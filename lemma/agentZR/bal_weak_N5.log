@@ -1,0 +1,9 @@
+N=5 weak start 0: q_N = 0.29568994  (q/||P||^2 = 0.14784497)  weak res 4.5e-07  strong B1 3.3e+00  min local eig 0.6667  |grad_Grass| 5.6e-02  eig(X^T Phi X) [0.14398 0.15171]  (6s)
+N=5 weak start 1: q_N = 0.28736363  (q/||P||^2 = 0.14368182)  weak res 6.3e-07  strong B1 3.3e+00  min local eig 0.6667  |grad_Grass| 4.8e-02  eig(X^T Phi X) [0.14368 0.14368]  (4s)
+N=5 weak start 2: q_N = 0.29568994  (q/||P||^2 = 0.14784497)  weak res 6.0e-07  strong B1 3.3e+00  min local eig 0.6667  |grad_Grass| 5.6e-02  eig(X^T Phi X) [0.14398 0.15171]  (5s)
+N=5 weak start 3: q_N = 0.28736362  (q/||P||^2 = 0.14368181)  weak res 7.0e-07  strong B1 3.3e+00  min local eig 0.6667  |grad_Grass| 4.8e-02  eig(X^T Phi X) [0.14368 0.14368]  (4s)
+N=5 weak start 4: q_N = 0.29568994  (q/||P||^2 = 0.14784497)  weak res 5.3e-07  strong B1 3.3e+00  min local eig 0.6667  |grad_Grass| 5.6e-02  eig(X^T Phi X) [0.14398 0.15171]  (3s)
+N=5 weak start 5: q_N = 0.28736362  (q/||P||^2 = 0.14368181)  weak res 5.5e-07  strong B1 3.3e+00  min local eig 0.6667  |grad_Grass| 4.8e-02  eig(X^T Phi X) [0.14368 0.14368]  (4s)
+N=5 weak start 6: q_N = 0.29568994  (q/||P||^2 = 0.14784497)  weak res 5.6e-07  strong B1 3.3e+00  min local eig 0.6667  |grad_Grass| 5.6e-02  eig(X^T Phi X) [0.14397 0.15172]  (4s)
+N=5 weak start 7: q_N = 0.28736362  (q/||P||^2 = 0.14368181)  weak res 5.3e-07  strong B1 3.3e+00  min local eig 0.6667  |grad_Grass| 4.8e-02  eig(X^T Phi X) [0.14368 0.14368]  (6s)
+N=5 weak: min q_N over 8 starts = 0.28736362; all: [0.287364 0.287364 0.287364 0.287364 0.29569  0.29569  0.29569  0.29569 ]

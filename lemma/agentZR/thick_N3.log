@@ -1,0 +1,28 @@
+N=3 theta0=0.3 start 0: q = 2.774982e-01, local min eigs [0.6 0.3 0.3], q/(theta*||P||^2) = 0.4625
+N=3 theta0=0.3 start 1: q = 2.777425e-01, local min eigs [0.3 0.3 0.3], q/(theta*||P||^2) = 0.4629
+N=3 theta0=0.3 start 2: q = 2.777425e-01, local min eigs [0.3 0.3 0.3], q/(theta*||P||^2) = 0.4629
+N=3 theta0=0.3 start 3: q = 2.774982e-01, local min eigs [0.3 0.6 0.3], q/(theta*||P||^2) = 0.4625
+N=3 theta0=0.3 start 4: q = 2.777425e-01, local min eigs [0.3 0.3 0.3], q/(theta*||P||^2) = 0.4629
+N=3 theta0=0.3 start 5: q = 2.777425e-01, local min eigs [0.3 0.3 0.3], q/(theta*||P||^2) = 0.4629
+== N=3 theta0=0.3: min q = 2.774982e-01, min q/(theta0*||P||^2) = 0.4625
+N=3 theta0=0.1 start 0: q = 9.749774e-02, local min eigs [0.2 0.1 0.1], q/(theta*||P||^2) = 0.4875
+N=3 theta0=0.1 start 1: q = 9.749774e-02, local min eigs [0.2 0.1 0.1], q/(theta*||P||^2) = 0.4875
+N=3 theta0=0.1 start 2: q = 9.749774e-02, local min eigs [0.1 0.2 0.1], q/(theta*||P||^2) = 0.4875
+N=3 theta0=0.1 start 3: q = 9.812346e-02, local min eigs [0.1 0.1 0.1], q/(theta*||P||^2) = 0.4906
+N=3 theta0=0.1 start 4: q = 9.749774e-02, local min eigs [0.1 0.2 0.1], q/(theta*||P||^2) = 0.4875
+N=3 theta0=0.1 start 5: q = 9.749774e-02, local min eigs [0.1 0.1 0.2], q/(theta*||P||^2) = 0.4875
+== N=3 theta0=0.1: min q = 9.749774e-02, min q/(theta0*||P||^2) = 0.4875
+N=3 theta0=0.03 start 0: q = 2.982962e-02, local min eigs [0.03 0.03 0.03], q/(theta*||P||^2) = 0.4972
+N=3 theta0=0.03 start 1: q = 2.977257e-02, local min eigs [0.03 0.03 0.06], q/(theta*||P||^2) = 0.4963
+N=3 theta0=0.03 start 2: q = 2.977257e-02, local min eigs [0.03 0.06 0.03], q/(theta*||P||^2) = 0.4963
+N=3 theta0=0.03 start 3: q = 2.977257e-02, local min eigs [0.03 0.06 0.03], q/(theta*||P||^2) = 0.4963
+N=3 theta0=0.03 start 4: q = 2.982962e-02, local min eigs [0.03 0.03 0.03], q/(theta*||P||^2) = 0.4972
+N=3 theta0=0.03 start 5: q = 2.977257e-02, local min eigs [0.06 0.03 0.03], q/(theta*||P||^2) = 0.4963
+== N=3 theta0=0.03: min q = 2.977257e-02, min q/(theta0*||P||^2) = 0.4962
+N=3 theta0=0.01 start 0: q = 9.979596e-03, local min eigs [0.01 0.01 0.01], q/(theta*||P||^2) = 0.4991
+N=3 theta0=0.01 start 1: q = 9.972525e-03, local min eigs [0.01 0.01 0.02], q/(theta*||P||^2) = 0.4988
+N=3 theta0=0.01 start 2: q = 9.979596e-03, local min eigs [0.01 0.01 0.01], q/(theta*||P||^2) = 0.4991
+N=3 theta0=0.01 start 3: q = 9.979596e-03, local min eigs [0.01 0.01 0.01], q/(theta*||P||^2) = 0.4991
+N=3 theta0=0.01 start 4: q = 9.979596e-03, local min eigs [0.01 0.01 0.01], q/(theta*||P||^2) = 0.4991
+N=3 theta0=0.01 start 5: q = 9.972525e-03, local min eigs [0.02 0.01 0.01], q/(theta*||P||^2) = 0.4988
+== N=3 theta0=0.01: min q = 9.972525e-03, min q/(theta0*||P||^2) = 0.4986

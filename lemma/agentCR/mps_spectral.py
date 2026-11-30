@@ -8,7 +8,7 @@ EP for every n forces rho(E_B) <= rho(E_A) for every D and every A. This script 
 s(A) = rho(E_B)/rho(E_A) by L-BFGS on log s with finite-difference gradients, from random complex starts and from
 starts near real tensors (s = 1 exactly there) and near isotropic product tensors.
 
-usage: python mps_spectral.py D starts seed
+usage: python mps_spectral.py D starts seed [maxiter]
 """
 import sys
 import time
@@ -17,6 +17,7 @@ from scipy.optimize import minimize
 from crlib import transfer, two_replica_ops
 
 D = int(sys.argv[1]); starts = int(sys.argv[2]); seed = int(sys.argv[3])
+MAXIT = int(sys.argv[4]) if len(sys.argv) > 4 else 400
 rng = np.random.default_rng(seed)
 A1, B1 = two_replica_ops()
 P = 3 * D * D
@@ -65,7 +66,7 @@ for kind in ('rand', 'near_real', 'near_iso'):
     for k in range(starts):
         x0 = start(kind)
         s0 = np.exp(-f(x0))
-        res = minimize(fgrad, x0, jac=True, method='L-BFGS-B', options={'maxiter': 400, 'gtol': 1e-9})
+        res = minimize(fgrad, x0, jac=True, method='L-BFGS-B', options={'maxiter': MAXIT, 'gtol': 1e-9})
         s = np.exp(-res.fun)
         vals.append((s0, s))
         if s > best:

@@ -1,0 +1,4 @@
+grad check (inner): fd 0.04150857 analytic 0.04150857
+n=3 starts=6 seed=41
+  start 0 (rand    ): Phi -0.679382 -> -0.12700561   |r(z)| = 0.331312, best slice 0.458317   [349s]
+  start 1 (thick_r-): Phi -0.819488 -> -0.29971606   |r(z)| = 0.184046, best slice 0.483762   [824s]

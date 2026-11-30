@@ -1,0 +1,18 @@
+ok   n=2: Delta/4 = sum_K (-1/2)^(n-|K|) p_K, eps/4 = sum_K (-1/2)^(n-|K|) t_K
+ok   n=2: p_K = p_(K^c), 0 <= t_K <= p_K, t_(K^c) = ||Tr_(K^c) z z^T||^2
+ok   n=3: Delta/4 = sum_K (-1/2)^(n-|K|) p_K, eps/4 = sum_K (-1/2)^(n-|K|) t_K
+ok   n=3: p_K = p_(K^c), 0 <= t_K <= p_K, t_(K^c) = ||Tr_(K^c) z z^T||^2
+ok   n=4: Delta/4 = sum_K (-1/2)^(n-|K|) p_K, eps/4 = sum_K (-1/2)^(n-|K|) t_K
+ok   n=4: p_K = p_(K^c), 0 <= t_K <= p_K, t_(K^c) = ||Tr_(K^c) z z^T||^2
+ok   n=3 code z = (g + i h)/sqrt2 is strongly balanced
+ok   n=3: O(3)^3 rotations of the code stay balanced, Delta = 5/2, eps = 1/2, r = 1/5
+ok   n=3: 4 random strongly balanced vectors all have r = 1/5  0.200000000, 0.200000000, 0.200000000, 0.200000000
+ok   exact n=3: Delta/4 = 5/8, eps/4 = 1/8, r = 1/5
+ok   exact n=4: Delta/4 = 11/48 + P/4, eps/4 = -5/48 + T/4 (P, T = sums over the six pairs)
+ok   exact n=4: (12T - 5)/(12P + 11) lies in [-5/19, 67/83] for 2/3 <= P <= 6, 0 <= T <= P
+ok   n=4: r = (12T - 5)/(12P + 11) on 3 random strongly balanced vectors  0.085408, 0.059926, 0.104961
+ok   n=4: a (x) a strongly balanced, r(a) = -1/11, r(a (x) a) = 1/121  r(a) = -0.090909090909
+ok   exact n=5: fixed levels give Delta/4 = 23/96 + ..., eps/4 = 7/96 + ...; pair/triple weights -1/8, 1/4
+ok   n=5: (Delta + eps)/4 = 30/96 + sum_L[(p_L - t_L)/8 + s_L/4] >= 30/96 on 2 random strongly balanced z  r = 0.013603, r = 0.040273
+
+PASS

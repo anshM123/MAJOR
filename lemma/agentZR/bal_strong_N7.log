@@ -1,0 +1,5 @@
+N=7 strong start 0: q_N = 0.39266063  (q/||P||^2 = 0.19633032)  weak res 1.7e-10  strong B1 -3.7e-15  min local eig 0.6667  |grad_Grass| 1.7e-04  eig(X^T Phi X) [0.19632 0.19634]  (86s)
+N=7 strong start 1: q_N = 0.41058111  (q/||P||^2 = 0.20529056)  weak res 1.3e-07  strong B1 2.0e-13  min local eig 0.6667  |grad_Grass| 2.0e-02  eig(X^T Phi X) [0.20364 0.20694]  (76s)
+N=7 strong start 2: q_N = 0.41058111  (q/||P||^2 = 0.20529056)  weak res 1.8e-07  strong B1 2.0e-13  min local eig 0.6667  |grad_Grass| 2.0e-02  eig(X^T Phi X) [0.20364 0.20694]  (65s)
+N=7 strong start 3: q_N = 0.39266064  (q/||P||^2 = 0.19633032)  weak res 2.0e-09  strong B1 -2.3e-15  min local eig 0.6667  |grad_Grass| 1.7e-04  eig(X^T Phi X) [0.19632 0.19634]  (57s)
+N=7 strong: min q_N over 4 starts = 0.39266063; all: [0.392661 0.392661 0.410581 0.410581]
