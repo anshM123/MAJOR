@@ -116,3 +116,27 @@ Assume no traces over three or more sites, e.g. a triangle-free cancellation gra
 10. **Example.** Over 𝔽₃, take words w(a,b) = (a, b, a+b, a+2b), f_r = (1/3)Σ ζ^{r(3a+b)}|w(a,b)⟩ with ζ = e^{2πi/9}, and C = f₀f₂† − f₁f₃†. Every edge is saturated, the graph is K₄, and S₁ = ‖C‖² = 2. This is positive, with slack.
 
 **Open:** the general triangle-free case (low-rank edges and nontrivial intertwiners), and triangles in general.
+
+# Addendum (17): TF-budget refuted; diagonal-sector kernels (taken as given)
+
+1. **TF-budget is false with support-overlap τ** (8 sites, exact integers).
+   - Base vectors: z, a, b, v are k-scaled skew one-excitation vectors, plus 2-digit perturbations x_{01}, x_{21}, x_{03}, … .
+   - Properties: the operator is on the slice, has no traces over three or more sites, and τ₀₂ = τ₂₀ = 3.
+   - At k = 3: S_B = 148, but the {0,2} edge alone demands 216. In general S_B = 16k² + 4 against t₀₂ = 4k⁴.
+   - The endpoint still holds: q_{8,1/2} = 366 > 0.
+2. **Diagonal-sector decomposition of the integrated term.**
+   - Split each T_i into sectors: fix the unequal positions and their letters; only the L equal-letter positions vary.
+   - The integrated kernel is K_L(u,v) = (−1)^{d_H}/((L+1) C(L, d_H)).
+   - So Σ_i ∫ q(T_i) dx = Σ_σ w_σ† K_{L_σ} w_σ exactly.
+3. **Sector classification.**
+   - L = 1: K₁ = I − J/2 restricted to the occupied letters; it is PSD iff at most 2 letters are occupied.
+   - L = 2 (cells of a 3×3 array): 6K₂ has entries 2 on the diagonal, −1 at distance 1, 2 at distance 2. It is PSD iff the relation "equal or at distance 2" is transitive on occupied cells. The forbidden non-transitive triple has λ_min = (3 − √33)/12.
+4. **Theorem (all n).** If, in some local bases, every sector of every T_i is
+   - L = 0, or
+   - L = 1 with ≤ 2 occupied letters, or
+   - L = 2 and transitive, or
+   - any L with ≤ 2 letters per position,
+
+   then S₁(C) ≤ 2S − 2S_B.
+   - Quantitative form, when there are no traces over four or more sites: S₁ ≤ 2S − 2S_B + ½R_bad, where R_bad is the norm of the uncovered sectors. So the endpoint holds if R_bad ≤ 4S_B, and the s = 2/5 sign holds if R_bad ≤ 4S_B + S.
+5. **Corrected target:** control the norm of the forbidden sector patterns using the shared rank-2 factorisation.
