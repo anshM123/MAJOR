@@ -73,3 +73,19 @@
 - So the right case split is:
   - (i) D₁ has no traces over three or more sites; (TF) applies, and this covers the user's K₄ example;
   - (ii) some genuine three-click sector is present.
+
+# Addendum (15): triangle rigidity, weighted cut, partial (TF) results (taken as given)
+1. **The K₄ example (Addendum 14) holds:** triangles do not force triple traces.
+2. **Maximal-rank edge similarity.** If rank Z_J = rank B_J = 9, there is an invertible L_J on J with a = L_J z and v = −(s₁/s₂)L_J^{−†} b, so C = s₁(D₁ − L_J D₁ L_J^{−1}).
+   - Two such edges that share a vertex force a single-site similarity, provided z has full Schmidt rank on the triple.
+   - A third such edge then forces L to be a scalar, which is a contradiction.
+   - **(TR)** For every triple T, min{rank Z_T, rank B_T} < 27.
+3. **(TF) for factorised colour classes.** Assume the cancellation graph is bipartite, each dyad has x_ℓ or y_ℓ factorising across X:Y, and an extra local orthogonal rank-one decomposition exists. Then H₂ ≤ H₁ + (2/3)S_B. The extra condition holds automatically if, within each colour class, the two ket supports or the two bra supports are orthogonal.
+4. **Weighted cut (WC).** Use edge weights w_ij = s₁²‖Tr_ij D₁‖² = s₂²‖Tr_ij D₂‖². When there are no traces over three or more sites (e.g. triangle-free), t = Σ_edges w_ij.
+   - **(WC)** 2M_cut − t ≤ min(s₁², s₂²), proved from ⊗(I + ε_iF_i) ⪰ 0 by averaging over ±ε.
+   - **(BP)** For a bipartite graph, t ≤ min(s₁², s₂²). This is sharp on the skew family.
+5. **Imbalanced singular values.** In general √S₁ ≤ √(s₁²+t) + √(s₂²+t), so the endpoint holds if 8St ≤ (s₁² − s₂²)².
+   - With (BP), triangle-free bipartite graphs satisfy (TF) whenever s₁/s₂ ≥ √(5+4√2) ≈ 3.264.
+   - At s = 2/5 it suffices that s₂²/S ≤ (7 − 2√10)/4.
+6. **Nonedge rank bound (NR).** If ij is not an edge, then rank Z_ij + rank B_ij ≤ 9 and rank A_ij + rank V_ij ≤ 9.
+7. **Next target:** the balanced bipartite case, i.e. Δ ≥ 4t − 2S_B.

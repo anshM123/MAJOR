@@ -54,6 +54,8 @@ def wA(T):
     return P2  # (2,)*m
 
 
+from functools import lru_cache
+@lru_cache(None)
 def coefs(m):
     """for each A in {0,1}^m: exact fully-thick coefficient F(|A|,0), neg part, c_|A|"""
     shp = (2,) * m
@@ -93,10 +95,11 @@ def objective(q, mode):
     if mode == 'true': return (-q['Q'] - 2 * q['SB']) / S
 
 
-def search(n, mode, nstart, seed, lams=(3., 30., 300., 3e3, 3e4, 3e5), iters=300, dump=None):
+def search(n, mode, nstart, seed, lams=(3., 30., 300., 3e3, 3e4, 3e5), iters=300, dump=None, p0=None, eps=0.):
     torch.manual_seed(seed); D = 3 ** n; out = []
     for st in range(nstart):
-        p = torch.randn(4, D, 2); p.requires_grad_(True)
+        p = torch.randn(4, D, 2) if p0 is None else p0.clone() + eps * torch.randn(4, D, 2)
+        p.requires_grad_(True)
         for lam in lams:
             opt = torch.optim.LBFGS([p], max_iter=iters, line_search_fn='strong_wolfe',
                                     tolerance_grad=1e-11, tolerance_change=1e-14)
