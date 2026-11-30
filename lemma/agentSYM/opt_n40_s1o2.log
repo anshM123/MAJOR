@@ -1,0 +1,11 @@
+n=40 d=3 s=0.5 start   0 (rand  ): q/||C||^2 = +6.008163e-08  its 1301
+n=40 d=3 s=0.5 start   1 (qubit ): q/||C||^2 = +1.967681e-07  its 616
+n=40 d=3 s=0.5 start   2 (zero  ): q/||C||^2 = +2.727032e-07  its 62
+n=40 d=3 s=0.5 start   3 (dplane): q/||C||^2 = +2.918091e-07  its 481
+n=40 d=3 s=0.5 start   4 (qdicke): q/||C||^2 = +2.264633e-07  its 718
+n=40 d=3 s=0.5 start   5 (ghz   ): q/||C||^2 = +8.937174e-07  its 45
+n=40 d=3 s=0.5 start   6 (coh   ): q/||C||^2 = +1.179982e-07  its 108
+n=40 d=3 s=0.5 start   7 (rand  ): q/||C||^2 = +1.542040e-07  its 500
+BEST n=40 d=3 s=0.5: +6.008163e-08 (rand); singular values [0.99915492 0.04110296]
+   one-site marginal spectrum of (P_ran+P_co)/4: [0.79816454 0.16703669 0.03479876]
+time 814s
