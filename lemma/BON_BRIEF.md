@@ -47,7 +47,7 @@ Take X = xy† with unit vectors x, y ∈ H^{⊗n}, and let w = x ⊗ y on two c
   - Equivalently, 4Var(k) + (2E[k] − n + 1)² ≥ n − 1, where E[k] = (n − Σ_i Tr ρ_i^x ρ_i^y)/2.
   - In words: a product vector x ⊗ y cannot put too much antisymmetric-count weight near the middle value (n−1)/2.
 - **Tight cases:**
-  - x = y gives k ≡ 0 and the value (n−1)²;
+  - x = y a product state gives k ≡ 0 and the value (n−1)². For x = y entangled, ⟨F_i⟩ = Tr ρ_i² < 1, so k is not identically 0;
   - x = |0^n⟩, y = |1^n⟩ gives k ~ Bin(n, ½) and the value n + 1;
   - the numerical maximum of the original ratio is exactly 1, so equality is attained somewhere. Finding the equality cases is a good first step.
 - **What is not enough:** positivity of μ together with nonnegativity of its Fourier coefficients μ̂(J) = ⟨w, F_J w⟩ ≥ 0. A linear program over such μ reaches 4/3, 5/3, …, 2.59 for n = 4..12. The proof must use that w is a PRODUCT x ⊗ y across the two copies, i.e. genuinely two-copy structure. One example: the joint law of all the F_J-expectations is constrained by x and y each being one vector.
