@@ -1,0 +1,4 @@
+n=3 seed=11 st=0 start=rand: ratio (-sum c_k b_k)/lam+ = +0.1654  violation = +2.145e-03  pen 1.1e-14  f/S 0.0195  lam+ 0.0130  bk [0.9148, 0.0415, 0.0437, 0.0]
+n=3 seed=11 st=1 start=rand: ratio (-sum c_k b_k)/lam+ = +0.1626  violation = +1.353e-02  pen 3.1e-15  f/S 0.1259  lam+ 0.0832  bk [0.8696, 0.0584, 0.072, 0.0]
+n=3 seed=11 st=2 start=rand: ratio (-sum c_k b_k)/lam+ = +0.1667  violation = +4.347e-02  pen 2.4e-14  f/S 0.3913  lam+ 0.2608  bk [0.8952, 0.0307, 0.0741, 0.0]
+n=3 seed=11 st=3 start=rand: ratio (-sum c_k b_k)/lam+ = +0.0289  violation = +2.595e-02  pen -2.6e-17  f/S 1.7165  lam+ 0.8972  bk [0.9013, 0.0364, 0.0623, 0.0]

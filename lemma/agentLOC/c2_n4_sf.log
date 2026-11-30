@@ -1,0 +1,3 @@
+n=4 seed=8 st=0 start=sf: ratio (-sum c_k b_k)/lam+ = +0.1650  violation = +2.187e-03  pen 4.4e-11  f/S 0.0199  lam+ 0.0133  bk [0.9121, 0.0428, 0.045, 0.0, 0.0]
+n=4 seed=8 st=1 start=sf: ratio (-sum c_k b_k)/lam+ = +0.1876  violation = +1.392e-02  pen 8.6e-14  f/S 0.1066  lam+ 0.0742  bk [0.6111, 0.176, 0.1908, 0.0139, 0.0082]
+n=4 seed=8 st=2 start=sf: ratio (-sum c_k b_k)/lam+ = +0.1654  violation = +2.161e-03  pen 4.6e-13  f/S 0.0196  lam+ 0.0131  bk [0.8954, 0.0512, 0.0534, 0.0, 0.0]

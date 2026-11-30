@@ -1,1 +1,6 @@
 n=3 seed=0 st=0 start=rand: violation -sum c_k b_k = +4.197e-02  pen -6.9e-17  f/S 0.9821  lam+ 0.5540  bk [0.9165, 0.0207, 0.0627, 0.0]
+n=3 seed=0 st=1 start=rand: violation -sum c_k b_k = +1.835e-02  pen 8.3e-17  f/S 1.6131  lam+ 0.8341  bk [0.8994, 0.0411, 0.0595, 0.0]
+n=3 seed=0 st=2 start=rand: violation -sum c_k b_k = +2.705e-02  pen 1.5e-13  f/S 1.8013  lam+ 0.9412  bk [0.9072, 0.0329, 0.0599, 0.0]
+n=3 seed=0 st=3 start=rand: violation -sum c_k b_k = +2.543e-02  pen 6.9e-14  f/S 1.7721  lam+ 0.9242  bk [0.9047, 0.0349, 0.0604, 0.0]
+n=3 seed=0 st=4 start=rand: violation -sum c_k b_k = +5.556e-02  pen 1.6e-17  f/S 0.5000  lam+ 0.3333  bk [0.9074, 0.0185, 0.0741, 0.0]
+n=3 seed=0 st=5 start=rand: violation -sum c_k b_k = +4.836e-02  pen 1.3e-16  f/S 0.8837  lam+ 0.5144  bk [0.9381, 0.0068, 0.0551, 0.0]

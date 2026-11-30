@@ -1,0 +1,4 @@
+0 n 3 ||W(D)||op 1.000000 next sv 0.7935 0.5678 beta 0.0417 slres 1.1e-20 (31s)
+1 n 3 ||W(D)||op 1.000000 next sv 0.1805 0.0751 beta 0.9606 slres 2.6e-20 (203s)
+2 n 3 ||W(D)||op 1.000000 next sv 0.7176 0.5304 beta 0.1875 slres 3.4e-21 (20s)
+3 n 3 ||W(D)||op 1.000000 next sv 0.0000 0.0000 beta 1.0000 slres 2.4e-21 (7s)

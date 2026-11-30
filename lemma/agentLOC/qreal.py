@@ -33,6 +33,9 @@ for i in range(n):
     e[i][int(''.join('1' if j==i else '0' for j in range(n)),2)]=1; h[i][int(''.join('0' if j==i else '1' for j in range(n)),2)]=1
 z=sum(u[i]*e[i] for i in range(n)); b=sum(w[i]*h[i] for i in range(n)); a=sum(w[i]*e[i] for i in range(n)); v=-sum(u[i]*h[i] for i in range(n))
 X0=np.column_stack([z,a]).astype(complex); Y0=np.column_stack([b,v]).astype(complex)
+if len(sys.argv)>2 and sys.argv[2]=='pv':
+    def qw(bits): x=np.zeros(N,complex); x[int(bits,2)]=1; return x
+    X0=np.column_stack([qw('0'+'0'*(n-1)),qw('1'+'0'*(n-1))]); Y0=np.column_stack([qw('0'+'1'*(n-1)),qw('1'+'1'*(n-1))])
 p0=np.concatenate([X0.real.ravel(),X0.imag.ravel(),Y0.real.ravel(),Y0.imag.ravel()])
 C0=Cof(p0); M0=C0@SY.T
 print('C0 slice',np.linalg.norm(cons(p0)),'antisym err',np.linalg.norm(M0+M0.T))
@@ -80,7 +83,7 @@ Ls=np.hstack(lims); ss=np.linalg.svd(Ls,compute_uv=False); print('span of limiti
 # pairwise distinctness of limits
 for i in range(len(lims)):
     print('  ', [round(float(np.linalg.svd(lims[i].T@lims[j],compute_uv=False).min()),4) for j in range(len(lims))])
-np.save('qreal_%d.npy'%n,dict(Tz=Tz,lims=lims),allow_pickle=True)
+np.save('qreal_%d_%s.npy'%(n,sys.argv[2] if len(sys.argv)>2 else 'onex'),dict(Tz=Tz,lims=lims),allow_pickle=True)
 
 # ---- second-order cones inside Zariski tangent Tz ----
 Jx=jac(Fx,q0); Jcx=jac(Cx,q0)

@@ -1,0 +1,2 @@
+n=4 seed=2 st=0 start=rand: violation -sum c_k b_k = +1.918e-06  pen 8.3e-12  f/S 1.9987  lam+ 0.9994  bk [0.9998, 0.0001, 0.0001, 0.0, 0.0]
+n=4 seed=2 st=1 start=rand: violation -sum c_k b_k = -1.219e-05  pen 8.6e-12  f/S 2.0000  lam+ 1.0000  bk [1.0, 0.0, 0.0, 0.0, 0.0]

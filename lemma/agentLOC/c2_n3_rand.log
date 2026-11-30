@@ -1,0 +1,8 @@
+n=3 seed=5 st=0 start=rand: ratio (-sum c_k b_k)/lam+ = +0.1654  violation = +2.168e-03  pen 1.1e-16  f/S 0.0197  lam+ 0.0131  bk [0.9237, 0.0371, 0.0393, 0.0]
+n=3 seed=5 st=1 start=rand: ratio (-sum c_k b_k)/lam+ = +0.1654  violation = +2.161e-03  pen 3.5e-16  f/S 0.0196  lam+ 0.0131  bk [0.9245, 0.0367, 0.0388, 0.0]
+n=3 seed=5 st=2 start=rand: ratio (-sum c_k b_k)/lam+ = +0.1667  violation = +2.636e-02  pen 2.9e-14  f/S 0.2373  lam+ 0.1582  bk [0.8776, 0.048, 0.0744, 0.0]
+n=3 seed=5 st=3 start=rand: ratio (-sum c_k b_k)/lam+ = +0.1654  violation = +2.080e-03  pen 1.2e-16  f/S 0.0189  lam+ 0.0126  bk [0.9095, 0.0442, 0.0463, 0.0]
+n=3 seed=5 st=4 start=rand: ratio (-sum c_k b_k)/lam+ = +0.1654  violation = +2.169e-03  pen 4.3e-15  f/S 0.0197  lam+ 0.0131  bk [0.9258, 0.036, 0.0382, 0.0]
+n=3 seed=5 st=5 start=rand: ratio (-sum c_k b_k)/lam+ = +0.1667  violation = +1.641e-02  pen 2.3e-13  f/S 0.1477  lam+ 0.0985  bk [0.8678, 0.0579, 0.0743, 0.0]
+n=3 seed=5 st=6 start=rand: ratio (-sum c_k b_k)/lam+ = +0.1654  violation = +2.139e-03  pen 3.8e-16  f/S 0.0194  lam+ 0.0129  bk [0.9181, 0.0399, 0.042, 0.0]
+n=3 seed=5 st=7 start=rand: ratio (-sum c_k b_k)/lam+ = +0.1667  violation = +5.549e-02  pen 1.6e-15  f/S 0.4994  lam+ 0.3329  bk [0.9071, 0.0187, 0.0742, 0.0]
