@@ -48,7 +48,7 @@ Notation: q_N = q_N(½, ·); Φ_N = (id − ½Tr(·)I)^{⊗N}; X₂ = operators 
    - Thickness-constrained minima scale linearly with the thickness θ₀: q_min ≈ c_N θ₀, with c_3 ≈ 1.0 and c_5
      between 0.26 and 0.35. No thick zero was found.
    - Balanced minima: strong 3/2 (N = 3, exactly), 0.6316 (N = 5; the exact minimum is 5/8), 0.3927 (N = 7).
-     Weak 1/2 (N = 3), 0.2874 (N = 5), 0.1701 (N = 7). Strong at N = 9, cyclically invariant search: 0.3158.
+     Weak 1/2 (N = 3), 0.2874 (N = 5), 0.1701 (N = 7). Strong at N = 9, cyclically invariant search: 0.3106 (2 starts, 400 iterations per stage, not converged).
    - **No non-thin zero was found anywhere.**
 5. **The single remaining inequality (§6).** Strict positivity on the balanced class:
 
@@ -339,7 +339,7 @@ which vanishes iff the plane is strongly balanced at s).
 | 3 | 1.5 (every start) | = 3/2 | 0.5 = q of {Σ a_i\|iii⟩ : Σa_i = 0} |
 | 5 | 0.6316 (8 starts) | ≥ 5/8, attained by [[5,1,3]]₃ | 0.2874 (8 starts) |
 | 7 | 0.3927 (4 starts) | ≥ 0.2318 | 0.1701 (3 starts) |
-| 9 | 0.3158 (cyclically invariant x, y; `zr_cyclic9.py`) | open (LP negative) | — |
+| 9 | 0.3106 (2 starts; cyclically invariant x, y; `zr_cyclic9.py`; normalised 0.155, compare the RM₃(2,2) code 0.1497 per ‖C‖², repo l. 741) | open (LP negative) | — |
 
 Every balanced end point is far from zero. At the strongly balanced end points the block XᵀΦX is close to isotropic
 (exactly (3/4)I_V at N = 3).
