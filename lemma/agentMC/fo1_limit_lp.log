@@ -1,0 +1,4 @@
+sigma=0.2: law-level inf r with FO1-residual constraints = -0.04808 at P=(0.0370,0.5151,0.4479)
+   without FO1 (only P>=0): -0.20000
+sigma=0.5: law-level inf r with FO1-residual constraints = -0.15693 at P=(0.0943,0.6369,0.2687)
+   without FO1 (only P>=0): -0.50000

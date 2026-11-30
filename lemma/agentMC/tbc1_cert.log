@@ -1,0 +1,3 @@
+mu = -0.027461948117599885
+support: [(np.float64(0.835), np.float64(0.0756)), (np.float64(0.84), np.float64(0.9519))]
+min slack over k<=400: -1.5543122344752192e-15

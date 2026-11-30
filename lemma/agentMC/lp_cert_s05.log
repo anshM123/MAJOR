@@ -1,0 +1,12 @@
+sigma=0.5 target BC_1 (patterns<= 1), blocks<= 1: largest feasible n = 1; Prop3.1 bound mb/(2sigma) = 1.00
+sigma=0.5 target BC_1 (patterns<= 1), blocks<= 2: largest feasible n = 2; Prop3.1 bound mb/(2sigma) = 2.00
+sigma=0.5 target BC_1 (patterns<= 1), blocks<= 3: largest feasible n = 3; Prop3.1 bound mb/(2sigma) = 3.00
+sigma=0.5 target BC_1 (patterns<= 1), blocks<= 4: largest feasible n = 4; Prop3.1 bound mb/(2sigma) = 4.00
+sigma=0.5 target BC_2 (patterns<= 2), blocks<= 1: largest feasible n = 1; Prop3.1 bound mb/(2sigma) = 1.00
+sigma=0.5 target BC_2 (patterns<= 2), blocks<= 2: largest feasible n = 2; Prop3.1 bound mb/(2sigma) = 2.00
+sigma=0.5 target BC_2 (patterns<= 2), blocks<= 3: largest feasible n = 3; Prop3.1 bound mb/(2sigma) = 3.00
+sigma=0.5 target BC_2 (patterns<= 2), blocks<= 4: largest feasible n = 4; Prop3.1 bound mb/(2sigma) = 4.00
+sigma=0.5 target BC_3 (patterns<= 3), blocks<= 1: largest feasible n = 1; Prop3.1 bound mb/(2sigma) = 1.00
+sigma=0.5 target BC_3 (patterns<= 3), blocks<= 2: largest feasible n = 2; Prop3.1 bound mb/(2sigma) = 2.00
+sigma=0.5 target BC_3 (patterns<= 3), blocks<= 3: largest feasible n = 3; Prop3.1 bound mb/(2sigma) = 3.00
+sigma=0.5 target BC_3 (patterns<= 3), blocks<= 4: largest feasible n = 4; Prop3.1 bound mb/(2sigma) = 4.00

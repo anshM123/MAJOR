@@ -1,0 +1,2 @@
+sigma=0.2: FO1 => r >= -0.048101  (alpha=0.290, lambda=0.5238); trivial bound -0.2
+sigma=0.5: FO1 => r >= -0.229671  (alpha=0.440, lambda=0.6144); trivial bound -0.5

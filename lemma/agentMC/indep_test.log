@@ -1,0 +1,6 @@
+indep: start 0: value=+0.000000  forbidden-trace mass=8.3e-21  law=[0.266  0.5993 0.1346 0.     0.    ]
+indep: start 1: value=+0.000000  forbidden-trace mass=1.2e-20  law=[0.266  0.5993 0.1347 0.     0.    ]
+indep: start 2: value=-0.000000  forbidden-trace mass=7.5e-21  law=[0.2557 0.5891 0.1552 0.     0.    ]
+r: start 0: value=+0.120000  forbidden-trace mass=4.4e-21  law=[0.2222 0.5556 0.2222 0.     0.    ]
+r: start 1: value=+0.120000  forbidden-trace mass=3.4e-21  law=[0.2222 0.5556 0.2222 0.     0.    ]
+r: start 2: value=+0.120000  forbidden-trace mass=3.2e-21  law=[0.2222 0.5556 0.2222 0.     0.    ]

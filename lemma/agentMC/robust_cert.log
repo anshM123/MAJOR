@@ -1,0 +1,11 @@
+FO1 (P1<=2/3, all rank 2)                              : r >= -4.813e-02
+TBC_1(1): r >= -sig^2 P(K>=2)                          : r >= -2.746e-02
+TBC_1(1) + FO1                                         : r >= -2.746e-02
+TB_2 (alone)            [compare -sig^3=-8.000e-03]    : r >= -8.000e-03
+TB_2 + FO1                                             : r >= -8.000e-03
+TB_4 (alone)            [compare -sig^5=-3.200e-04]    : r >= -3.200e-04
+TB_4 + FO1                                             : r >= -3.200e-04
+TB_6 (alone)            [compare -sig^7=-1.280e-05]    : r >= -1.280e-05
+TB_6 + FO1                                             : r >= -1.280e-05
+TB_8 (alone)            [compare -sig^9=-5.120e-07]    : r >= -5.120e-07
+TB_8 + FO1                                             : r >= -5.120e-07

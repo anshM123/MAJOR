@@ -1,0 +1,4 @@
+word example |0^4><y| (rank 1): slice residual=0.0e+00, law=[0.4444 0.4444 0.1111 0.     0.    ], pair t_J min/max=6.896e-02/3.404e-01, min_ab R_k per site=[0. 0. 0. 0.]
+random V_2 rank-2 point #0: slice residual=1.8e-18, law=[0.63   0.3124 0.0576 0.     0.    ], pair t_J min/max=6.865e-02/9.834e-02, min_ab R_k per site=[0.05734 0.04369 0.08206 0.05825]
+random V_2 rank-2 point #1: slice residual=1.1e-17, law=[0.63   0.3125 0.0575 0.     0.    ], pair t_J min/max=6.843e-02/1.086e-01, min_ab R_k per site=[0.05604 0.07409 0.0619  0.0888 ]
+random V_2 rank-2 point #2: slice residual=2.0e-17, law=[0.616  0.3292 0.0547 0.     0.    ], pair t_J min/max=7.266e-02/9.898e-02, min_ab R_k per site=[0.08093 0.06925 0.08086 0.07604]
