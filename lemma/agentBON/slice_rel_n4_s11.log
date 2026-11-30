@@ -1,0 +1,10 @@
+start 0: rel min = 0.000002  slice-penalty 1.70e-08
+start 1: rel min = 1.014029  slice-penalty 5.00e-02
+start 2: rel min = 0.000006  slice-penalty 1.49e-07
+start 3: rel min = 0.000005  slice-penalty 6.88e-08
+start 4: rel min = 0.000000  slice-penalty 5.66e-10
+start 5: rel min = 0.000002  slice-penalty 9.74e-08
+start 6: rel min = 0.000026  slice-penalty 6.90e-08
+start 7: rel min = 0.207563  slice-penalty 4.09e-02
+SLICE n=4 d=3 mode=rel: min over feasible = 0.000000
+numpy check: ||C||^2 0.9999999999999996  S1 0.8311419861966445  pairs [np.float64(0.00815764), np.float64(0.00759855), np.float64(0.00642915), np.float64(0.00835514), np.float64(0.00484679), np.float64(0.00547416)]  s [1.00000000e+00 1.28352536e-11]  ||C||_1 [1.00000000e+00 1.28352528e-11 1.41215510e-16]

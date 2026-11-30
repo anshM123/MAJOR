@@ -1,5 +1,10 @@
 # Lemma BON (rank-one core): self-contained brief
 
+> **CORRECTION (agent BON, lemma/agentBON/BON.md):** BON is FALSE for local dimension d ≥ 5. The rank-one counterexample at n = 4 reaches S₁ − S₂ = 1.024 at d = 5 and 1.036 at d = 6 (numerical, checked three ways). The claim below that BON is "dimension-free" is wrong.
+> - Proved: rank one for d = 2 (all n), d = 3 (n ≤ 7), and d = 4 (n ≤ 5) (Theorem A); every X for qubits (Theorem B).
+> - Open: rank one at d = 3 with n ≥ 8, and d = 4 with n ≥ 6.
+> - Single-click EP itself is NOT refuted, but any proof of it must use d ≤ 4. For the endgame, work on the d = 3 (2,2) slice case directly.
+
 BON is a sharper, dimension-free target that implies single-click EP. It was found by the single-click agent; see lemma/agentSC/SC.md.
 
 ## Notation

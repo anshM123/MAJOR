@@ -1,0 +1,7 @@
+start 0: rel min = 0.000062  slice-penalty 5.06e-08
+start 1: rel min = 0.000001  slice-penalty 6.95e-09
+start 2: rel min = 0.000005  slice-penalty 1.76e-07
+start 3: rel min = 0.000007  slice-penalty 2.03e-08
+start 4: rel min = 0.641102  slice-penalty 2.20e-01
+start 5: rel min = 0.000002  slice-penalty 2.17e-07
+start 6: rel min = 0.000005  slice-penalty 4.37e-07
