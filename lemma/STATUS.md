@@ -90,3 +90,14 @@ lemma/ice/README.md has Job A (site-reduced relaxation for EP_4(3)), validated a
   - "0.36·0.6^n" is a limit, not a bound;
   - the k = 1 values should read γ = 1/50 and 38/3125.
 - Support for Lemma S (symmetric range, arbitrary co-range): the any-rank minimum equals the bosonic one for n = 2..7 (Lanczos) [numerical].
+
+### Lemma S (proved by the user) and separability (agentSYM2)
+- **Lemma S** (user_notes/LEMMA_S_PROOF.md): Q_n = (P_n⊗I)W^{⊗n}(P_n⊗I) ⪰ 0 for every n ≠ 1, 3. This gives q ≥ 0 for symmetric range with arbitrary co-range, at any rank. For n = 1, 3 it holds at rank 2.
+- **Q_m is SEPARABLE** across the two labs for every m ∉ {1,3}.
+  - Q₂ has an exact four-term decomposition.
+  - Q₅ has a 25-term certificate with exact weights; the product-vector profiles were matched to rationals within 1e−14.
+  - General m follows from m = 2a + 5b.
+- **Free-site reduction.** Suppose the range (or, block by block, the co-range) is block-symmetric with every block size ∉ {1,3}, plus k free sites. Then q is a positive average of q_k over rank-≤2 contractions. So EP_k implies the result, and k ≤ 7 is covered at s = 2/5.
+  - This depends on the thick-site budget plus the three-copy input, and Tomar's three-copy claim is disputed by Wu–Zou.
+- **Size-3 blocks:** several cases are certified by LP (SYM2.md §3).
+- **Open:** generic C, where every site is free.

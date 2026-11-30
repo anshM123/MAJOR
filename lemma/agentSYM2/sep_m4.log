@@ -1,0 +1,15 @@
+m=4: dim 15x81; lambda_min(Q) = +2.000e-02
+  16 blocks; (content, Cas, q, dim): [(-2, 12, 0.24, 30), (-2, 24, 0.6, 105), (0, 24, 0.4, 70), (0, 16, 0.2666666667, 54), (0, 36, 1.0, 56), (2, 24, 0.2, 105), (2, 16, 0.1733333333, 81), (2, 30, 0.5, 192), (2, 12, 0.16, 30), (2, 6, 0.1, 24), (2, 40, 1.0, 243), (6, 30, 0.1, 64), (6, 16, 0.1466666667, 27), (6, 6, 0.02, 8), (6, 48, 1.0, 125), (6, 0, 0.104, 1)]
+  round 0: LP residual 3.025e+02; best reduced gain +1.000e+00; cols 400
+  round 1: LP residual 2.486e+02; best reduced gain +1.000e+00; cols 406
+  round 2: LP residual 8.604e+01; best reduced gain +8.000e-01; cols 412
+  round 3: LP residual 2.758e+01; best reduced gain +6.667e-01; cols 418
+  round 4: LP residual 2.004e+01; best reduced gain +5.501e-01; cols 424
+  round 5: LP residual 4.074e+00; best reduced gain +5.518e-01; cols 430
+  round 6: LP residual 3.108e+00; best reduced gain +3.952e-01; cols 436
+  round 7: LP residual 1.680e+00; best reduced gain +2.286e-01; cols 442
+  round 8: LP residual 2.962e-01; best reduced gain +2.386e-02; cols 448
+  round 9: LP residual 2.925e-01; best reduced gain +1.660e-02; cols 454
+  round 10: LP residual 1.677e-01; best reduced gain +7.395e-02; cols 460
+  round 11: LP residual 0.000e+00; best reduced gain +0.000e+00; cols 466
+  => SEPARABLE (numerical): Q is a nonneg. combination of twirled products
