@@ -56,3 +56,20 @@
 - Full single-click EP: Σ_i ∫₀¹ q_{n−1,x}(T_i) dx ≥ −2S_B.
 - At s = 2/5: Σ_i ∫₀¹ q_{n−1,x}(T_i) dx ≥ −2S_B − S/2.
 - Remaining difficulty: the contracted pairs that are fully thick (τ = 3), which must be controlled jointly through the flattening relations.
+
+# Addendum (14): a complete cancellation graph with no triple traces (taken as given)
+- **Base example (n = 4).** u = ½(1,1,1,1), w = (1,2,3,−6)/√50, C = u_e w_h† − w_e u_h†.
+  - Tr_J(u_e w_h†) = (u_iw_j + u_jw_i)|00⟩⟨11|, and all six coefficients are nonzero, so the cancellation graph is K₄.
+  - Tr_{ijk}D_ℓ = 0 for every triple and both dyads.
+- **Thick version.** C̃ = (u_e + λg)(w_h + μf)† − w_e u_h†, with g = |2222⟩ and f = ½(|2111⟩ + |1211⟩ + |1121⟩ + |1112⟩).
+  - The graph is still K₄ and every triple trace still vanishes.
+  - Singular values √((1+λ²)(1+μ²)) and 1.
+  - Both planes are product-free, with full local support at every site.
+- **Consequence.** The graph alone cannot detect genuine three-click contributions.
+
+## Coordinator's note
+- The (TF) reduction only needs Tr_J D₁ = 0 for |J| ≥ 3, i.e. E on the 2-click slice. It does not need the graph to be triangle-free.
+  - Reason: on the slice, Tr_J E = 2s₁ Tr_J D₁ for |J| ≥ 2. So the identities 4t = 9H₂ and Δ = 3H₁ + 6H₂ hold whenever the triple and higher traces of D₁ vanish.
+- So the right case split is:
+  - (i) D₁ has no traces over three or more sites; (TF) applies, and this covers the user's K₄ example;
+  - (ii) some genuine three-click sector is present.
