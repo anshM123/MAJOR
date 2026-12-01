@@ -111,3 +111,9 @@
 - (4) use rank ≤ 2 essentially.
 
 **Ask:** propose a mechanism, or prove that inductions removing O(1) sites must fail.
+
+## agentGS (final)
+- **Counterexample confirmed exactly.** min_{i,A,B} R₂(C′) = 9/25, from the generalised eigenvalues {9/25, 21/25, 113/125}, so the GSCI ratio is 63/65.
+- **SCI_κ at this point** holds for κ ≤ 62/65 ≈ 0.954, so κ = 0.8 is fine here.
+- **No fixed single-site cone/SOS identity can prove GSCI for s > 1/3** [proved]. A U(2)×U(3) sector LP forces the remainder to vanish, which would require W to be separable. So any removal mechanism must be C-dependent.
+- **Hard points live on a measure-zero set** whose slice spaces are only 2-dimensional (u^{⊗n}-type families). There is a closed form for C = Σ M_kl |u_k^{⊗n}⟩⟨v_l^{⊗n}|, which makes scans at any n cheap. This is a good stress family.
