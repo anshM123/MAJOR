@@ -164,3 +164,11 @@ Throughout, ran C (or co-ran C) ⊆ H₁, the one-excitation span over a product
   - (b) rank-restricted B3: positivity of S_μ only on Schmidt-rank-≤2 test vectors;
   - (c) compatibility of the slice frames across sites for SCI_κ;
   - (d) the anchor-free three-component family at n = 3, which is the closest known approach to the sharp margin in a family the proofs do not cover.
+
+## Round 3: see user_notes/GPT_ROUND3.md
+- **B3₂ refuted** (n = 30, exact; every anchor fails at n = 31). B3₁ is equivalent to the problem for a fixed anchor, so it is a reformulation, not progress.
+- **Naive H₂ absorption refuted** (negative residual; no vacuum choice fixes it). New: separated-pattern theorem and the exact excitation expansion.
+- **K-product spans:** separation theorem (any K, any rank) plus the marker-site theorem.
+- **Strongest lead: D3.3**, the physical-coefficient SCI certificate. It passes κ = 0.8 on 300/300 random samples and is tight at 62/65 on GSCI.
+- **Conjecture D3-F** (κ = 4/5) would finish the problem by induction.
+- **Next:** adversarial test of D3-F, then a proof; mixed-sign pair terms for H₂; a distance-constrained hunt.
