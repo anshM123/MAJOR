@@ -183,3 +183,16 @@ Throughout, ran C (or co-ran C) ⊆ H₁, the one-excitation span over a product
   - An H₁ core of any size is allowed.
   - Depends on arXiv 2611.00464 (three-copy endpoint), which must be checked.
 - **Gap for q ≥ 0:** ≥ 4 doubly-full sites. Remaining items: the 4-copy endpoint, and the doubly-full core beyond H₁.
+
+## Agents, 1–2 Dec (after limits reset)
+- **agentTUBE:**
+  - uniform Hessian confirmed;
+  - tube radius ~0.73 (c = 1) for every n ≥ 3 numerically, with ≥ 1/2 certified;
+  - exact quartic chart F = t²Q₂ + t³Q₃ + t⁴Q₄;
+  - Lemma F (stability for X ⊗ |p⟩⟨q|, all n).
+  - Gap: the cubic term with an entangled site 1.
+- **agentSTI:** the stability-carrying induction is DEAD.
+  - GHZ₃⁺ breaks every (c, φ).
+  - PROVED no-go for any monotone distance profile, even n-dependent (GHZ chain y₅ = 1777/2187 < 1).
+  - Cause: phase (GHZ₂⁺ vs GHZ₂⁻ have the same d, but R/μ = 13/3 vs 5/3).
+- **agentSTI2 (running):** the strongest (d, β)-envelope induction, with β = trace-term size.
