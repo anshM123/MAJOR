@@ -1,0 +1,12 @@
+killer mode=max R3/mu3=2.6732  (97s)
+   site0: LB/mu3=1.8619 (+-0.048) loss=0.8113  [MC identity check 2.6398 vs R3/mu3 2.6732] beta_i=0.471
+   site1: LB/mu3=1.9877 (+-0.036) loss=0.6855  [MC identity check 2.6006 vs R3/mu3 2.6732] beta_i=0.436
+   site2: LB/mu3=1.9086 (+-0.050) loss=0.7646  [MC identity check 2.6025 vs R3/mu3 2.6732] beta_i=0.489
+killer mode=mean R3/mu3=2.6732  (111s)
+   site0: LB/mu3=1.9847 (+-0.051) loss=0.6885  [MC identity check 2.6398 vs R3/mu3 2.6732] beta_i=0.471
+   site1: LB/mu3=2.0502 (+-0.037) loss=0.6230  [MC identity check 2.6006 vs R3/mu3 2.6732] beta_i=0.436
+   site2: LB/mu3=1.9983 (+-0.050) loss=0.6749  [MC identity check 2.6025 vs R3/mu3 2.6732] beta_i=0.489
+killer mode=min R3/mu3=2.6732  (93s)
+   site0: LB/mu3=1.4315 (+-0.081) loss=1.2417  [MC identity check 2.6398 vs R3/mu3 2.6732] beta_i=0.471
+   site1: LB/mu3=1.5432 (+-0.073) loss=1.1300  [MC identity check 2.6006 vs R3/mu3 2.6732] beta_i=0.436
+   site2: LB/mu3=1.4465 (+-0.090) loss=1.2267  [MC identity check 2.6025 vs R3/mu3 2.6732] beta_i=0.489

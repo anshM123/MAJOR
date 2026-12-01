@@ -1,0 +1,12 @@
+GHZ3+ R3/mu3=2.1111 beta3=0.4815
+   eq    <E2>_w=2.0731  LB/mu3=1.8219   (need <E2>_w >= 1.3333 for target)
+   mean  <E2>_w=2.0408  LB/mu3=1.7861   (need <E2>_w >= 1.3333 for target)
+   max   <E2>_w=2.0638  LB/mu3=1.8117   (need <E2>_w >= 1.3333 for target)
+   min   <E2>_w=1.7417  LB/mu3=1.4538   (need <E2>_w >= 1.3333 for target)
+   exact-R check <R2/mu2>_w=2.3339 -> 2.1117
+GHZ3- R3/mu3=3.8889 beta3=0.1852
+   eq    <E2>_w=3.4027  LB/mu3=3.5956   (need <E2>_w >= 1.0667 for target)
+   mean  <E2>_w=3.3998  LB/mu3=3.5923   (need <E2>_w >= 1.0667 for target)
+   max   <E2>_w=3.4017  LB/mu3=3.5945   (need <E2>_w >= 1.0667 for target)
+   min   <E2>_w=1.6852  LB/mu3=1.6873   (need <E2>_w >= 1.0667 for target)
+   exact-R check <R2/mu2>_w=3.6661 -> 3.8883

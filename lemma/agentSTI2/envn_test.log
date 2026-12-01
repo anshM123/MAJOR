@@ -1,0 +1,12 @@
+eq m=0.80 tau=1.00 GHZ R/mu=3.0000 (5-6beta=3.0000) best (np.float64(2.3644), array([0.36, 0.36, 0.36])) 21s
+eq m=0.50 tau=1.00 GHZ R/mu=3.0000 (5-6beta=3.0000) best (np.float64(2.5852), array([0.36, 0.36, 0.36])) 28s
+eq m=0.80 tau=0.20 GHZ R/mu=3.7111 (5-6beta=3.7111) best (np.float64(3.7111), array([0.232, 0.232, 0.232])) 22s
+mean m=0.80 tau=1.00 GHZ R/mu=3.0000 (5-6beta=3.0000) best (np.float64(2.2021), array([0.2416, 0.4192, 0.4192])) 13s
+mean m=0.50 tau=1.00 GHZ R/mu=3.0000 (5-6beta=3.0000) best (np.float64(2.4905), array([0.43, 0.22, 0.43])) 23s
+mean m=0.80 tau=0.20 GHZ R/mu=3.7111 (5-6beta=3.7111) best (np.float64(3.6952), array([0.215 , 0.215 , 0.2659])) 19s
+max m=0.80 tau=1.00 GHZ R/mu=3.0000 (5-6beta=3.0000) best (np.float64(2.3644), array([0.36, 0.36, 0.36])) 20s
+max m=0.50 tau=1.00 GHZ R/mu=3.0000 (5-6beta=3.0000) best (np.float64(2.5852), array([0.36, 0.36, 0.36])) 26s
+max m=0.80 tau=0.20 GHZ R/mu=3.7111 (5-6beta=3.7111) best (np.float64(3.7111), array([0.232, 0.232, 0.232])) 20s
+min m=0.80 tau=1.00 GHZ R/mu=3.0000 (5-6beta=3.0000) best (np.float64(2.1134), array([0.36  , 0.7024, 0.36  ])) 17s
+min m=0.50 tau=1.00 GHZ R/mu=3.0000 (5-6beta=3.0000) best (np.float64(2.1105), array([0.36  , 0.36  , 0.8266])) 19s
+min m=0.80 tau=0.20 GHZ R/mu=3.7111 (5-6beta=3.7111) best (np.float64(1.8453), array([0.232 , 0.232 , 0.8115])) 25s

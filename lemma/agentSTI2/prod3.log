@@ -1,0 +1,18 @@
+  start 0 True 2.21361 [0.36 0.36 0.36] 0.5
+  start 1 True 2.21361 [0.36 0.36 0.36] 0.5
+  start 2 True 2.21361 [0.36 0.36 0.36] 0.5
+  start 3 True 2.21361 [0.36 0.36 0.36] 0.5
+  start 4 True 2.21361 [0.36 0.36 0.36] 0.5
+  start 5 True 2.21361 [0.36 0.36 0.36] 0.5
+  start 6 True 2.21361 [0.36 0.36 0.36] 0.5
+  start 7 True 2.21361 [0.36 0.36 0.36] 0.5
+n=3 mode=eq  best R/mu_n in product fibre = 2.213608  (product itself: 3)  72s
+  start 0 True 2.11938 [0.36    0.58946 0.36   ] 0.5
+  start 1 True 2.14948 [0.36    0.36    0.54002] 0.5
+  start 2 True 2.14948 [0.36    0.36    0.54002] 0.5
+  start 3 True 2.11938 [0.36    0.58946 0.36   ] 0.5
+  start 4 True 2.11938 [0.36    0.36    0.58946] 0.5
+  start 5 True 2.14948 [0.36    0.54002 0.36   ] 0.5
+  start 6 True 2.14948 [0.36    0.54002 0.36   ] 0.5
+  start 7 True 2.14948 [0.36    0.54002 0.36   ] 0.5
+n=3 mode=min  best R/mu_n in product fibre = 2.119383  (product itself: 3)  67s

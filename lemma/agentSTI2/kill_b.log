@@ -1,0 +1,12 @@
+C_k5 mode=max R3/mu3=1.8919  (49s)
+   site1: LB/mu3=1.6070 (+-0.027) loss=0.2849  [MC identity check 1.9305 vs R3/mu3 1.8919] beta_i=0.145
+C_k5 mode=mean R3/mu3=1.8919  (46s)
+   site1: LB/mu3=1.6859 (+-0.022) loss=0.2060  [MC identity check 1.9305 vs R3/mu3 1.8919] beta_i=0.145
+C_k5 mode=min R3/mu3=1.8919  (85s)
+   site1: LB/mu3=1.3645 (+-0.039) loss=0.5274  [MC identity check 1.9305 vs R3/mu3 1.8919] beta_i=0.145
+C_k10 mode=max R3/mu3=1.2388  (120s)
+   site1: LB/mu3=1.1784 (+-0.005) loss=0.0604  [MC identity check 1.2991 vs R3/mu3 1.2388] beta_i=0.120
+C_k10 mode=mean R3/mu3=1.2388  (84s)
+   site1: LB/mu3=1.1971 (+-0.005) loss=0.0416  [MC identity check 1.2991 vs R3/mu3 1.2388] beta_i=0.120
+C_k10 mode=min R3/mu3=1.2388  (160s)
+   site1: LB/mu3=1.1101 (+-0.010) loss=0.1287  [MC identity check 1.2991 vs R3/mu3 1.2388] beta_i=0.120

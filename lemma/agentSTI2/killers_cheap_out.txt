@@ -1,0 +1,24 @@
+GHZ3+: R3/mu3=2.1111 d2=0.7500
+   site 0 p=1.000 beta_i=0.4815 | Phi=R 2.1111 | max 0.9727 | mean 0.9727 | Phi=1 0.6208
+   site 1 p=1.000 beta_i=0.4815 | Phi=R 2.1111 | max 0.9727 | mean 0.9727 | Phi=1 0.6208
+   site 2 p=1.000 beta_i=0.4815 | Phi=R 2.1111 | max 0.9727 | mean 0.9727 | Phi=1 0.6208
+GHZ3-: R3/mu3=3.8889 d2=0.7500
+   site 0 p=1.000 beta_i=0.1852 | Phi=R 3.8889 | max 3.2311 | mean 3.2311 | Phi=1 0.9158
+   site 1 p=1.000 beta_i=0.1852 | Phi=R 3.8889 | max 3.2311 | mean 3.2311 | Phi=1 0.9158
+   site 2 p=1.000 beta_i=0.1852 | Phi=R 3.8889 | max 3.2311 | mean 3.2311 | Phi=1 0.9158
+GSCI: R3/mu3=2.9077 d2=0.6885
+   site 0 p=1.046 beta_i=0.3487 | Phi=R 2.9077 | max 1.3676 | mean 1.3676 | Phi=1 0.7368
+   site 1 p=1.046 beta_i=0.3487 | Phi=R 2.9077 | max 1.3676 | mean 1.3676 | Phi=1 0.7368
+   site 2 p=1.046 beta_i=0.3487 | Phi=R 2.9077 | max 1.3676 | mean 1.3676 | Phi=1 0.7368
+killer: R3/mu3=2.6732 d2=0.7723
+   site 0 p=0.946 beta_i=0.4712 | Phi=R 2.6732 | max 0.9784 | mean 1.0856 | Phi=1 0.6677
+   site 1 p=0.908 beta_i=0.4363 | Phi=R 2.6732 | max 1.0421 | mean 1.1051 | Phi=1 0.7221
+   site 2 p=0.965 beta_i=0.4893 | Phi=R 2.6732 | max 0.9810 | mean 1.0674 | Phi=1 0.6236
+C_k5: R3/mu3=1.8919 d2=0.1103
+   site 0 p=1.781 beta_i=0.5728 | Phi=R 1.8919 | max 0.6167 | mean 0.7435 | Phi=1 0.1025
+   site 1 p=0.963 beta_i=0.1450 | Phi=R 1.8919 | max 1.0305 | mean 1.5156 | Phi=1 0.9942
+   site 2 p=0.963 beta_i=0.1445 | Phi=R 1.8919 | max 1.0179 | mean 1.5103 | Phi=1 0.9917
+C_k10: R3/mu3=1.2388 d2=0.0294
+   site 0 p=1.941 beta_i=0.6414 | Phi=R 1.2388 | max 0.3507 | mean 0.3848 | Phi=1 -0.0599
+   site 1 p=0.990 beta_i=0.1202 | Phi=R 1.2388 | max 1.0004 | mean 1.1381 | Phi=1 0.9984
+   site 2 p=0.990 beta_i=0.1201 | Phi=R 1.2388 | max 0.9991 | mean 1.1373 | Phi=1 0.9977
