@@ -117,3 +117,16 @@
 - **SCI_κ at this point** holds for κ ≤ 62/65 ≈ 0.954, so κ = 0.8 is fine here.
 - **No fixed single-site cone/SOS identity can prove GSCI for s > 1/3** [proved]. A U(2)×U(3) sector LP forces the remainder to vanish, which would require W to be separable. So any removal mechanism must be C-dependent.
 - **Hard points live on a measure-zero set** whose slice spaces are only 2-dimensional (u^{⊗n}-type families). There is a closed form for C = Σ M_kl |u_k^{⊗n}⟩⟨v_l^{⊗n}|, which makes scans at any n cheap. This is a good stress family.
+
+## The user's bounded-block no-go (1 Dec, taken as given)
+- **Statement.** For every fixed k there are arbitrarily large n and rank-2 C (an open set, product-free, full local supports) such that R_n(C) < (3/5)^j R_{n−j}(C′) for EVERY generalised contraction C′ of every block of j ≤ k sites.
+- **Construction.**
+  - Choose e, p, q with ⟨e,p⟩ = ⟨e,q⟩ = √t and t − s⟨q,p⟩ = a·t·ζ, where a = 3/5 and ζ = e^{2πi/L}.
+  - Take the span of the dyads between {e^{⊗m}, p^{⊗m}} and {e^{⊗m}, q^{⊗m}}. Every contraction stays inside this span.
+  - The deficit is 1 − f_m = ρ^m|ζ^m − 1|²(1 + o(1)) with ρ = t²/b. For suitable (t, L) this gives f_M = 1 > f_{M+1} > … > f_{M+k}.
+- **Exact 13-copy instance.** √t = 8/11 and ζ = (45+28i)/53 give F₁₃ < 1 − 23/10^{10} < min(f₁₁, f₁₂).
+- **Extension.** The no-go extends to growing budgets k·log n = o(n), e.g. k = ⌊√n⌋.
+- **Scope.** It kills SHARP scalar descent through slice spans, including positively weighted averages. These parents have R_n/μ_n → 3, so the conjecture is not refuted.
+- **What can still evade it:**
+  - inductions that carry signed cross terms;
+  - inductions that spend part of the excess above μ_n, e.g. SCI_κ with κ < 1.
