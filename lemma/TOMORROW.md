@@ -139,3 +139,16 @@ Throughout, ran C (or co-ran C) ⊆ H₁, the one-excitation span over a product
 - **All-n sufficient condition.** max_i √det(V_i†V_i) ≤ 8/25 for the site blocks V_i of a range isometry.
 - **First open sectors:** (c, h) = (7,7), (8,6), (9,5) at n = 14. At (8,6) the scalar constraints admit data scoring −1/162. That data is not realisable at rank 2, and it locates what the proof still loses.
 - **Relation to the repo:** single-excitation-range/ left sectors 3 ≤ c ≤ n−2 open for general range planes. These results close the slice for all n and the sharp margin for n ≤ 13.
+
+## Round 1 of the parallel chats: see user_notes/GPT_ROUND1.md
+- **New all-n sharp-margin classes:**
+  - planes containing a product vector or a singleton/dimer tensor (Task B);
+  - W-type planes, product spans with an orthogonal local pair, and common product spans (Task D);
+  - H₁ ranges with c ≤ 4, d_max ≥ 4/5, or at most one rank-2 block (Task C).
+- **SCI_κ is still alive:** proved with κ = 2/15 on qubit-symmetric ranges, and κ → 1 on the bounded-block family.
+- **The slice-dimension dichotomy is refuted.** No counterexample to EP was found.
+- **Next targets:**
+  - (a) SCI_κ on generic C-dependent ≤ 6×6 contraction spaces;
+  - (b) replace the anchor factorisation in the pinned Schur invariant (B3) for planes with no product or dimer anchor;
+  - (c) the H₁ two-heavy-site core;
+  - (d) the Hadamard 4×4 inequality for independent product spans.
