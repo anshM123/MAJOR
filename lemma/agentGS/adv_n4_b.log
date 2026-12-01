@@ -11,3 +11,4 @@ n=4 rand                         start=2.15817 pool-best=1.60192 TRUE=1.611391  
 n=4 rand                         start=2.18722 pool-best=1.61665 TRUE=1.632720  R/mu=11.4299 g/mu_(n-1)=[7.0005, 7.0646, 7.0699, 7.0314] t=39s
 /home/user/MAJOR/lemma/agentGS/gs_adv.py:53: RuntimeWarning: invalid value encountered in divide
   M = a @ b.conj().T; M = M / np.linalg.norm(M)
+n=4 PROBEmin                     start=1.00000 pool-best=1.00000 TRUE=1.000000  R/mu=1.0000 g/mu_(n-1)=[2.4747, 1.0, 1.0, 1.0] t=25s

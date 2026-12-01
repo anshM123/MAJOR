@@ -17,3 +17,4 @@ n=3 REM:worst_egs_n3_s2          start=2.11111 pool-best=1.26922 TRUE=1.669691  
 n=3 REM:worst_nc_n3_s2           start=2.24411 pool-best=1.14523 TRUE=1.544521  R/mu=2.2384 g/mu_(n-1)=[1.4567, 1.727, 1.4492] t=29s
 n=3 REM:worst_dsci_n3_s11        start=2.67596 pool-best=1.47455 TRUE=1.643908  R/mu=2.4733 g/mu_(n-1)=[1.677, 1.5045, 1.6845] t=33s
 n=3 zc0                          start=2.72749 pool-best=1.67039 TRUE=2.510295  R/mu=2.7823 g/mu_(n-1)=[1.1084, 1.6647, 1.66] t=33s
+n=3 zc1                          start=2.30354 pool-best=1.33464 TRUE=2.222428  R/mu=2.2297 g/mu_(n-1)=[1.0162, 1.0033, 1.0059] t=33s
