@@ -8,3 +8,6 @@ n=4 qubit                        start=3.42542 pool-best=1.95061 TRUE=1.950608  
 n=4 rand                         start=2.17501 pool-best=1.58568 TRUE=1.603135  R/mu=10.8508 g/mu_(n-1)=[6.8771, 6.8604, 6.8421, 6.7685] t=34s
 n=4 rand                         start=2.21862 pool-best=1.60566 TRUE=1.611475  R/mu=11.2030 g/mu_(n-1)=[6.9772, 6.952, 6.9939, 7.0071] t=32s
 n=4 rand                         start=2.15817 pool-best=1.60192 TRUE=1.611391  R/mu=11.0934 g/mu_(n-1)=[6.9261, 6.9191, 6.8843, 6.925] t=38s
+n=4 rand                         start=2.18722 pool-best=1.61665 TRUE=1.632720  R/mu=11.4299 g/mu_(n-1)=[7.0005, 7.0646, 7.0699, 7.0314] t=39s
+/home/user/MAJOR/lemma/agentGS/gs_adv.py:53: RuntimeWarning: invalid value encountered in divide
+  M = a @ b.conj().T; M = M / np.linalg.norm(M)
