@@ -7,3 +7,8 @@ gen 75 best 1.30738 783s
 gen 100 best 1.30736 928s
 gen 125 best 1.30734 1014s
 gen 150 best 1.30730 1072s
+gen 175 best 1.30727 1128s
+min(d2,.1)   cand c*<=1.30725  R/mu=1.09867 d2=0.07548  careful 1.30725
+min(d2,.1)   cand c*<=1.32185  R/mu=1.04485 d2=0.03393  careful 1.32185
+min(d2,.1)   cand c*<=1.33048  R/mu=1.01136 d2=0.00854  careful 1.33048
+min(d2,.1)   cand c*<=1.37807  R/mu=1.13719 d2=0.09955  careful 1.37807

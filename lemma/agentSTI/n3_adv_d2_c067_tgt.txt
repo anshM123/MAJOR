@@ -1,2 +1,3 @@
 gen 0 best 1.1070286318741187 75s
 gen 10 best 1.1070286318741187 798s
+final cheap 1.1070  careful 1.0966  d2C=0.7500 R/mu=2.1111

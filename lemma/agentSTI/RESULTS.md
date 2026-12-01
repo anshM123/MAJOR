@@ -56,7 +56,10 @@ c*_φ is the largest c for which S_2(c, φ) holds, c*_φ = inf_C (R_2/μ_2 − 1
 - Method: an evolution strategy (ES), population 48, 200 generations. It is seeded with GHZ₂±, a θ-grid of tilted
   spectators and random C. The distance comes from batched alternating maximisation, checked against a general
   routine to 1e-8; winners are rechecked with 40 restarts.
-- **No C was found below the bounds in the table.** See `s2v3_*_out.txt`.
+- **No C was found below the bounds in the table.** See `s2v3_*_out.txt`. The best values found were 8/9 (GHZ₂⁻ and
+  tilted θ = π/2, exact), 1.2484 (at d² = 0.24997), 1.3073 (at d² = 0.075) and 1.3418 (at d² = 0.0085, tending to
+  4/3). All of them lie on the tilted-spectator curve.
+- Conclusion: c*_φ equals the tilted-spectator value. [NUMERICAL]
 - So, NUMERICALLY:
   - S_2(c, φ) holds for every c ∈ {1/3, 1/2, 2/3} and every φ, and for c = 1 with the capped and saturating φ;
   - **S_2(1, d²) is FALSE**, by GHZ₂⁻ (PROVED).
@@ -111,7 +114,10 @@ The step ratios at c = 1/3, 1/2, 2/3, 1 are:
 | min(d², 1/10) | 0.645 | 0.653 | 0.660 | 0.673 |
 | d²/(1+d²) | 0.676 | 0.696 | 0.713 | 0.742 |
 
-An adversarial ES run on the tgt ratio (φ = d², c = 2/3) from GHZ and random seeds is in `n3_adv_d2_c067_tgt.txt`.
+An adversarial ES run minimised the tgt ratio for φ = d², c = 2/3 (`n3_adv_d2_c067_tgt.txt`).
+- Setup: population 8, 15 generations, 96 common Haar pairs; seeds were GHZ₃, perturbed GHZ₃ and random C.
+- It did not go below GHZ₃. The careful value there is 1.097, with K = 1000.
+- This is a short run, so treat it as weak evidence. [NUMERICAL]
 
 **Near equality the step is fine.** For the tilted and Dicke-flip families, LB/μ₃ − 1 ≈ 1.19·d². So the step closes
 there for c ≲ 1.19.
