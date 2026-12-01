@@ -78,3 +78,10 @@
     - It passes the SCI counterexamples: 1.41 at n = 3, 1.71 at n = 4. The worst seen is 1.011.
     - Next steps: (i) a strong adversarial search at n = 3, 4; (ii) test the exact cone identity that would prove it.
   - **SCI_κ:** R_n − μ_n ≥ κ(1−s)(m(C) − μ_{n−1}) with κ ≈ 0.8. The numerics are consistent, but there is no removal mechanism behind it.
+
+## GSCI refuted by the user (1 Dec)
+- **Counterexample (n = 3):** C = |a³⟩⟨a³| + |b³⟩⟨b³| with |⟨a,b⟩| = 1/2.
+  - Every nonzero generalised contraction has R₂ ≥ 9/25.
+  - The GSCI ratio is 63/65 < 1.
+- **Coordinator check:** R₃(C) = 1701/8125 ≈ 0.20935, which matches (63/65)(3/5)(9/25) exactly. The conjecture still holds there, since μ₃ = 0.072.
+- **Consequence:** every one-site removal into rank-≤2 contractions (SCI, V1, V2, GSCI) is dead. Only SCI_κ (κ ≈ 0.8) is left, and it has no mechanism behind it.

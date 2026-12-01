@@ -7,3 +7,13 @@ n=3 tilt0.80                     start=1.34637 pool-best=1.00499 TRUE=1.004987  
 n=3 tilt1.20                     start=1.58652 pool-best=1.03406 TRUE=1.034058  R/mu=1.0341 g/mu_(n-1)=[1.0075, 1.0001, 1.0134] t=25s
 n=3 tilt1.57                     start=1.67324 pool-best=1.36640 TRUE=1.366397  R/mu=1.3666 g/mu_(n-1)=[1.0032, 1.0001, 1.1272] t=27s
 n=3 fam19                        start=2.11655 pool-best=1.58911 TRUE=1.604860  R/mu=2.3079 g/mu_(n-1)=[1.6968, 1.449, 1.4381] t=32s
+n=3 REM:P_sci_n3_repoCE_s21      start=2.17046 pool-best=1.26370 TRUE=1.287250  R/mu=2.4597 g/mu_(n-1)=[1.9108, 1.9463, 1.9742] t=32s
+n=3 REM:P_sci_n3_zc1_s21         start=1.86760 pool-best=1.36659 TRUE=1.380973  R/mu=2.4179 g/mu_(n-1)=[1.7591, 1.7662, 1.7509] t=35s
+n=3 REM:P_sci_n3_zc1_s21_qubitproj start=2.34788 pool-best=1.24360 TRUE=1.358104  R/mu=2.3737 g/mu_(n-1)=[1.9058, 1.7478, 1.8943] t=31s
+n=3 REM:worst_sci_n3_s3          start=2.34393 pool-best=1.30172 TRUE=1.375524  R/mu=2.5898 g/mu_(n-1)=[1.9514, 1.9261, 1.8828] t=35s
+n=3 REM:worstP_kap_n3_s9         start=2.18912 pool-best=1.31042 TRUE=1.311208  R/mu=2.5036 g/mu_(n-1)=[1.9163, 1.9094, 1.9146] t=32s
+n=3 REM:worst_gsci_n3_s5         start=1.01068 pool-best=1.00004 TRUE=1.000041  R/mu=1.0000 g/mu_(n-1)=[1.2313, 1.0, 1.0] t=24s
+n=3 REM:worst_egs_n3_s2          start=2.11111 pool-best=1.26922 TRUE=1.669691  R/mu=2.1155 g/mu_(n-1)=[1.267, 1.4967, 1.3311] t=33s
+n=3 REM:worst_nc_n3_s2           start=2.24411 pool-best=1.14523 TRUE=1.544521  R/mu=2.2384 g/mu_(n-1)=[1.4567, 1.727, 1.4492] t=29s
+n=3 REM:worst_dsci_n3_s11        start=2.67596 pool-best=1.47455 TRUE=1.643908  R/mu=2.4733 g/mu_(n-1)=[1.677, 1.5045, 1.6845] t=33s
+n=3 zc0                          start=2.72749 pool-best=1.67039 TRUE=2.510295  R/mu=2.7823 g/mu_(n-1)=[1.1084, 1.6647, 1.66] t=33s

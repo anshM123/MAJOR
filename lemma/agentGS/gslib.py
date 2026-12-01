@@ -49,10 +49,10 @@ def onb(Ys, tol=1e-9):
     return T
 
 
-def qmat(Y, Z, n, i, s=s0):
+def qmat(Y, Z, n, i, s=s0, tol=1e-9):
     """returns Q (rY*rZ square, orthonormal coords), TY, TZ, Ys, Zs (numpy)"""
     Ys = sv6(Y, n, i).detach().numpy(); Zs = sv6(Z, n, i).detach().numpy()
-    TY = onb(Ys); TZ = onb(Zs)
+    TY = onb(Ys, tol); TZ = onb(Zs, tol)
     U = TY @ Ys; V = TZ @ Zs
     rY, rZ = len(U), len(V)
     ops = np.einsum('pa,qb->pqab', U, V.conj()).reshape(rY * rZ, U.shape[1], V.shape[1])
