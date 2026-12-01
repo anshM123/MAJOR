@@ -1,0 +1,5 @@
+m=1: sup rho = 0.99831;  min Q4/(mu |th|_w^2 |th|_F^2) = 2.437e-12
+m=2: sup rho = 0.99999;  min Q4/(mu |th|_w^2 |th|_F^2) = 1.344e-13
+m=3: sup rho = 1.00000;  min Q4/(mu |th|_w^2 |th|_F^2) = 2.914e-15
+m=5: sup rho = 1.00000;  min Q4/(mu |th|_w^2 |th|_F^2) = 2.418e-06
+m=8: sup rho = 1.00000;  min Q4/(mu |th|_w^2 |th|_F^2) = 2.575e-12

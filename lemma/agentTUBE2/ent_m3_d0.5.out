@@ -1,0 +1,4 @@
+  m=3 seed=0: d_up=0.4991  R/mu-1=0.31037  ratio(R/mu-1)/d_up^2=1.2461
+  m=3 seed=1: d_up=0.4887  R/mu-1=0.28523  ratio(R/mu-1)/d_up^2=1.1942
+  m=3 seed=2: d_up=0.4867  R/mu-1=0.29374  ratio(R/mu-1)/d_up^2=1.2400
+m=3 delta=0.5: best ratio 1.1942 at d_up=0.4887
