@@ -43,3 +43,10 @@
 - So the corrected certificate PASSES at every site. Since m = μ₂, it passes for every κ. It captures about half of the actual slack as k grows.
 - Their "weighted pencil slack" idea is the same as the exact average identity above.
 - **Status:** the corrected certificate (rank-1 orthogonal-pair λ°) survives everything tested. The only bound on it is κ ≤ 5/9, from GHZ₃.
+
+## Round 4, chat 1 again (after the correction)
+- Sections 3–5 of their long message (n = 4, 5 twisted dimers; "κ → −∞") still use cyclic-shift M of rank 3, so they don't apply.
+- **Valid after the correction:** n = 2, C = |00⟩⟨00| − |11⟩⟨11|. Here λ° = m = 1/5, p = b = 1, and LHS = 1/15 < μ₂ = 3/25.
+  - This is the BASE case (two-copy sharp theorem, proved). The descent is only needed for n ≥ 3, so it doesn't matter there.
+- **Checked n = 3 sign variant** (agentD3F/ghz.py): C = |000⟩⟨000| − |111⟩⟨111| gives F = 0.120 ≥ μ₃, so κ_eff = 1.0. The + sign gives F = 0.0987 (κ = 5/9).
+- **Status unchanged:** the corrected certificate is alive for n ≥ 3 with κ ≤ 5/9.
