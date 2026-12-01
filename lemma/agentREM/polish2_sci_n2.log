@@ -1,0 +1,2 @@
+sci n=2 seed=file:P_sci_n2_spinflip_s31.npy start=0.90668 -> pool-best=0.898808 true=0.898826  R/mu=2.2291 m/mu=2.4800 t=24s
+BEST sci n=2: 0.898826 from file:P_sci_n2_spinflip_s31.npy

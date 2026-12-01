@@ -66,3 +66,15 @@
 - **Coverage [proved]:** certified regions are tubes of radius ≤ 2.5·(13/15)^n around the proved classes, i.e. EXPONENTIALLY thin. The route is dead as a global argument.
 - **Census correction:** 53 of the 62 middle points are within 1e−3 of the qubit or product-ray class. The 9 far points have no hidden removable pair, and 3 of them (class distance ≥ 1e−2) are not certified by any reference.
 - **Status after today:** every perturbative or certificate route covers only proved classes plus thin tubes, or Haar-typical planes at n ≳ 20. The remaining open step is the one-site multiplicative removal q_n ≥ (1−s)·min q_{n−1}(C_α), which is equivalent to the full problem (sharp-margin M_k).
+
+## agentREM results: one-site removal (the top lead for tomorrow)
+- **V1, V2 and V3 all fail at s = 2/5, for n = 2, 3, 4.** They reduce to the repo's site-contraction inequality SCI, which now fails already at n = 2.
+  - Worst SCI ratios: 0.899 (n = 2), 0.944 (n = 3), 0.966 (n = 4).
+  - Every counterexample is qubit-supported, i.e. in a proved class, with q/μ_n ≈ 2.2–2.5.
+  - All variants are tight on M_n and have the correct local order. The failures are global.
+- **Two surviving targets. Each implies the sharp conjecture, and hence the whole problem, by induction.**
+  - **GSCI (generalised site contraction)** — **TOP TARGET.** Contract site i TOGETHER with the logical qubit. The pieces are (AY)(BZ)† with A, B: ℂ²⊗ℂ³ → ℂ², so rank ≤ 2 is preserved.
+    - It is weaker than SCI and tight on M_n.
+    - It passes the SCI counterexamples: 1.41 at n = 3, 1.71 at n = 4. The worst seen is 1.011.
+    - Next steps: (i) a strong adversarial search at n = 3, 4; (ii) test the exact cone identity that would prove it.
+  - **SCI_κ:** R_n − μ_n ≥ κ(1−s)(m(C) − μ_{n−1}) with κ ≈ 0.8. The numerics are consistent, but there is no removal mechanism behind it.
