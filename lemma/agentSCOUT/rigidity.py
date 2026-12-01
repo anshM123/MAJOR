@@ -54,16 +54,17 @@ def constraints(n, sharp=True):
     A = np.array(rows)
     return A, Js(n)
 
-for n in (1, 2, 3, 4):
-    A, JJ = constraints(n)
-    sv = np.linalg.svd(A, compute_uv=False)
-    rk = (sv > 1e-9*sv[0]).sum()
-    # the sharp functional in h-coords: (q - mu||C||^2) = sum_J (-s)^|J| h_J - mu h_empty
-    ell = np.array([(-S)**len(J) for J in JJ]); ell[0] -= mu(n)
-    print(f"n={n}: coordinates {len(JJ)}, rank of constraints {rk}, dim Lambda = {len(JJ)-rk}; "
-          f"|A ell| = {np.abs(A@ell).max():.2e}")
-    # S_n symmetric version: coordinates = |J| levels
-    L = np.zeros((len(JJ), n+1))
-    for i, J in enumerate(JJ): L[i, len(J)] = 1
-    As = A@L; svs = np.linalg.svd(As, compute_uv=False); rks = (svs > 1e-9*svs[0]).sum()
-    print(f"      permutation-symmetric coords {n+1}: rank {rks}, dim Lambda_sym = {n+1-rks}")
+if __name__ == "__main__":
+    for n in (1, 2, 3, 4):
+        A, JJ = constraints(n)
+        sv = np.linalg.svd(A, compute_uv=False)
+        rk = (sv > 1e-9*sv[0]).sum()
+        # the sharp functional in h-coords: (q - mu||C||^2) = sum_J (-s)^|J| h_J - mu h_empty
+        ell = np.array([(-S)**len(J) for J in JJ]); ell[0] -= mu(n)
+        print(f"n={n}: coordinates {len(JJ)}, rank of constraints {rk}, dim Lambda = {len(JJ)-rk}; "
+              f"|A ell| = {np.abs(A@ell).max():.2e}")
+        # S_n symmetric version: coordinates = |J| levels
+        L = np.zeros((len(JJ), n+1))
+        for i, J in enumerate(JJ): L[i, len(J)] = 1
+        As = A@L; svs = np.linalg.svd(As, compute_uv=False); rks = (svs > 1e-9*svs[0]).sum()
+        print(f"      permutation-symmetric coords {n+1}: rank {rks}, dim Lambda_sym = {n+1-rks}")

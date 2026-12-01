@@ -201,3 +201,9 @@ Throughout, ran C (or co-ran C) ⊆ H₁, the one-excitation span over a product
   - Adding (all b_i, τ) only moves the problem up a level.
   - **Conclusion:** no finite-parameter descent via identity 12 (CONJECTURE, strongly supported).
 - **Launched:** agentTUBE2 (close the uniform tube via the cubic term) and agentSCOUT (new global mechanism in the block-positivity form Z_μ = [(I − sF)^{⊗n} − μ] ⊗ F_L).
+- **agentTUBE2:** no uniform cubic bound (Prop O: κ₃ grows like e^{0.008m} inside the Lemma F family), so the perturbative tube route is dead. Two-copy identity: the whole sign problem sits in ONE antisymmetric vector Φ_a = (u₀v₁ − u₁v₀)/√2. Next target: CONJECTURE CS-tube.
+- **agentSCOUT:** no new mechanism survives.
+  - Product-test domination dies (GHZ cancellation barrier); so do couplings and linear sector inequalities.
+  - PROVED: n = 3 sharp margin conditional on the three-copy s = 1/2 endpoint (exact identity).
+  - CONJECTURE FO_n: Σ_j‖Tr_jC‖² ≤ n‖C‖² + ½|TrC|², numerically true for n ≤ 5.
+  - NUMERICAL: block-partition s = 1/2 endpoints imply the sharp 2/5 margin for n ≤ 5.

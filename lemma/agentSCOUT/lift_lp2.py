@@ -24,13 +24,14 @@ def build2(n, use3=False):
             if k == 2 or (k == 3 and use3):
                 Ks = sorted(K); add({frozenset(Ks[i] for i in J): c for J, c in endpoint(k, 0.5).items()}, K)
     return JJ, np.array(rows)
-s = 0.4
-for use3 in (False, True):
-    for n in (2, 3, 4, 5, 6, 7):
-        if use3 and n < 3: continue
-        JJ, A = build2(n, use3)
-        e0 = np.zeros(len(JJ)); e0[0] = 1
-        res2 = linprog(np.concatenate([np.zeros(len(A)), [-1]]), A_eq=np.hstack([A.T, e0[:, None]]),
-                       b_eq=target(n, s, False), bounds=[(0, None)]*len(A)+[(None, None)], method='highs')
-        gam = -res2.fun
-        print(f"use3={use3} n={n}: #ineq={len(A)}  best certified q_(2/5)/||C||^2 >= {gam:+.6f}   (mu_n={0.6**n/3:.6f}; sharp {'OK' if gam>=0.6**n/3-1e-12 else 'no'}, q>=0 {'OK' if gam>=-1e-12 else 'no'})", flush=True)
+if __name__ == "__main__":
+  s = 0.4
+  for use3 in (False, True):
+      for n in (2, 3, 4, 5, 6, 7):
+          if use3 and n < 3: continue
+          JJ, A = build2(n, use3)
+          e0 = np.zeros(len(JJ)); e0[0] = 1
+          res2 = linprog(np.concatenate([np.zeros(len(A)), [-1]]), A_eq=np.hstack([A.T, e0[:, None]]),
+                         b_eq=target(n, s, False), bounds=[(0, None)]*len(A)+[(None, None)], method='highs')
+          gam = -res2.fun
+          print(f"use3={use3} n={n}: #ineq={len(A)}  best certified q_(2/5)/||C||^2 >= {gam:+.6f}   (mu_n={0.6**n/3:.6f}; sharp {'OK' if gam>=0.6**n/3-1e-12 else 'no'}, q>=0 {'OK' if gam>=-1e-12 else 'no'})", flush=True)
