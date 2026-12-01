@@ -1,0 +1,50 @@
+  n=3 delta=0.050 start 0 (chart): R/mu=1.003287, d=0.0497, ratio=1.3326, site=0, it=39
+  n=3 delta=0.050 start 1 (lowexc): R/mu=1.003286, d=0.0497, ratio=1.3323, site=0, it=40
+  n=3 delta=0.050 start 2 (chart): R/mu=1.003287, d=0.0497, ratio=1.3325, site=0, it=41
+  n=3 delta=0.050 start 3 (lowexc): R/mu=1.003285, d=0.0497, ratio=1.3319, site=0, it=30
+  n=3 delta=0.050 start 4 (chart): R/mu=1.003287, d=0.0497, ratio=1.3325, site=0, it=30
+  n=3 delta=0.050 start 5 (lowexc): R/mu=1.003285, d=0.0497, ratio=1.3317, site=0, it=34
+  n=3 delta=0.100 start 0 (chart): R/mu=1.013215, d=0.0998, ratio=1.3260, site=0, it=371
+  n=3 delta=0.100 start 1 (lowexc): R/mu=1.013216, d=0.0998, ratio=1.3260, site=0, it=185
+  n=3 delta=0.100 start 2 (chart): R/mu=1.013216, d=0.0998, ratio=1.3260, site=0, it=288
+  n=3 delta=0.100 start 3 (lowexc): R/mu=1.013216, d=0.0998, ratio=1.3260, site=0, it=153
+  n=3 delta=0.100 start 4 (chart): R/mu=1.013216, d=0.0998, ratio=1.3259, site=0, it=234
+  n=3 delta=0.100 start 5 (lowexc): R/mu=1.013216, d=0.0998, ratio=1.3260, site=0, it=171
+  n=3 delta=0.200 start 0 (chart): R/mu=1.052137, d=0.1999, ratio=1.3045, site=0, it=302
+  n=3 delta=0.200 start 1 (lowexc): R/mu=1.052137, d=0.1999, ratio=1.3045, site=0, it=256
+  n=3 delta=0.200 start 2 (chart): R/mu=1.052137, d=0.1999, ratio=1.3045, site=0, it=355
+  n=3 delta=0.200 start 3 (lowexc): R/mu=1.052137, d=0.1999, ratio=1.3045, site=0, it=289
+  n=3 delta=0.200 start 4 (chart): R/mu=1.052137, d=0.1999, ratio=1.3045, site=0, it=398
+  n=3 delta=0.200 start 5 (lowexc): R/mu=1.052137, d=0.1999, ratio=1.3045, site=0, it=230
+  n=3 delta=0.300 start 0 (chart): R/mu=1.114319, d=0.3000, ratio=1.2706, site=0, it=400
+  n=3 delta=0.300 start 1 (lowexc): R/mu=1.114317, d=0.2999, ratio=1.2706, site=0, it=248
+  n=3 delta=0.300 start 2 (chart): R/mu=1.114317, d=0.2999, ratio=1.2706, site=0, it=378
+  n=3 delta=0.300 start 3 (lowexc): R/mu=1.114317, d=0.2999, ratio=1.2706, site=0, it=276
+  n=3 delta=0.300 start 4 (chart): R/mu=1.114319, d=0.2999, ratio=1.2706, site=0, it=400
+  n=3 delta=0.300 start 5 (lowexc): R/mu=1.114317, d=0.2999, ratio=1.2706, site=0, it=294
+  n=3 delta=0.400 start 0 (chart): R/mu=1.196106, d=0.4000, ratio=1.2259, site=0, it=341
+  n=3 delta=0.400 start 1 (lowexc): R/mu=1.196106, d=0.4000, ratio=1.2259, site=0, it=308
+  n=3 delta=0.400 start 2 (chart): R/mu=1.196106, d=0.4000, ratio=1.2259, site=0, it=311
+  n=3 delta=0.400 start 3 (lowexc): R/mu=1.196106, d=0.4000, ratio=1.2259, site=0, it=349
+  n=3 delta=0.400 start 4 (chart): R/mu=1.196106, d=0.4000, ratio=1.2259, site=0, it=380
+  n=3 delta=0.400 start 5 (lowexc): R/mu=1.196106, d=0.4000, ratio=1.2259, site=0, it=298
+  n=3 delta=0.500 start 0 (chart): R/mu=1.292756, d=0.5000, ratio=1.1712, site=0, it=400
+  n=3 delta=0.500 start 1 (lowexc): R/mu=1.292676, d=0.5000, ratio=1.1708, site=0, it=361
+  n=3 delta=0.500 start 2 (chart): R/mu=1.292806, d=0.5000, ratio=1.1713, site=0, it=400
+  n=3 delta=0.500 start 3 (lowexc): R/mu=1.292676, d=0.5000, ratio=1.1708, site=0, it=305
+  n=3 delta=0.500 start 4 (chart): R/mu=1.292691, d=0.5000, ratio=1.1709, site=0, it=400
+  n=3 delta=0.500 start 5 (lowexc): R/mu=1.292676, d=0.5000, ratio=1.1708, site=0, it=301
+  n=3 delta=0.700 start 0 (chart): R/mu=1.502877, d=0.7000, ratio=1.0263, site=0, it=352
+  n=3 delta=0.700 start 1 (lowexc): R/mu=1.502996, d=0.7000, ratio=1.0266, site=0, it=400
+  n=3 delta=0.700 start 2 (chart): R/mu=1.502877, d=0.7000, ratio=1.0263, site=0, it=342
+  n=3 delta=0.700 start 3 (lowexc): R/mu=1.502877, d=0.7000, ratio=1.0263, site=0, it=331
+  n=3 delta=0.700 start 4 (chart): R/mu=1.502877, d=0.7000, ratio=1.0263, site=0, it=399
+  n=3 delta=0.700 start 5 (lowexc): R/mu=1.502877, d=0.7000, ratio=1.0263, site=0, it=373
+SUMMARY n=3
+  delta=0.050: min ratio (R/mu-1)/d^2 = 1.33174  at d=0.0497, R/mu=1.003285
+  delta=0.100: min ratio (R/mu-1)/d^2 = 1.32594  at d=0.0998, R/mu=1.013216
+  delta=0.200: min ratio (R/mu-1)/d^2 = 1.30446  at d=0.1999, R/mu=1.052137
+  delta=0.300: min ratio (R/mu-1)/d^2 = 1.27062  at d=0.2999, R/mu=1.114317
+  delta=0.400: min ratio (R/mu-1)/d^2 = 1.22588  at d=0.4000, R/mu=1.196106
+  delta=0.500: min ratio (R/mu-1)/d^2 = 1.17082  at d=0.5000, R/mu=1.292676
+  delta=0.700: min ratio (R/mu-1)/d^2 = 1.02632  at d=0.7000, R/mu=1.502877

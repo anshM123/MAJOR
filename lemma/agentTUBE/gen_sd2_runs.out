@@ -1,0 +1,60 @@
+  n=4 sd=2 gen delta=0.100 start 0 (flat): R/mu=1.013203 d=0.0998 ratio=1.32468 site=0 it=221
+  n=4 sd=2 gen delta=0.100 start 1 (low): R/mu=1.013203 d=0.0998 ratio=1.32461 site=0 it=229
+  n=4 sd=2 gen delta=0.100 start 2 (mid): R/mu=1.013203 d=0.0998 ratio=1.32462 site=0 it=228
+  n=4 sd=2 gen delta=0.300 start 0 (flat): R/mu=1.113582 d=0.2999 ratio=1.26245 site=0 it=429
+  n=4 sd=2 gen delta=0.300 start 1 (low): R/mu=1.113582 d=0.2999 ratio=1.26245 site=0 it=433
+  n=4 sd=2 gen delta=0.300 start 2 (mid): R/mu=1.113582 d=0.2999 ratio=1.26244 site=0 it=366
+  n=4 sd=2 gen delta=0.500 start 0 (flat): R/mu=1.291242 d=0.5000 ratio=1.16509 site=0 it=483
+  n=4 sd=2 gen delta=0.500 start 1 (low): R/mu=1.291242 d=0.5000 ratio=1.16509 site=0 it=500
+  n=4 sd=2 gen delta=0.500 start 2 (mid): R/mu=1.291250 d=0.5000 ratio=1.16512 site=0 it=500
+SUMMARY n=4 sd=2 mode=gen
+  delta=0.100: min ratio=1.32461 at d=0.0998, R/mu=1.013203
+  delta=0.300: min ratio=1.26244 at d=0.2999, R/mu=1.113582
+  delta=0.500: min ratio=1.16509 at d=0.5000, R/mu=1.291242
+  n=5 sd=2 gen delta=0.100 start 0 (flat): R/mu=1.013196 d=0.0998 ratio=1.32396 site=0 it=337
+  n=5 sd=2 gen delta=0.100 start 1 (low): R/mu=1.013196 d=0.0998 ratio=1.32397 site=0 it=312
+  n=5 sd=2 gen delta=0.100 start 2 (mid): R/mu=1.013196 d=0.0998 ratio=1.32396 site=0 it=240
+  n=5 sd=2 gen delta=0.300 start 0 (flat): R/mu=1.113296 d=0.3000 ratio=1.25926 site=0 it=500
+  n=5 sd=2 gen delta=0.300 start 1 (low): R/mu=1.113303 d=0.3000 ratio=1.25932 site=0 it=500
+  n=5 sd=2 gen delta=0.300 start 2 (mid): R/mu=1.113302 d=0.3000 ratio=1.25932 site=0 it=500
+  n=5 sd=2 gen delta=0.500 start 0 (flat): R/mu=1.291671 d=0.5000 ratio=1.16675 site=0 it=500
+  n=5 sd=2 gen delta=0.500 start 1 (low): R/mu=1.292074 d=0.5000 ratio=1.16842 site=0 it=500
+  n=5 sd=2 gen delta=0.500 start 2 (mid): R/mu=1.291249 d=0.5000 ratio=1.16511 site=0 it=500
+SUMMARY n=5 sd=2 mode=gen
+  delta=0.100: min ratio=1.32396 at d=0.0998, R/mu=1.013196
+  delta=0.300: min ratio=1.25926 at d=0.3000, R/mu=1.113296
+  delta=0.500: min ratio=1.16511 at d=0.5000, R/mu=1.291249
+  n=6 sd=2 gen delta=0.100 start 0 (flat): R/mu=1.013193 d=0.0998 ratio=1.32361 site=0 it=288
+  n=6 sd=2 gen delta=0.100 start 1 (low): R/mu=1.013193 d=0.0998 ratio=1.32358 site=0 it=308
+  n=6 sd=2 gen delta=0.100 start 2 (mid): R/mu=1.013192 d=0.0998 ratio=1.32358 site=0 it=447
+  n=6 sd=2 gen delta=0.300 start 0 (flat): R/mu=1.113195 d=0.3000 ratio=1.25812 site=0 it=500
+  n=6 sd=2 gen delta=0.300 start 1 (low): R/mu=1.113157 d=0.3000 ratio=1.25771 site=0 it=492
+  n=6 sd=2 gen delta=0.300 start 2 (mid): R/mu=1.113222 d=0.3000 ratio=1.25840 site=0 it=500
+  n=6 sd=2 gen delta=0.500 start 0 (flat): R/mu=1.291754 d=0.5000 ratio=1.16713 site=0 it=500
+  n=6 sd=2 gen delta=0.500 start 1 (low): R/mu=1.292145 d=0.5000 ratio=1.16870 site=0 it=500
+  n=6 sd=2 gen delta=0.500 start 2 (mid): R/mu=1.292108 d=0.5000 ratio=1.16855 site=0 it=500
+SUMMARY n=6 sd=2 mode=gen
+  delta=0.100: min ratio=1.32358 at d=0.0998, R/mu=1.013192
+  delta=0.300: min ratio=1.25771 at d=0.3000, R/mu=1.113157
+  delta=0.500: min ratio=1.16713 at d=0.5000, R/mu=1.291754
+  n=7 sd=2 gen delta=0.100 start 0 (flat): R/mu=1.013191 d=0.0998 ratio=1.32336 site=0 it=500
+  n=7 sd=2 gen delta=0.100 start 1 (low): R/mu=1.013190 d=0.0998 ratio=1.32335 site=0 it=313
+  n=7 sd=2 gen delta=0.100 start 2 (mid): R/mu=1.013190 d=0.0998 ratio=1.32335 site=0 it=353
+  n=7 sd=2 gen delta=0.300 start 0 (flat): R/mu=1.113149 d=0.3000 ratio=1.25761 site=0 it=500
+  n=7 sd=2 gen delta=0.300 start 1 (low): R/mu=1.113112 d=0.3000 ratio=1.25720 site=0 it=500
+  n=7 sd=2 gen delta=0.300 start 2 (mid): R/mu=1.113090 d=0.3000 ratio=1.25697 site=0 it=500
+  n=7 sd=2 gen delta=0.500 start 0 (flat): R/mu=1.292028 d=0.5000 ratio=1.16823 site=0 it=500
+  n=7 sd=2 gen delta=0.500 start 1 (low): R/mu=1.292090 d=0.5000 ratio=1.16848 site=0 it=500
+  n=7 sd=2 gen delta=0.500 start 2 (mid): R/mu=1.291739 d=0.5000 ratio=1.16708 site=0 it=459
+SUMMARY n=7 sd=2 mode=gen
+  delta=0.100: min ratio=1.32335 at d=0.0998, R/mu=1.013190
+  delta=0.300: min ratio=1.25697 at d=0.3000, R/mu=1.113090
+  delta=0.500: min ratio=1.16708 at d=0.5000, R/mu=1.291739
+  n=8 sd=2 gen delta=0.100 start 0 (flat): R/mu=1.013191 d=0.0998 ratio=1.32338 site=0 it=424
+  n=8 sd=2 gen delta=0.100 start 1 (low): R/mu=1.013192 d=0.0998 ratio=1.32348 site=0 it=255
+  n=8 sd=2 gen delta=0.100 start 2 (mid): R/mu=1.013192 d=0.0998 ratio=1.32352 site=0 it=310
+  n=8 sd=2 gen delta=0.300 start 0 (flat): R/mu=1.113090 d=0.3000 ratio=1.25695 site=0 it=500
+  n=8 sd=2 gen delta=0.300 start 1 (low): R/mu=1.113085 d=0.3000 ratio=1.25690 site=0 it=500
+  n=8 sd=2 gen delta=0.300 start 2 (mid): R/mu=1.113098 d=0.3000 ratio=1.25702 site=0 it=500
+  n=8 sd=2 gen delta=0.500 start 0 (flat): R/mu=1.292226 d=0.5000 ratio=1.16902 site=0 it=500
+Terminated

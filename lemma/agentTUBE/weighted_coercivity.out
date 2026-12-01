@@ -1,0 +1,12 @@
+n=2: min Q2/(mu |theta|_w^2) on normal space = 0.800000;  max |Q2 coupling between levels| = 0.00e+00
+    level k=0: normal dim   10, min Q2/(mu|.|_F^2) = 4.000000, /a_k = 4.000000
+    level k=1: normal dim   44, min Q2/(mu|.|_F^2) = 1.333333, /a_k = 0.800000
+n=3: min Q2/(mu |theta|_w^2) on normal space = 0.480000;  max |Q2 coupling between levels| = 0.00e+00
+    level k=0: normal dim   10, min Q2/(mu|.|_F^2) = 4.000000, /a_k = 4.000000
+    level k=1: normal dim   88, min Q2/(mu|.|_F^2) = 1.333333, /a_k = 0.800000
+    level k=2: normal dim   96, min Q2/(mu|.|_F^2) = 1.333333, /a_k = 0.480000
+n=4: min Q2/(mu |theta|_w^2) on normal space = 0.480000;  max |Q2 coupling between levels| = 0.00e+00
+    level k=0: normal dim   10, min Q2/(mu|.|_F^2) = 4.000000, /a_k = 4.000000
+    level k=1: normal dim  132, min Q2/(mu|.|_F^2) = 1.333333, /a_k = 0.800000
+    level k=2: normal dim  288, min Q2/(mu|.|_F^2) = 1.333333, /a_k = 0.480000
+    level k=3: normal dim  192, min Q2/(mu|.|_F^2) = 3.333333, /a_k = 0.720000

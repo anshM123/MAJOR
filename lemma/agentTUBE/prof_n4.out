@@ -1,0 +1,5 @@
+  n=4 delta=0.100 start 0 (chart): R/mu=1.013203, d=0.0998, ratio=1.3246, site=0, it=293
+  n=4 delta=0.100 start 1 (lowexc): R/mu=1.013203, d=0.0998, ratio=1.3246, site=0, it=163
+  n=4 delta=0.100 start 2 (chart): R/mu=1.013203, d=0.0998, ratio=1.3246, site=0, it=315
+  n=4 delta=0.100 start 3 (lowexc): R/mu=1.013202, d=0.0998, ratio=1.3246, site=0, it=181
+  n=4 delta=0.200 start 0 (chart): R/mu=1.051952, d=0.1999, ratio=1.2998, site=0, it=400

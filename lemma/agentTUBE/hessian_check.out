@@ -1,0 +1,58 @@
+n=2: real tangent dim of rank-2 manifold = 64, cone tangent dim = 10, normal dim = 54
+  min normal coefficient Q2/(mu|N|^2) = 1.333333333333   (4/3 = 1.333333333333)
+  max |Q2| on cone tangent = 5.58e-16;  max |cross tangent-normal| = 9.74e-17
+  distinct normal eigenvalues (coefficient units) : multiplicity
+         1.33333333 : 4
+         4.00000000 : 6
+         4.66666667 : 8
+         6.66666667 : 12
+         8.00000000 : 16
+        10.00000000 : 8
+  predicted a_k-type values present?  [np.float64(1.33333333), np.float64(4.66666667), np.float64(6.66666667), np.float64(8.0), np.float64(10.0)]
+  trial 0: Q2/mu = 6.103660;  (R/mu-1)/t^2 at t=1e-2,3e-3,1e-3: 6.095291, 6.101248, 6.102866
+  trial 1: Q2/mu = 6.775243;  (R/mu-1)/t^2 at t=1e-2,3e-3,1e-3: 6.778418, 6.776312, 6.775611
+  trial 2: Q2/mu = 6.489676;  (R/mu-1)/t^2 at t=1e-2,3e-3,1e-3: 6.488503, 6.489434, 6.489606
+n=3: real tangent dim of rank-2 manifold = 208, cone tangent dim = 14, normal dim = 194
+  min normal coefficient Q2/(mu|N|^2) = 1.333333333333   (4/3 = 1.333333333333)
+  max |Q2| on cone tangent = 8.19e-16;  max |cross tangent-normal| = 4.84e-17
+  distinct normal eigenvalues (coefficient units) : multiplicity
+         1.33333333 : 16
+         2.22222222 : 8
+         4.00000000 : 6
+         4.66666667 : 16
+         6.66666667 : 24
+         8.00000000 : 28
+        10.00000000 : 16
+        11.11111111 : 16
+        12.44444444 : 24
+        13.33333333 : 24
+        14.66666667 : 16
+  predicted a_k-type values present?  [np.float64(1.33333333), np.float64(2.22222222), np.float64(4.66666667), np.float64(6.66666667), np.float64(8.0), np.float64(10.0), np.float64(11.11111111), np.float64(12.44444444), np.float64(13.33333333), np.float64(14.66666667)]
+  trial 0: Q2/mu = 9.468637;  (R/mu-1)/t^2 at t=1e-2,3e-3,1e-3: 9.473099, 9.470138, 9.469153
+  trial 1: Q2/mu = 9.043600;  (R/mu-1)/t^2 at t=1e-2,3e-3,1e-3: 9.040679, 9.042873, 9.043372
+  trial 2: Q2/mu = 8.962987;  (R/mu-1)/t^2 at t=1e-2,3e-3,1e-3: 8.959861, 8.962198, 8.962738
+n=4: real tangent dim of rank-2 manifold = 640, cone tangent dim = 18, normal dim = 622
+  min normal coefficient Q2/(mu|N|^2) = 1.333333333333   (4/3 = 1.333333333333)
+  max |Q2| on cone tangent = 7.23e-16;  max |cross tangent-normal| = 6.40e-18
+  distinct normal eigenvalues (coefficient units) : multiplicity
+         1.33333333 : 36
+         2.22222222 : 24
+         3.33333333 : 16
+         3.92592593 : 16
+         4.00000000 : 6
+         4.66666667 : 24
+         6.66666667 : 36
+         8.00000000 : 40
+        10.00000000 : 24
+        11.11111111 : 48
+        12.44444444 : 72
+        13.33333333 : 72
+        14.66666667 : 48
+        20.96296296 : 32
+        21.85185185 : 48
+        22.44444444 : 48
+        23.33333333 : 32
+  predicted a_k-type values present?  [np.float64(1.33333333), np.float64(2.22222222), np.float64(3.33333333), np.float64(3.92592593), np.float64(4.66666667), np.float64(6.66666667), np.float64(8.0), np.float64(10.0), np.float64(11.11111111), np.float64(12.44444444), np.float64(13.33333333), np.float64(14.66666667), np.float64(20.96296296), np.float64(21.85185185), np.float64(22.44444444), np.float64(23.33333333)]
+  trial 0: Q2/mu = 12.185850;  (R/mu-1)/t^2 at t=1e-2,3e-3,1e-3: 12.185829, 12.186037, 12.185930
+  trial 1: Q2/mu = 12.561115;  (R/mu-1)/t^2 at t=1e-2,3e-3,1e-3: 12.559614, 12.560863, 12.561050
+  trial 2: Q2/mu = 12.868872;  (R/mu-1)/t^2 at t=1e-2,3e-3,1e-3: 12.867445, 12.868650, 12.868818

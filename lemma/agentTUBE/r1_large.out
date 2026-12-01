@@ -1,0 +1,180 @@
+  n=2 sd=2 r1 delta=0.550 start 0 (flat): R/mu=1.367077 d=0.5500 ratio=1.21359 site=-1 it=4
+  n=2 sd=2 r1 delta=0.550 start 1 (tilt): R/mu=1.367077 d=0.5500 ratio=1.21359 site=-1 it=5
+  n=2 sd=2 r1 delta=0.550 start 2 (low): R/mu=1.367077 d=0.5500 ratio=1.21359 site=-1 it=4
+  n=2 sd=2 r1 delta=0.550 start 3 (flat): R/mu=1.367077 d=0.5500 ratio=1.21359 site=-1 it=5
+  n=2 sd=2 r1 delta=0.550 start 4 (tilt): R/mu=1.367077 d=0.5500 ratio=1.21359 site=-1 it=5
+  n=2 sd=2 r1 delta=0.550 start 5 (low): R/mu=1.367077 d=0.5500 ratio=1.21359 site=-1 it=4
+  n=2 sd=2 r1 delta=0.600 start 0 (flat): R/mu=1.426642 d=0.6000 ratio=1.18520 site=-1 it=4
+  n=2 sd=2 r1 delta=0.600 start 1 (tilt): R/mu=1.426642 d=0.6000 ratio=1.18520 site=-1 it=5
+  n=2 sd=2 r1 delta=0.600 start 2 (low): R/mu=1.426642 d=0.6000 ratio=1.18520 site=-1 it=5
+  n=2 sd=2 r1 delta=0.600 start 3 (flat): R/mu=1.426642 d=0.6000 ratio=1.18520 site=-1 it=5
+  n=2 sd=2 r1 delta=0.600 start 4 (tilt): R/mu=1.426642 d=0.6000 ratio=1.18520 site=-1 it=5
+  n=2 sd=2 r1 delta=0.600 start 5 (low): R/mu=1.426642 d=0.6000 ratio=1.18520 site=-1 it=3
+  n=2 sd=2 r1 delta=0.650 start 0 (flat): R/mu=1.486470 d=0.6500 ratio=1.15147 site=-1 it=5
+  n=2 sd=2 r1 delta=0.650 start 1 (tilt): R/mu=1.486470 d=0.6500 ratio=1.15147 site=-1 it=4
+  n=2 sd=2 r1 delta=0.650 start 2 (low): R/mu=1.486470 d=0.6500 ratio=1.15147 site=-1 it=5
+  n=2 sd=2 r1 delta=0.650 start 3 (flat): R/mu=1.486470 d=0.6500 ratio=1.15147 site=-1 it=4
+  n=2 sd=2 r1 delta=0.650 start 4 (tilt): R/mu=1.486470 d=0.6500 ratio=1.15147 site=-1 it=4
+  n=2 sd=2 r1 delta=0.650 start 5 (low): R/mu=1.486470 d=0.6500 ratio=1.15147 site=-1 it=7
+  n=2 sd=2 r1 delta=0.700 start 0 (flat): R/mu=1.544365 d=0.7000 ratio=1.11099 site=-1 it=5
+  n=2 sd=2 r1 delta=0.700 start 1 (tilt): R/mu=1.544365 d=0.7000 ratio=1.11099 site=-1 it=4
+  n=2 sd=2 r1 delta=0.700 start 2 (low): R/mu=1.544365 d=0.7000 ratio=1.11099 site=-1 it=5
+  n=2 sd=2 r1 delta=0.700 start 3 (flat): R/mu=1.544365 d=0.7000 ratio=1.11099 site=-1 it=5
+  n=2 sd=2 r1 delta=0.700 start 4 (tilt): R/mu=1.544365 d=0.7000 ratio=1.11099 site=-1 it=4
+  n=2 sd=2 r1 delta=0.700 start 5 (low): R/mu=1.544365 d=0.7000 ratio=1.11099 site=-1 it=5
+  n=2 sd=2 r1 delta=0.750 start 0 (flat): R/mu=1.597157 d=0.7500 ratio=1.06164 site=-1 it=5
+  n=2 sd=2 r1 delta=0.750 start 1 (tilt): R/mu=1.597157 d=0.7500 ratio=1.06164 site=-1 it=5
+  n=2 sd=2 r1 delta=0.750 start 2 (low): R/mu=1.597157 d=0.7500 ratio=1.06164 site=-1 it=5
+  n=2 sd=2 r1 delta=0.750 start 3 (flat): R/mu=1.597157 d=0.7500 ratio=1.06164 site=-1 it=5
+  n=2 sd=2 r1 delta=0.750 start 4 (tilt): R/mu=1.597157 d=0.7500 ratio=1.06164 site=-1 it=5
+  n=2 sd=2 r1 delta=0.750 start 5 (low): R/mu=1.597157 d=0.7500 ratio=1.06164 site=-1 it=7
+  n=2 sd=2 r1 delta=0.800 start 0 (flat): R/mu=1.639995 d=0.8000 ratio=1.00001 site=-1 it=7
+  n=2 sd=2 r1 delta=0.800 start 1 (tilt): R/mu=1.639995 d=0.8000 ratio=1.00001 site=-1 it=5
+  n=2 sd=2 r1 delta=0.800 start 2 (low): R/mu=1.639995 d=0.8000 ratio=1.00001 site=-1 it=7
+  n=2 sd=2 r1 delta=0.800 start 3 (flat): R/mu=1.639995 d=0.8000 ratio=1.00001 site=-1 it=6
+  n=2 sd=2 r1 delta=0.800 start 4 (tilt): R/mu=1.639995 d=0.8000 ratio=1.00001 site=-1 it=5
+  n=2 sd=2 r1 delta=0.800 start 5 (low): R/mu=1.639995 d=0.8000 ratio=1.00001 site=-1 it=6
+  n=2 sd=2 r1 delta=0.850 start 0 (flat): R/mu=1.664753 d=0.8500 ratio=0.92008 site=-1 it=9
+  n=2 sd=2 r1 delta=0.850 start 1 (tilt): R/mu=1.664753 d=0.8500 ratio=0.92008 site=-1 it=8
+  n=2 sd=2 r1 delta=0.850 start 2 (low): R/mu=1.664753 d=0.8500 ratio=0.92008 site=-1 it=7
+  n=2 sd=2 r1 delta=0.850 start 3 (flat): R/mu=1.664753 d=0.8500 ratio=0.92008 site=-1 it=6
+  n=2 sd=2 r1 delta=0.850 start 4 (tilt): R/mu=1.664753 d=0.8500 ratio=0.92008 site=-1 it=8
+  n=2 sd=2 r1 delta=0.850 start 5 (low): R/mu=1.664753 d=0.8500 ratio=0.92008 site=-1 it=8
+SUMMARY n=2 sd=2 mode=r1
+  delta=0.550: min ratio=1.21359 at d=0.5500, R/mu=1.367077
+  delta=0.600: min ratio=1.18520 at d=0.6000, R/mu=1.426642
+  delta=0.650: min ratio=1.15147 at d=0.6500, R/mu=1.486470
+  delta=0.700: min ratio=1.11099 at d=0.7000, R/mu=1.544365
+  delta=0.750: min ratio=1.06164 at d=0.7500, R/mu=1.597157
+  delta=0.800: min ratio=1.00001 at d=0.8000, R/mu=1.639995
+  delta=0.850: min ratio=0.92008 at d=0.8500, R/mu=1.664753
+  n=3 sd=2 r1 delta=0.550 start 0 (flat): R/mu=1.344615 d=0.5500 ratio=1.13931 site=-1 it=134
+  n=3 sd=2 r1 delta=0.550 start 1 (tilt): R/mu=1.344615 d=0.5500 ratio=1.13931 site=-1 it=46
+  n=3 sd=2 r1 delta=0.550 start 2 (low): R/mu=1.344615 d=0.5500 ratio=1.13931 site=-1 it=75
+  n=3 sd=2 r1 delta=0.550 start 3 (flat): R/mu=1.344615 d=0.5500 ratio=1.13931 site=-1 it=135
+  n=3 sd=2 r1 delta=0.550 start 4 (tilt): R/mu=1.344615 d=0.5500 ratio=1.13931 site=-1 it=46
+  n=3 sd=2 r1 delta=0.550 start 5 (low): R/mu=1.344615 d=0.5500 ratio=1.13931 site=-1 it=119
+  n=3 sd=2 r1 delta=0.600 start 0 (flat): R/mu=1.397753 d=0.6000 ratio=1.10494 site=-1 it=87
+  n=3 sd=2 r1 delta=0.600 start 1 (tilt): R/mu=1.397753 d=0.6000 ratio=1.10494 site=-1 it=47
+  n=3 sd=2 r1 delta=0.600 start 2 (low): R/mu=1.397753 d=0.6000 ratio=1.10494 site=-1 it=142
+  n=3 sd=2 r1 delta=0.600 start 3 (flat): R/mu=1.397753 d=0.6000 ratio=1.10494 site=-1 it=121
+  n=3 sd=2 r1 delta=0.600 start 4 (tilt): R/mu=1.397753 d=0.6000 ratio=1.10494 site=-1 it=47
+  n=3 sd=2 r1 delta=0.600 start 5 (low): R/mu=1.397753 d=0.6000 ratio=1.10494 site=-1 it=153
+  n=3 sd=2 r1 delta=0.650 start 0 (flat): R/mu=1.450958 d=0.6500 ratio=1.06741 site=-1 it=110
+  n=3 sd=2 r1 delta=0.650 start 1 (tilt): R/mu=1.450958 d=0.6500 ratio=1.06741 site=-1 it=40
+  n=3 sd=2 r1 delta=0.650 start 2 (low): R/mu=1.450958 d=0.6500 ratio=1.06741 site=-1 it=106
+  n=3 sd=2 r1 delta=0.650 start 3 (flat): R/mu=1.450958 d=0.6500 ratio=1.06741 site=-1 it=84
+  n=3 sd=2 r1 delta=0.650 start 4 (tilt): R/mu=1.450958 d=0.6500 ratio=1.06741 site=-1 it=40
+  n=3 sd=2 r1 delta=0.650 start 5 (low): R/mu=1.450958 d=0.6500 ratio=1.06741 site=-1 it=114
+  n=3 sd=2 r1 delta=0.700 start 0 (flat): R/mu=1.502877 d=0.7000 ratio=1.02632 site=-1 it=122
+  n=3 sd=2 r1 delta=0.700 start 1 (tilt): R/mu=1.502877 d=0.7000 ratio=1.02632 site=-1 it=44
+  n=3 sd=2 r1 delta=0.700 start 2 (low): R/mu=1.502877 d=0.7000 ratio=1.02632 site=-1 it=162
+  n=3 sd=2 r1 delta=0.700 start 3 (flat): R/mu=1.502877 d=0.7000 ratio=1.02632 site=-1 it=85
+  n=3 sd=2 r1 delta=0.700 start 4 (tilt): R/mu=1.502877 d=0.7000 ratio=1.02632 site=-1 it=44
+  n=3 sd=2 r1 delta=0.700 start 5 (low): R/mu=1.502877 d=0.7000 ratio=1.02632 site=-1 it=133
+  n=3 sd=2 r1 delta=0.750 start 0 (flat): R/mu=1.551846 d=0.7500 ratio=0.98109 site=-1 it=113
+  n=3 sd=2 r1 delta=0.750 start 1 (tilt): R/mu=1.551846 d=0.7500 ratio=0.98109 site=-1 it=44
+  n=3 sd=2 r1 delta=0.750 start 2 (low): R/mu=1.551846 d=0.7500 ratio=0.98109 site=-1 it=141
+  n=3 sd=2 r1 delta=0.750 start 3 (flat): R/mu=1.551846 d=0.7500 ratio=0.98109 site=-1 it=122
+  n=3 sd=2 r1 delta=0.750 start 4 (tilt): R/mu=1.551846 d=0.7500 ratio=0.98109 site=-1 it=44
+  n=3 sd=2 r1 delta=0.750 start 5 (low): R/mu=1.551846 d=0.7500 ratio=0.98109 site=-1 it=164
+  n=3 sd=2 r1 delta=0.800 start 0 (flat): R/mu=1.595767 d=0.8000 ratio=0.93090 site=-1 it=92
+  n=3 sd=2 r1 delta=0.800 start 1 (tilt): R/mu=1.595767 d=0.8000 ratio=0.93090 site=-1 it=47
+  n=3 sd=2 r1 delta=0.800 start 2 (low): R/mu=1.595767 d=0.8000 ratio=0.93090 site=-1 it=134
+  n=3 sd=2 r1 delta=0.800 start 3 (flat): R/mu=1.595767 d=0.8000 ratio=0.93090 site=-1 it=116
+  n=3 sd=2 r1 delta=0.800 start 4 (tilt): R/mu=1.595767 d=0.8000 ratio=0.93090 site=-1 it=47
+  n=3 sd=2 r1 delta=0.800 start 5 (low): R/mu=1.595767 d=0.8000 ratio=0.93090 site=-1 it=152
+  n=3 sd=2 r1 delta=0.850 start 0 (flat): R/mu=1.631053 d=0.8329 ratio=0.90975 site=-1 it=20
+  n=3 sd=2 r1 delta=0.850 start 1 (tilt): R/mu=1.631913 d=0.8500 ratio=0.87463 site=-1 it=44
+  n=3 sd=2 r1 delta=0.850 start 2 (low): R/mu=1.699608 d=0.8499 ratio=0.96851 site=-1 it=7
+  n=3 sd=2 r1 delta=0.850 start 3 (flat): R/mu=1.694058 d=0.8264 ratio=1.01619 site=-1 it=1
+  n=3 sd=2 r1 delta=0.850 start 4 (tilt): R/mu=1.631913 d=0.8500 ratio=0.87463 site=-1 it=44
+  n=3 sd=2 r1 delta=0.850 start 5 (low): R/mu=1.632375 d=0.8500 ratio=0.87517 site=-1 it=87
+SUMMARY n=3 sd=2 mode=r1
+  delta=0.550: min ratio=1.13931 at d=0.5500, R/mu=1.344615
+  delta=0.600: min ratio=1.10494 at d=0.6000, R/mu=1.397753
+  delta=0.650: min ratio=1.06741 at d=0.6500, R/mu=1.450958
+  delta=0.700: min ratio=1.02632 at d=0.7000, R/mu=1.502877
+  delta=0.750: min ratio=0.98109 at d=0.7500, R/mu=1.551846
+  delta=0.800: min ratio=0.93090 at d=0.8000, R/mu=1.595767
+  delta=0.850: min ratio=0.87463 at d=0.8500, R/mu=1.631913
+  n=4 sd=2 r1 delta=0.550 start 0 (flat): R/mu=1.344398 d=0.5500 ratio=1.13860 site=-1 it=388
+  n=4 sd=2 r1 delta=0.550 start 1 (tilt): R/mu=1.344397 d=0.5500 ratio=1.13860 site=-1 it=48
+  n=4 sd=2 r1 delta=0.550 start 2 (low): R/mu=1.344397 d=0.5500 ratio=1.13860 site=-1 it=282
+  n=4 sd=2 r1 delta=0.550 start 3 (flat): R/mu=1.344398 d=0.5500 ratio=1.13860 site=-1 it=250
+  n=4 sd=2 r1 delta=0.550 start 4 (tilt): R/mu=1.344397 d=0.5500 ratio=1.13860 site=-1 it=48
+  n=4 sd=2 r1 delta=0.550 start 5 (low): R/mu=1.344401 d=0.5500 ratio=1.13861 site=-1 it=500
+  n=4 sd=2 r1 delta=0.600 start 0 (flat): R/mu=1.400339 d=0.6000 ratio=1.11212 site=-1 it=206
+  n=4 sd=2 r1 delta=0.600 start 1 (tilt): R/mu=1.400362 d=0.6000 ratio=1.11219 site=-1 it=57
+  n=4 sd=2 r1 delta=0.600 start 2 (low): R/mu=1.397754 d=0.6000 ratio=1.10494 site=-1 it=421
+  n=4 sd=2 r1 delta=0.600 start 3 (flat): R/mu=1.400298 d=0.6000 ratio=1.11201 site=-1 it=421
+  n=4 sd=2 r1 delta=0.600 start 4 (tilt): R/mu=1.400362 d=0.6000 ratio=1.11219 site=-1 it=57
+  n=4 sd=2 r1 delta=0.600 start 5 (low): R/mu=1.400302 d=0.6000 ratio=1.11202 site=-1 it=280
+  n=4 sd=2 r1 delta=0.650 start 0 (flat): R/mu=1.450959 d=0.6500 ratio=1.06741 site=-1 it=336
+  n=4 sd=2 r1 delta=0.650 start 1 (tilt): R/mu=1.459025 d=0.6500 ratio=1.08651 site=-1 it=51
+  n=4 sd=2 r1 delta=0.650 start 2 (low): R/mu=1.450958 d=0.6500 ratio=1.06741 site=-1 it=291
+  n=4 sd=2 r1 delta=0.650 start 3 (flat): R/mu=1.450959 d=0.6500 ratio=1.06741 site=-1 it=391
+  n=4 sd=2 r1 delta=0.650 start 4 (tilt): R/mu=1.459025 d=0.6500 ratio=1.08651 site=-1 it=51
+  n=4 sd=2 r1 delta=0.650 start 5 (low): R/mu=1.450959 d=0.6500 ratio=1.06741 site=-1 it=256
+  n=4 sd=2 r1 delta=0.700 start 0 (flat): R/mu=1.514286 d=0.7000 ratio=1.04960 site=-1 it=314
+  n=4 sd=2 r1 delta=0.700 start 1 (tilt): R/mu=1.520571 d=0.7000 ratio=1.06244 site=-1 it=53
+  n=4 sd=2 r1 delta=0.700 start 2 (low): R/mu=1.502877 d=0.7000 ratio=1.02632 site=-1 it=303
+  n=4 sd=2 r1 delta=0.700 start 3 (flat): R/mu=1.514285 d=0.7000 ratio=1.04961 site=-1 it=323
+  n=4 sd=2 r1 delta=0.700 start 4 (tilt): R/mu=1.520571 d=0.7000 ratio=1.06244 site=-1 it=53
+  n=4 sd=2 r1 delta=0.700 start 5 (low): R/mu=1.502877 d=0.7000 ratio=1.02632 site=-1 it=301
+  n=4 sd=2 r1 delta=0.750 start 0 (flat): R/mu=1.568443 d=0.7500 ratio=1.01060 site=-1 it=308
+  n=4 sd=2 r1 delta=0.750 start 1 (tilt): R/mu=1.585724 d=0.7500 ratio=1.04133 site=-1 it=48
+  n=4 sd=2 r1 delta=0.750 start 2 (low): R/mu=1.568444 d=0.7500 ratio=1.01060 site=-1 it=184
+  n=4 sd=2 r1 delta=0.750 start 3 (flat): R/mu=1.551846 d=0.7500 ratio=0.98109 site=-1 it=233
+  n=4 sd=2 r1 delta=0.750 start 4 (tilt): R/mu=1.585724 d=0.7500 ratio=1.04133 site=-1 it=48
+  n=4 sd=2 r1 delta=0.750 start 5 (low): R/mu=1.551846 d=0.7500 ratio=0.98109 site=-1 it=225
+  n=4 sd=2 r1 delta=0.800 start 0 (flat): R/mu=1.595767 d=0.8000 ratio=0.93090 site=-1 it=376
+  n=4 sd=2 r1 delta=0.800 start 1 (tilt): R/mu=1.656259 d=0.8000 ratio=1.02544 site=-1 it=57
+  n=4 sd=2 r1 delta=0.800 start 2 (low): R/mu=1.595767 d=0.8000 ratio=0.93090 site=-1 it=240
+  n=4 sd=2 r1 delta=0.800 start 3 (flat): R/mu=1.595767 d=0.8000 ratio=0.93090 site=-1 it=310
+  n=4 sd=2 r1 delta=0.800 start 4 (tilt): R/mu=1.656259 d=0.8000 ratio=1.02544 site=-1 it=57
+  n=4 sd=2 r1 delta=0.800 start 5 (low): R/mu=1.595768 d=0.8000 ratio=0.93091 site=-1 it=189
+  n=4 sd=2 r1 delta=0.850 start 0 (flat): R/mu=1.672863 d=0.8498 ratio=0.93173 site=-1 it=50
+  n=4 sd=2 r1 delta=0.850 start 1 (tilt): R/mu=1.736219 d=0.8500 ratio=1.01902 site=-1 it=57
+  n=4 sd=2 r1 delta=0.850 start 2 (low): R/mu=1.653133 d=0.8500 ratio=0.90400 site=-1 it=317
+  n=4 sd=2 r1 delta=0.850 start 3 (flat): R/mu=1.697054 d=0.8506 ratio=0.96343 site=-1 it=71
+  n=4 sd=2 r1 delta=0.850 start 4 (tilt): R/mu=1.736219 d=0.8500 ratio=1.01902 site=-1 it=57
+  n=4 sd=2 r1 delta=0.850 start 5 (low): R/mu=1.653316 d=0.8479 ratio=0.90868 site=-1 it=63
+SUMMARY n=4 sd=2 mode=r1
+  delta=0.550: min ratio=1.13860 at d=0.5500, R/mu=1.344397
+  delta=0.600: min ratio=1.10494 at d=0.6000, R/mu=1.397754
+  delta=0.650: min ratio=1.06741 at d=0.6500, R/mu=1.450959
+  delta=0.700: min ratio=1.02632 at d=0.7000, R/mu=1.502877
+  delta=0.750: min ratio=0.98109 at d=0.7500, R/mu=1.551846
+  delta=0.800: min ratio=0.93090 at d=0.8000, R/mu=1.595767
+  delta=0.850: min ratio=0.90400 at d=0.8500, R/mu=1.653133
+  n=5 sd=2 r1 delta=0.550 start 0 (flat): R/mu=1.344426 d=0.5500 ratio=1.13868 site=-1 it=500
+  n=5 sd=2 r1 delta=0.550 start 1 (tilt): R/mu=1.347775 d=0.5500 ratio=1.14977 site=-1 it=57
+  n=5 sd=2 r1 delta=0.550 start 2 (low): R/mu=1.345623 d=0.5500 ratio=1.14265 site=-1 it=391
+  n=5 sd=2 r1 delta=0.550 start 3 (flat): R/mu=1.344398 d=0.5500 ratio=1.13860 site=-1 it=454
+  n=5 sd=2 r1 delta=0.550 start 4 (tilt): R/mu=1.347775 d=0.5500 ratio=1.14977 site=-1 it=57
+  n=5 sd=2 r1 delta=0.550 start 5 (low): R/mu=1.344699 d=0.5500 ratio=1.13959 site=-1 it=500
+  n=5 sd=2 r1 delta=0.600 start 0 (flat): R/mu=1.397775 d=0.6000 ratio=1.10501 site=-1 it=500
+  n=5 sd=2 r1 delta=0.600 start 1 (tilt): R/mu=1.407447 d=0.6000 ratio=1.13188 site=-1 it=72
+  n=5 sd=2 r1 delta=0.600 start 2 (low): R/mu=1.400496 d=0.6000 ratio=1.11256 site=-1 it=500
+  n=5 sd=2 r1 delta=0.600 start 3 (flat): R/mu=1.397756 d=0.6000 ratio=1.10495 site=-1 it=500
+  n=5 sd=2 r1 delta=0.600 start 4 (tilt): R/mu=1.407447 d=0.6000 ratio=1.13188 site=-1 it=72
+  n=5 sd=2 r1 delta=0.600 start 5 (low): R/mu=1.397754 d=0.6000 ratio=1.10494 site=-1 it=495
+  n=5 sd=2 r1 delta=0.650 start 0 (flat): R/mu=1.450959 d=0.6500 ratio=1.06741 site=-1 it=500
+  n=5 sd=2 r1 delta=0.650 start 1 (tilt): R/mu=1.472143 d=0.6500 ratio=1.11757 site=-1 it=66
+  n=5 sd=2 r1 delta=0.650 start 2 (low): R/mu=1.457521 d=0.6500 ratio=1.08295 site=-1 it=500
+  n=5 sd=2 r1 delta=0.650 start 3 (flat): R/mu=1.450961 d=0.6500 ratio=1.06741 site=-1 it=500
+  n=5 sd=2 r1 delta=0.650 start 4 (tilt): R/mu=1.472143 d=0.6500 ratio=1.11757 site=-1 it=66
+  n=5 sd=2 r1 delta=0.650 start 5 (low): R/mu=1.450959 d=0.6500 ratio=1.06741 site=-1 it=500
+  n=5 sd=2 r1 delta=0.700 start 0 (flat): R/mu=1.513829 d=0.7000 ratio=1.04867 site=-1 it=408
+  n=5 sd=2 r1 delta=0.700 start 1 (tilt): R/mu=1.543010 d=0.7000 ratio=1.10824 site=-1 it=58
+  n=5 sd=2 r1 delta=0.700 start 2 (low): R/mu=1.513827 d=0.7000 ratio=1.04867 site=-1 it=500
+  n=5 sd=2 r1 delta=0.700 start 3 (flat): R/mu=1.502877 d=0.7000 ratio=1.02632 site=-1 it=417
+  n=5 sd=2 r1 delta=0.700 start 4 (tilt): R/mu=1.543010 d=0.7000 ratio=1.10824 site=-1 it=58
+  n=5 sd=2 r1 delta=0.700 start 5 (low): R/mu=1.502877 d=0.7000 ratio=1.02632 site=-1 it=299
+  n=5 sd=2 r1 delta=0.750 start 0 (flat): R/mu=1.567355 d=0.7500 ratio=1.00866 site=-1 it=500
+  n=5 sd=2 r1 delta=0.750 start 1 (tilt): R/mu=1.622008 d=0.7500 ratio=1.10585 site=-1 it=52
+  n=5 sd=2 r1 delta=0.750 start 2 (low): R/mu=1.551846 d=0.7500 ratio=0.98109 site=-1 it=201
+  n=5 sd=2 r1 delta=0.750 start 3 (flat): R/mu=1.551846 d=0.7500 ratio=0.98109 site=-1 it=401
+  n=5 sd=2 r1 delta=0.750 start 4 (tilt): R/mu=1.622008 d=0.7500 ratio=1.10585 site=-1 it=52
+  n=5 sd=2 r1 delta=0.750 start 5 (low): R/mu=1.568437 d=0.7500 ratio=1.01059 site=-1 it=232
