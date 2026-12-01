@@ -50,3 +50,10 @@
   - This is the BASE case (two-copy sharp theorem, proved). The descent is only needed for n ≥ 3, so it doesn't matter there.
 - **Checked n = 3 sign variant** (agentD3F/ghz.py): C = |000⟩⟨000| − |111⟩⟨111| gives F = 0.120 ≥ μ₃, so κ_eff = 1.0. The + sign gives F = 0.0987 (κ = 5/9).
 - **Status unchanged:** the corrected certificate is alive for n ≥ 3 with κ ≤ 5/9.
+
+## Round 4, chat 1: valid n = 3 counterexample to the corrected certificate (VERIFIED)
+- C = ua† + vb†, with u = 25|000⟩ + |200⟩ + |020⟩ + 5|012⟩, v = 25|111⟩ + 5|201⟩ + 5|021⟩ + |112⟩, a = 5|000⟩ + |011⟩, b = 5|111⟩ + |001⟩.
+- The orthogonal pairs (|2⟩,|0⟩), (|2⟩,|0⟩), (|2⟩,|1⟩) give R₂ = 7/51, 3/25, 7/51.
+- Certificate upper bounds 0.06006, 0.05227, 0.05787 < μ₃ = 0.072. Also m(C) = μ₂ and R₃ = 639/3320.
+- Checked in agentD3F/cex3b.py. (My Nelder–Mead search missed the site-3 minimum; the explicit pair settles it.)
+- **D3 descent is DEAD for every κ ≥ 0.** The certificate loses too much by replacing the Haar average with the minimum.
