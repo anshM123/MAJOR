@@ -172,3 +172,8 @@ Throughout, ran C (or co-ran C) ⊆ H₁, the one-excitation span over a product
 - **Strongest lead: D3.3**, the physical-coefficient SCI certificate. It passes κ = 0.8 on 300/300 random samples and is tight at 62/65 on GSCI.
 - **Conjecture D3-F** (κ = 4/5) would finish the problem by induction.
 - **Next:** adversarial test of D3-F, then a proof; mixed-sign pair terms for H₂; a distance-constrained hunt.
+
+## Round 4 (chat 1): see user_notes/GPT_ROUND4.md
+- D3-F (κ = 4/5) is refuted by GHZ₃ (κ_eff = 5/9).
+- The claimed "no κ ≥ 0" example uses rank-3 contractions outside the proof; it fails against the corrected rank-1 λ° (numerical check in agentD3F/).
+- Exact identity: q_n = 8·E_U q_{n−1}(orthogonal-pair contraction) − q_{n−1}(Tr_i C)/15. So SCI = average versus minimum.
