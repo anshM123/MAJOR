@@ -28,3 +28,18 @@
 ## Status
 - D3-F (κ = 4/5) is dead. The corrected certificate (rank-1 λ°) is alive only for κ ≤ 5/9 (GHZ₃).
 - Next: an adversarial hunt on the corrected certificate with κ = 1/2, or working directly with the exact average identity.
+
+## Round 4, chat 2: the C_k family ("D3-F false even at κ = 0")
+- x = k|000⟩ − |110⟩, y = k|100⟩ − |002⟩ − |211⟩, C_k = xx† + yy†, m(C_k) = μ₂.
+- **The claimed failure again uses rank-2/3 traceless M** (diag(1,−1,0), diag(1,−3,2)). These are outside the separable decomposition.
+- **Corrected rank-1 λ°** (agentD3F/ck.py, 60 starts per site):
+
+  | k  | R₃/μ₃ | F/μ₃ at sites 1, 2, 3 |
+  |----|-------|------------------------|
+  | 5  | 1.892 | 1.287, 1.278, 1.452 |
+  | 10 | 1.239 | 1.084, 1.070, 1.114 |
+  | 20 | 1.061 | 1.022, 1.018, 1.029 |
+
+- So the corrected certificate PASSES at every site. Since m = μ₂, it passes for every κ. It captures about half of the actual slack as k grows.
+- Their "weighted pencil slack" idea is the same as the exact average identity above.
+- **Status:** the corrected certificate (rank-1 orthogonal-pair λ°) survives everything tested. The only bound on it is κ ≤ 5/9, from GHZ₃.
