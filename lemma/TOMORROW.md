@@ -152,3 +152,15 @@ Throughout, ran C (or co-ran C) ⊆ H₁, the one-excitation span over a product
   - (b) replace the anchor factorisation in the pinned Schur invariant (B3) for planes with no product or dimer anchor;
   - (c) the H₁ two-heavy-site core;
   - (d) the Hadamard 4×4 inequality for independent product spans.
+
+## Round 2: see user_notes/GPT_ROUND2.md
+- **H₁ CLOSED at the sharp margin, all n** (C2). Phase-POVM absorption plus the shifted two-site core plus the rational selection certificate.
+- **D2 product spans:** already covered by item 8. The NEW part is the leakage stability bound R ≥ μ_n(1 + (2/3)Σℓ_i).
+- **B3 refuted** at n = 21 (GHZ anchor, test vector of large Schmidt rank). On some n = 22 planes every in-plane anchor fails. GHZ-trimer anchors are proved.
+- **SCI_κ:** the twirled relaxation cannot prove it; a C-dependent spectral certificate works for generic n ≥ 4.
+- **Hunt:** nothing below μ_n. The anchor-free three-component family has its minimum at 1.14μ (n = 3).
+- **Next targets:**
+  - (a) H_k ranges: extend the C2 phase-POVM absorption to k-excitation ranges, or to arbitrary ranges written over a product vacuum;
+  - (b) rank-restricted B3: positivity of S_μ only on Schmidt-rank-≤2 test vectors;
+  - (c) compatibility of the slice frames across sites for SCI_κ;
+  - (d) the anchor-free three-component family at n = 3, which is the closest known approach to the sharp margin in a family the proofs do not cover.
