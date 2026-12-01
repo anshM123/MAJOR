@@ -177,3 +177,9 @@ Throughout, ran C (or co-ran C) ⊆ H₁, the one-excitation span over a product
 - D3-F (κ = 4/5) is refuted by GHZ₃ (κ_eff = 5/9).
 - The claimed "no κ ≥ 0" example uses rank-3 contractions outside the proof; it fails against the corrected rank-1 λ° (numerical check in agentD3F/).
 - Exact identity: q_n = 8·E_U q_{n−1}(orthogonal-pair contraction) − q_{n−1}(Tr_i C)/15. So SCI = average versus minimum.
+
+## Super-agent run 1: see user_notes/SUPER_RUN1.md
+- **NEW all-n positivity:** at most 3 doubly-full sites ⇒ q ≥ μ_n/9 (via 2×3 PPT = separable plus the three-copy endpoint).
+  - An H₁ core of any size is allowed.
+  - Depends on arXiv 2611.00464 (three-copy endpoint), which must be checked.
+- **Gap for q ≥ 0:** ≥ 4 doubly-full sites. Remaining items: the 4-copy endpoint, and the doubly-full core beyond H₁.
