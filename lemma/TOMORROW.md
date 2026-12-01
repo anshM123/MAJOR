@@ -130,3 +130,12 @@
 - **What can still evade it:**
   - inductions that carry signed cross terms;
   - inductions that spend part of the excess above μ_n, e.g. SCI_κ with κ < 1.
+
+## The user's one-excitation results (1 Dec, taken as given)
+Throughout, ran C (or co-ran C) ⊆ H₁, the one-excitation span over a product vacuum. Planes in H₁ can be product-free and can have full local support.
+- **Single-click slice, every n.** Σ‖Tr_i C‖² ≤ 2‖C‖², so P₁ ≤ 2/3 and R_n ≥ 1/5 on the slice.
+  - Proof: a vanishing-entry argument splits columns into h = 0, 1, 2 vacuum sectors; the score of each is bounded using two-letter Cauchy–Schwarz and the rank-2 pair-difference estimate.
+- **Sharp margin R_n ≥ μ_n off the slice, any co-range, n ≤ 13.** All 55 interior (c, h) sectors pass exactly. Equality forces c = 1. The tilt slack is (2/3)μ_n sin²θ.
+- **All-n sufficient condition.** max_i √det(V_i†V_i) ≤ 8/25 for the site blocks V_i of a range isometry.
+- **First open sectors:** (c, h) = (7,7), (8,6), (9,5) at n = 14. At (8,6) the scalar constraints admit data scoring −1/162. That data is not realisable at rank 2, and it locates what the proof still loses.
+- **Relation to the repo:** single-excitation-range/ left sectors 3 ≤ c ≤ n−2 open for general range planes. These results close the slice for all n and the sharp margin for n ≤ 13.
