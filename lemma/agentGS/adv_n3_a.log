@@ -6,3 +6,4 @@ n=3 tilt0.30                     start=1.06456 pool-best=1.00031 TRUE=1.000312  
 n=3 tilt0.80                     start=1.34637 pool-best=1.00499 TRUE=1.004987  R/mu=1.0050 g/mu_(n-1)=[1.2428, 1.0, 1.0026] t=25s
 n=3 tilt1.20                     start=1.58652 pool-best=1.03406 TRUE=1.034058  R/mu=1.0341 g/mu_(n-1)=[1.0075, 1.0001, 1.0134] t=25s
 n=3 tilt1.57                     start=1.67324 pool-best=1.36640 TRUE=1.366397  R/mu=1.3666 g/mu_(n-1)=[1.0032, 1.0001, 1.1272] t=27s
+n=3 fam19                        start=2.11655 pool-best=1.58911 TRUE=1.604860  R/mu=2.3079 g/mu_(n-1)=[1.6968, 1.449, 1.4381] t=32s
