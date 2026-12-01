@@ -14,3 +14,4 @@ n=4 REM:worst_egs_n4_s4          start=1.42400 pool-best=1.14599 TRUE=1.145989  
 n=4 REM:worst_nc_n4_s4           start=1.04701 pool-best=1.03972 TRUE=1.039725  R/mu=2.3216 g/mu_(n-1)=[2.2329, 2.2338, 2.2341, 2.234] t=8s
 n=4 zc0                          start=2.36262 pool-best=1.64872 TRUE=1.671359  R/mu=3.6593 g/mu_(n-1)=[2.1938, 2.2541, 2.1894, 2.289] t=26s
 n=4 zc1                          start=2.78851 pool-best=1.61331 TRUE=1.613310  R/mu=4.1360 g/mu_(n-1)=[2.5637, 4.1231, 2.6291, 2.5969] t=15s
+n=4 zc2                          start=3.48841 pool-best=1.75741 TRUE=1.761358  R/mu=4.6275 g/mu_(n-1)=[2.6789, 2.6272, 2.7089, 2.8033] t=18s
