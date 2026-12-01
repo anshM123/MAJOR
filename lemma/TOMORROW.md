@@ -85,3 +85,29 @@
   - The GSCI ratio is 63/65 < 1.
 - **Coordinator check:** R₃(C) = 1701/8125 ≈ 0.20935, which matches (63/65)(3/5)(9/25) exactly. The conjecture still holds there, since μ₃ = 0.072.
 - **Consequence:** every one-site removal into rank-≤2 contractions (SCI, V1, V2, GSCI) is dead. Only SCI_κ (κ ≈ 0.8) is left, and it has no mechanism behind it.
+
+## Brief for an external agent: find a working route
+**Goal.** At s = 2/5, prove R_n(C) ≥ μ_n = 0.2·0.6^{n−1} for every rank-≤2 C on (ℂ³)^{⊗n} and every n. Equality holds exactly on c·P_G ⊗ product.
+
+**Proved tools:**
+- symmetric, block-symmetric and Young ranges;
+- Q_m separable for m ∉ {1,3}, giving exact rank-preserving block removal;
+- product-vector planes (Schur complement);
+- qubit-supported planes;
+- Haar-typical planes (Theorem G).
+
+**Dead routes:**
+- one-site removal into rank-2 contractions: SCI, V1, V2 and GSCI (GSCI killed by the 63/65 counterexample);
+- PI, which is equivalent to EP;
+- universal anchors, which fail from n = 9;
+- fixed-level convex relaxations;
+- perturbation around the proved classes (the certified tubes shrink like (13/15)^n);
+- absolute slack far from product.
+
+**What a working route must do:**
+- (1) be non-convex, or use a hierarchy whose level grows with n;
+- (2) be tight on M_n, with slack (2/3)sin²θ·μ_n on the tilt;
+- (3) survive |a³⟩⟨a³| + |b³⟩⟨b³| with |⟨a,b⟩| = ½, and the qubit-supported SCI counterexamples;
+- (4) use rank ≤ 2 essentially.
+
+**Ask:** propose a mechanism, or prove that inductions removing O(1) sites must fail.

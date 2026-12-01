@@ -1,0 +1,8 @@
+R_3 = 0.20935384615384647  1701/8125 = 0.20935384615384614  R_3/mu_3 = 2.907692307692313
+site 0: dim V_Y=2, dim V_Z=2, g_i=0.360000000000  (9/25=0.36), lam_min(Q)=0.360000000000, max over 3000 local minima=0.8238
+site 1: dim V_Y=2, dim V_Z=2, g_i=0.360000000000  (9/25=0.36), lam_min(Q)=0.360000000000, max over 3000 local minima=0.7879
+site 2: dim V_Y=2, dim V_Z=2, g_i=0.360000000000  (9/25=0.36), lam_min(Q)=0.360000000000, max over 3000 local minima=0.8338
+GSCI ratio = 0.9692307692307717  63/65 = 0.9692307692307692
+exact generalised eigenvalues of (G^o2, B^o2): [9/25, 21/25, 113/125]
+exact R_3(C) = 1701/8125  exact ratio = 63/65
+SCI: m = min_(i,x,y) R_2(<x|C|y>) = 0.3600000000 (m/mu_2=3.00000); SCI ratio R_3/((1-s)m) = 0.969231; kappa needed = 0.953846
