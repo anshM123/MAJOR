@@ -1,0 +1,2 @@
+sci n=4 seed=file:seed_sci_n4.npy start=0.96895 -> pool-best=0.966677 true=0.966677  R/mu=2.4535 m/mu=2.5381 t=42s
+BEST sci n=4: 0.966677 from file:seed_sci_n4.npy

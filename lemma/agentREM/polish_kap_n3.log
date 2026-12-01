@@ -1,0 +1,10 @@
+kap n=3 seed=spinflip   start=2.28809 -> pool-best=1.233175 true=1.247638  R/mu=3.3045 m/mu=2.8471 t=7s
+kap n=3 seed=repoCE     start=0.99640 -> pool-best=0.944101 true=0.945151  R/mu=2.5088 m/mu=2.5964 t=13s
+kap n=3 seed=zc0        start=2.59123 -> pool-best=1.195037 true=1.195071  R/mu=3.5437 m/mu=3.1285 t=18s
+kap n=3 seed=zc1        start=1.95530 -> pool-best=1.111445 true=1.131774  R/mu=3.1612 m/mu=2.9095 t=24s
+kap n=3 seed=rand       start=2.40689 -> pool-best=1.765770 true=1.775681  R/mu=8.6563 m/mu=5.3118 t=30s
+kap n=3 seed=rand       start=2.67896 -> pool-best=1.770166 true=1.770166  R/mu=8.6842 m/mu=5.3409 t=35s
+kap n=3 seed=rand       start=2.62700 -> pool-best=1.772459 true=1.772468  R/mu=8.4496 m/mu=5.2030 t=41s
+kap n=3 seed=Mn+0.10    start=8.26600 -> pool-best=1.011657 true=1.011682  R/mu=1.7496 m/mu=1.7409 t=47s
+kap n=3 seed=tilt1.0    start=40.86572 -> pool-best=1.609755 true=1.609758  R/mu=3.0168 m/mu=2.2529 t=53s
+BEST kap n=3: 0.945151 from repoCE

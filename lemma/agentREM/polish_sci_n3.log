@@ -1,0 +1,10 @@
+sci n=3 seed=spinflip   start=1.61154 -> pool-best=1.065117 true=1.065172  R/mu=3.2244 m/mu=3.0271 t=13s
+sci n=3 seed=repoCE     start=0.99777 -> pool-best=0.959712 true=0.959774  R/mu=2.4767 m/mu=2.5805 t=28s
+sci n=3 seed=zc0        start=1.63649 -> pool-best=1.000644 true=1.000644  R/mu=2.2691 m/mu=2.2676 t=40s
+sci n=3 seed=zc1        start=1.38212 -> pool-best=0.946130 true=0.947925  R/mu=2.3514 m/mu=2.4805 t=54s
+sci n=3 seed=rand       start=2.01303 -> pool-best=1.479313 true=1.490816  R/mu=7.5619 m/mu=5.0724 t=67s
+sci n=3 seed=rand       start=2.26439 -> pool-best=1.510400 true=1.516519  R/mu=8.1208 m/mu=5.3549 t=81s
+sci n=3 seed=rand       start=2.30972 -> pool-best=1.508274 true=1.510402  R/mu=8.0048 m/mu=5.2998 t=95s
+sci n=3 seed=Mn+0.10    start=1.21618 -> pool-best=-1.023438 true=-0.373095  R/mu=1.0000 m/mu=-2.6803 t=108s
+sci n=3 seed=tilt1.0    start=1.53522 -> pool-best=1.000000 true=1.000000  R/mu=1.0000 m/mu=1.0000 t=120s
+BEST sci n=3: -0.373095 from Mn+0.10

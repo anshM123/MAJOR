@@ -1,0 +1,14 @@
+sci n=3 seed=Mn+0.02      start=1.01252 -> worst=1.012517  Rn_over_mu=1.0142  m_over_mu=1.0017  per=[3.0003 1.0018 1.0017]  sv=[0.7102 0.704  0.    ]  t=7s
+sci n=3 seed=Mn+0.10      start=1.26213 -> worst=1.035382  Rn_over_mu=1.0375  m_over_mu=1.002  per=[2.1978 1.002  1.0024]  sv=[0.73   0.6835 0.    ]  t=15s
+sci n=3 seed=Mn+0.30      start=2.14309 -> worst=1.668410  Rn_over_mu=1.8739  m_over_mu=1.1231  per=[3.0676 1.1231 1.1781]  sv=[0.7528 0.6583 0.    ]  t=21s
+sci n=3 seed=tilt0.4      start=1.15266 -> worst=1.105849  Rn_over_mu=1.1138  m_over_mu=1.0072  per=[2.7721 1.0075 1.0072]  sv=[0.779 0.627 0.   ]  t=28s
+sci n=3 seed=tilt1.0      start=1.53094 -> worst=1.275977  Rn_over_mu=1.2911  m_over_mu=1.0119  per=[2.9747 1.0119 1.1511]  sv=[0.7531 0.6579 0.    ]  t=36s
+sci n=3 seed=spinflip     start=1.62216 -> worst=1.040921  Rn_over_mu=2.3969  m_over_mu=2.3027  per=[2.3278 2.5547 2.3027]  sv=[0.967  0.2548 0.    ]  t=40s
+sci n=3 seed=rand         start=2.46805 -> worst=1.548296  Rn_over_mu=8.0381  m_over_mu=5.1916  per=[5.1916 5.2107 5.2098]  sv=[0.8586 0.5126 0.    ]  t=48s
+sci n=3 seed=rand         start=2.14646 -> worst=1.558257  Rn_over_mu=8.4053  m_over_mu=5.394  per=[5.394  5.3981 5.3975]  sv=[0.9429 0.333  0.    ]  t=56s
+sci n=3 seed=repoCE       start=0.99777 -> worst=0.997768  Rn_over_mu=2.6277  m_over_mu=2.6335  per=[2.6614 2.6575 2.6335]  sv=[0.9805 0.1966 0.    ]  t=61s
+sci n=3 seed=zc0          start=1.63649 -> worst=1.056260  Rn_over_mu=2.3695  m_over_mu=2.2433  per=[2.2433 2.4807 2.3438]  sv=[0.9635 0.2678 0.    ]  t=66s
+sci n=3 seed=zc1          start=1.38212 -> worst=1.034151  Rn_over_mu=2.3765  m_over_mu=2.298  per=[2.3926 2.298  2.3029]  sv=[0.9628 0.2702 0.    ]  t=71s
+sci n=3 seed=rand         start=2.03925 -> worst=1.579635  Rn_over_mu=8.4888  m_over_mu=5.3739  per=[5.3866 5.3953 5.3739]  sv=[0.9951 0.0985 0.    ]  t=79s
+sci n=3 seed=rand         start=2.08883 -> worst=1.481078  Rn_over_mu=8.2361  m_over_mu=5.5609  per=[5.5609 5.5736 5.5761]  sv=[0.9938 0.1114 0.    ]  t=87s
+BEST sci n=3: 0.997768 from repoCE

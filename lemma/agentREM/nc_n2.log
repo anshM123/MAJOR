@@ -1,0 +1,11 @@
+nc n=2 seed=Mn+0.02      start=1.00135 -> worst=1.000000  per=[0.3341 1.    ]  Rn_over_mu=1.0024  sv=[0.7121 0.7021 0.    ]  t=1s
+nc n=2 seed=Mn+0.10      start=1.03070 -> worst=1.000000  per=[0.3478 1.    ]  Rn_over_mu=1.0433  sv=[0.7643 0.6449 0.    ]  t=1s
+nc n=2 seed=Mn+0.30      start=1.15442 -> worst=0.816820  per=[0.8168 0.8168]  Rn_over_mu=2.0724  sv=[0.887  0.4618 0.    ]  t=1s
+nc n=2 seed=tilt0.4      start=1.09347 -> worst=1.000000  per=[0.3392 1.    ]  Rn_over_mu=1.0176  sv=[0.7382 0.6746 0.    ]  t=1s
+nc n=2 seed=tilt1.0      start=1.47484 -> worst=1.000000  per=[0.3655 1.    ]  Rn_over_mu=1.0965  sv=[0.782  0.6233 0.    ]  t=1s
+nc n=2 seed=spinflip     start=1.03723 -> worst=0.833333  per=[0.8333 0.8333]  Rn_over_mu=1.6667  sv=[0.7071 0.7071 0.    ]  t=1s
+nc n=2 seed=rand         start=1.42015 -> worst=0.833334  per=[0.8333 0.8333]  Rn_over_mu=1.6667  sv=[0.7071 0.7071 0.    ]  t=1s
+nc n=2 seed=rand         start=1.50440 -> worst=0.833333  per=[0.8333 0.8333]  Rn_over_mu=1.6667  sv=[0.7071 0.7071 0.    ]  t=1s
+nc n=2 seed=repoCEcontr  start=0.96989 -> worst=0.816835  per=[0.8168 0.8168]  Rn_over_mu=2.0724  sv=[0.8871 0.4616 0.    ]  t=2s
+nc n=2 seed=rand         start=1.56353 -> worst=0.816820  per=[0.8168 0.8168]  Rn_over_mu=2.0724  sv=[0.887  0.4618 0.    ]  t=2s
+BEST nc n=2: 0.816820 from rand

@@ -1,0 +1,18 @@
+worst_nc_n2_s2.npy: R/mu_n=2.0724 sv=[0.887  0.4618] min-local-eig(ran)=[0. 0.]
+   SCI(V3) ratio=1.023466  per-site m/mu=[2.0249 2.0249]
+   V4a kappa=1.0464
+   V4c GSCI ratio=2.0724  gsci/mu per site=[1. 1.]
+   V4b D_n/|C|^2=0.08529  min contr D/|X|^2=0.00000  DSCI ratio=3497612140.7340
+   V2a EGS=0.8656  V2b NC=0.8168
+worst_egs_n2_s2.npy: R/mu_n=1.6667 sv=[0.7071 0.7071] min-local-eig(ran)=[0. 0.]
+   SCI(V3) ratio=1.666667  per-site m/mu=[1. 1.]
+   V4a kappa=8028665516.8249
+   V4c GSCI ratio=1.6667  gsci/mu per site=[1. 1.]
+   V4b D_n/|C|^2=0.08000  min contr D/|X|^2=0.00000  DSCI ratio=14174645858.1738
+   V2a EGS=0.5556  V2b NC=0.8333
+worst_sci_n2_s1.npy: R/mu_n=1.0086 sv=[0.7154 0.6987] min-local-eig(ran)=[0.0004 0.0001]
+   SCI(V3) ratio=1.008010  per-site m/mu=[2.8502 1.0005]
+   V4a kappa=15.6671
+   V4c GSCI ratio=1.0086  gsci/mu per site=[1. 1.]
+   V4b D_n/|C|^2=0.00096  min contr D/|X|^2=0.00000  DSCI ratio=150519543.7768
+   V2a EGS=1.0033  V2b NC=1.0013

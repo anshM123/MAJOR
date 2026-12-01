@@ -1,0 +1,13 @@
+egs n=3 seed=Mn+0.02      start=1.00421 -> worst=1.000000  per=[0.3335 1.     1.    ]  Rn_over_mu=1.0006  sv=[0.7114 0.7028 0.    ]  t=1s
+egs n=3 seed=Mn+0.10      start=1.10008 -> worst=1.000000  per=[0.3379 1.     1.    ]  Rn_over_mu=1.0138  sv=[0.7252 0.6885 0.    ]  t=1s
+egs n=3 seed=Mn+0.30      start=1.34669 -> worst=0.703704  per=[0.7037 0.7037 0.7037]  Rn_over_mu=2.1111  sv=[0.7071 0.7071 0.    ]  t=2s
+egs n=3 seed=tilt0.4      start=1.12346 -> worst=1.000000  per=[0.3424 1.     1.    ]  Rn_over_mu=1.0273  sv=[0.731  0.6824 0.    ]  t=2s
+egs n=3 seed=tilt1.0      start=1.47115 -> worst=0.703704  per=[0.7037 0.7037 0.7037]  Rn_over_mu=2.1111  sv=[0.7071 0.7071 0.    ]  t=2s
+egs n=3 seed=spinflip     start=0.80287 -> worst=0.703704  per=[0.7037 0.7037 0.7037]  Rn_over_mu=2.1111  sv=[0.7071 0.7071 0.    ]  t=3s
+egs n=3 seed=rand         start=1.43253 -> worst=0.703704  per=[0.7037 0.7037 0.7037]  Rn_over_mu=2.1111  sv=[0.7071 0.7071 0.    ]  t=3s
+egs n=3 seed=rand         start=1.47877 -> worst=0.703706  per=[0.7037 0.7037 0.7037]  Rn_over_mu=2.1111  sv=[0.7071 0.7071 0.    ]  t=3s
+egs n=3 seed=repoCE       start=0.97309 -> worst=0.703918  per=[0.7039 0.7038 0.7038]  Rn_over_mu=2.1121  sv=[0.7077 0.7065 0.    ]  t=4s
+egs n=3 seed=zc0          start=1.42795 -> worst=0.703704  per=[0.7037 0.7037 0.7037]  Rn_over_mu=2.1111  sv=[0.7071 0.7071 0.    ]  t=5s
+egs n=3 seed=zc1          start=1.02525 -> worst=0.703704  per=[0.7037 0.7037 0.7037]  Rn_over_mu=2.1111  sv=[0.7071 0.7071 0.    ]  t=5s
+egs n=3 seed=rand         start=1.45555 -> worst=0.703704  per=[0.7037 0.7037 0.7037]  Rn_over_mu=2.1111  sv=[0.7071 0.7071 0.    ]  t=5s
+BEST egs n=3: 0.703704 from zc0

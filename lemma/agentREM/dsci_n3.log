@@ -1,0 +1,9 @@
+dsci n=3 seed=Mn+0.02      start=7.27333 -> worst=7.107905  lhs=0.10827 min=0.02539 (min/mu_{n-1}=0.2116) t=18s
+dsci n=3 seed=Mn+0.10      start=6.88283 -> worst=6.264264  lhs=0.15129 min=0.04025 (min/mu_{n-1}=0.3354) t=34s
+dsci n=3 seed=Mn+0.30      start=5.76355 -> worst=4.562689  lhs=0.19044 min=0.06956 (min/mu_{n-1}=0.5797) t=49s
+dsci n=3 seed=tilt0.4      start=18.83410 -> worst=6.143600  lhs=0.16954 min=0.04599 (min/mu_{n-1}=0.3833) t=65s
+dsci n=3 seed=tilt1.0      start=45.06347 -> worst=6.842064  lhs=0.13581 min=0.03308 (min/mu_{n-1}=0.2757) t=81s
+dsci n=3 seed=spinflip     start=2.51395 -> worst=2.513946  lhs=0.12067 min=0.08000 (min/mu_{n-1}=0.6667) t=98s
+dsci n=3 seed=rand         start=2.62822 -> worst=2.628218  lhs=0.56044 min=0.35540 (min/mu_{n-1}=2.9617) t=114s
+dsci n=3 seed=rand         start=3.00952 -> worst=3.009522  lhs=0.55111 min=0.30520 (min/mu_{n-1}=2.5434) t=129s
+BEST dsci n=3: 2.513946 from spinflip

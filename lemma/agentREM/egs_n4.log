@@ -1,0 +1,11 @@
+egs n=4 seed=CEpad1       start=1.00035 -> worst=1.000000  per=[0.9572 0.9404 0.9729 1.    ]  Rn_over_mu=2.63  sv=[0.9804 0.1969 0.    ]  t=1s
+egs n=4 seed=CEpad0       start=1.00000 -> worst=1.000000  per=[0.957  0.9396 0.9731 1.    ]  Rn_over_mu=2.6277  sv=[0.9805 0.1966 0.    ]  t=1s
+egs n=4 seed=Mn+0.02      start=1.00666 -> worst=1.000000  per=[0.3334 1.     1.     1.    ]  Rn_over_mu=1.0002  sv=[0.7092 0.705  0.    ]  t=2s
+egs n=4 seed=Mn+0.10      start=1.11933 -> worst=1.000000  per=[0.3357 1.     1.     1.    ]  Rn_over_mu=1.0072  sv=[0.7222 0.6917 0.    ]  t=2s
+egs n=4 seed=Mn+0.30      start=1.38105 -> worst=0.802469  per=[0.8025 0.8025 0.8025 0.8025]  Rn_over_mu=2.4074  sv=[0.7071 0.7071 0.    ]  t=3s
+egs n=4 seed=tilt0.4      start=1.13265 -> worst=1.000000  per=[0.3344 1.     1.     1.    ]  Rn_over_mu=1.0032  sv=[0.7241 0.6896 0.    ]  t=3s
+egs n=4 seed=tilt1.0      start=1.47254 -> worst=1.000000  per=[0.3974 1.     1.     1.    ]  Rn_over_mu=1.1923  sv=[0.7822 0.623  0.    ]  t=4s
+egs n=4 seed=spinflip     start=0.89746 -> worst=0.802470  per=[0.8025 0.8025 0.8025 0.8025]  Rn_over_mu=2.4074  sv=[0.7071 0.7071 0.    ]  t=6s
+egs n=4 seed=rand         start=1.44569 -> worst=0.802469  per=[0.8025 0.8025 0.8025 0.8025]  Rn_over_mu=2.4074  sv=[0.7071 0.7071 0.    ]  t=7s
+egs n=4 seed=rand         start=1.45311 -> worst=0.802469  per=[0.8025 0.8025 0.8025 0.8025]  Rn_over_mu=2.4074  sv=[0.7071 0.7071 0.    ]  t=8s
+BEST egs n=4: 0.802469 from rand

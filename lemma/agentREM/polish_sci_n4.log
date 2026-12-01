@@ -1,0 +1,12 @@
+sci n=4 seed=file:worst_sci_n4_s6.npy start=0.98576 -> pool-best=0.968952 true=0.968954  R/mu=2.4627 m/mu=2.5416 t=13s
+sci n=4 seed=CEpad1     start=1.00786 -> pool-best=1.000319 true=1.000319  R/mu=2.6073 m/mu=2.6065 t=26s
+sci n=4 seed=CEpad0     start=1.00000 -> pool-best=1.000000 true=1.000000  R/mu=2.6349 m/mu=2.6349 t=38s
+sci n=4 seed=spinflip   start=1.65043 -> pool-best=1.226162 true=1.237305  R/mu=5.3560 m/mu=4.3288 t=54s
+sci n=4 seed=zc0        start=1.56564 -> pool-best=1.001239 true=1.003317  R/mu=2.9723 m/mu=2.9625 t=68s
+sci n=4 seed=zc1        start=2.78851 -> pool-best=1.017760 true=1.018122  R/mu=2.9779 m/mu=2.9249 t=127s
+sci n=4 seed=rand       start=1.66721 -> pool-best=1.461696 true=1.465160  R/mu=12.0910 m/mu=8.2524 t=142s
+sci n=4 seed=rand       start=1.64001 -> pool-best=1.463652 true=1.467658  R/mu=12.1293 m/mu=8.2644 t=156s
+sci n=4 seed=rand       start=1.67507 -> pool-best=1.467011 true=1.467325  R/mu=12.0246 m/mu=8.1949 t=171s
+sci n=4 seed=Mn+0.10    start=1.34117 -> pool-best=1.000000 true=1.000000  R/mu=1.0000 m/mu=1.0000 t=184s
+sci n=4 seed=tilt1.0    start=1.53375 -> pool-best=1.000000 true=1.000000  R/mu=1.0000 m/mu=1.0000 t=197s
+BEST sci n=4: 0.968954 from file:worst_sci_n4_s6.npy

@@ -1,0 +1,11 @@
+gsci n=3 seed=Mn+0.02      start=1.01068 -> worst=1.010681  lhs=0.07281 min=0.12007 (min/mu_{n-1}=1.0006) t=35s
+gsci n=3 seed=Mn+0.10      start=1.38380 -> worst=1.383802  lhs=0.10147 min=0.12222 (min/mu_{n-1}=1.0185) t=66s
+gsci n=3 seed=Mn+0.30      start=3.11628 -> worst=2.746857  lhs=0.27953 min=0.16960 (min/mu_{n-1}=1.4134) t=100s
+gsci n=3 seed=tilt0.4      start=1.17609 -> worst=1.176094  lhs=0.08503 min=0.12049 (min/mu_{n-1}=1.0041) t=127s
+gsci n=3 seed=tilt1.0      start=1.53264 -> worst=1.532641  lhs=0.11055 min=0.12022 (min/mu_{n-1}=1.0019) t=159s
+gsci n=3 seed=spinflip     start=2.76601 -> worst=2.766013  lhs=0.19915 min=0.12000 (min/mu_{n-1}=1.0000) t=188s
+gsci n=3 seed=rand         start=5.36621 -> worst=2.338799  lhs=0.19014 min=0.13549 (min/mu_{n-1}=1.1291) t=215s
+gsci n=3 seed=rand         start=5.15096 -> worst=2.441098  lhs=0.24304 min=0.16593 (min/mu_{n-1}=1.3828) t=273s
+gsci n=3 seed=repoCE       start=2.34393 -> worst=2.191482  lhs=0.26165 min=0.19899 (min/mu_{n-1}=1.6583) t=312s
+gsci n=3 seed=zc0          start=2.72749 -> worst=1.312676  lhs=0.15752 min=0.20000 (min/mu_{n-1}=1.6667) t=354s
+BEST gsci n=3: 1.010681 from Mn+0.02

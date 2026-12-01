@@ -1,0 +1,9 @@
+sci n=4 seed=CEpad1       start=1.00579 -> worst=1.005788  Rn_over_mu=2.631  m_over_mu=2.6159  per=[2.6628 2.6601 2.6338 2.6159]  sv=[0.9805 0.1966 0.    ]  t=13s
+sci n=4 seed=CEpad0       start=1.00000 -> worst=1.000000  Rn_over_mu=2.6145  m_over_mu=2.6145  per=[2.6334 2.6529 2.6163 2.6145]  sv=[0.9809 0.1946 0.    ]  t=23s
+sci n=4 seed=Mn+0.02      start=1.01497 -> worst=1.000701  Rn_over_mu=1.0014  m_over_mu=1.0007  per=[2.9851 1.0007 1.0008 1.0007]  sv=[0.7102 0.704  0.    ]  t=32s
+sci n=4 seed=Mn+0.10      start=1.36866 -> worst=1.003706  Rn_over_mu=1.0047  m_over_mu=1.0009  per=[2.9616 1.0012 1.0018 1.0009]  sv=[0.7106 0.7036 0.    ]  t=43s
+sci n=4 seed=Mn+0.30      start=2.58280 -> worst=0.985763  Rn_over_mu=2.6027  m_over_mu=2.6403  per=[2.6533 2.6403 2.6476 2.6514]  sv=[0.9894 0.1452 0.    ]  t=51s
+sci n=4 seed=tilt0.4      start=1.18435 -> worst=1.003321  Rn_over_mu=1.0037  m_over_mu=1.0004  per=[2.9703 1.0009 1.0005 1.0004]  sv=[0.713  0.7012 0.    ]  t=62s
+sci n=4 seed=tilt1.0      start=1.54611 -> worst=1.000865  Rn_over_mu=1.0011  m_over_mu=1.0002  per=[3.0008 1.0002 1.0003 1.0004]  sv=[0.7092 0.705  0.    ]  t=71s
+sci n=4 seed=spinflip     start=1.67782 -> worst=1.286658  Rn_over_mu=6.1825  m_over_mu=4.8051  per=[4.8051 4.8078 4.8098 4.8099]  sv=[0.8982 0.4395 0.    ]  t=92s
+BEST sci n=4: 0.985763 from Mn+0.30

@@ -1,0 +1,6 @@
+P_sci_n4_best.npy: R/mu_n=2.4535 sv=[0.983  0.1838] min-local-eig(ran)=[0.0001 0.0001 0.0001 0.0001]
+   SCI(V3) ratio=0.966677  per-site m/mu=[2.539  2.5382 2.539  2.5381]
+   V4a kappa=0.9450
+   V4c GSCI ratio=1.7133  gsci/mu per site=[1.5987 1.4321 1.5462 1.4508]
+   V4b D_n/|C|^2=0.00761  min contr D/|X|^2=0.00615  DSCI ratio=2.0629
+   V2a EGS=0.9538  V2b NC=0.9516

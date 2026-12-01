@@ -1,0 +1,3 @@
+sci n=3 seed=repoCE     start=0.99777 -> pool-best=0.953071 true=0.954013  R/mu=2.4238 m/mu=2.5407 t=31s
+sci n=3 seed=zc1        start=1.38212 -> pool-best=0.945169 true=0.946347  R/mu=2.3508 m/mu=2.4841 t=60s
+BEST sci n=3: 0.946347 from zc1
