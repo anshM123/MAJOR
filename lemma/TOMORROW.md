@@ -196,3 +196,8 @@ Throughout, ran C (or co-ran C) ⊆ H₁, the one-excitation span over a product
   - PROVED no-go for any monotone distance profile, even n-dependent (GHZ chain y₅ = 1777/2187 < 1).
   - Cause: phase (GHZ₂⁺ vs GHZ₂⁻ have the same d, but R/μ = 13/3 vs 5/3).
 - **agentSTI2 (running):** the strongest (d, β)-envelope induction, with β = trace-term size.
+- **agentSTI2:** the (d, β)-envelope induction passes at n = 3 (GHZ₃⁺ LB/μ = 1.81), but is PROVABLY dead via the product chain Π_n = |0ⁿ⟩⟨0ⁿ|.
+  - Every contraction is a multiple of Π_{n−1}, so the shortfall amplifies by 10/9 per level. With the n = 2 witness, death comes by n ≤ 12, 10 or 7.
+  - Adding (all b_i, τ) only moves the problem up a level.
+  - **Conclusion:** no finite-parameter descent via identity 12 (CONJECTURE, strongly supported).
+- **Launched:** agentTUBE2 (close the uniform tube via the cubic term) and agentSCOUT (new global mechanism in the block-positivity form Z_μ = [(I − sF)^{⊗n} − μ] ⊗ F_L).
