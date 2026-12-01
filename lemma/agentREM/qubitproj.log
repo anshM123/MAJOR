@@ -1,0 +1,4 @@
+P_sci_n3_zc1_s21.npy joint local spectra (min/max): [np.float64(0.000106), np.float64(0.000171), np.float64(0.000159)] leak 3.12e-04 qubit-projected: R/mu 2.347877057954064 SCI ratio 0.943729218099781
+   herm defect 1.5286200930367293  eig [0.+0.j 0.+0.j]
+P_sci_n4_best.npy joint local spectra (min/max): [np.float64(0.000111), np.float64(9.9e-05), np.float64(8.6e-05), np.float64(9.2e-05)] leak 2.66e-04 qubit-projected: R/mu 2.450266078673989 SCI ratio 0.9655801724522117
+   herm defect 0.4607570970706677  eig [0.1719-0.0405j 0.9571-0.2239j]

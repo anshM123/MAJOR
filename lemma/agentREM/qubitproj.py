@@ -14,3 +14,4 @@ for n,f in [(3,'P_sci_n3_zc1_s21.npy'),(4,'P_sci_n4_best.npy')]:
     print(f, 'joint local spectra (min/max):',[round(u[0][0],6) for u in Us],'leak',f'{leak:.2e}','qubit-projected: R/mu',R(Cq,n).item()/mu(n),'SCI ratio',R(Cq,n).item()/(0.6*m))
     # rotate to qubit basis and check: is it Hermitian / normal?
     print('   herm defect',(Cq-Cq.conj().T).abs().pow(2).sum().sqrt().item(), ' eig', np.round(np.sort_complex(np.linalg.eigvals(Cq.numpy()))[-2:],4))
+    np.save(f.replace('.npy','_qubitproj.npy'), Cq.numpy())
