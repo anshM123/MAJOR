@@ -266,3 +266,10 @@
   - Two-site version holds; one-site fails.
 - **Key reduction:** FO♯ in the u = v, no-phase case ⟺ the **4-qubit monogamy inequality Σ_{j∈{A,B,C}} ‖T_{jL}‖² ≤ 3** for pure states (T_{jL} = 2-qubit correlation matrix with the logical qubit L). Numerically max = 3. Possibly KNOWN in the literature (correlation-complementarity / Bell-monogamy).
 - **Recommended:** skip Bernstein (it needs G₃). Prove G₁/FO♯ multi-site (via monogamy), then attack CGSL₃(2/3) directly.
+- **Literature (Haiku):** the star inequality is NOT published. Markiewicz–Laskowski–Paterek–Żukowski (PRA 87, 034301) prove the TRIANGLE version via anticommuting families.
+- **PROVED HERE (Claude, agentCGSL/star.py): star monogamy Σ_{j∈{A,B,C}} ‖T_{jL}‖² ≤ 3 for EVERY 4-qubit state (pure or mixed).**
+  - Proof: the 27 observables σ_a^L σ_b^j split into 3 families F_k = {σ_a^L σ_b^{site(a+k mod 3)} : b = x,y,z}, a Latin square.
+  - In each family the 9 operators pairwise anticommute: same a means a different Pauli on the same site; different a means anticommuting on L and acting on different sites.
+  - So (Σc_iO_i)² = ‖c‖²I, giving Σ⟨O_i⟩² ≤ 1 per family. Sum the three families.
+  - It generalises to Σ_{j=1}^m ‖T_{jL}‖² ≤ m for m ≥ 3 (Latin rectangle).
+  - This proves the u = v, no-phase case of FO♯ (G₁ at n = 3), via the agentAH3 equivalence.
