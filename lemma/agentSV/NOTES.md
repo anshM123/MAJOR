@@ -158,3 +158,13 @@
 - **STATUS OF THE ROUTE:**
   - Base case AH₂ (d = 3): PROVED.
   - Inductive step: orthogonal-site (Theorem B) and common-line (Theorem A, needs AMAH) are PROVED. The overlap site is OPEN (agentOVL running). AMAH_m for m ≥ 2 is conjectural.
+
+## OVL agent: overlap site (agentOVL/RESULTS.md, PROOF.md)
+- **PROVED, Theorem OVL:** product-at-c anchors u₀ = a⊗α, v₀ = b⊗β with γ = |⟨a,b⟩| and γ² ≤ 1 − t (γ ≤ 1/√3 at t = 2/3). Given AMAH_{n−1} (2-kind families) and H_{n−1}, this gives AMAH_n for all u₁, v₁.
+  - Tools: an exact sector formula via the SVD of |b⟩⟨a| − γI, an A-level Plücker identity, and a HYBRID ENERGY LEMMA (sharp; fails at γ = 0.6).
+- **NUMERICAL:** for 1/√3 < γ < 1, AH is never violated. The proof chain closes up to γ ≈ 0.9; combined with the joint chain it closes every tested case up to γ = 0.99. No proof.
+- **Correction:** O5 was largely a weighting artefact in agentLIFT/t_prodc.py (√(ω_kω_l) instead of ω_kω_l).
+- **Refuted:** AMAH with an ℓ¹ D-part (−41%).
+- **IMPORTANT GAP, case (E):** the anchor has Schmidt rank ≥ 2 at c with non-orthogonal supports (φ⁺ vs |00⟩, φ⁺ vs φ⁺, GHZ vs |0…0⟩). Local unitaries and Schmidt reduction cannot reduce it to the three proved cases. **Generic anchors are case (E) at EVERY site, so this is the generic core, not an edge case.**
+  - The exact sector formula for one-sided (E) is derived. Conjectured route: an OVL chain with an inert-ancilla "matrix-anchor" AMAH.
+- (The note in OVL RESULTS that "AH₂ remains open" predates the audit: AH₂ at d = 3 is now PROVED.)

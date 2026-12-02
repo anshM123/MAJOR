@@ -9,3 +9,8 @@ TABLE n 3 g 0.7 th None AH 4.97e-11 | chain 0.00e+00 | joint 7.07e-16 | min 5.68
 TABLE n 3 g 0.9 th None AH 1.15e-11 | chain 8.02e-15 | joint -1.18e-03 | min 9.86e-15
 TABLE n 3 g 0.99 th None AH -1.17e-08 | chain -2.93e-02 | joint -1.05e-03 | min 4.03e-15
 TABLE n 3 g 0.1 th 0.5 AH 2.99e-02 | chain 1.34e-02 | joint 1.34e-02 | min 1.34e-02
+TABLE n 3 g 0.3 th 0.5 AH -9.36e-09 | chain 1.24e-02 | joint 1.24e-02 | min 1.24e-02
+TABLE n 3 g 0.5 th 0.5 AH -9.01e-09 | chain 1.04e-02 | joint 1.06e-02 | min 1.06e-02
+TABLE n 3 g 0.7 th 0.5 AH -1.20e-08 | chain 7.56e-03 | joint 7.96e-03 | min 7.96e-03
+TABLE n 3 g 0.9 th 0.5 AH 9.26e-03 | chain 3.24e-03 | joint 3.63e-03 | min 3.63e-03
+TABLE n 3 g 0.99 th 0.5 AH 1.16e-03 | chain 3.78e-04 | joint 4.38e-04 | min 4.38e-04
