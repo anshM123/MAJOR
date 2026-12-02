@@ -1,1 +1,2 @@
 E n=4 start 0 slack=0.040999  Q=0.7098 minQij=1.0043 flow=0.2648
+E n=4 start 1 slack=0.142485  Q=0.7588 minQij=0.8993 flow=0.5283
