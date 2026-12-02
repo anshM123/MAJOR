@@ -1,0 +1,7 @@
+ start 0: 1.110e-13
+ start 1: 8.557e-09
+ start 2: 4.412e-09
+ start 3: 3.995e-11
+ start 4: 9.481e-09
+ start 5: 5.387e-10
+n=3 d=3: min (4det rhoL - sum C^2)/Tr^2 = 1.110e-13

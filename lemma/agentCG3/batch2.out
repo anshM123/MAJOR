@@ -1,0 +1,5 @@
+n=3 d=3 t=2/3: min sum w g = -1.9999999835   (claim >= -2; slack 1.646e-08)
+n=4 d=2 t=2/3: min sum w g = -1.9999999801   (claim >= -2; slack 1.986e-08)
+n=3 d=2 t=2/3: min sum w g = -1.9999999754   (claim >= -2; slack 2.462e-08)
+n=3 d=3 G3: min sum w g = -1.9999999743   (claim >= -2; slack 2.569e-08)
+n=3 d=3 G2: min sum w g = -1.9999999578   (claim >= -2; slack 4.218e-08)

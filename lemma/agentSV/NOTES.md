@@ -273,3 +273,14 @@
   - So (Σc_iO_i)² = ‖c‖²I, giving Σ⟨O_i⟩² ≤ 1 per family. Sum the three families.
   - It generalises to Σ_{j=1}^m ‖T_{jL}‖² ≤ m for m ≥ 3 (Latin rectangle).
   - This proves the u = v, no-phase case of FO♯ (G₁ at n = 3), via the agentAH3 equivalence.
+
+## CG3 agent (agentCG3/RESULTS.md, PROOF.md): CGSL₃ NOT proved, but major structure
+- **PROVED: G₁ at d = 2 for EVERY n (any frames):** Σ_j g(P_j) ≥ −½√(ΣC(ρ_jL)²)√(ΣC(σ_jL)²) ≥ −2D_UD_V.
+  - Per-sector: g(P_j) ≥ −½C(ρ_jL)C(σ_jL), with the exact Wootters roof.
+  - Monogamy: Osborne–Verstraete CKW (PRL 96, 220503), Σ_jC(ρ_jL)² ≤ 4 det ρ_L = 4D².
+  - **So the first-order part of CGSL IS entanglement monogamy of the logical qubit.**
+- **PROVED: at d = 2, n = 3, CGSL₃(t) ∀t ⟺ G₁ and G₃.** The top sector has rank one, so g ≤ 0 and F is concave in t. Qubit CGSL₃ = G₃ exactly.
+- **PROVED reformulation:** g(P_S) = 2^{|S|}(‖τ_S‖₁ − 2‖τ_S‖_op), with τ_S complex symmetric. The chain S → S∪j is a compression, so singular values interlace. CGSL is a multi-site entanglement-swapping inequality.
+- **CONJECTURE (d = 3), "compressed CKW":** Σ_jΣ_{planes π}C(ρ^π_jL)² ≤ 4det ρ_L. Exact at n = 1; numerically max 0.99998 (n = 2) and 0.99999997 (n = 3). It would give G₁ at d = 3 for all n.
+- **NUMERICAL:** all G_k and t ∈ {0.5, 2/3, 0.8} are tight with no violation (n = 3 for d = 2, 3; n = 4 for d = 2).
+- **REFUTED:** submodularity (c ≤ −2.83); negative-only sector bounds plus monogamy for G₂/G₃ (F1: −4 vs −1); pair uniform monogamy (numerically); CKW with a 4-tangle term (ratio 2). **G₂/G₃ need the positive ‖τ‖₁ parts.**
