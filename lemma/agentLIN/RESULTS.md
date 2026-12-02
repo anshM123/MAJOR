@@ -66,7 +66,7 @@ These were checked at agentG3Q's exact tight points, where the forced certificat
 | n = 3: shape of the near-minimisers (t16.out) | **complement-paired**, f-weighted sector values S ↔ S^c nearly cancel, e.g. (7.888 \| 2.318, 2.053, 2.888 \| −2.888, −2.056, −2.320 \| −7.883). This is the GHZ/F2 pattern of agentG3Q |
 | n = 3, local test at diagonal tight points (t10.py) | min directional quotient > 0 (5·10⁻⁴ … 2·10⁻³) |
 | diagonal sub-family, CCP/LP (t06.py) | n = 2, 3, 4, 5 real and n = 2, 3, 4 complex: min ≥ 0 (n = 5: 4·10⁻¹³; n = 4 complex: 2.6·10⁻⁴), with tight points found |
-| diagonal sub-family, phase-independent LP certificate (diagcert.py) | n = 2 all 25 classes ≤ 1 (exact, Thm 7); n = 3, 301 sampled configurations: worst value 1.000 (only at the all-zero configuration) |
+| diagonal sub-family, phase-independent LP certificate (diagcert.py) | n = 2 all 25 classes ≤ 1 (exact, Thm 7); n = 3, 301 sampled configurations: worst value 1.000 (only at the all-zero configuration). n = 4: the all-zero configuration gives exactly 1; the sampled run was stopped because it was too slow on the shared machine (diagcert_n4.out) |
 | mixed statement N(T) ≥ 2‖T‖ + 2(3ⁿ−1)\|T_{0ⁿ}\| (x_∅ free, all other x_S = s^{⊗n}), t18.py | n = 2: min 3·10⁻⁸; n = 3: min 2.8·10⁻⁶. **CONJECTURE** for all n. Not proved: the Theorem 6 certificate leaves sector ∅ no room |
 | top-point LP, radial reduction (radial.py) | value exactly 1 for n = 1, …, 16, attained by the closed form above |
 

@@ -334,3 +334,14 @@
 - **NUMERICAL:** (P3*) sup_n[h(n)/(1−p(n)) + V₂(n)] ≥ Σ_c h(e_c) is V-free and implies (⋆). It holds on all tests (min margin +7.8e−5·T). (OV3) holds but is nearly tight near pure states.
 - **REFUTED:** superadditivity of √V (rigorous); the rotated forest bound; embedding into qubits; fixed bases; P3 without V₂; axis-restricted P3*.
 - **Assessment (Claude):** this sub-branch only feeds the qutrit FIRST-ORDER piece G₁. That piece is needed but not sufficient, so it is deprioritised in favour of the core (G₂/G₃ or direct t = 2/3).
+
+## LIN agent (agentLIN/RESULTS.md, PROOF.md): G₃-Lin NOT proved
+- **PROVED:**
+  - Magic-basis form: every sector is a principal submatrix; the n = 2 structure F₂ = f(T) + 2f(P) + 2f(Q) − 4|c|.
+  - ‖Ψ‖₁ ≥ 4‖Ψ‖ on Λ²⊗Λ² (explicit certificate).
+  - The top-point inequality for all n (closed-form certificate h = (−1, ⅓, ⅓, ⅓)^{⊗n}).
+  - Diagonal G₂-Lin (exact rational LP certificates, all 256 point choices).
+- **REFUTED:** operator-norm-only for S ≠ ∅ (4 < 7); a common-Z certificate (−0.46).
+- **NUMERICAL:** G₂-Lin min ~1e−8; G₃-Lin min +1.5e−5; diagonal G_n-Lin holds for n ≤ 5.
+- **Assessment:** certificates are forced to be polar(T_S) across a ~40-dimensional tight family, so no simple closed form is likely. This route is expensive.
+- **CONJECTURE:** the mixed statement N(T) ≥ 2‖T‖ + 2(3ⁿ−1)|T_{0ⁿ}|.
