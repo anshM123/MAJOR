@@ -1,0 +1,6 @@
+nA 2 parts [[[0, 1, 2]]] g 0.5 th None min rel slack 5.875e-15
+nA 2 parts [[[0, 1, 2]]] g 0.5 th 0.5 min rel slack 1.061e-02
+nA 2 parts [[[0, 1, 2]]] g 0.9 th None min rel slack 2.268e-15
+nA 2 parts [[[0, 1, 2]]] g 0.9 th 0.5 min rel slack 3.627e-03
+nA 2 parts [[[0, 1, 2]]] g 0.99 th None min rel slack 1.195e-13
+nA 2 parts [[[0, 1, 2]]] g 0.99 th 0.5 min rel slack 4.381e-04

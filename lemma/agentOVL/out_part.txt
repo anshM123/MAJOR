@@ -1,0 +1,6 @@
+PART nA 1 g 0.9 th None min rel slack 9.027e-10
+PART nA 1 g 0.9 th 0.5 min rel slack 7.341e-03
+PART nA 1 g 0.99 th None min rel slack 1.651e-09
+PART nA 1 g 0.99 th 0.5 min rel slack 9.443e-04
+PART nA 1 g 0.5 th None min rel slack 2.658e-08
+PART nA 1 g 0.5 th 0.5 min rel slack 1.913e-02

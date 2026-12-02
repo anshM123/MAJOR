@@ -1,0 +1,4 @@
+HEL-sep w nA 2 g 0.3 min rel slack 6.875e-16
+HEL-sep w nA 2 g 0.5 min rel slack 3.632e-16
+HEL-sep w nA 2 g 0.57 min rel slack 1.631e-16
+HEL-sep w nA 2 g 0.577 min rel slack 0.000e+00

@@ -1,0 +1,8 @@
+HEL-sep s nA 1 g 0.55 min rel slack 8.809e-12
+HEL-sep s nA 1 g 0.577 min rel slack 2.052e-15
+HEL-sep s nA 1 g 0.6 min rel slack 3.863e-12
+HEL-sep s nA 1 g 0.7 min rel slack 7.702e-12
+HEL-sep s nA 1 g 0.8 min rel slack 1.396e-12
+HEL-sep s nA 1 g 0.85 min rel slack 1.135e-12
+HEL-sep s nA 1 g 0.9 min rel slack 4.544e-09
+HEL-sep s nA 1 g 0.95 min rel slack 1.235e-09

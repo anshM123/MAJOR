@@ -1,0 +1,3 @@
+parts [[[0, 1], [2]]] g 0.3 min rel slack 7.176e-13
+parts [[[0, 1], [2]]] g 0.7 min rel slack 3.637e-10
+parts [[[0, 1], [2]]] g 0.9 min rel slack -1.182e-03

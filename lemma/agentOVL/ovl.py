@@ -85,3 +85,17 @@ def build(x, g, nA, th=None):
 def npar(nA):
     DA = 3**nA
     return 4*DA + 12*DA
+
+def build2(x, g, nA, th=None):
+    """like build but u1,v1 have zero r-letter (2-letter case at c)"""
+    al, be, u0, v0, u1, v1 = build(x, g, nA, None)
+    DA = 3**nA
+    m = torch.ones(3*DA, dtype=torch.float64); m[2*DA:] = 0
+    u1 = u1*m; v1 = v1*m
+    if th is not None:
+        gg = u1 - torch.vdot(u0, u1)*u0; gg = gg/torch.linalg.vector_norm(gg)
+        hh = v1 - torch.vdot(v0, v1)*v0; hh = hh/torch.linalg.vector_norm(hh)
+        u1 = np.cos(th)*u0 + np.sin(th)*gg; v1 = np.cos(th)*v0 + np.sin(th)*hh
+    else:
+        u1 = u1/torch.linalg.vector_norm(u1); v1 = v1/torch.linalg.vector_norm(v1)
+    return al, be, u0, v0, u1, v1

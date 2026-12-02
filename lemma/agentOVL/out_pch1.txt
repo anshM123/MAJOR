@@ -1,0 +1,6 @@
+PCHAIN nA 1 seeded 0 g 0.5 min rel slack 1.509e-09
+PCHAIN nA 1 seeded 0 g 0.6 min rel slack 9.234e-09
+PCHAIN nA 1 seeded 0 g 0.7 min rel slack 5.921e-12
+PCHAIN nA 1 seeded 0 g 0.8 min rel slack 2.631e-11
+PCHAIN nA 1 seeded 0 g 0.9 min rel slack 5.473e-12
+PCHAIN nA 1 seeded 0 g 0.95 min rel slack 1.526e-07

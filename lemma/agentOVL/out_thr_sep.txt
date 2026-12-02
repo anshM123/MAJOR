@@ -1,0 +1,8 @@
+/home/user/MAJOR/lemma/agentOVL/aht.py:71: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  x = torch.tensor(x0, requires_grad=True)
+/home/user/MAJOR/lemma/agentOVL/aht.py:71: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  x = torch.tensor(x0, requires_grad=True)
+THR sep nA 2 seeded 1 g 0.9 min rel slack -5.308e-04
+THR sep nA 2 seeded 1 g 0.93 min rel slack -7.802e-03
+THR sep nA 2 seeded 1 g 0.96 min rel slack -1.741e-02
+THR sep nA 2 seeded 1 g 0.98 min rel slack -2.508e-02

@@ -139,3 +139,10 @@
 - **CONJECTURE P1× (the one missing lemma at d = 2):** ℓ_A(C) ≥ −½‖T_U‖‖T_V‖ + ½|⟨S_U, S_V⟩_det|, and the mirror statement. Min slack ~1e−12; tight at the GSL′ minimisers. It reduces to the proved, concurrence-sharp P1 at X = Y.
 - **General d:** compression gives ℓ_AB ≥ −2Σ_J|det N_J|; P1× would need summing over B-site pairs (untested).
 - **Refuted:** P1♯ (−0.5), CS2, the 3-tangle bound, flipped and aa-sector P1, and Hermitian SOS certificates (none exist even for AH₁, P1, L1).
+
+## P1X agent: base case AH₂ CLAIMED PROVED at d = 2 and d = 3 (agentP1X/PROOF.md)
+- **W2 (stronger than P1×) at d = 2.** Route: GHZ normal form via GL(2)×U(2)×U(2)×GL(2) covariance, Ky Fan/Takagi norm, Cauchy–Schwarz.
+- **d = 3.** A Schmidt decomposition of the AB term into planes, a new TWO-POINT LEMMA (complex symmetric 3×3 G, plane ω, V_± with ‖V₊ᵀGV₊‖ + ‖V₋ᵀGV₋‖ ≤ ‖G‖), single-plane P1× at (2,3), then assembly into GSL′ ⇒ AH₂(1). With AH₂(0) and affinity in t, this gives AH₂(t) for all t ∈ [0,1].
+- **Caveat (from the agent):** the constants in det β = ¼(⟨T,T⟩ + ⟨S,S⟩) are fixed numerically (residual 5e−28) on top of a structure argument. Needs a symbolic proof.
+- **Claude re-ran** verify_chain.py, gsl3_chain.py and twopoint.py: all chain gaps ≥ 0 (min ~1e−15, roundoff level).
+- **These are the agent's own checks.** An INDEPENDENT hostile audit is launched (agentAUDIT).

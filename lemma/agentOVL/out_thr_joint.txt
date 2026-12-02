@@ -1,0 +1,5 @@
+THR joint nA 1 seeded 0 g 0.6 min rel slack 3.237e-12
+THR joint nA 1 seeded 0 g 0.7 min rel slack 1.047e-11
+THR joint nA 1 seeded 0 g 0.75 min rel slack 2.708e-09
+THR joint nA 1 seeded 0 g 0.8 min rel slack -1.193e-04
+THR joint nA 1 seeded 0 g 0.85 min rel slack -5.326e-04

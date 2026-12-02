@@ -1,1 +1,3 @@
 AMAH-K coh 1 nA 1 g 0.9 th None min rel slack -1.182e-03
+AMAH-K coh 1 nA 1 g 0.99 th None min rel slack -4.315e-04
+AMAH-K coh 1 nA 1 g 0.7 th None min rel slack 6.113e-09

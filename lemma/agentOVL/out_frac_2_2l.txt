@@ -1,0 +1,6 @@
+FRAC two 1 nA 2 g 0.5 th None lams [0, 0.25, 0.5, 0.75, 1.0] min rel slack 2.371e-15
+FRAC two 1 nA 2 g 0.5 th 0.5 lams [0, 0.25, 0.5, 0.75, 1.0] min rel slack 1.061e-02
+FRAC two 1 nA 2 g 0.9 th None lams [0, 0.25, 0.5, 0.75, 1.0] min rel slack 4.464e-15
+FRAC two 1 nA 2 g 0.9 th 0.5 lams [0, 0.25, 0.5, 0.75, 1.0] min rel slack 3.627e-03
+FRAC two 1 nA 2 g 0.99 th None lams [0, 0.25, 0.5, 0.75, 1.0] min rel slack 6.656e-13
+FRAC two 1 nA 2 g 0.99 th 0.5 lams [0, 0.25, 0.5, 0.75, 1.0] min rel slack 4.381e-04
