@@ -58,3 +58,17 @@
   - PROVED: AH holds for all n when e₀ = 0 or e₁ = 0, with arbitrary entanglement in the other pair (exact sector identity z_S = ᾱγ(−t)^{|S|}⟨v_{1,S}, u_{1,S}⟩).
 - **Open:** H_{n−1} ⇒ TC_n across entangled cuts. The exact remaining target is inequality (8), which keeps the slice slack L_B.
 - **Check here (ah.py, nonorthogonal unit vectors, 25 L-BFGS starts):** at n = 2, H min slack 1.4e−9 and AH min slack 1.8e−9. Both tight; no violation. n = 3 running.
+
+## Round 3 of the AH chat (2 Dec)
+- **PROVED: AH on common code subspaces with no recombination (NR).** For four arbitrary vectors in span{|a⟩ : a ∈ 𝒞}:
+  Σ|z_S| ≤ √(e₀e₁) + Σ_{a<b} t^{d(a,b)}|Δ_U(a,b)||Δ_V(a,b)| ≤ t^{d_min}·D_U·D_V + √(e₀e₁).
+  - Mechanism: under NR each compressed sector is a sum of blocks Q_ab (proper subsets) and rank-one Q^ε_ab (terminal S = D_ab). The 2×2 determinant identity gives exactly one correction per pair; then one global Cauchy–Schwarz.
+  - Example: the cyclic code w_i = 1 at i, 2 at i+1. It is locally full, product-free and entangled across cuts, with d_min = 3, giving q ≥ (19/9)μ_n‖C‖² for ranges in that code.
+- **The obstruction is recombination:** partial swaps map a pair {a,b} to a different pair {c,d} inside the support.
+- **Refuted intermediate lemmas (AH itself holds on both examples):**
+  - (4.1) per-swap-orbit budgets: u = |00⟩, |01⟩; v = |10⟩, |11⟩. The crossed orbit has no diagonal mass of its own.
+  - (4.2) atomwise signed-feature bound: tilted product spectator; candidate slack −t²sin²θ.
+  - Separate determinant per feature overcounts (Bell frame: 2t + t² vs t).
+- **Numerical:** full qutrit adversarial searches at n = 2, 3, 4 with fixed nonzero overlap angles: min AH slack ~1e−14 (tight, no violation). Corrected n = 5 projector: AH slack exactly 740/729.
+- **Remaining:** inequality (11), the coupled one-site-cut step with recombination.
+- **Structural hint (Claude):** the two-copy space splits into blocks labelled by per-site unordered letter pairs {x_j, y_j}. A block with k differing sites is (C²)^{⊗k}, on which F_j acts as σ_x on qubit j, so L_S|_block = Π_{j∈S}(I − X_j). Recombination = mixing within a block. NR codes are those whose blocks meet the support in a single pair.
