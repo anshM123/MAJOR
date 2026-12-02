@@ -468,3 +468,14 @@
 - PROVED: SLT Thm 1 + Lemma R + Cor 2 (with TWB Thms A, B, C; LP over laws: margin 0 for t ≤ 1/√2, negative at 0.72); OVR Prop 0, Lemma 1, Thm 1, Cor 2; S1 Thm 2, Thm 4, Cor 2.1; SHD pattern identity, thinning, Theorem P, Theorem Sp; POL Thm 1 and Thm 2 (MID).
 - Fixable presentation gap: POL Thm 1(b) extension to rank-deficient frames — use continuity of Wootters g(P_j) and of 2F − 4Trρρ̃ in the frame + density of full-rank frames. The (D1)/O = I attainment statements still rest on the FOS/RS route (not re-audited).
 - Scope notes: SLT Cor 2 two-site cores only d ≤ 3 (as stated); OVR ⊇ SHD Thm P via the chain, not literally; SHD Φ_c ⟺ SV_n only at t = 2/3.
+
+## O1 agent (agentO1/PROOF.md): (O1) NOT proved in general; pairing transfer via wedge Ptolemy + tensor stability (checks re-run by Claude: chk_prod, chk_tensor, chk_s4 reproduce exactly; Lemma W, Prop 1, Thm T read line by line)
+- Notation: β = max(2t−1,0), B′_t = Σ_Eβ^{|E|}√(π^U_Eπ^V_E) ≤ B_t; (P1): |Z| ≤ B′_t + √(e₀₀e₁₁) (energy coefficient 1) ⇒ (O1).
+- **Lemma W (PROVED):** |⟨a|b⟩⟨f|c⟩ − ⟨a|c⟩⟨f|b⟩| ≤ ‖a∧b‖‖c∧f‖ + ‖a∧c‖‖b∧f‖ (split v = ⟨a|b⟩c − ⟨a|c⟩b into parts ⊥ c and ⊥ b). One-site pairing transfer to COMPLEMENTARY energies.
+- **Prop 1:** every m = 1 quadruple satisfies (P1). **Theorem T:** (P1)⊗(P1) ⊆ (P1), (O1)⊗(P1) ⊆ (O1) across product cuts (weight lemma w_{k₁}β^{k₂} ≤ w_{k₁+k₂}; ε₁+ε₂+ε₁ε₂ ≤ √(e₀₀e₁₁)).
+- **Theorem P:** all-product quadruples satisfy (P1) ⇒ AH_tw on those orthogonal-site frames (new: not anchored/product-cut/one-sided). **Prop A:** anchored quadruples satisfy (P1) (tight on anchored GHZ).
+- **Cor T:** class 𝒫 = tensor closure of one-site + anchored quadruples satisfies (P1); (O1) holds for Q₁⊗Q₂ with Q₂ ∈ 𝒫 and Q₁ half-spectator / anchored / 𝒫.
+- **Prop S:** |⟨φ₀|φ₁⟩⟨χ₀|χ₁⟩| ≤ √(π^U_∅π^V_∅) + √(e₀₀e₁₁)/(2t) via entangled superposition aA₀ + bA₁ and Â ⪰ 2t(1 − Π_∅).
+- **REFUTED:** AQ1/AQh split (gap t − ½ at m = 1); (P1) in general (Bell⁴, gap 2/9); (O1)⊗(O1) by the same argument.
+- **CONJECTURES (numerical):** (Pk) |Z| ≤ B′_t + √(e₀₀e₁₁)/t; **TPA**: (P1) whenever φ₀ and χ₀ are products (m ≤ 4 d = 2, m = 2 d = 3).
+- **Gap:** (O1) on 𝒫-irreducible, non-half-spectator quadruples. SLT/κ handles entanglement but one pairing; Ptolemy transfers pairing but site by site with coefficient 1. Real-qubit multi-site Plücker works; complex breaks (antilinearity).
