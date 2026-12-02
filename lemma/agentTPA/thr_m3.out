@@ -1,0 +1,8 @@
+THR m=3 d=2 t=1.0000 max P1 gap +3.6782e-03
+THR m=3 d=2 t=0.9800 max P1 gap -1.3732e-07
+THR m=3 d=2 t=0.9600 max P1 gap -1.9450e-09
+THR m=3 d=2 t=0.9400 max P1 gap -1.1354e-09
+THR m=3 d=2 t=0.9200 max P1 gap -8.6580e-10
+THR m=3 d=2 t=0.9000 max P1 gap -7.1504e-10
+THR m=3 d=2 t=0.8800 max P1 gap -7.3632e-10
+THR m=3 d=2 t=0.8500 max P1 gap -7.6514e-10
