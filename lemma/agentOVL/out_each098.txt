@@ -1,0 +1,12 @@
+EACH g 0.98 nA 1 part [[0, 1, 2]] min rel slack -1.503e-03
+EACH g 0.98 nA 1 part [[0], [1], [2]] min rel slack 1.282e-10
+EACH g 0.98 nA 1 part [[0, 1], [2]] min rel slack -1.503e-03
+EACH g 0.98 nA 1 part [[0, 2], [1]] min rel slack 1.096e-12
+EACH g 0.98 nA 1 part [[0], [1, 2]] min rel slack 5.270e-10
+/home/user/MAJOR/lemma/agentOVL/aht.py:71: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  x = torch.tensor(x0, requires_grad=True)
+EACH g 0.98 nA 2 part [[0, 1, 2]] min rel slack -1.503e-03
+EACH g 0.98 nA 2 part [[0], [1], [2]] min rel slack -2.508e-02
+EACH g 0.98 nA 2 part [[0, 1], [2]] min rel slack -2.534e-02
+EACH g 0.98 nA 2 part [[0, 2], [1]] min rel slack -2.508e-02
+EACH g 0.98 nA 2 part [[0], [1, 2]] min rel slack -2.508e-02

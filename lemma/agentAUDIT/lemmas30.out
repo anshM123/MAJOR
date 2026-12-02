@@ -1,0 +1,8 @@
+W2              random max R = 0.497948; adversarial max R-1 = +6.661e-16  (2s)
+P1xB            random max R = 0.580043; adversarial max R-1 = +4.441e-16  (1s)
+Prop8.4         random max R = 0.240535; adversarial max R-1 = +2.220e-16  (6s)
+Traceback (most recent call last):
+  File "/home/user/MAJOR/lemma/agentAUDIT/t4_lemmas.py", line 148, in <module>
+    f, npar = TESTS[name]
+              ~~~~~^^^^^^
+KeyError: 'GSLprime(3'

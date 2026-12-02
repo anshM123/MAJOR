@@ -1,0 +1,11 @@
+/home/user/MAJOR/lemma/agentOVL/aht.py:71: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  x = torch.tensor(x0, requires_grad=True)
+/home/user/MAJOR/lemma/agentOVL/aht.py:71: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  x = torch.tensor(x0, requires_grad=True)
+TABLE n 3 g 0.1 th None AH -1.15e-08 | chain 4.79e-15 | joint 6.82e-15 | min 5.37e-15
+TABLE n 3 g 0.3 th None AH -1.47e-08 | chain 2.14e-15 | joint 4.13e-15 | min 3.25e-16
+TABLE n 3 g 0.5 th None AH -2.71e-08 | chain 2.04e-15 | joint 2.51e-15 | min 5.40e-16
+TABLE n 3 g 0.7 th None AH 4.97e-11 | chain 0.00e+00 | joint 7.07e-16 | min 5.68e-16
+TABLE n 3 g 0.9 th None AH 1.15e-11 | chain 8.02e-15 | joint -1.18e-03 | min 9.86e-15
+TABLE n 3 g 0.99 th None AH -1.17e-08 | chain -2.93e-02 | joint -1.05e-03 | min 4.03e-15
+TABLE n 3 g 0.1 th 0.5 AH 2.99e-02 | chain 1.34e-02 | joint 1.34e-02 | min 1.34e-02

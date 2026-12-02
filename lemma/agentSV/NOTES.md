@@ -146,3 +146,15 @@
 - **Caveat (from the agent):** the constants in det β = ¼(⟨T,T⟩ + ⟨S,S⟩) are fixed numerically (residual 5e−28) on top of a structure argument. Needs a symbolic proof.
 - **Claude re-ran** verify_chain.py, gsl3_chain.py and twopoint.py: all chain gaps ≥ 0 (min ~1e−15, roundoff level).
 - **These are the agent's own checks.** An INDEPENDENT hostile audit is launched (agentAUDIT).
+
+## AUDIT VERDICT (agentAUDIT/AUDIT.md): AH₂ at d = 3 is PROVED for all t ∈ [0,1] (incl. t = 2/3)
+- An independent re-implementation from the definitions found no mathematical error.
+- The det β constants are now PROVED symbolically (sympy). ‖T‖² = 4(D^A)² and the Lemma 4.1 normal-form identities are also symbolic.
+- End-to-end adversarial search (~450 runs): worst ratio 1 + 4e−15, tight only at product frames.
+- t = 1 is a sharp endpoint: u₀ = v₀ = |00⟩, u₁ = v₁ = |11⟩ reduces to t² ≤ t.
+- **Cosmetic:** Lemma 3.1 should use the homogeneous pencil det(xU₀ + yU₁).
+- **To do:** write out the full SV₂/L1 proof (the auditor reconstructed it, closing with remainder ½(δ₁ − δ₂)²).
+- **Scope:** n = 2 and local dimension ≤ 3 only.
+- **STATUS OF THE ROUTE:**
+  - Base case AH₂ (d = 3): PROVED.
+  - Inductive step: orthogonal-site (Theorem B) and common-line (Theorem A, needs AMAH) are PROVED. The overlap site is OPEN (agentOVL running). AMAH_m for m ≥ 2 is conjectural.

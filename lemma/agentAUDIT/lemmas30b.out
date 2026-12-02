@@ -1,0 +1,4 @@
+GSLprime(3,3)   random max R = -1.781719; adversarial max R-1 = -5.551e-16  (10s)
+phasedL1(3,3)   random max R = -1.005366; adversarial max R-1 = +2.220e-16  (2s)
+P1(3,3)         random max R = -0.932537; adversarial max R-1 = +0.000e+00  (2s)
+W2d             random max R = 0.537732; adversarial max R-1 = +8.882e-16  (1s)

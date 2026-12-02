@@ -1,0 +1,8 @@
+KILLER3 ghz(+,-)         g 0.3000  AH 4.724e-16  chain 9.920e-15  HEL 5.339e-16
+KILLER3 ghz(+,-)         g 0.5774  AH 2.437e-15  chain 2.126e-14  HEL 2.047e-15
+KILLER3 qutritGHZ/shift  g 0.3000  AH -5.775e-10  chain 7.438e-15  HEL 4.907e-16
+KILLER3 qutritGHZ/shift  g 0.5774  AH -6.639e-10  chain 1.342e-14  HEL 1.256e-15
+KILLER3 C_k(k=2)         g 0.3000  AH 8.476e-14  chain 1.018e-14  HEL 2.667e-15
+KILLER3 C_k(k=2)         g 0.5774  AH 1.439e-12  chain 1.021e-14  HEL -5.884e-17
+KILLER3 GSCI             g 0.3000  AH -5.775e-10  chain 4.232e-15  HEL 7.479e-16
+KILLER3 GSCI             g 0.5774  AH -6.639e-10  chain 8.403e-15  HEL 0.000e+00

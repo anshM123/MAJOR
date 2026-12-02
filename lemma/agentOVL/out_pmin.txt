@@ -4,3 +4,5 @@
   x = torch.tensor(x0, requires_grad=True)
 PMIN nA 2 seeded 1 g 0.9 min rel slack 9.249e-15
 PMIN nA 2 seeded 1 g 0.95 min rel slack 1.540e-14
+PMIN nA 2 seeded 1 g 0.98 min rel slack 8.974e-14
+PMIN nA 2 seeded 1 g 0.99 min rel slack 4.027e-15

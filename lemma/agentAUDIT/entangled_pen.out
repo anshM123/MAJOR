@@ -1,0 +1,9 @@
+penalised: D_U, D_V >= 0.5
+max-ent/max-ent/max-ent/max-ent          max R = 0.54108220  (R-1 = -4.59e-01)  13s
+bell-like/bell-like/bell-like/bell-like  max R = 0.72330689  (R-1 = -2.77e-01)  10s
+mixed/mixed/mixed/mixed                  max R = 0.85938352  (R-1 = -1.41e-01)  10s
+weak/weak/weak/weak                      max R = 0.95772427  (R-1 = -4.23e-02)  7s
+max-ent/bell-like/bell-like/max-ent      max R = 0.71428571  (R-1 = -2.86e-01)  6s
+weak/max-ent/max-ent/weak                max R = 0.52787214  (R-1 = -4.72e-01)  13s
+bell-like/weak/mixed/max-ent             max R = 0.84538283  (R-1 = -1.55e-01)  13s
+overall max R = 0.9577242660

@@ -1,0 +1,32 @@
+VADV nA 2 g 0.10000 th None [energy lemma (HEL)] min rel slack 1.157e-15
+VADV nA 2 g 0.10000 th None [D-part] min rel slack 7.353e-17
+VADV nA 2 g 0.10000 th None [CS combine] min rel slack 0.000e+00
+VADV nA 2 g 0.10000 th None [AH_n final] min rel slack 1.937e-11
+VADV nA 2 g 0.10000 th 0.5 [energy lemma (HEL)] min rel slack 2.293e-14
+VADV nA 2 g 0.10000 th 0.5 [D-part] min rel slack 7.575e-17
+VADV nA 2 g 0.10000 th 0.5 [CS combine] min rel slack 0.000e+00
+VADV nA 2 g 0.10000 th 0.5 [AH_n final] min rel slack 1.515e-02
+VADV nA 2 g 0.30000 th None [energy lemma (HEL)] min rel slack 1.650e-15
+VADV nA 2 g 0.30000 th None [D-part] min rel slack 1.244e-16
+VADV nA 2 g 0.30000 th None [CS combine] min rel slack 0.000e+00
+VADV nA 2 g 0.30000 th None [AH_n final] min rel slack 4.134e-14
+VADV nA 2 g 0.30000 th 0.5 [energy lemma (HEL)] min rel slack 3.232e-15
+VADV nA 2 g 0.30000 th 0.5 [D-part] min rel slack 8.250e-17
+VADV nA 2 g 0.30000 th 0.5 [CS combine] min rel slack 5.709e-17
+VADV nA 2 g 0.30000 th 0.5 [AH_n final] min rel slack -4.702e-09
+VADV nA 2 g 0.50000 th None [energy lemma (HEL)] min rel slack 7.608e-15
+VADV nA 2 g 0.50000 th None [D-part] min rel slack 3.117e-16
+VADV nA 2 g 0.50000 th None [CS combine] min rel slack 0.000e+00
+VADV nA 2 g 0.50000 th None [AH_n final] min rel slack 2.966e-12
+VADV nA 2 g 0.50000 th 0.5 [energy lemma (HEL)] min rel slack 5.709e-10
+VADV nA 2 g 0.50000 th 0.5 [D-part] min rel slack 2.453e-16
+VADV nA 2 g 0.50000 th 0.5 [CS combine] min rel slack 7.093e-17
+VADV nA 2 g 0.50000 th 0.5 [AH_n final] min rel slack -4.656e-09
+VADV nA 2 g 0.57735 th None [energy lemma (HEL)] min rel slack 1.441e-14
+VADV nA 2 g 0.57735 th None [D-part] min rel slack 7.955e-16
+VADV nA 2 g 0.57735 th None [CS combine] min rel slack 0.000e+00
+VADV nA 2 g 0.57735 th None [AH_n final] min rel slack 1.521e-13
+VADV nA 2 g 0.57735 th 0.5 [energy lemma (HEL)] min rel slack 3.140e-15
+VADV nA 2 g 0.57735 th 0.5 [D-part] min rel slack 3.756e-16
+VADV nA 2 g 0.57735 th 0.5 [CS combine] min rel slack -6.137e-17
+VADV nA 2 g 0.57735 th 0.5 [AH_n final] min rel slack -4.792e-09

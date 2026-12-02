@@ -1,0 +1,7 @@
+overlaps None,None: top R = R-1=+2.00e-01(4.1/0.3,slack -2.4e-01), R-1=+2.00e-01(bell2/0.05,slack -2.4e-01), R-1=+2.00e-01(ghz/0.3,slack -2.4e-01)
+overlaps 0.0,0.0: top R = R-1=+2.00e-01(alt/0.3,slack -2.4e-01), R-1=+2.00e-01(bell2/0.3,slack -2.4e-01), R-1=+2.00e-01(4.1/0.3,slack -2.4e-01)
+overlaps 0.3,0.6: top R = R-1=+2.00e-01(bell2/0.05,slack -1.8e-01), R-1=+2.00e-01(bell/0.05,slack -1.8e-01), R-1=+2.00e-01(ghz/0.3,slack -1.8e-01)
+overlaps 0.7,0.2: top R = R-1=+2.00e-01(bell/0.3,slack -1.7e-01), R-1=+2.00e-01(bell2/0.05,slack -1.7e-01), R-1=+1.99e-01(alt/0.05,slack -1.7e-01)
+overlaps 0.9,0.9: top R = R-1=+1.99e-01(bell/0.05,slack -4.5e-02), R-1=+1.97e-01(ghz/0.3,slack -4.5e-02), R-1=+1.97e-01(bell2/0.05,slack -4.5e-02)
+overlaps 0.5,-0.5: top R = R-1=+2.00e-01(bell2/0.3,slack -1.8e-01), R-1=+2.00e-01(ghz/0.05,slack -1.8e-01), R-1=+2.00e-01(4.1/0.05,slack -1.8e-01)
+t=1.2: max R-1 = +2.000e-01  info=(0.0, 0.0, 'alt/0.3', np.float64(-0.2399999999953848), np.float64(1.4400000000025919), np.float64(1.200000000007207))  time 168s
