@@ -47,3 +47,14 @@
 - **(SV2)** q_{2,s}(C) ≥ (1−s)²(σ₁² + σ₂²) − 2s(1−s)σ₁σ₂ for 0 ≤ s ≤ 1/2. At s = 1/2 this is q ≥ (σ₁ − σ₂)²/4 for every rank-2 C.
 - **Adversarial check here** (40 / 30 L-BFGS starts, general complex non-normal C): L1 min slack 1e−9 (tight); SV2 min slack ≤ 3e−8 (tight) at s = 0.2, 1/3, 0.4, 0.45, 0.5. No violation.
 - **So CE holds for all orthonormal frames at n = 2.** The base case of the SV route is done.
+
+## Round 2 of the induction chat (2 Dec)
+- **H_n (homogeneous CE, any vectors):** |z| ≤ t·D_U·D_V + √(e₀e₁), with t = 2/3 and D = ‖u₀∧u₁‖.
+  - PROVED equivalent to SV_n (via the second compound: σ₁σ₂ = |αβ|D_UD_V).
+  - So H₂ holds, by SV₂.
+- **AH (absolute-sector):** Σ_{S≠∅} |z_S| ≤ t·D_U·D_V + √(e₀e₁), with z_S = t^{|S|}⟨u₀v₁|Π_{j∈S}(I − F_j)|u₁v₀⟩.
+  - AH ⇒ TC at every cut.
+  - PROVED: AH tensorises across factorised blocks (entanglement allowed inside blocks).
+  - PROVED: AH holds for all n when e₀ = 0 or e₁ = 0, with arbitrary entanglement in the other pair (exact sector identity z_S = ᾱγ(−t)^{|S|}⟨v_{1,S}, u_{1,S}⟩).
+- **Open:** H_{n−1} ⇒ TC_n across entangled cuts. The exact remaining target is inequality (8), which keeps the slice slack L_B.
+- **Check here (ah.py, nonorthogonal unit vectors, 25 L-BFGS starts):** at n = 2, H min slack 1.4e−9 and AH min slack 1.8e−9. Both tight; no violation. n = 3 running.
