@@ -45,3 +45,19 @@
 - The agent has an exact product-free rank-2 slice example that saturates that stronger bound.
 - It is now testing a nonlinear bound on orthogonal range/co-range planes.
 - **Our analysis:** FO_n cannot break the block-method cap. In the P/(I−P) sector basis, FO_n has g₀ = n and g₁ = n(n − 3); its worst member is FO₂, with ratio 1, while the cap needs ratio n/5.
+
+## FO_n / nonlinear follow-up (final report)
+- **FO_n cannot break the cap [proved].** g₀ = m and g₁ = m(m − 3), so its budget is ≤ 1, below β* ≈ 2.08. This agrees with our analysis.
+- **Slice class [proved].** C = Σ_a z_a P_a with HS-orthonormal rank-one P_a, each individually on the slice. Then S₁(C) ≤ r‖C‖² and q ≥ (1 − rs)‖C‖², for all n, all d and s ≥ 0.
+  - Proof: 1 − S₁(P_a) = ⟨u⊗v|Π_i(I − F_i)|u⊗v⟩ ≥ 0, then Cauchy–Schwarz.
+- **Saturating example (n = 5), both planes product-free:** C = (|0⟩⟨0| + |1⟩⟨1|)₁ ⊗ |p⟩⟨q|, with p = |00⟩₂₃(|00⟩ + |11⟩)₄₅ and q = (|11⟩ + |22⟩)₂₃|22⟩₄₅. Then S₁ = 16 = 2‖C‖².
+  - CHECKED BY HAND: the slice holds because Tr_j(|p⟩⟨q|) = 0 for every j ≥ 2.
+  - It lies inside the Lemma-F family.
+- **Shared kernel on the slice [proved].** For |J| ≥ 2, Γ_J = η_J [[σ₁², −σ₀σ₁], [−σ₀σ₁, σ₀²]].
+  - Remaining slice gap: σᵀΓ₁σ ≤ 2σᵀσ.
+  - Γ₁ ⪯ 2I is FALSE: singular values (5, 3) give eigenvalue 59/25.
+- **Directed logical block [proved].**
+  - Complete copositivity gives the REVERSED block [[A₀ − rⁿ, B†], [B, A₁ − rⁿ]] ⪰ 0 for all n.
+  - The target needs B rather than B†. The difference is 2Re⟨w₀|(B − B†)|w₁⟩.
+  - The symmetric "reflected" bound is false on an exact two-copy example.
+- **Gap:** ‖(A₀ − μ)^{−1/2}B(A₁ − μ)^{−1/2}‖ ≤ 1. This is equivalent to the target.
