@@ -1,1 +1,7 @@
 n=3 d=3 start 0 SVslack=0.1959707 R/mu=2.4870 sv-ratio=0.300
+n=3 d=3 start 1 SVslack=0.5106007 R/mu=3.4301 sv-ratio=0.300
+n=3 d=3 start 2 SVslack=0.0061348 R/mu=1.9175 sv-ratio=0.300
+n=3 d=3 start 3 SVslack=0.0018499 R/mu=1.9046 sv-ratio=0.300
+n=3 d=3 start 4 SVslack=0.4898282 R/mu=3.3686 sv-ratio=0.300
+n=3 d=3 start 5 SVslack=0.5685663 R/mu=3.6040 sv-ratio=0.300
+WORST 0.0018498948601667613

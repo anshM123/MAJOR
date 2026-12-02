@@ -1,2 +1,7 @@
 n=4 d=2 start 0 SVslack=1.5153130 R/mu=5.5584 sv-ratio=0.894
 n=4 d=2 start 1 SVslack=0.0000000 R/mu=1.8972 sv-ratio=0.301
+n=4 d=2 start 2 SVslack=0.0003163 R/mu=1.8678 sv-ratio=0.311
+n=4 d=2 start 3 SVslack=0.7171171 R/mu=3.9657 sv-ratio=0.328
+n=4 d=2 start 4 SVslack=0.5420165 R/mu=2.6346 sv-ratio=0.912
+n=4 d=2 start 5 SVslack=0.1034536 R/mu=2.2094 sv-ratio=0.300
+WORST 3.965364355620757e-08
