@@ -4,3 +4,4 @@
    theta=1.0: 0.9999999987
    theta=1.4: 0.9999999972
 ROBUST sep_t=2_3_DKt_d2: max ratio 0.9999999998 (theta=None)
+ROBUST sep_t=0.75_DKt_d2: max ratio 0.9999999996 (theta=None)
