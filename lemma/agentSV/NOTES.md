@@ -39,3 +39,11 @@
   - Uses the double-antisymmetric lemma ⟨χ|P_A⊗P_A|χ⟩ ≤ 1/2 for Schmidt rank ≤ 2, which gives q_{2,1}(C) ≥ −2σ₁σ₂.
   - Consequence: q_{2,2/5} ≥ (9/25)N − (12/25)σ₁σ₂, which is SV₂ for normal C.
 - **Gap:** inequality (*) / TC for vectors entangled across the cut, using the physical H_B.
+
+## SV₂ PROVED in general (chat, 2 Dec). Statement checked numerically here (sv2check.py)
+- **(L1)** For rank ≤ 2: ‖Tr₁C‖² + ‖Tr₂C‖² ≤ ‖C‖² + ½(‖C‖_*² + |Tr C|²).
+  - Proof: balanced factorisation C = XY† with X†X = Y†Y; logical rotation making ⟨y_i,x_i⟩ = TrC/2; polarisation identity; S(xy†) ≤ ‖x‖²‖y‖² + |⟨x,y⟩|².
+  - Related to Fraser–Huber–Pozsgay–Vona.
+- **(SV2)** q_{2,s}(C) ≥ (1−s)²(σ₁² + σ₂²) − 2s(1−s)σ₁σ₂ for 0 ≤ s ≤ 1/2. At s = 1/2 this is q ≥ (σ₁ − σ₂)²/4 for every rank-2 C.
+- **Adversarial check here** (40 / 30 L-BFGS starts, general complex non-normal C): L1 min slack 1e−9 (tight); SV2 min slack ≤ 3e−8 (tight) at s = 0.2, 1/3, 0.4, 0.45, 0.5. No violation.
+- **So CE holds for all orthonormal frames at n = 2.** The base case of the SV route is done.
