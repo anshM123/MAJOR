@@ -1,0 +1,7 @@
+factorisation err 4.6e-15, trace identities err 4.9e-15, split identity err 1.2e-14
+MID at random C: min val(C) - (g_rr+g_ss)/2 = 3.429e-01 (>=0)
+MID exact g: min g_j(U,V)-(g_j(UU)+g_j(VV))/2 = -2.220e-16
+closed form |g(U,U)-(2F-4t)| max 3.54e-08
+attainment |min_q F(theta rho+,rho-) - F(rho,rho~)| max 6.27e-09
+equal-t pairs: min exc(U,V) - (exc UU+exc VV)/2 = 1.245e-01
+MIDX counterexample: exc(UV)=1.000000, exc(UU)=2.000000, exc(VV)=2.000000

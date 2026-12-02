@@ -407,3 +407,13 @@
 - **Corollary 2 (PROVED):** at t = 2/3 and every n, CGSL_tw and AH_tw hold on every frame that is a product across a common cut, whenever the core satisfies them (one-site core any d; two-site core d = 2, 3; GHZ cores; iterates). The ≤ 8-qubit spectator cap of TWB Cor D is removed.
 - **Remaining open: case (E)** (frames entangled across every cut).
 - Side: e(φ,χ) ≥ θ[e(φ,φ)+e(χ,χ)] REFUTED for every θ > 0 (Bell^{⊗k} vs orthogonal Bell^{⊗k}).
+
+## POL agent (agentPOL/PROOF.md): FO♯ at u = v now UNCONDITIONAL; u ≠ v reduced to one inequality (checks re-run by Claude: chk_D1, chk_mid, chk_inv, chk_bellpair reproduce exactly; Thm 1 and MID read line by line)
+- **Theorem 1 (PROVED):** g_j(U,U) = 2F(ρ_jL, ρ̃_jL) − 4Tr(ρ_jLρ̃_jL) for every frame. Proof: SL(2)×SL(2) invariance → Bell-diagonal normal form (Verstraete) → Klein-group LP over x_m = |a_m|² with det-1 constraints, min at A = I → usc + density. Gives (D1) and RS's attainment remark.
+- **Corollary 1 (PROVED):** FO♯(U,U) for all 3-qubit frames (with RS's QI); exc(U,U) = 2·(QI slack).
+- **Theorem 2 MID (PROVED):** g_j(U,V) ≥ ½[g_j(U,U)+g_j(V,V)], from the exact split identity (S) (polar C = WQ, polarisation of −4Tr(XY)).
+- **Cor 2a:** exc(U,V) = Σβ_j + ½[exc(U,U)+exc(V,V)] − R(U,V), β_j ≥ 0, R = Σ(D^j_U−D^j_V)² − 3(X_U−X_V)² depends only on t-profiles.
+- **Cor 2b (PROVED):** FO♯(U,V) whenever t_j(U) = t_j(V) ∀j (all LU-related pairs, F4, F4ψ, Bell). Cor 2c: whenever R ≤ sum of the two QI slacks.
+- **Prop 3 (PROVED, sympy):** polarised 4-qubit identities, e.g. Σ_jTr(Y_U^jY_V^j) = ½H_UH_V − 4det N.
+- **REFUTED:** MIDX (U = (|000⟩,|011⟩), V = (|000⟩,|101⟩): exc(UV) = 1 < 2); DIST; local per-site lemmas; summed GEOM in D-form; bilinear e₂ chain.
+- **Open (FO♯ u ≠ v):** Σβ_j + ½[exc(U,U)+exc(V,V)] ≥ R(U,V).

@@ -1,0 +1,13 @@
+onesite      GEOM slack per site [-0.  0.  0.]
+GHZ          GEOM slack per site [0. 0. 0.]
+F2           GEOM slack per site [-0.  0.  0.]
+F1           GEOM slack per site [-0.  1.  1.]
+recomb       GEOM slack per site [ 2.  2. -0.]
+Bell         GEOM slack per site [-0. -0.  0.]
+F4           GEOM slack per site [-0.  0.  0.]
+F4psi        GEOM slack per site [-0.  0.  0.]
+GHZvs0       GEOM slack per site [-0. -0. -0.]
+Wcore        GEOM slack per site [-0. -0. -0.]
+GHZ-F2       GEOM slack per site [0.8284 0.4142 0.4142]
+onesite-GHZ  GEOM slack per site [0.8284 0.     0.    ]
+GEOM min slack (families + 500 random pairs) -1.772e-08
