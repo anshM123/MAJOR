@@ -22,3 +22,4 @@ d=4: |(5/3)^3[q3 - (3/5)^3(s1^2+s2^2-4/3 s1s2)] - sum c1 p_T| 3.1e-15 ; |Phi - (
 
 == [OS1-adv] adversarial minimisation over PSD rank-2 C (direct q_3) ==
 d=2 star: min = 1.569e-09
+d=2 T1: min = 2.231e-10
