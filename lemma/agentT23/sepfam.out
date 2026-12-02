@@ -1,0 +1,20 @@
+onesite   {(0,): np.float64(1.0), (1,): np.float64(0.0), (2,): np.float64(0.0), (0, 1): np.float64(0.0), (0, 2): np.float64(0.0), (1, 2): np.float64(0.0), (0, 1, 2): np.float64(0.0)}
+      t=0.667 SEPslack +0.000 AHslack +0.000 | t=0.750 SEPslack +0.000 AHslack +0.000 | t=0.800 SEPslack +0.000 AHslack +0.000 | t=0.866 SEPslack +0.000 AHslack +0.000 | t=1.000 SEPslack +0.000 AHslack +0.000
+GHZ       {(0,): np.float64(0.0), (1,): np.float64(0.0), (2,): np.float64(0.0), (0, 1): np.float64(0.0), (0, 2): np.float64(0.0), (1, 2): np.float64(0.0), (0, 1, 2): np.float64(1.0)}
+      t=0.667 SEPslack +0.306 AHslack +0.204 | t=0.750 SEPslack +0.188 AHslack +0.141 | t=0.800 SEPslack +0.110 AHslack +0.088 | t=0.866 SEPslack +0.000 AHslack +0.000 | t=1.000 SEPslack -0.250 AHslack -0.250
+F2        {(0,): np.float64(1.0), (1,): np.float64(-0.5), (2,): np.float64(-0.5), (0, 1): np.float64(0.5), (0, 2): np.float64(0.5), (1, 2): np.float64(-1.0), (0, 1, 2): np.float64(1.0)}
+      t=0.667 SEPslack +0.306 AHslack +0.204 | t=0.750 SEPslack +0.187 AHslack +0.141 | t=0.800 SEPslack +0.110 AHslack +0.088 | t=0.866 SEPslack +0.000 AHslack +0.000 | t=1.000 SEPslack -0.250 AHslack -0.250
+F1        {(0,): np.float64(1.0), (1,): np.float64(-0.5), (2,): np.float64(-0.5), (0, 1): np.float64(0.5), (0, 2): np.float64(0.5), (1, 2): np.float64(0.0), (0, 1, 2): np.float64(0.0)}
+      t=0.667 SEPslack +0.199 AHslack +0.133 | t=0.750 SEPslack +0.116 AHslack +0.087 | t=0.800 SEPslack +0.066 AHslack +0.053 | t=0.866 SEPslack +0.000 AHslack +0.000 | t=1.000 SEPslack -0.134 AHslack -0.134
+recomb    {(0,): np.float64(-1.0), (1,): np.float64(-1.0), (2,): np.float64(1.0), (0, 1): np.float64(-1.0), (0, 2): np.float64(1.0), (1, 2): np.float64(1.0), (0, 1, 2): np.float64(1.0)}
+      t=0.667 SEPslack +0.889 AHslack +0.593 | t=0.750 SEPslack +0.688 AHslack +0.516 | t=0.800 SEPslack +0.560 AHslack +0.448 | t=0.866 SEPslack +0.384 AHslack +0.333 | t=1.000 SEPslack +0.000 AHslack +0.000
+Bell      {(0,): np.float64(0.0), (1,): np.float64(0.0), (2,): np.float64(0.0), (0, 1): np.float64(1.0), (0, 2): np.float64(0.0), (1, 2): np.float64(0.0), (0, 1, 2): np.float64(0.0)}
+      t=0.667 SEPslack +0.333 AHslack +0.222 | t=0.750 SEPslack +0.250 AHslack +0.187 | t=0.800 SEPslack +0.200 AHslack +0.160 | t=0.866 SEPslack +0.134 AHslack +0.116 | t=1.000 SEPslack +0.000 AHslack +0.000
+BellSame  {(0,): np.float64(0.0), (1,): np.float64(0.0), (2,): np.float64(0.0), (0, 1): np.float64(-1.0), (0, 2): np.float64(0.0), (1, 2): np.float64(0.0), (0, 1, 2): np.float64(0.0)}
+      t=0.667 SEPslack +1.667 AHslack +1.111 | t=0.750 SEPslack +1.750 AHslack +1.312 | t=0.800 SEPslack +1.800 AHslack +1.440 | t=0.866 SEPslack +1.866 AHslack +1.616 | t=1.000 SEPslack +2.000 AHslack +2.000
+F4        {(0,): np.float64(1.0), (1,): np.float64(-0.5), (2,): np.float64(-0.5), (0, 1): np.float64(0.5), (0, 2): np.float64(0.5), (1, 2): np.float64(-0.0), (0, 1, 2): np.float64(0.0)}
+      t=0.667 SEPslack +0.083 AHslack +0.056 | t=0.750 SEPslack +0.000 AHslack -0.000 | t=0.800 SEPslack -0.050 AHslack -0.040 | t=0.866 SEPslack -0.116 AHslack -0.100 | t=1.000 SEPslack -0.250 AHslack -0.250
+F4psi     {(0,): np.float64(1.0), (1,): np.float64(-0.5), (2,): np.float64(-0.5), (0, 1): np.float64(0.5), (0, 2): np.float64(0.5), (1, 2): np.float64(0.0), (0, 1, 2): np.float64(0.0)}
+      t=0.667 SEPslack +0.083 AHslack +0.056 | t=0.750 SEPslack +0.000 AHslack -0.000 | t=0.800 SEPslack -0.050 AHslack -0.040 | t=0.866 SEPslack -0.116 AHslack -0.100 | t=1.000 SEPslack -0.250 AHslack -0.250
+GHZvs0    {(0,): np.float64(0.0), (1,): np.float64(0.0), (2,): np.float64(0.0), (0, 1): np.float64(0.0), (0, 2): np.float64(0.0), (1, 2): np.float64(0.0), (0, 1, 2): np.float64(0.5)}
+      t=0.667 SEPslack +0.153 AHslack +0.102 | t=0.750 SEPslack +0.094 AHslack +0.070 | t=0.800 SEPslack +0.055 AHslack +0.044 | t=0.866 SEPslack +0.000 AHslack +0.000 | t=1.000 SEPslack -0.125 AHslack -0.125

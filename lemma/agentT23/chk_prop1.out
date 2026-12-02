@@ -1,0 +1,2 @@
+{'fact': '-5.32e-08', 'gA': '+1.11e-15', 'cR': '+1.82e-03', 'cj': '+1.22e-03', 'eps': '-3.33e-16', 'Xpos': '+6.64e-01', 'sqrtCS': '+1.21e-06', 'final': '+5.09e-01', 'line3': '+2.10e-01'}
+expected: fact ~ 0 (identity), all others >= 0

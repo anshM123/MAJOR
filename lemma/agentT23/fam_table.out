@@ -1,0 +1,102 @@
+===== d=2
+onesite   g1 [np.float64(-2.0), np.float64(0.0), np.float64(0.0)] g2 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g3 0.0000 | DD 1.0000 D^j [np.float64(1.0), np.float64(0.0), np.float64(0.0)] D^ABC 0.0000
+     t=0.6667: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+     t=0.8000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+     t=0.8660: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+GHZ       g1 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g2 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g3 -2.0000 | DD 1.0000 D^j [np.float64(0.25), np.float64(0.25), np.float64(0.25)] D^ABC 0.2500
+     t=0.6667: sum=-0.8889  slack(DD)=+1.1111  slack(site)=+0.6111
+     t=0.8000: sum=-1.2800  slack(DD)=+0.7200  slack(site)=+0.2200
+     t=0.8660: sum=-1.5000  slack(DD)=+0.5000  slack(site)=+0.0000
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=-0.5000
+F2        g1 [np.float64(-2.0), np.float64(1.0), np.float64(1.0)] g2 [np.float64(-1.0), np.float64(-1.0), np.float64(2.0)] g3 -2.0000 | DD 1.0000 D^j [np.float64(0.75), np.float64(0.0), np.float64(0.0)] D^ABC 0.2500
+     t=0.6667: sum=-0.8889  slack(DD)=+1.1111  slack(site)=+0.6111
+     t=0.8000: sum=-1.2800  slack(DD)=+0.7200  slack(site)=+0.2200
+     t=0.8660: sum=-1.5000  slack(DD)=+0.5000  slack(site)=+0.0000
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=-0.5000
+F1        g1 [np.float64(-2.0), np.float64(1.0), np.float64(1.0)] g2 [np.float64(-1.0), np.float64(-1.0), np.float64(0.0)] g3 0.0000 | DD 1.0000 D^j [np.float64(0.866), np.float64(0.0), np.float64(0.0)] D^ABC 0.0000
+     t=0.6667: sum=-1.3333  slack(DD)=+0.6667  slack(site)=+0.3987
+     t=0.8000: sum=-1.6000  slack(DD)=+0.4000  slack(site)=+0.1321
+     t=0.8660: sum=-1.7321  slack(DD)=+0.2679  slack(site)=+0.0000
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=-0.2679
+recomb    g1 [np.float64(2.0), np.float64(2.0), np.float64(-2.0)] g2 [np.float64(2.0), np.float64(-2.0), np.float64(-2.0)] g3 -2.0000 | DD 1.0000 D^j [np.float64(0.0), np.float64(0.0), np.float64(1.0)] D^ABC 0.0000
+     t=0.6667: sum=-0.2222  slack(DD)=+1.7778  slack(site)=+1.7778
+     t=0.8000: sum=-0.8800  slack(DD)=+1.1200  slack(site)=+1.1200
+     t=0.8660: sum=-1.2321  slack(DD)=+0.7679  slack(site)=+0.7679
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+Bell      g1 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g2 [np.float64(-2.0), np.float64(0.0), np.float64(0.0)] g3 0.0000 | DD 1.0000 D^j [np.float64(0.5), np.float64(0.5), np.float64(0.0)] D^ABC 0.0000
+     t=0.6667: sum=-1.3333  slack(DD)=+0.6667  slack(site)=+0.6667
+     t=0.8000: sum=-1.6000  slack(DD)=+0.4000  slack(site)=+0.4000
+     t=0.8660: sum=-1.7321  slack(DD)=+0.2679  slack(site)=+0.2679
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+BellSame  g1 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g2 [np.float64(-2.0), np.float64(0.0), np.float64(0.0)] g3 0.0000 | DD 1.0000 D^j [np.float64(0.5), np.float64(0.5), np.float64(0.0)] D^ABC 0.0000
+     t=0.6667: sum=-1.3333  slack(DD)=+0.6667  slack(site)=+0.6667
+     t=0.8000: sum=-1.6000  slack(DD)=+0.4000  slack(site)=+0.4000
+     t=0.8660: sum=-1.7321  slack(DD)=+0.2679  slack(site)=+0.2679
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+F4        g1 [np.float64(-2.0), np.float64(1.0), np.float64(1.0)] g2 [np.float64(-1.0), np.float64(-1.0), np.float64(0.0)] g3 -0.0000 | DD 1.0000 D^j [np.float64(0.75), np.float64(0.0), np.float64(0.0)] D^ABC 0.2500
+     t=0.6667: sum=-1.3333  slack(DD)=+0.6667  slack(site)=+0.1667
+     t=0.8000: sum=-1.6000  slack(DD)=+0.4000  slack(site)=-0.1000
+     t=0.8660: sum=-1.7321  slack(DD)=+0.2679  slack(site)=-0.2321
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=-0.5000
+F4psi     g1 [np.float64(-2.0), np.float64(1.0), np.float64(1.0)] g2 [np.float64(-1.0), np.float64(-1.0), np.float64(0.0)] g3 0.0000 | DD 1.0000 D^j [np.float64(0.75), np.float64(0.0), np.float64(0.0)] D^ABC 0.2500
+     t=0.6667: sum=-1.3333  slack(DD)=+0.6667  slack(site)=+0.1667
+     t=0.8000: sum=-1.6000  slack(DD)=+0.4000  slack(site)=-0.1000
+     t=0.8660: sum=-1.7321  slack(DD)=+0.2679  slack(site)=-0.2321
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=-0.5000
+GHZvs0    g1 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g2 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g3 -1.0000 | DD 0.5000 D^j [np.float64(0.125), np.float64(0.125), np.float64(0.125)] D^ABC 0.1250
+     t=0.6667: sum=-0.4444  slack(DD)=+0.5556  slack(site)=+0.3056
+     t=0.8000: sum=-0.6400  slack(DD)=+0.3600  slack(site)=+0.1100
+     t=0.8660: sum=-0.7500  slack(DD)=+0.2500  slack(site)=+0.0000
+     t=1.0000: sum=-1.0000  slack(DD)=+0.0000  slack(site)=-0.2500
+===== d=3
+onesite   g1 [np.float64(-2.0), np.float64(0.0), np.float64(0.0)] g2 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g3 0.0000 | DD 1.0000 D^j [np.float64(1.0), np.float64(0.0), np.float64(0.0)] D^ABC 0.0000
+     t=0.6667: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+     t=0.8000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+     t=0.8660: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+GHZ       g1 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g2 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g3 -2.0000 | DD 1.0000 D^j [np.float64(0.25), np.float64(0.25), np.float64(0.25)] D^ABC 0.2500
+     t=0.6667: sum=-0.8889  slack(DD)=+1.1111  slack(site)=+0.6111
+     t=0.8000: sum=-1.2800  slack(DD)=+0.7200  slack(site)=+0.2200
+     t=0.8660: sum=-1.5000  slack(DD)=+0.5000  slack(site)=+0.0000
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=-0.5000
+F2        g1 [np.float64(-2.0), np.float64(1.3333), np.float64(1.3333)] g2 [np.float64(-1.3333), np.float64(-1.3333), np.float64(2.6667)] g3 -2.6667 | DD 1.0000 D^j [np.float64(0.6667), np.float64(0.0), np.float64(0.0)] D^ABC 0.3333
+     t=0.6667: sum=-0.5185  slack(DD)=+1.4815  slack(site)=+0.8148
+     t=0.8000: sum=-1.0400  slack(DD)=+0.9600  slack(site)=+0.2933
+     t=0.8660: sum=-1.3333  slack(DD)=+0.6667  slack(site)=+0.0000
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=-0.6667
+F1        g1 [np.float64(-2.0), np.float64(1.3333), np.float64(1.3333)] g2 [np.float64(-1.3333), np.float64(-1.3333), np.float64(0.6667)] g3 -0.6667 | DD 1.0000 D^j [np.float64(0.8165), np.float64(0.0), np.float64(0.0)] D^ABC 0.0000
+     t=0.6667: sum=-0.9630  slack(DD)=+1.0370  slack(site)=+0.6700
+     t=0.8000: sum=-1.3600  slack(DD)=+0.6400  slack(site)=+0.2730
+     t=0.8660: sum=-1.5654  slack(DD)=+0.4346  slack(site)=+0.0676
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=-0.3670
+recomb    g1 [np.float64(2.0), np.float64(2.0), np.float64(-2.0)] g2 [np.float64(2.0), np.float64(-2.0), np.float64(-2.0)] g3 -2.0000 | DD 1.0000 D^j [np.float64(0.0), np.float64(0.0), np.float64(1.0)] D^ABC 0.0000
+     t=0.6667: sum=-0.2222  slack(DD)=+1.7778  slack(site)=+1.7778
+     t=0.8000: sum=-0.8800  slack(DD)=+1.1200  slack(site)=+1.1200
+     t=0.8660: sum=-1.2321  slack(DD)=+0.7679  slack(site)=+0.7679
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+Bell      g1 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g2 [np.float64(-2.0), np.float64(0.0), np.float64(0.0)] g3 0.0000 | DD 1.0000 D^j [np.float64(0.5), np.float64(0.5), np.float64(0.0)] D^ABC 0.0000
+     t=0.6667: sum=-1.3333  slack(DD)=+0.6667  slack(site)=+0.6667
+     t=0.8000: sum=-1.6000  slack(DD)=+0.4000  slack(site)=+0.4000
+     t=0.8660: sum=-1.7321  slack(DD)=+0.2679  slack(site)=+0.2679
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+BellSame  g1 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g2 [np.float64(-2.0), np.float64(0.0), np.float64(0.0)] g3 0.0000 | DD 1.0000 D^j [np.float64(0.5), np.float64(0.5), np.float64(0.0)] D^ABC 0.0000
+     t=0.6667: sum=-1.3333  slack(DD)=+0.6667  slack(site)=+0.6667
+     t=0.8000: sum=-1.6000  slack(DD)=+0.4000  slack(site)=+0.4000
+     t=0.8660: sum=-1.7321  slack(DD)=+0.2679  slack(site)=+0.2679
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=+0.0000
+F4        g1 [np.float64(-2.0), np.float64(1.3333), np.float64(1.3333)] g2 [np.float64(-1.3333), np.float64(-1.3333), np.float64(0.6667)] g3 -0.6667 | DD 1.0000 D^j [np.float64(0.6667), np.float64(0.0), np.float64(0.0)] D^ABC 0.3333
+     t=0.6667: sum=-0.9630  slack(DD)=+1.0370  slack(site)=+0.3704
+     t=0.8000: sum=-1.3600  slack(DD)=+0.6400  slack(site)=-0.0267
+     t=0.8660: sum=-1.5654  slack(DD)=+0.4346  slack(site)=-0.2321
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=-0.6667
+F4psi     g1 [np.float64(-2.0), np.float64(1.3333), np.float64(1.3333)] g2 [np.float64(-1.3333), np.float64(-1.3333), np.float64(0.6667)] g3 -0.6667 | DD 1.0000 D^j [np.float64(0.7071), np.float64(0.0), np.float64(0.0)] D^ABC 0.2887
+     t=0.6667: sum=-0.9630  slack(DD)=+1.0370  slack(site)=+0.4513
+     t=0.8000: sum=-1.3600  slack(DD)=+0.6400  slack(site)=+0.0542
+     t=0.8660: sum=-1.5654  slack(DD)=+0.4346  slack(site)=-0.1512
+     t=1.0000: sum=-2.0000  slack(DD)=+0.0000  slack(site)=-0.5858
+GHZvs0    g1 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g2 [np.float64(0.0), np.float64(0.0), np.float64(0.0)] g3 -1.0000 | DD 0.5000 D^j [np.float64(0.125), np.float64(0.125), np.float64(0.125)] D^ABC 0.1250
+     t=0.6667: sum=-0.4444  slack(DD)=+0.5556  slack(site)=+0.3056
+     t=0.8000: sum=-0.6400  slack(DD)=+0.3600  slack(site)=+0.1100
+     t=0.8660: sum=-0.7500  slack(DD)=+0.2500  slack(site)=+0.0000
+     t=1.0000: sum=-1.0000  slack(DD)=+0.0000  slack(site)=-0.2500

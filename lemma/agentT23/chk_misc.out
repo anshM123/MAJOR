@@ -1,0 +1,17 @@
+Prop2: {'ident': np.float64(6.473596991796171e-09), 'budget': np.float64(6.661338147750939e-16), 'final': np.float64(1.1338930309593978)} (ident, budget ~0; final >= 0)
+Bloch D formulas max err 4.440892098500626e-16
+u=v uniform-phase identity err 3.552713678800501e-15  min(sum p_jk - 3 p_123) = 0.02237887907549872 (>=0 by star)
+GHZ_3: sum -0.888889 vs -2t^(n-1) -0.888889; sitewise 0.750000 vs n2^(1-n) 0.750000
+GHZ_4: sum -0.592593 vs -2t^(n-1) -0.592593; sitewise 0.500000 vs n2^(1-n) 0.500000
+  n=3: GHZ_n sitewise slack at t=2/3: +0.30556   threshold t_n = n^(1/(n-1))/2 = 0.8660
+  n=4: GHZ_n sitewise slack at t=2/3: +0.20370   threshold t_n = n^(1/(n-1))/2 = 0.7937
+  n=5: GHZ_n sitewise slack at t=2/3: +0.11497   threshold t_n = n^(1/(n-1))/2 = 0.7477
+  n=6: GHZ_n sitewise slack at t=2/3: +0.05581   threshold t_n = n^(1/(n-1))/2 = 0.7155
+  n=7: GHZ_n sitewise slack at t=2/3: +0.02158   threshold t_n = n^(1/(n-1))/2 = 0.6915
+  n=8: GHZ_n sitewise slack at t=2/3: +0.00397   threshold t_n = n^(1/(n-1))/2 = 0.6730
+  n=9: GHZ_n sitewise slack at t=2/3: -0.00386   threshold t_n = n^(1/(n-1))/2 = 0.6580
+  n=10: GHZ_n sitewise slack at t=2/3: -0.00648   threshold t_n = n^(1/(n-1))/2 = 0.6458
+  n=11: GHZ_n sitewise slack at t=2/3: -0.00660   threshold t_n = n^(1/(n-1))/2 = 0.6355
+max g_123 at d=2 over random frames: -0.0030957873186862567 (<= 0)
+star identity err 3.608224830031759e-16  max sum ||T_jL||^2 over samples 2.385221005192336 (<=3, star)
+Identity 6 max err (incl. g123 = -2|det N|): 7.881194030723293e-09

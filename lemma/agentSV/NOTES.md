@@ -345,3 +345,16 @@
 - **NUMERICAL:** G₂-Lin min ~1e−8; G₃-Lin min +1.5e−5; diagonal G_n-Lin holds for n ≤ 5.
 - **Assessment:** certificates are forced to be polar(T_S) across a ~40-dimensional tight family, so no simple closed form is likely. This route is expensive.
 - **CONJECTURE:** the mixed statement N(T) ≥ 2‖T‖ + 2(3ⁿ−1)|T_{0ⁿ}|.
+
+## T23 agent (agentT23/RESULTS.md, PROOF.md): direct t = 2/3 route
+- **NUMERICAL:**
+  - At n = 3 the sitewise budget holds up to t* = 3/4 EXACTLY (d = 2, 3), with binding family F4: u_k = |k⟩Φ⁺, v_k = |k⟩Φ⁻.
+  - At t = 2/3 the budget can be B_site − ⅓B₃ (sharp).
+  - Sharp line c(t) = 4t − 3 at d = 2.
+- **PROVED:**
+  - Prop 1: one-site core ⊗ arbitrary spectator, t ≤ 3/4, n ≤ 5.
+  - Prop 2: two-site core ⊗ spectator at n = 3. With Prop 1, this covers every frame that is a product across a common cut. The open case is again case (E).
+  - Lemma 3 (d = 2): CGSL₃(2/3) reduces to four corner statements (FO♯, pair, triple, flat), all numerical.
+  - **Lemma 4 (d = 2): FO♯ depends only on the three two-qubit marginals ρ_jL**, via closed Bloch forms for D^j and D^{ABC}. The u = v case follows from star monogamy.
+  - **Prop 5 (exact refutation): sitewise budgets FAIL at t = 2/3 for every n ≥ 9** (GHZ_n: F = −2t^{n−1} vs budget n·2^{1−n}). There is no general-n sitewise proof.
+- **Candidate for general n:** the t-weighted component budget Σ_K t^{|K|−1}D^KD^K. It passes GHZ_n for all n; untested beyond n = 3.
