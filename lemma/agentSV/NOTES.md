@@ -394,3 +394,16 @@
 - **Stronger, basis-free form QI:** Σ_jF(ρ_jL, ρ̃_jL) ≥ 1 + 2|H|². Tight on GHZ, onesite, F2, W/flip.
 - **Corollaries:** FO♯(U,U) given (D1) (still numerical). Closed form g_j(U,U) = 2F − 4Tr(ρρ̃).
 - **Open:** FO♯ for u ≠ v. The identity needs four equal copies; with copies (U,V,U,V) a polarised version is needed. GEOM per-site conjecture holds numerically; summing it fails (−0.498).
+
+## SLT agent (agentSLT/PROOF.md): SPECTATOR LEMMA SL_t PROVED FOR ALL m, d at t ≤ 1/√2 (checks re-run by Claude: chk_proof.py all steps ≤ 1e−15; proof read line by line)
+- **Theorem 1 (PROVED):** for all unit φ, χ ∈ (C^d)^{⊗m}, t ∈ (0, 1/√2]: (1−t)e/t ≥ 1 − √(s_∅s′_∅) ≥ 1 − B_spec.
+  With F1-W (TWB) this gives **SL_t for every m ⟺ t ≤ 1/√2** (TWB conjecture settled).
+- **Proof:** X = |T| under the cross-pattern law q_T = ⟨φχ|Π_T|φχ⟩.
+  - e = Eλ^X − 1 (λ = 1+2t);
+  - P(X odd) = (1 − |⟨φ|χ⟩|²)/2 ≤ ½ (Σ(−1)^{|T|}Π_T = F_[m]);
+  - EX = ½Σc_j;
+  - √(s_∅s′_∅) ≥ max(p₀, √(1−EX)) (TWB Thm B; purity bound + |E| ≥ 2 for self-patterns + HS Cauchy–Schwarz).
+  - Then the one-variable **Lemma R**: κ(Eλ^X − 1) ≥ 1 − max(p₀, √((1−μ)₊)) for every law with P(odd) ≤ ½ — linear minorant h_k ≥ h₁ + D(k−1), reduce to (s, μ) with μ ≥ max(s, 2s−½), two concavity/endpoint checks, both ⟺ t ≤ 1/√2. Tight at law (½,½,0) = W_m limit.
+- **Corollary 2 (PROVED):** at t = 2/3 and every n, CGSL_tw and AH_tw hold on every frame that is a product across a common cut, whenever the core satisfies them (one-site core any d; two-site core d = 2, 3; GHZ cores; iterates). The ≤ 8-qubit spectator cap of TWB Cor D is removed.
+- **Remaining open: case (E)** (frames entangled across every cut).
+- Side: e(φ,χ) ≥ θ[e(φ,φ)+e(χ,χ)] REFUTED for every θ > 0 (Bell^{⊗k} vs orthogonal Bell^{⊗k}).

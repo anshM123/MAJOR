@@ -1,0 +1,38 @@
+Steps on spectator pairs (random m<=6,8,10 qubits, W_m and GHZ_m up to m=10, m<=3 qutrits, m=2 ququarts, perturbations of products, W, GHZ, Bell, deformed F1), t in [0.3, 0.5, 0.6, 0.6667, 0.7, np.float64(0.7071)]
+  [S1] B_spec >= sqrt(s0 s0')             max(sqrt(ss')-B): +0.00e+00
+  [S2] q_0 <= sqrt(s0 s0')  (Thm B)         max(q0 - sqrt(ss')): +4.44e-16
+  [S3] s0 >= 1 - sum(1-P_j)/4  (both)       max violation: +2.22e-15
+  [S4] c_j >= ((1-P_j)+(1-P'_j))/2          max violation: +0.00e+00
+  [S5] E_q|T| = (1/2) sum_j c_j             max |diff|: +8.94e-15
+  [S6] P_q(|T| odd) = (1-|<phi|chi>|^2)/2 <= 1/2   max(|diff|, P_odd - 1/2): +9.99e-16
+  [S7] e = E_q (1+2t)^|T| - 1                max |diff|: +2.86e-13
+  [S8] sqrt(s0 s0') >= sqrt(1-mu) (mu<=1)   max violation: +0.00e+00
+  [LR] Lemma R: L >= R on the true q       max(R-L)   (t <= 1/sqrt2): +1.05e-15
+  [LRchain] 1 - sqrt(s0 s0') <= R              max violation (t <= 1/sqrt2): +4.44e-16
+  [gap] SL_t gap = 1 - B - (1-t)e/t         max (must be <= 0, t <= 1/sqrt2): +3.33e-16
+  [gapST] ST_t gap = 1 - sqrt(ss') - (1-t)e/t max (must be <= 0, t <= 1/sqrt2): +3.33e-16
+  W_m vs |0^m> at t = 1/sqrt2: gap vs exact t - sqrt((m+1)/(2m)):
+     W_1 vs 0     gap -0.292893  exact -0.292893
+     W_2 vs 0     gap -0.158919  exact -0.158919
+     W_3 vs 0     gap -0.109390  exact -0.109390
+     W_4 vs 0     gap -0.083463  exact -0.083463
+     W_5 vs 0     gap -0.067490  exact -0.067490
+     W_6 vs 0     gap -0.056656  exact -0.056656
+     W_7 vs 0     gap -0.048822  exact -0.048822
+     W_8 vs 0     gap -0.042893  exact -0.042893
+     W_9 vs 0     gap -0.038249  exact -0.038249
+     W_10 vs 0    gap -0.034513  exact -0.034513
+
+[LR-grid] Lemma R over distributions on {0..K} with P(odd) <= 1/2 (random + extreme points), t in (0, 1/sqrt2]:
+  max(R - L) = +1.11e-16  (<= 0);  [LR1] max(Lambda - L) = +4.66e-15 (<= 0);  [LR0] max over k of (h1 + D(k-1) - h_k) = +4.44e-16 (<= 0)
+[LR2] reduced inequality Lambda(s,mu) >= min(s, 1-sqrt((1-mu)_+)) on a 400x400 grid of (s, mu), mu >= max(s, 2s-1/2):
+  t=0.5000: min(Lambda - min(R1,R2)) = +0.00e+00 at (s,mu)=(0.000,0.000);  rho=0.0000 (<= 1-1/sqrt2 = 0.2929 iff t <= 1/sqrt2)
+  t=0.6000: min(Lambda - min(R1,R2)) = +0.00e+00 at (s,mu)=(0.000,0.000);  rho=0.1136 (<= 1-1/sqrt2 = 0.2929 iff t <= 1/sqrt2)
+  t=0.6667: min(Lambda - min(R1,R2)) = +0.00e+00 at (s,mu)=(0.000,0.000);  rho=0.2143 (<= 1-1/sqrt2 = 0.2929 iff t <= 1/sqrt2)
+  t=0.7000: min(Lambda - min(R1,R2)) = +0.00e+00 at (s,mu)=(0.000,0.000);  rho=0.2778 (<= 1-1/sqrt2 = 0.2929 iff t <= 1/sqrt2)
+  t=0.7071: min(Lambda - min(R1,R2)) = +0.00e+00 at (s,mu)=(0.000,0.000);  rho=0.2929 (<= 1-1/sqrt2 = 0.2929 iff t <= 1/sqrt2)
+  t=0.7100: min(Lambda - min(R1,R2)) = -5.90e-03 at (s,mu)=(0.708,0.915);  rho=0.2992 (<= 1-1/sqrt2 = 0.2929 iff t <= 1/sqrt2)
+  t=0.7200: min(Lambda - min(R1,R2)) = -2.78e-02 at (s,mu)=(0.708,0.915);  rho=0.3220 (<= 1-1/sqrt2 = 0.2929 iff t <= 1/sqrt2)
+[LR3] endpoint inequalities for t in (1/2, 1/sqrt2]:
+  max((1-1/sqrt2) - h1/2) = +0.00e+00 (<=0);  max(s* - (1-rho), rho - (1-1/sqrt2)) = -2.22e-16 (<=0);  rho formula |diff| = 1.9e-16
+[X] slt.py vs agentTWB/sl.py: max |diff| in (e, B_spec) = 2.7e-15
