@@ -180,3 +180,15 @@
   - Weak FP1 (full wedge D in place of D^A).
   - P1's Wootters roof step is FALSE for families (K = 3 counterexample), so P1's proof does not lift.
 - **Remaining:** (MX)/FP1 for AMAH₂(0), and the family phased L1 for AMAH₂(1). K = 3 suffices for the n = 3 step.
+
+## CASEE agent (agentCASEE/RESULTS.md, PROOF.md): case (E) NOT proved
+- **PROVED:**
+  - general two-sided peeling identities (c-sectors = t(X − Y), with antisymmetrised slice tensors);
+  - Route 1 (matrix anchor with inert ancilla) is equivalent to plain AMAH (K-slice Minkowski), so it adds nothing;
+  - a Schmidt-rank criterion: case (E) forces rank-2 cross-paired tensors that no AMAH/DMAH/FD instance on n−1 sites has;
+  - on the face u₁ = u₀, AH is sector-wise Cauchy–Schwarz;
+  - an exact counterexample to the orthogonal/spectator split (ratio → 9/8);
+  - **AH₃ is unconditional for anchors with an orthogonal site** (Theorem B + AH₂ + H₂).
+- **REFUTED:** nine natural chains (R1–R9), including the adaptive GL(2) decomposition (1.125).
+- **NUMERICAL:** case-(E) anchors at n = 2, 3 have relative slack ≥ 5.8%; there is no violation.
+- **CONJECTURE:** case (E) cannot be reduced by single-site peeling to product-type hypotheses. It needs either rank-2 cross-paired objects in the induction, or a GLOBAL argument (extend the affine-in-t / GSL′ method, or a dual certificate).

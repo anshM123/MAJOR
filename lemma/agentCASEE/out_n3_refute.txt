@@ -1,0 +1,5 @@
+phi_00 3 th 0.6 T3E split min rel slack -1.377e-02
+ghz_00 3 th 0.6 T3E split min rel slack 3.999e-02
+ghz_00 3 th 0.6 budget min rel -3.810e-02
+singular values [0.7071 0.7071 0.7071]
+ghz_00 3 th 0.6 T1gen min rel slack 3.999e-02

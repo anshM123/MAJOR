@@ -1,0 +1,7 @@
+phi_00 2 K 2 th 0.6 min rel slack 6.164e-02
+phi_phi 2 K 2 th 0.6 min rel slack 1.073e-01
+phi_psi 2 K 2 th 0.6 min rel slack 1.710e-01
+ghz_00 2 K 2 th 0.6 min rel slack 6.164e-02
+phi_00 3 K 2 th 0.6 min rel slack 6.164e-02
+ghz_00 3 K 2 th 0.6 min rel slack 5.780e-02
+ghz_ghzm 3 K 2 th 0.6 min rel slack 8.510e-02

@@ -1,0 +1,4 @@
+g=0.1 c=-2: chain/RHS=1.1252 trueLHS/RHS=0.8786
+g=0.1 c=-1: chain/RHS=1.0206 trueLHS/RHS=0.6124
+g=0.1 c=1: chain/RHS=0.7906 trueLHS/RHS=0.7906
+g=0.01 c=-2: chain/RHS=1.1250 trueLHS/RHS=0.8750
