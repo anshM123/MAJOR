@@ -59,3 +59,6 @@ mA=2 d=2 t=0.667 max (O1) gap -8.20e-09 ; (Pk) gap -6.31e-07
 mA=2 d=2 t=0.707 max (O1) gap -1.16e-05 ; (Pk) gap -1.80e-09
 mA=1 d=3 t=0.500 max (O1) gap -1.52e-08 ; (Pk) gap -3.20e-03
 mA=1 d=3 t=0.667 max (O1) gap -1.58e-09 ; (Pk) gap -2.68e-03
+mA=1 d=3 t=0.707 max (O1) gap -1.47e-04 ; (Pk) gap -9.47e-04
+
+== [TH1] Theorem 1(a): tau1 anchored-entangled x tau2 one-site, chi1 entangled across: (P1) ==
