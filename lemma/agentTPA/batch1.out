@@ -10,3 +10,4 @@ ADV m=2 d=2 t=0.3000 stmt=P1 mode=tpa: max gap -6.428e-12 (from G-G-k3s); top3 [
 ADV m=3 d=2 t=0.9000 stmt=P1 mode=tpa: max gap -9.420e-11 (from B0-Z-k1); top3 [('B0-Z-k1', -9.42e-11), ('W-Z-k0', -1.7e-10), ('W-W-k2s', -1.81e-10)]; 156 starts 453s
 ADV m=5 d=2 t=0.6667 stmt=P1 mode=tpa: max gap -4.057e-10 (from Z-W-k3); top3 [('Z-W-k3', -4.06e-10), ('G--B3-k1', -6.03e-10), ('W-Z-k2s', -6.6e-10)]; 154 starts 1495s
 ADV m=2 d=3 t=0.6667 stmt=P1 mode=tpa: max gap -1.758e-11 (from G-G--k0); top3 [('G-G--k0', -1.76e-11), ('Z-W-k3s', -2.41e-11), ('G--G-k0s', -3.21e-11)]; 156 starts 401s
+ADV m=4 d=2 t=0.8000 stmt=P1 mode=tpa: max gap -1.354e-10 (from nanch1); top3 [('nanch1', -1.35e-10), ('W-Z-k0', -1.58e-10), ('Z-W-k3s', -3.45e-10)]; 156 starts 1178s

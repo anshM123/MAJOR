@@ -1,0 +1,2 @@
+/home/user/MAJOR/lemma/agentTPA/chk_tpa.py:84: RuntimeWarning: invalid value encountered in sqrt
+  xrec = np.sqrt(u0) * psqrt(N0) @ w0 + beta * np.sqrt(u1) * psqrt(N1) @ w1
