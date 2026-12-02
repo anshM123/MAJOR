@@ -20,3 +20,4 @@ K=1 d=2 mode=eq   mR=2 m=3 t=0.707 Pk U-side max gap -6.72e-08
 K=1 d=2 mode=eq   mR=2 m=3 t=0.707 Pk V-side max gap -2.49e-04
 K=2 d=2 mode=eq   mR=1 m=3 t=0.300 Pk U-side max gap -1.61e-01
 K=2 d=2 mode=eq   mR=1 m=3 t=0.300 Pk V-side max gap -1.61e-01
+K=2 d=2 mode=eq   mR=1 m=3 t=0.667 Pk U-side max gap -1.85e-06
