@@ -76,3 +76,5 @@ t zero K 2 mode bell3 starts 6 min rel slack 4.724e-01
   at min: lhs 0.570709 rhs 1.081734 DU 0.8687 DV 0.8687 e0 1.3333 E1 0.0340
 t zero K 2 mode prodov starts 6 min rel slack 1.562e-01
   at min: lhs 1.082697 rhs 1.283151 DU 0.7081 DV 0.3188 e0 1.5000 E1 0.4353
+t zero K 2 mode ent starts 6 min rel slack 3.230e-01
+  at min: lhs 0.892032 rhs 1.317707 DU 0.5146 DV 0.7943 e0 1.0533 E1 0.4369
