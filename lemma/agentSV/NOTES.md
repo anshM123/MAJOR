@@ -200,3 +200,12 @@
 - **PROVED at d = 2:** family P1×, the family AB lemma (Z_AB has rank one), and therefore AMAH₂(1). With affinity, AMAH₂(t) holds for all t ∈ [0,1] at qubit sites, all K.
 - **NUMERICAL:** AMAH₂(1) at d = 3 (K = 2, 3, min slack ~0). The two-point construction does not extend to families (ratio 1.044).
 - **Open:** AMAH₂(1) at d = 3. It needs a family AB argument, because Ξ gains a Λ²(C^{1+K}) index.
+
+## User's chat: hypercube transfer (morning, 3 Dec)
+- **PROVED FALSE:** the absolute-block transfer Σ_β(|z_β| − √(e₀βe₁β)) ≤ tD_UD_V + Γ.
+  - Two-mismatch product example (u₀ = |00⟩, v₀ ∝ (2|0⟩−|1⟩)(2|0⟩+|1⟩), u₁ = v₁ ∝ (|0⟩+|1⟩)(|0⟩−|1⟩)): needs 4/5 > √33/10, while AH₂ and H₂ hold.
+  - A one-parameter family fails arbitrarily close to zero excess.
+- **PROVED:** the signed, sector-coherent block sum (one phase per sector, shared across blocks) is EXACTLY AH_n. It is a reformulation, not a proof.
+  - Exact four-index identity for Γ.
+- **PROVED FALSE:** the two-site pattern extension of Ptolemy (100/81 > 11/9).
+- So block decompositions must keep cross-block cancellations; positive-part or absolute block bounds are dead.
