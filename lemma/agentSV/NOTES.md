@@ -125,3 +125,17 @@
 - **PROVED, Theorem C (unconditional, all n):** AH and AMAH hold for anchors (core)⊗(product) with cores of ≤ 3 sites built by the orthogonal-site rule. The core can contain a GHZ on letters {0,1}.
 - **Remaining local case:** an "overlap site" where the anchor supports overlap without coinciding: u₀ = a⊗α, v₀ = b⊗β with 0 < |⟨a,b⟩| < 1. The exact inequality is in RESULTS §4. Conjectured route: a hybrid energy lemma, giving AMAH_{n−1} ⇒ AMAH_n.
 - **Refuted:** splitting superposed anchors; orthogonal site as two AMAH slices; AH slice-by-slice at a spectator; extreme-point reduction for non-orthogonal anchors; sector-wise splitting at the overlap site (fails by up to 5%).
+
+## PL1 agent: phased L1 (agentPL1/RESULTS.md)
+- **Normalisations checked.**
+- **NUMERICAL, stronger forms:**
+  - GU: arbitrary 2×2 unitaries W_S, holds at d = 2 and 3.
+  - GSL: any three rank-2 operators with Λ²C equal up to phase satisfy Σ_S ℓ_S(C_S) ≥ −2σ₁σ₂, at d = 2 and 3.
+  - GSL′: the sharper bound −2(D^A_X D^A_Y + D^B_X D^B_Y), at d = 2.
+- **PROVED at d = 2:**
+  - ℓ_AB(XWY†) = ⟨Nᵀ, N⟩ with N = βW†, β = XᵀJY, J = σ_y⊗σ_y. So ℓ_AB ≥ −2|det β| (exact minimum over unitary W).
+  - det β = (A-wedge pairing) + (B-wedge pairing).
+  - **Reduction:** P1×_A + P1×_B ⇒ GSL′ ⇒ AH₂(1) and (II′) at d = 2.
+- **CONJECTURE P1× (the one missing lemma at d = 2):** ℓ_A(C) ≥ −½‖T_U‖‖T_V‖ + ½|⟨S_U, S_V⟩_det|, and the mirror statement. Min slack ~1e−12; tight at the GSL′ minimisers. It reduces to the proved, concurrence-sharp P1 at X = Y.
+- **General d:** compression gives ℓ_AB ≥ −2Σ_J|det N_J|; P1× would need summing over B-site pairs (untested).
+- **Refuted:** P1♯ (−0.5), CS2, the 3-tangle bound, flipped and aa-sector P1, and Hermitian SOS certificates (none exist even for AH₁, P1, L1).

@@ -1,0 +1,12 @@
+AMAH-F prod nA 1 g 0.1 th None min rel slack 8.916e-15
+AMAH-F prod nA 1 g 0.1 th 0.5 min rel slack 2.575e-02
+AMAH-F prod nA 1 g 0.3 th None min rel slack 5.264e-15
+AMAH-F prod nA 1 g 0.3 th 0.5 min rel slack 2.269e-02
+AMAH-F prod nA 1 g 0.5 th None min rel slack 6.173e-12
+AMAH-F prod nA 1 g 0.5 th 0.5 min rel slack 1.913e-02
+AMAH-F prod nA 1 g 0.7 th None min rel slack 7.446e-10
+AMAH-F prod nA 1 g 0.7 th 0.5 min rel slack 1.483e-02
+AMAH-F prod nA 1 g 0.9 th None min rel slack -1.182e-03
+AMAH-F prod nA 1 g 0.9 th 0.5 min rel slack 7.341e-03
+AMAH-F prod nA 1 g 0.99 th None min rel slack -1.048e-03
+AMAH-F prod nA 1 g 0.99 th 0.5 min rel slack 9.443e-04
