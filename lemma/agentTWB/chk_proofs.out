@@ -1,0 +1,56 @@
+[B0] budget <= sum_K D^K D^K <= D_U D_V = 1 (orthonormal frames), t in [0,1]:
+     max(B_t - B_DK, B_DK - 1) = 0.00e+00  (<= 0)
+[GHZ] GHZ_n: F = -2 t^{n-1}, B_t = ((1+t)^n-(1-t)^n)/(2^n t);  (2t)^n <= (1+t)^n - (1-t)^n:
+     n=3 t=0.500: F=-0.500000 (-0.500000)  B=0.812500 (0.812500)  slack=+1.1250
+     n=3 t=0.667: F=-0.888889 (-0.888889)  B=0.861111 (0.861111)  slack=+0.8333
+     n=3 t=0.900: F=-1.620000 (-1.620000)  B=0.952500 (0.952500)  slack=+0.2850
+     n=4 t=0.500: F=-0.250000 (-0.250000)  B=0.625000 (0.625000)  slack=+1.0000
+     n=4 t=0.667: F=-0.592593 (-0.592593)  B=0.722222 (0.722222)  slack=+0.8519
+     n=4 t=0.900: F=-1.458000 (-1.458000)  B=0.905000 (0.905000)  slack=+0.3520
+     n=5 t=0.500: F=-0.125000 (-0.125000)  B=0.472656 (0.472656)  slack=+0.8203
+     n=5 t=0.667: F=-0.395062 (-0.395062)  B=0.602623 (0.602623)  slack=+0.8102
+     n=5 t=0.900: F=-1.312200 (-1.312200)  B=0.859756 (0.859756)  slack=+0.4073
+     n=6 t=0.500: F=-0.062500 (-0.062500)  B=0.355469 (0.355469)  slack=+0.6484
+     n=6 t=0.667: F=-0.263374 (-0.263374)  B=0.502315 (0.502315)  slack=+0.7413
+     n=6 t=0.900: F=-1.180980 (-1.180980)  B=0.816769 (0.816769)  slack=+0.4526
+     n=7 t=0.500: F=-0.031250 (-0.031250)  B=0.266846 (0.266846)  slack=+0.5024
+     n=7 t=0.667: F=-0.175583 (-0.175583)  B=0.418617 (0.418617)  slack=+0.6617
+     n=7 t=0.900: F=-1.062882 (-1.062882)  B=0.775930 (0.775930)  slack=+0.4890
+[A] spectator reduction: core (n_c sites) (x) spectator (m sites):  F = 2e/t + (1+e) F_core,  B = B_core * B_spec,
+    AH: g(sum w P) >= 2e/t + (1+e) g(sum w P_core);  and identity  F+2B = (1+e)(F_c+2B_c) + 2[e/t - B_c(1+e-B_spec)]
+     nc=1 m=2 d=2 t=0.400: |F-formula|=1.8e-08 |B-formula|=3.3e-16 |identity|=1.8e-08  AH-bound slack=-2.37e-08 (>=0)  B_c=1.000<=1 B_spec=0.818<=1
+     nc=1 m=2 d=2 t=0.667: |F-formula|=1.2e-08 |B-formula|=3.3e-16 |identity|=1.2e-08  AH-bound slack=-4.27e-08 (>=0)  B_c=1.000<=1 B_spec=0.974<=1
+     nc=1 m=2 d=2 t=0.900: |F-formula|=7.4e-09 |B-formula|=3.3e-16 |identity|=7.4e-09  AH-bound slack=-6.43e-08 (>=0)  B_c=1.000<=1 B_spec=0.970<=1
+     nc=2 m=2 d=2 t=0.400: |F-formula|=2.0e-09 |B-formula|=1.1e-16 |identity|=2.0e-09  AH-bound slack=+1.56e-01 (>=0)  B_c=0.969<=1 B_spec=0.887<=1
+     nc=2 m=2 d=2 t=0.667: |F-formula|=2.2e-09 |B-formula|=1.1e-16 |identity|=2.2e-09  AH-bound slack=+1.52e-01 (>=0)  B_c=1.000<=1 B_spec=0.979<=1
+     nc=2 m=2 d=2 t=0.900: |F-formula|=1.2e-11 |B-formula|=3.3e-16 |identity|=1.2e-11  AH-bound slack=+1.40e-01 (>=0)  B_c=0.943<=1 B_spec=0.969<=1
+     nc=2 m=1 d=3 t=0.400: |F-formula|=5.3e-15 |B-formula|=4.4e-16 |identity|=6.2e-15  AH-bound slack=+7.23e-03 (>=0)  B_c=0.998<=1 B_spec=1.000<=1
+     nc=2 m=1 d=3 t=0.667: |F-formula|=3.6e-15 |B-formula|=1.0e-15 |identity|=5.3e-15  AH-bound slack=+3.99e-03 (>=0)  B_c=1.000<=1 B_spec=1.000<=1
+     nc=2 m=1 d=3 t=0.900: |F-formula|=4.0e-15 |B-formula|=3.3e-16 |identity|=3.6e-15  AH-bound slack=+1.80e-02 (>=0)  B_c=0.995<=1 B_spec=1.000<=1
+     nc=1 m=3 d=2 t=0.400: |F-formula|=9.3e-09 |B-formula|=1.1e-16 |identity|=9.3e-09  AH-bound slack=-5.02e-08 (>=0)  B_c=1.000<=1 B_spec=0.771<=1
+     nc=1 m=3 d=2 t=0.667: |F-formula|=1.6e-08 |B-formula|=2.2e-16 |identity|=1.6e-08  AH-bound slack=-3.11e-08 (>=0)  B_c=1.000<=1 B_spec=0.863<=1
+     nc=1 m=3 d=2 t=0.900: |F-formula|=5.0e-08 |B-formula|=2.2e-16 |identity|=5.0e-08  AH-bound slack=-6.38e-08 (>=0)  B_c=1.000<=1 B_spec=0.942<=1
+     nc=3 m=2 d=2 t=0.400: |F-formula|=5.0e-10 |B-formula|=1.1e-16 |identity|=5.0e-10  AH-bound slack=+7.96e-03 (>=0)  B_c=0.970<=1 B_spec=0.910<=1
+     nc=3 m=2 d=2 t=0.667: |F-formula|=3.3e-10 |B-formula|=1.0e-15 |identity|=3.3e-10  AH-bound slack=+2.80e-02 (>=0)  B_c=0.985<=1 B_spec=0.888<=1
+     nc=3 m=2 d=2 t=0.900: |F-formula|=4.3e-11 |B-formula|=4.4e-16 |identity|=4.3e-11  AH-bound slack=+6.69e-02 (>=0)  B_c=0.966<=1 B_spec=0.960<=1
+[A-nec] one-site core a=b: CGSL_tw excess == AH_tw excess == SL gap  (F1-W_3, random spectators):
+     m=2 d=2: CGSL excess -0.39477594  AH excess -0.39477594  SL gap -0.39477594
+     m=2 d=2: CGSL excess -0.34589895  AH excess -0.34589895  SL gap -0.34589895
+     m=3 d=2: CGSL excess -0.47949281  AH excess -0.47949281  SL gap -0.47949281
+     m=3 d=2: CGSL excess -0.56542084  AH excess -0.56542084  SL gap -0.56542084
+     m=2 d=3: CGSL excess -0.30237870  AH excess -0.30237870  SL gap -0.30237870
+     m=2 d=3: CGSL excess -0.42831704  AH excess -0.42831704  SL gap -0.42831704
+[SL1] 1+e = sum_T q_T (1+2t)^{|T|};  c(Q) >= 0;  sum s = sum q = 1; s_E = 0 for odd E; B_spec <= 1:
+     m=2 d=2: |e - pattern form| = 4.4e-16, min c(Q) = +1.593e-01, sum s-1 = 0.0e+00, max|s_odd| = 1.7e-16, min q = +4.0e-02, B_spec = 0.9414
+     m=3 d=2: |e - pattern form| = 4.4e-16, min c(Q) = +2.775e-01, sum s-1 = 0.0e+00, max|s_odd| = 2.8e-17, min q = +3.2e-02, B_spec = 0.8181
+     m=4 d=2: |e - pattern form| = 0.0e+00, min c(Q) = +1.131e-01, sum s-1 = -1.1e-16, max|s_odd| = 2.1e-17, min q = +2.2e-03, B_spec = 0.7262
+     m=2 d=3: |e - pattern form| = 2.2e-16, min c(Q) = +4.806e-01, sum s-1 = 0.0e+00, max|s_odd| = 2.8e-17, min q = +1.2e-01, B_spec = 0.8765
+     m=3 d=3: |e - pattern form| = 0.0e+00, min c(Q) = +1.891e-01, sum s-1 = 4.4e-16, max|s_odd| = 2.8e-17, min q = +2.4e-02, B_spec = 0.7230
+[SL-1/2] q_0 <= sqrt(s_0 s_0') and the chain  1-B <= 1-q_0 <= (1-t)e/t  for t <= 1/2 (random + structured, m up to 5):
+     max (q_0 - sqrt(s0 s0')) = -3.12e-02 (<=0);  max chain violation at t=1/2 = +1.11e-15 (<=0)
+[SL-3/4] m <= 4d/(d-1): X = 1 - (1/4) sum(1-P_j) <= s_0;  1 - sqrt(XY) <= (1/4) sum_j c_j;  sum_j c_j <= e/t:
+     m=5 d=2 (kappa0 = +0.375): max(X - s0) = +2.2e-16, max(1-sqrt(XY) - sum c/4) = +0.0e+00, max(sum c - e/t, SL gap at 3/4) = +2.2e-15
+     m=6 d=2 (kappa0 = +0.250): max(X - s0) = +2.2e-16, max(1-sqrt(XY) - sum c/4) = +0.0e+00, max(sum c - e/t, SL gap at 3/4) = +1.3e-14
+     m=8 d=2 (kappa0 = +0.000): max(X - s0) = +0.0e+00, max(1-sqrt(XY) - sum c/4) = -1.1e-16, max(sum c - e/t, SL gap at 3/4) = -3.9e-15
+     m=4 d=3 (kappa0 = +0.333): max(X - s0) = -2.0e-02, max(1-sqrt(XY) - sum c/4) = -1.5e-02, max(sum c - e/t, SL gap at 3/4) = -1.1e+00
+     m=6 d=3 (kappa0 = +0.000): max(X - s0) = -1.7e-01, max(1-sqrt(XY) - sum c/4) = -3.4e-03, max(sum c - e/t, SL gap at 3/4) = -3.1e+00

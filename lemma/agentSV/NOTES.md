@@ -358,3 +358,14 @@
   - **Lemma 4 (d = 2): FO♯ depends only on the three two-qubit marginals ρ_jL**, via closed Bloch forms for D^j and D^{ABC}. The u = v case follows from star monogamy.
   - **Prop 5 (exact refutation): sitewise budgets FAIL at t = 2/3 for every n ≥ 9** (GHZ_n: F = −2t^{n−1} vs budget n·2^{1−n}). There is no general-n sitewise proof.
 - **Candidate for general n:** the t-weighted component budget Σ_K t^{|K|−1}D^KD^K. It passes GHZ_n for all n; untested beyond n = 3.
+
+## FOS agent (agentFOS/RESULTS.md, PROOF.md): FO♯ proved for locally unbiased frames
+- **PROVED:**
+  - Lorentz form of g_j.
+  - Basis form: CGSL at first order = SEP with independent bases per site.
+  - **Theorem A: FO♯ (full CGSL form) for all frames with a_j = a′_j = 0.** This includes GHZ, F2, F4, F4ψ. It uses the star inequality and a reverse Cauchy–Schwarz in 1+1 dimensions.
+  - General identity: excess = Σ_jΔ_j + S with S ≥ 0.
+  - Prop B: FO♯(U,U) ⇒ the refined star inequality RS: Σ_j[τ_j + ¼(C^j₀ − C^j₁)²] ≤ 3. The converse holds modulo a numerical fact.
+- **NUMERICAL:** general FO♯ min excess −3e−15, tight on all binding families.
+- **Refuted shortcuts:** first-order bound on local-Bloch terms; per-site split; (τ, |a|)-only scalar bounds.
+- **NEXT:** prove RS, a single-state 4-qubit monogamy, then its bilinear form.

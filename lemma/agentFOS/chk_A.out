@@ -1,0 +1,12 @@
+[S3] min over random Lambda of value - (1 - ||T'^T T||_*) = 0.012102150826173164 (>= 0)
+family included: GHZ
+family included: F2
+family included: F4
+family included: F4psi
+family included: GHZvs0
+[unbiased check] max |a| = 1.0677195794173144e-09
+[S3b] min g_j - (1 - sqrt(tau tau'))      = -1.1102230246251565e-15 (>= 0)
+[S4]  max |tau_j - (4D_j^2 - c^2)|        = 8.881784197001252e-16 (= 0);  max sum tau = 3.0 (<= 3)
+[S5]  min 4DD' - cc' - sqrt(tau tau')     = -4.440892098500626e-16 (>= 0)
+[S6]  min S - (3cc' + (c^2+c'^2)/2)        = -2.220446049250313e-16 (>= 0)
+[FO#] min exact excess on these pairs      = 8.881784197001252e-16 (>= 0)
