@@ -1,3 +1,10 @@
 PT n=5 start 0 slack/mu=0.00000 R/mu=3.5170
 PT n=5 start 1 slack/mu=0.00000 R/mu=4.4108
 PT n=5 start 2 slack/mu=0.58200 R/mu=4.6759
+PT n=5 start 3 slack/mu=0.40909 R/mu=4.4405
+PT WORST 6.120383650985451e-09
+PTp n=5 start 0 slack/mu=0.17010 R/mu=4.4315
+PTp n=5 start 1 slack/mu=-0.14544 R/mu=4.6519
+PTp n=5 start 2 slack/mu=0.05905 R/mu=4.6076
+PTp n=5 start 3 slack/mu=0.05266 R/mu=4.4717
+PTp WORST -0.14544289811030423
