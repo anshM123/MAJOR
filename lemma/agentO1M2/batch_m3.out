@@ -1,0 +1,4 @@
+m=3 d=2 t=0.6667 mode=free stat=S4p best=-2.255e-11 brute_gap=-5.161e-11
+m=3 d=2 t=0.6667 mode=free stat=AQ best=-1.633e-15 brute_gap=-4.143e-01
+m=3 d=2 t=0.7071 mode=free stat=S4p best=-4.136e-13 brute_gap=-1.674e-12
+m=3 d=2 t=0.7071 mode=free stat=AQ best=-4.598e-15 brute_gap=-4.020e-01

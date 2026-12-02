@@ -1,0 +1,24 @@
+== [OS-adv] max over pure phi of lambda_max M(phi) (alternating ascent; M is self-adjoint as a map) ==
+(2, 2, 2, 2) m=3 max lambda_max = 8.274e-16
+(3, 3, 3, 2) m=3 max lambda_max = 6.975e-16
+(2, 3, 4, 2) m=3 max lambda_max = 8.545e-16
+(4, 2, 3, 2) m=3 max lambda_max = 7.783e-16
+(2, 3, 2, 3, 2) m=4 max lambda_max = -4.662e-15
+(2, 2, 2, 2, 2) m=4 max lambda_max = -5.245e-15
+GHZ_3 (x L) lambda_max: 0.00e+00
+Bell(1,L) x |00> lambda_max: 1.11e-16
+-- search sanity (theorem's hypotheses violated, positive values expected) --
+m=2 (2,2,L2): max = 0.5000  (claimed 1/2)
+m=3 qutrit L (2,2,2,3): max = 0.1429  (agentMON: +0.444)
+random rank-3 mixed (3,3,3,L): max lambda_max = -9.475e-01
+
+== [OS-steps] Bloch form, Latin rectangle, Clifford square, reflection bound ==
+Bloch-form residual 1.8e-15; Omega_j^2 = 1 x sum O_b^2 residual 2.8e-17; |<x|O|x> - <A>/2| 2.8e-16; max ||Omega_j|| 0.4117 (<= 1/2)
+
+== [OS1] Corollary OS1: direct q_3 vs pattern sums vs M-form (independent of agentSHD) ==
+d=2: |(5/3)^3[q3 - (3/5)^3(s1^2+s2^2-4/3 s1s2)] - sum c1 p_T| 2.2e-15 ; |Phi - (40/9)[(P2-3P3)+(2/3)P3]| 3.3e-16 ; |(P2-3P3) + Tr[Psi M]/4| 2.8e-16 ; MON identity 2.7e-15
+d=3: |(5/3)^3[q3 - (3/5)^3(s1^2+s2^2-4/3 s1s2)] - sum c1 p_T| 3.1e-15 ; |Phi - (40/9)[(P2-3P3)+(2/3)P3]| 8.9e-16 ; |(P2-3P3) + Tr[Psi M]/4| 2.2e-16 ; MON identity 1.1e-14
+d=4: |(5/3)^3[q3 - (3/5)^3(s1^2+s2^2-4/3 s1s2)] - sum c1 p_T| 3.1e-15 ; |Phi - (40/9)[(P2-3P3)+(2/3)P3]| 8.9e-16 ; |(P2-3P3) + Tr[Psi M]/4| 2.8e-16 ; MON identity 1.1e-14
+
+== [OS1-adv] adversarial minimisation over PSD rank-2 C (direct q_3) ==
+d=2 star: min = 1.569e-09

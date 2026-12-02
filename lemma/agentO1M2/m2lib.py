@@ -174,4 +174,8 @@ def QX(p0, p1, c0, c1, m, d, t):
     q['gapS4c'] = q['oU']*q['oV'] - absc0 - (q['Beven'] - q['sqpi0']) + (2*t-1)*q['Bodd'] - kap*q['s00']
     q['gapS4c0'] = q['oU']*q['oV'] - absc0 + (2*t-1)*q['Bodd'] - kap*q['s00']
     q['gapLC'] = absc0 - q['sqpi0']
+    sg = np.array([(-t)**k for k in pc]); sgt = torch.tensor(sg) if T else sg
+    q['Bsign'] = (sgt*spp).sum()
+    q['gapS4t'] = q['oU']*q['oV'] - q['Bsign'] - kap*q['s00']
+    q['gapS4t0'] = q['oU']*q['oV'] - q['Bsign']
     return q

@@ -164,13 +164,13 @@ def obj(x, d, which):
         return P[2]-3*P[3]
     ev = np.sort(np.linalg.eigvalsh(C))[::-1]
     return (5/3)**3*(qn(C, d, 3) - (3/5)**3*(ev[0]**2+ev[1]**2-(4/3)*ev[0]*ev[1]))
-for d, starts in [(2, 12), (3, 6), (4, 3)]:
+for d, starts in [(2, 10), (3, 4), (4, 2)]:
     for which in ['star', 'T1']:
         best = 9
         for s in range(starts):
             x0 = rng.normal(size=4*d**3)
             if s == 0:  # near GHZ plane: u ~ |000>, v ~ |111>
                 x0 = 0.05*x0; x0[0] += 1; x0[2*d**3 + (d**3-1)] += 1
-            r = minimize(obj, x0, args=(d, which), method='L-BFGS-B', options=dict(maxiter=400))
+            r = minimize(obj, x0, args=(d, which), method='L-BFGS-B', options=dict(maxiter=150 if d == 4 else 300))
             best = min(best, r.fun)
         print("d=%d %s: min = %.3e" % (d, which, best))

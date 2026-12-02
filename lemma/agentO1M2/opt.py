@@ -27,8 +27,15 @@ def stat_fn(name):
     if name == 'O1': return lambda q, t: q['gap']
     if name == 'P1': return lambda q, t: q['gapP1']
     if name == 'Pk': return lambda q, t: q['gapPk']
-    if name in ('T3', 'Tri', 'C3', 'S4p', 'AQ', 'S4e', 'S4', 'S4c', 'S4c0', 'LC'):
+    if name in ('T3', 'Tri', 'C3', 'S4p', 'AQ', 'S4e', 'S4', 'S4c', 'S4c0', 'LC', 'S4t', 'S4t0'):
         return lambda q, t: QXcache(q, t)['gap'+name]
+    if name == 'MINCH':   # best proved chain at the point (coverage diagnostic), t <= 1/sqrt2
+        def f(q, t):
+            qx = QXcache(q, t)
+            F1 = qx['gapC3']
+            F2 = t*(qx['sqpi0'] + (qx['s00'] + qx['a'].real)/(4*t)) + t*qx['absc'] - t*qx['B'] - qx['s00']
+            return torch.minimum(F1, F2)
+        return f
     if name.startswith('O1R+'):   # region e01 e10 >= (1+eta) e00 e11 (penalised)
         eta = float(name[4:] or 0)
         return lambda q, t: q['gap'] - 1e4*torch.relu((1+eta)*q['e00']*q['e11'] - q['e01']*q['e10'])**2

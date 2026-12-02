@@ -1,0 +1,20 @@
+[LIB] +8.857e-09  max |library - brute force| (gap, |Z|, e00), m<=3
+[RED] +4.441e-16  max( O1gap - t*S4pgap - t*AQgap ) <= 0 (identity |Z| <= oU oV + |c|)
+[AQid] +0.000e+00  m=2: |t(D^A_U D^A_V + D^B_U D^B_V) - 2t B_odd|
+[AQ2] -4.487e-07  m=2 (d=2,3), all t in TS: max AQ gap (PROVED via AH_2 sitewise; must be <= 0)
+[T3] -3.374e-05  agentS1 Theorem 3 (refined) on samples: max(oU oV - T3) <= 0
+[WP] -1.733e-05  max( t|Z| - [t sqrt(piU0 piV0) + (1-t)/2 s00 + (1+t)/2 s01] ) <= 0, t <= 1/sqrt2
+[WPO1] -3.179e-05  max O1 gap on samples with e01 e10 <= e00 e11
+[S4m1] -6.655e-09  m=1: max( oU oV - [B_even - (2t-1) B_odd] ) <= 0 (no energy)
+[TSw] +2.220e-16  max( omega_k1 omega_k2 - omega_{k1+k2} ), t in [1/2,1]
+[S4prod] -2.386e-04  S4' on all-product quadruples, m=2,3, t in [1/2,1]
+[S4prod0] -2.386e-04  same without the energy term (energy-free form, tensor closure of m=1)
+[S4half] -1.258e-01  half-spectator phi0=phi1: max S4' gap (= (S1) gap; B_odd = 0 exactly, max |B_odd| = 1.0e-08)
+[S4low] -7.313e-07  t <= 1/2: max( PropS bound - S4' rhs , S4' gap ) <= 0
+[THRcf] +4.996e-16  closed form of the gap on phi0=phi1=|00>, chi0=chi1 ~ |00>+eps|11>
+[THR+] +2.149e-07  gap at t = t*+1e-3, eps = 1e-2 (> 0: violation)
+[THR-] -2.204e-07  gap at t = t*-1e-3, eps = 1e-2 (< 0)
+[THR1] +1.340e-01  gap at t = 1, eps = 1 (= 1 - sqrt(3)/2 = 0.133975)
+[REF-C3] +1.111e-01  C3 (Thm3 bound + |c| in O1) at m=1 split, t=0.6667; exact t(t-1/2) = 0.1111
+[REF-C3] +1.464e-01  C3 (Thm3 bound + |c| in O1) at m=1 split, t=0.7071; exact t(t-1/2) = 0.1464
+[REF-S4c] +2.500e-01  S4c (sqrt(piU0 piV0) -> |<A0|Pi_0|A1>| in S4'), m=2, t=2/3 (saved point); S4' gap there -0.500
