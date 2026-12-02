@@ -75,7 +75,7 @@ def one_site_decomp(a, b, c, t):
         v1 = xc * (b - np.conj(r) * c); v2 = yc * (c - r * b)
     x = bb * c + t * v1
     y = t * v2
-    u0 = (1 + abs(bb) ** 2) / 2; u1 = (1 - abs(bb) ** 2) / 2
+    u0 = (1 + abs(bb) ** 2) / 2; u1 = max((1 - abs(bb) ** 2) / 2, 0.0)
     p = 0.5 if t >= 0.5 else t        # split t v1 = (p + beta q) v1,  p = q = 1/2 for t >= 1/2;  p = t, q = 0 for t < 1/2
     q = 0.5 if t >= 0.5 else 0.0
     w0 = (bb * c + np.sqrt(2) * p * v1) / np.sqrt(u0)
@@ -93,7 +93,7 @@ for t in TS:
         for k in range(60):
             a, b, c = rvec(d), rvec(d), rvec(d)
             if k % 6 == 1: b = unit(a + 0.1 * rvec(d))
-            if k % 6 == 2: c = unit(b + 1e-3 * rvec(d))
+            if k % 6 == 2: c = unit(b + 1e-2 * rvec(d))
             if k % 6 == 3: b = a.copy()
             if k % 6 == 4: c = a.copy()
             D = one_site_decomp(a, b, c, t)

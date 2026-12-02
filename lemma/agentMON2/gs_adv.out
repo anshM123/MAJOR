@@ -1,1 +1,8 @@
 [GS-adv] n=3 d=2 starts=30: min GS/sum_(k>=1)P_k = 3.076e-11
+[GS-adv] n=4 d=2 starts=30: min GS/sum_(k>=1)P_k = 2.030e-09
+[GS-adv] n=5 d=2 starts=25: min GS/sum_(k>=1)P_k = 1.060e-08
+[GS-adv] n=6 d=2 starts=16: min GS/sum_(k>=1)P_k = 1.638e-07
+[GS-adv] n=3 d=3 starts=25: min GS/sum_(k>=1)P_k = 2.919e-09
+[GS-adv] n=4 d=3 starts=16: min GS/sum_(k>=1)P_k = 3.039e-08
+[GS-adv] n=7 d=2 starts=6: min GS/sum_(k>=1)P_k = 7.139e-06
+[GS-adv] n=5 d=3 starts=6: min GS/sum_(k>=1)P_k = 6.837e-05

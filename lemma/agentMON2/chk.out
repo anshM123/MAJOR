@@ -1,0 +1,28 @@
+=== Operator star (Conjecture M) for arbitrary site dimensions ===
+[OS1] M(phi) = sum_b sigma_b^L (x) (sum_k X^b_k - 3/2 r_b) - 3/2 : max err 8.9e-16
+[OS2] sum of the 3 Latin-square families = L-correlated part: err 6.2e-17;  Omega_m^2 = 1 (x) sum_b O_b^2 and ||Omega_m||^2 = sum_b ||O_b||^2: err 9.7e-17
+      max over random states of sum_b ||O_b||^2 = 0.1240  (claim <= 1/4)
+[OS3] <x|O_b|x> = (1/2)Tr[phi sigma_b^L (x) R_x]: err 6.8e-17;  {sigma_b(x)R_b} anticommuting reflections: err 8.9e-16
+[OS4] max eigenvalue of sum_k(2phi_kL - phi_k - phi_L) over random states (3 and 4 sites, mixed dims): -0.5321 (<= 0)
+[OS5] lambda_max(M) at GHZ_3(x)L: 0.00e+00; at Bell(site1,L)(x)|00>: 1.11e-16
+[OS6] P2 - 3P3 = (1/4) sum_k [f_k + f_L - 2 f_kL] (purified, d=3): err 2.8e-16  => STAR_d, T1_3, MON_3d for every d
+[OS7] d=2: T1_3 = 40/9[(P2-3P3) + (2/3)P3]: True;  MON_3d = 40/9[(3d+1)(P2-3P3) + (2d-4)P3]: True
+[OS7] d=3: T1_3 = 40/9[(P2-3P3) + (2/3)P3]: True;  MON_3d = 40/9[(3d+1)(P2-3P3) + (2d-4)P3]: True
+[OS7] d=4: T1_3 = 40/9[(P2-3P3) + (2/3)P3]: True;  MON_3d = 40/9[(3d+1)(P2-3P3) + (2d-4)P3]: True
+[OS7] d=7: T1_3 = 40/9[(P2-3P3) + (2/3)P3]: True;  MON_3d = 40/9[(3d+1)(P2-3P3) + (2d-4)P3]: True
+
+=== Generalised star GS_n = sum_k (-1)^k C(k,2) P_k ===
+[GS1] GS = sum_(i<j) h_ij = (1/4) sum_(i<j)[f(ijL)-f(iL)-f(jL)+f(L)] = C(n,2)/4 (b2-2b1+b0): err 3.9e-16
+[GS2] c1(k) = sum_(m>=2) 2^m (t+(-t)^m) (-1)^(k-m) C(k,m)  (n<=10, exact): True
+[GS3] T1_4 = 40/9 GS_4 + 80/27 P3 + 160/81 P4: True;  MON_4d = 40/9(x+4) GS_4 + 80(x-3)/27 P3 + (160x+9920)/81 P4, x=4(d-1), d=2..11: True
+[GS4] g_GS(m) = 2^-m sum_k C(m,k)(-1)^k C(k,2) = ['0', '0', '1/4', '0', '0', '0', '0', '0', '0']  (= 1/4 [m=2])
+[GS4] GS(gamma pi pi^+ + w w^+) = (gamma/2) sum_(|E(x)|=2)|w_x|^2 + GS(ww^+), GS(ww^+)>=0: err 2.3e-13  => GS on class P
+[GS5] sum_k (-1)^k C(k,2) C(m,k) for m=1..8: [0, 1, 0, 0, 0, 0, 0, 0] (GS = 0 on GHZ_m(x)product diag planes, m != 2)
+[GS6] qubits: GS = (1/4) sum_(i<j) [Tr(rho_ij rho~_ij) - Tr(rho_ijL rho~_ijL)]: err 1.4e-16
+[GS7] rank 3: C = 1/3 (x) Phi_3: GS_3 = P2 - 3P3 = -1/9  (< 0; rank 2 essential)
+[GS8] mixed phi = Phi+_(1L) (x) 1/2: f(12L)-f(1L)-f(2L)+f(L) = -0.2500 (= -1/4; GS needs purity of sites+L)
+[GS9] [[5,1,3]] (P_k from gsnum.py/gs_fam.out): H_4 = -5/64;  T1_5 - (40/9)GS_5 = -85/243  (so GS_5 alone does not give T1_5)
+[GS10] n=2: B(phi,chi) for G = sum P^a_iP^a_j F_L at phi=Phi+_(1L)|0..>, chi=Phi+_(1L)|1 0..>: -0.1250 (= -1/8)
+[GS10] n=3: B(phi,chi) for G = sum P^a_iP^a_j F_L at phi=Phi+_(1L)|0..>, chi=Phi+_(1L)|1 0..>: -0.1250 (= -1/8)
+[GS10] n=4: B(phi,chi) for G = sum P^a_iP^a_j F_L at phi=Phi+_(1L)|0..>, chi=Phi+_(1L)|1 0..>: -0.1250 (= -1/8)
+[GS11] Phi_3(x)Phi_3: a_m = ['1', '1/3', '11/27', '1/3', '1'];  a_3-2a_2+a_1 = -4/27 (<0: middle convexity fails at d=3);  top GS_4 = a_4-2a_3+a_2 = 20/27

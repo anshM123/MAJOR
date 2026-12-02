@@ -1,2 +1,17 @@
 /home/user/MAJOR/lemma/agentTPA/chk_tpa.py:84: RuntimeWarning: invalid value encountered in sqrt
   xrec = np.sqrt(u0) * psqrt(N0) @ w0 + beta * np.sqrt(u1) * psqrt(N1) @ w1
+[W1] 1260 one-site triples (d=2..4, t in [0.3, 0.5, 0.6, 0.667, 0.707, 0.85, 1.0]): max|v-x-y| = 1.7e-12, max|<b|y>| = 3.7e-12, max(||y|| - t||a^c||) = +2.4e-07, max(||w_E||-1) = +5.5e-07, max|x - sum_E A_E w_E| = 2.1e-13
+[VF] Z = <chi1|v>: 5.7e-16; piV_E = <chi1|N_E|chi1>: 2.2e-16; e11 = <chi1|Hh|chi1>: 1.8e-15; |sum_E N_E - 1| = 1.2e-15; min eig Hh = -2.8e-16
+[TP] 56 product triples (blocks: one-site / anchored, m <= 4), t-grid: |v - X - sum_S Y_S| = 1.3e-15; max ||x_b|| - 1 = +3.1e-15; budget certificate: max||W_E||-1 = +3.0e-14, |X - sum_E A_E W_E| = 1.4e-15; energy certificate: max(||Hh^(+1/2) Y|| - sqrt(e00)) = -9.1e-02; (P1) with random entangled chi1: max gap -4.24e-01
+[TPO] (O1) on (half-spectator triple) (x) (one-site / anchored triple), chi1 random entangled: 480 cases, max gap -3.15e-01
+[PT] chordal metric = HS distance/sqrt2 (embedding x -> |x><x|): 3.5e-15;  Ptolemy max(lhs - rhs) over 1600 4-tuples (d = 2,3,4,6, unnormalised) = -2.6e-06
+[PI] pair inequality ||P^R|| ||Q^S|| <= (||P^S||^2 + ||Q^R||^2 + Xi)/2,  Xi = ||P(x)S - Q(x)R||^2: max(lhs-rhs) = -2.4e-02
+[XI] sum_(y,z)||f_y^g_z||^2 = <fg|L_1|fg> and (1/2)sum_(y!=z)Xi_yz = <fg|1-F_R|fg>: max dev 5.6e-16
+[OP] min eig of (G - 1) - t L_1 - t(1 - F_R) >= 0: max(-min eig) = +1.4e-14  (m = 2..4 d = 2; m = 2,3 d = 3; t-grid)
+[EN] Lemma 3  t (sum_y ||f_y ^ g_y||)^2 <= e(f,g): 420 pairs, max(lhs - rhs) = +5.55e-16
+[S1] 350 quadruples (phi0 = a(x)z, chi0 = c(x)z, phi1, chi1 random/near): Z = sum_y (-t)^|y| Z_1(f_y,g_y): 7.8e-15; per-y Prop 1: max(|Z_1| - bound) = -4.5e-05; budget chain sum_y t^|y|(sigma+beta alpha) - B' = -5.1e-05; final chain max = -6.50e-03 (<= 0)
+[REF] t = 1.0: brute force |Z| = 3.408618, B' = 0.989503, B_t = 0.989503, sqrt(e00 e11) = 2.415436; P1 gap = +3.678e-03, Pk gap = +3.678e-03, O1 gap = +3.678e-03
+[REF] t = 0.99: brute force |Z| = 3.372228, B' = 0.986878, B_t = 0.989503, sqrt(e00 e11) = 2.384172; P1 gap = +1.179e-03, Pk gap = -2.290e-02, O1 gap = -2.527e-02
+[REF] t = 0.985: brute force |Z| = 3.354107, B' = 0.985565, B_t = 0.989503, sqrt(e00 e11) = 2.368593; P1 gap = -5.164e-05, Pk gap = -3.612e-02, O1 gap = -3.946e-02
+[REF] Schmidt coefficients of phi0, phi1, chi0, chi1: [[1.0, 0.0], [0.9916, 0.129], [1.0, 0.0], [0.9879, 0.1549]]
+[REF] explicit real counterexample (cx_exact_t1.npy, see PROOF.md): t = 1 P1 = Pk = O1 gap = +3.5327e-03

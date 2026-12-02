@@ -479,3 +479,12 @@
 - **REFUTED:** AQ1/AQh split (gap t − ½ at m = 1); (P1) in general (Bell⁴, gap 2/9); (O1)⊗(O1) by the same argument.
 - **CONJECTURES (numerical):** (Pk) |Z| ≤ B′_t + √(e₀₀e₁₁)/t; **TPA**: (P1) whenever φ₀ and χ₀ are products (m ≤ 4 d = 2, m = 2 d = 3).
 - **Gap:** (O1) on 𝒫-irreducible, non-half-spectator quadruples. SLT/κ handles entanglement but one pairing; Ptolemy transfers pairing but site by site with coefficient 1. Real-qubit multi-site Plücker works; complex breaks (antilinearity).
+
+## MON2 agent (agentMON2/PROOF.md): OPERATOR STAR PROVED for every d ⇒ PSD rank-2 case proved for n ≤ 3, all d; GS_n identities; star/GS families provably insufficient at n = 5 (checks re-run by Claude: chk.py and lpsummary.py reproduce exactly; Theorem OS read line by line)
+- **Theorem OS (PROVED):** for any m ≥ 3 sites of any dims and any state φ on sites ⊗ qubit L: Σ_k(2φ_kL − φ_k − φ_L) ⪯ 0. Proof: Bloch form in L; Latin-rectangle split Ω = Σ_jΩ_j with Ω_j = Σ_bσ_b⊗O^b_{(b+j) mod m} (three O's on distinct sites); Ω_j² = 1⊗ΣO_b² so ‖Ω_j‖² = Σ‖O_b‖²; ‖O_b‖ = ½|⟨σ_b⊗R_x⟩| with anticommuting reflections ⇒ ≤ ½. Sharp (GHZ₃; Bell(site,L)⊗product). Sites may be blocks.
+- **Consequences:** STAR_d (P₂ ≥ 3P₃) all d; T1₃ = (40/9)[(P₂−3P₃) + (2/3)P₃] ≥ 0 and MON_{3,d} ≥ 0 all d — closes the 7/6 qutrit factor. **PSD rank-2 sharp bound proved for n ≤ 3, every d.** Block stars.
+- **GS_n := Σ_k(−1)^kC(k,2)P_k = ¼Σ_{i<j}[f(ijL) − f(iL) − f(jL) + f(L)] = (C(n,2)/4)Δ²b₀** (convexity of averaged purities at the top). Φ1 = Σ_{m≥2}2^m(t + (−t)^m)H_m, H₂ = GS. GS ≥ 0 if range has a product vector; GS = 0 on GHZ_m⊗product. **GS₄ ⇒ T1₄ and MON_{4,d}** (exact identities).
+- **LP certificates (exact):** n = 4: P* satisfies all star/pattern/mixedness constraints but GS₄ = −1/8, T1₄ = −20/81 ⇒ GS₄ genuinely new. n = 5: P* satisfies GS on all block partitions, stars, T1_{<5}, yet T1₅ = −680/729 ⇒ GS/star families cannot reach n = 5.
+- **NUMERICAL:** GS_n ≥ 0 (d = 2 n ≤ 7, d = 3 n ≤ 5). P₂ + 3(P₃+P₄) ≥ 30P₅ at n = 5 (equality at [[5,1,3]]).
+- **REFUTED:** GS at rank 3 (−1/9); GS for mixed states; natural block-positive gauge (−1/8); qutrit full purity convexity (Φ₃⊗Φ₃: −4/27); H₄ ≥ 0 ([[5,1,3]]: −5/64); T1₅ − (40/9)GS₅ ≥ 0 (−85/243).
+- **Gap:** n = 4 ⟸ GS₄; n ≥ 5 needs a new monogamy controlling the top odd pattern P_n ([[5,1,3]]-type code planes extremal).

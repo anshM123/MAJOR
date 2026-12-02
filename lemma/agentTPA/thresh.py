@@ -8,7 +8,7 @@ import tpalib as T
 sys.path.insert(0, HERE)
 from adv import Layout
 torch.set_default_dtype(torch.float64)
-m, d = int(sys.argv[1]), int(sys.argv[2]); seedf = sys.argv[3]; ts = [float(eval(a)) for a in sys.argv[4:]]
+m, d = int(sys.argv[1]), int(sys.argv[2]); seedf = sys.argv[3]; STMT = os.environ.get('STMT', 'P1'); ts = [float(eval(a)) for a in sys.argv[4:]]
 lay = Layout(m, d, 'tpa')
 rng = np.random.default_rng(0)
 X = np.load(seedf) if seedf != 'none' else None
@@ -27,7 +27,7 @@ def pack_from(X):
 x = pack_from(X) if X is not None else rng.standard_normal(lay.n)
 for t in ts:
     def fg(z):
-        p = torch.tensor(z, requires_grad=True); q = T.q_all(*lay.unpack(p), m, d, t); v = q['P1']; (-v).backward()
+        p = torch.tensor(z, requires_grad=True); q = T.q_all(*lay.unpack(p), m, d, t); v = q[STMT]; (-v).backward()
         return -v.item(), np.nan_to_num(p.grad.numpy().copy())
     best = (-1e9, None)
     for k in range(6):
@@ -35,6 +35,6 @@ for t in ts:
         r = minimize(fg, x0, jac=True, method='L-BFGS-B', options={'maxiter': 2000})
         if -r.fun > best[0]: best = (-r.fun, r.x)
     x = best[1]
-    print(f'THR m={m} d={d} t={t:.4f} max P1 gap {best[0]:+.4e}', flush=True)
+    print(f'THR m={m} d={d} t={t:.4f} max {STMT} gap {best[0]:+.4e}', flush=True)
     if best[0] > 1e-7:
-        np.save(os.path.join(HERE, f'thr_m{m}_d{d}_t{t:.4f}.npy'), np.stack([v.detach().numpy().reshape(-1) for v in lay.unpack(torch.tensor(x))]))
+        np.save(os.path.join(HERE, f'thr_{STMT}_m{m}_d{d}_t{t:.4f}.npy'), np.stack([v.detach().numpy().reshape(-1) for v in lay.unpack(torch.tensor(x))]))
