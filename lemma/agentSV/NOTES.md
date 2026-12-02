@@ -295,3 +295,17 @@
 - **Literature:** cCKW for a qubit is Ou–Fan–Fei "Corollary 3" (arXiv:0711.2865, PRA 78, 012311); only the tripartite case is proved there.
 - **Remaining one-step lemma (⋆), finite 2⊗3:** Σ_π C(ρ^π)² ≤ 4det ρ_L − τ_roof(ρ_LC) for every state on C²⊗C³. Numerically max 0.9999. Two-outcome projective measurements on B seem to suffice. (⋆) ⇒ cCKW for all n ⇒ G₁ = −2 at d = 3.
 - **Refuted:** the λ₁ replacement; (λ₁² − Σλ²)₊; summed per-plane OV; isometric reduction to qubits; the Theorem-A split for n ≥ 3.
+
+## G3Q agent (agentG3Q/RESULTS.md, PROOF.md): qubit G₃ NOT proved
+- **PROVED:**
+  - Homogeneous form: G₃ ⟺ Σ_{S⊆[3]} g(P_S) ≥ 0, with g(P_∅) = 2D_UD_V.
+  - Pauli form: g(P_S) = 2^{|S|−3}(‖T_S‖₁ − 2‖T_S‖).
+  - Reduction-map form: g(P_S) = inf_{|det A|=1} Tr[ρ^A(𝓡^{⊗S}⊗id)σ]. With ONE shared A the sum is CP and G₃ is trivial, so all the content is the per-sector choice of A.
+  - Mixed-state extension of CGSL for any n, d. CGSL₂ with an ancilla holds.
+  - g(P₁₂₃) = −2|det(Uᵀε^{⊗3}V)|.
+  - A duality certificate criterion.
+- **CONJECTURE G₃-Lin (strong, linearised):** F(Ψ) = Σ_S 2^{|S|}(‖Ψ|_{W_S}‖₁ − 2‖Ψ|_{W_S}‖) ≥ 0 for EVERY Ψ ∈ Λ²H⊗Λ²H. G₃ is the case Ψ = ω_U⊗ω_V.
+  - Numerically ≥ 0 at n = 3, with exact zeros at non-product Ψ at n = 2.
+  - It fails without antisymmetry (−24).
+  - Route: explicit dual certificates Z_S, starting at n = 2.
+- **Refuted:** Pauli-diagonal relaxation (−2.82); pattern-block pinching (−4.48); the merge inequality (−4); termwise pairing.

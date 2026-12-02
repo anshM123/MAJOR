@@ -1,0 +1,5 @@
+ start 0: gap/eps = 0.32995  sumC2 0.00858 T 0.01009
+ start 1: gap/eps = 0.02721  sumC2 0.18462 T 0.18664
+ start 2: gap/eps = 0.07469  sumC2 0.08658 T 0.08748
+ start 3: gap/eps = 0.00064  sumC2 0.00019 T 0.00027
+min gap/eps 0.000640551202185939

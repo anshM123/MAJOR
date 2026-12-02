@@ -1,0 +1,12 @@
+onesite  F0=3.0e-15 t=0.01: min [F(P0+t d)-F0]/t = 3.2312e-03
+onesite  F0=3.0e-15 t=0.001: min [F(P0+t d)-F0]/t = 3.9994e-03
+GHZ      F0=3.8e-15 t=0.01: min [F(P0+t d)-F0]/t = 4.2144e-04
+GHZ      F0=3.8e-15 t=0.001: min [F(P0+t d)-F0]/t = 1.4562e-03
+F2       F0=2.7e-15 t=0.01: min [F(P0+t d)-F0]/t = 2.1633e-04
+F2       F0=2.7e-15 t=0.001: min [F(P0+t d)-F0]/t = 2.8580e-04
+F1       F0=5.2e-15 t=0.01: min [F(P0+t d)-F0]/t = 1.5139e-02
+F1       F0=5.2e-15 t=0.001: min [F(P0+t d)-F0]/t = 2.6591e-02
+recomb   F0=4.7e-15 t=0.01: min [F(P0+t d)-F0]/t = 1.5629e-04
+recomb   F0=4.7e-15 t=0.001: min [F(P0+t d)-F0]/t = 9.9270e-04
+Bell     F0=6.2e-15 t=0.01: min [F(P0+t d)-F0]/t = 6.4843e-03
+Bell     F0=6.2e-15 t=0.001: min [F(P0+t d)-F0]/t = 6.1795e-03
