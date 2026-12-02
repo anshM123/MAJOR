@@ -222,3 +222,16 @@
   - Theorems B and OVL with AMAH₂ give AMAH₃ for anchors with an orthogonal / common-line / small-overlap site.
   - The generic case (E) remains open.
 - Independent audit launched: agentAUDIT2.
+
+## Super agent (global prompt): CGSL, a signed-concurrence reformulation (3 Dec)
+- **PROVED:** ℓ_S(C) = ⟨vec M|P_S^Γ|vec M⟩ with P_S = (U⊗V)†L_S(U⊗V) (4×4, PSD), for C = UMV†.
+- **PROVED lemma:** inf_{|det M| = 1}⟨vec M|P^Γ|vec M⟩ = g(P) := r₂ + r₃ + r₄ − r₁ (signed Wootters concurrence). **VERIFIED here** (agentCGSL/lemma_check.py, 8 random P, exact to 6 digits).
+- **CONJECTURE CGSL_n:** Σ_{S≠∅} t^{|S|−1} g(P_S) ≥ −2.
+  - CGSL ⇒ AH ⇒ SV (proved). It is stronger than AH (independent M per sector).
+  - At n = 2 it follows from GSL (P1X Theorem 2, AH₂(0) via P1).
+  - NUMERICAL: tight with no violation at n = 3 (qubits, qutrits) and n = 4 (qubits). Equality is attained on the product equality, GHZ, Bell, GSCI and recombination families.
+- **PROVED, Bernstein interpolation:** the profiles G_m = (n/m)E_{|K|=m}Σ_{∅≠S⊆K} g(P_S) ≥ −2 for all m imply CGSL for all t ∈ [0,1].
+- **PROVED:** the wedge parity accounting D² = Σ_{|T| odd} d(T)², while Σ_i(D^i)² = Σ|T|d(T)², so a naive n-site P1× overcounts.
+- **REFUTED:** parity-pattern matching (slack √3/2 − 1); the coarse-parity ancilla bound (slack tb(1/2 − t)).
+- **PROVED:** CGSL/AH for all n when the supports are orthogonal on all but one site (saturated by the recombination family).
+- Forwarded to the running AH3 agent.

@@ -1,0 +1,5 @@
+FS random: max LHS/RHS 0.9231721549197813 ; covariance/basis-invariance rel err of ||Mhat||_1 1.8739833558908982e-14
+FS adversarial mode=ovl dB=3 K=1: max LHS/RHS - 1 = 0.000e+00 (seed 1)
+FS adversarial mode=ovl dB=3 K=2: max LHS/RHS - 1 = -1.110e-16 (seed 0)
+FS adversarial mode=ovl dB=3 K=3: max LHS/RHS - 1 = -4.441e-16 (seed 0)
+FS adversarial mode=ovl dB=4 K=2: max LHS/RHS - 1 = 0.000e+00 (seed 10)

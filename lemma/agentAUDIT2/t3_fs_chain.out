@@ -1,0 +1,11 @@
+nf        1.896e-15
+N4        3.549e-15
+N13       1.029e-13
+real      2.768e-15
+recv      1.589e-14
+Dcost     8.426e-16
+Dgap     -6.825e-12
+Egap     -6.347e+269
+total     3.807e-16
+zerorow   2.722e-29
+(nf,N13,N4,real,recv,Dcost,total = max relative errors; Dgap,Egap = min relative gaps, must be >= -1e-12)

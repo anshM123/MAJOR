@@ -38,6 +38,9 @@ def objective(p, n, d, w, tau, Rname, mode, t):
         ell = ell_all(Xw, Y)[S]
         tot = tot + w[S] * ell
     R = tau * Rfun(Rname, X[0], X[1], Y[0], Y[1], t)
+    if os.environ.get('GSLDIFF'):
+        DD = sqrtp(wedge2(X[0], X[1])) * sqrtp(wedge2(Y[0], Y[1]))
+        return (-tot / 2 - R) / (DD + 1e-12)
     return -tot / (2*R + 1e-12)
 
 def search(wname, Rname, n, d, starts, seed, mode='sl', verbose=False, maxiter=4000):
