@@ -1,0 +1,97 @@
+\section{A singular-value refinement and its reduction to one inequality}
+
+\begin{theorem}[SV$_2$, two copies]\label{thm:sv2}
+For every rank-two operator $C$ on $\mathbb C^d\otimes\mathbb C^d$, with singular values $\sigma_1\ge\sigma_2$, and every $0\le s\le\frac12$,
+\[
+q_{2,s}(C)\ \ge\ (1-s)^2(\sigma_1^2+\sigma_2^2)-2s(1-s)\sigma_1\sigma_2 .
+\]
+In particular $q_{2,1/2}(C)\ge\frac14(\sigma_1-\sigma_2)^2$, which sharpens the two-copy endpoint whenever $\sigma_1\neq\sigma_2$.
+\end{theorem}
+\begin{proof}[Sketch]
+The key step is the partial-trace inequality $\|\Tr_1C\|^2+\|\Tr_2C\|^2\le\|C\|_F^2+\frac12(\|C\|_*^2+|\Tr C|^2)$ for rank two (compare~\cite{FHPV}). It follows from a balanced factorisation $C=XY^\dagger$ with $X^\dagger X=Y^\dagger Y$, a logical rotation equalising $\langle y_i,x_i\rangle$, and a polarisation identity. Then insert this into $q_{2,s}=N-sS+s^2T$ and use $T=|\Tr C|^2\le\|C\|_*^2$.
+\end{proof}
+
+\paragraph{The $n$-copy statement.}
+Write $\mathcal W=\bigotimes_j(I-s\,\mathrm{Swap}_j)$ on two copies of $(\mathbb C^3)^{\otimes n}$, $t=s/(1-s)$ ($t=2/3$ at $s=2/5$), $L_S=\prod_{j\in S}(I-\mathrm{Swap}_j)$, and $\widetilde E=\sum_{S\ne\varnothing}t^{|S|}L_S$.
+For arbitrary $u_0,u_1,v_0,v_1$ set
+\[
+e_a=\langle u_av_a|\widetilde E|u_av_a\rangle,\qquad
+z_S=t^{|S|}\langle u_0v_1|L_S|u_1v_0\rangle,\qquad
+D_U=\|u_0\wedge u_1\|,\ D_V=\|v_0\wedge v_1\|.
+\]
+Two inequalities will matter:
+\[
+\textstyle(\mathrm{AH}_n)\ \ \sum_{S\ne\varnothing}|z_S|\le tD_UD_V+\sqrt{e_0e_1},
+\qquad
+(\mathrm H_n)\ \ |\sum_{S}z_S|\le tD_UD_V+\sqrt{e_0e_1}.
+\]
+
+\begin{proposition}[reduction]\label{prop:chain}
+The following implications hold:
+\[
+\mathrm{AH}_n\ \Rightarrow\ \mathrm H_n\ \Longleftrightarrow\ \mathrm{SV}_n:\ q_n(C)\ge(\tfrac35)^n(\sigma_1^2+\sigma_2^2-\tfrac43\sigma_1\sigma_2)\ \ \forall\,\mathrm{rank}\,C\le2
+\ \Rightarrow\ q_n(C)\ge\mu_n\|C\|_F^2 .
+\]
+Hence $\mathrm{AH}_n$ (or $\mathrm H_n$) for all $n$ would prove Conjecture~\ref{conj}, and with it NPT bound entanglement in $d=3$.
+\end{proposition}
+\begin{proof}[Sketch]
+For the equivalence, take $C=\alpha u_0v_0^\dagger+\beta u_1v_1^\dagger$. The second compound gives $\sigma_1\sigma_2=|\alpha\beta|D_UD_V$, and $q_n(C)/(3/5)^n-\|C\|^2=|\alpha|^2e_0+|\beta|^2e_1+2\mathrm{Re}(\bar\alpha\beta z)$. Optimising over the phase and the moduli of $\alpha,\beta$ gives the claim.
+\end{proof}
+
+\section{The two-copy case in full}
+\begin{theorem}[AH$_2$ and AMAH$_2$]\label{thm:ah2}
+For every local dimension $d\ge2$ and every $t\in[0,1]$, $\mathrm{AH}_2$ holds.
+More generally, its family version $\mathrm{AMAH}_2$ holds: for an anchor pair $(u_0,v_0)$ and any family $(u^k,v^k)_{k\le K}$,
+\[
+\textstyle\sum_k\sum_S|z_S(u_0,v_0;u^k,v^k)|\le t\sqrt{\sum_k\|u_0\wedge u^k\|^2}\sqrt{\sum_k\|v_0\wedge v^k\|^2}+\sqrt{e_0\sum_{k,l}e(u^k,v^l)} .
+\]
+The constant $t=1$ ($s=1/2$) is sharp.
+\end{theorem}
+The proof has five steps:
+\begin{enumerate}
+\item The inequality is affine in $t$ after a rank-one/phase reformulation, so only $t=0$ and $t=1$ need proof.
+\item $t=0$ follows from a one-site Ptolemy inequality, $\|\Tr_AC\|^2\le\|C\|^2+2D^A_UD^A_V$ for rank two, proved by compression to qubits and a Wootters/Uhlmann decomposition.
+\item $t=1$ uses a GHZ normal form under $GL(2)\times U(2)\times U(2)\times GL(2)$, Ky Fan and Takagi norm inequalities, and a cross-site Ptolemy bound.
+\item For $d\ge3$, all plane-pair blocks are controlled at once by a family Ptolemy lemma whose correction covers every plane.
+\item The family version uses a pinching argument with no convex-roof decomposition.
+\end{enumerate}
+Both the scalar and the family statements were independently re-derived and audited, including symbolic verification of all identities that were first checked numerically (supplementary material).
+
+\paragraph{Consequences for all $n$.}
+A site-by-site lifting gives $\mathrm{AH}_n$ for all $n$ in three cases, where $u_0,v_0$ are the two anchors:
+\begin{itemize}
+\item anchors of the form (arbitrary two-site core)$\otimes$(common product), with $u_1,v_1$ arbitrary;
+\item anchors whose local supports are orthogonal at some site and that admit an $\mathrm{AH}_2$-covered structure, which gives $n=3$;
+\item product anchors with local overlap $|\langle a,b\rangle|\le 1/\sqrt3$ at a site.
+\end{itemize}
+The method uses mixed-marginal extreme points and two energy lemmas. Generic anchors, entangled across every site with overlapping supports, are \emph{not} covered: an exact structural criterion shows that single-site peeling cannot handle them.
+
+\section{A signed-concurrence formulation}
+For isometries $U,V:\mathbb C^2\to(\mathbb C^3)^{\otimes n}$ let $P_S=(U\otimes V)^\dagger L_S(U\otimes V)$, a positive $4\times4$ matrix. For a positive two-qubit $P$ let $r_1\ge\dots\ge r_4$ be the square roots of the eigenvalues of $P^{1/2}(\sigma_y^{\otimes2}\bar P\sigma_y^{\otimes2})P^{1/2}$, and set $g(P)=r_2+r_3+r_4-r_1$.
+\begin{lemma}
+$\inf_{|\det M|=1}\langle\mathrm{vec}M|P^\Gamma|\mathrm{vec}M\rangle=g(P)$. The function $g$ is concave and superadditive.
+\end{lemma}
+\begin{conjecture}[CGSL$_n$]
+$\sum_{S\ne\varnothing}t^{|S|-1}g(P_S)\ge-2$ for all $t\in[0,1]$.
+\end{conjecture}
+$\mathrm{CGSL}_n\Rightarrow\mathrm{AH}_n$, and $\mathrm{CGSL}_2$ follows from Theorem~\ref{thm:ah2}.
+Numerically $\mathrm{CGSL}_n$ is tight but never violated for $n=3$ (qubits and qutrits) and $n=4$ (qubits).
+Superadditivity of $g$ shows that no single-compression argument can prove it: each sector's optimiser must be chosen separately.
+
+\begin{theorem}[first order is monogamy]
+For qubit sites and every $n$, $\sum_j g(P_{\{j\}})\ge-2$. This is the $t\to0$ part of $\mathrm{CGSL}_n$.
+\end{theorem}
+\begin{proof}[Sketch]
+Each sector satisfies $g(P_{\{j\}})\ge-\frac12 C(\rho_{jL})C(\sigma_{jL})$, where $L$ is a logical qubit register and $C$ is the Wootters concurrence. The Osborne--Verstraete monogamy inequality~\cite{OV} gives $\sum_jC(\rho_{jL})^2\le4\det\rho_L=4D_U^2$. Cauchy--Schwarz finishes the proof.
+\end{proof}
+For qutrit sites, the same argument goes through up to a factor $4/3$, using a new branching inequality for steering variances. A related correlation-monogamy statement also holds: for every four-qubit state, $\sum_{j\in\{A,B,C\}}\|T_{jL}\|_F^2\le3$. Its proof splits the 27 correlation observables into three Latin-square families of mutually anticommuting operators.
+
+\paragraph{Further obstructions.}
+Every attempt to localise the budget fails on an explicit example where $\mathrm{AH}_n$ holds:
+\begin{itemize}
+\item localising to swap orbits, rank-one features, determinant pairs or hypercube blocks, with or without the global Cauchy--Schwarz gap;
+\item frame or swap choices with a fixed weight;
+\item a PSD matrix lift, whose required correction grows like $(5/3)^n$;
+\item an abstract induction from scalar inequalities, positivity and swap symmetry.
+\end{itemize}
+At $n=3$ the $t=1$ endpoint is tight on an entangled family that defeats any proof ending in a site-wise Cauchy--Schwarz step. Numerically, site-wise budgets suffice at $t=2/3$ itself.
