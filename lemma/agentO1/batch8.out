@@ -1,0 +1,4 @@
+ADV m=4 d=2 t=0.7071 stmt=O1 mode=prodphi: max gap -5.280e-09 (from nprod0); top3 [('nprod0', -5.28e-09), ('Z-W-Z-W~1', -1.33e-08), ('Z-G--G-Z~1', -1.61e-07)]; 38 starts 247s
+ADV m=4 d=2 t=0.6667 stmt=O1 mode=prodphi: max gap -1.759e-09 (from nprod0); top3 [('nprod0', -1.76e-09), ('W-Z-Z-W~0', -8.07e-08), ('Z-B0-B0-Z~0', -1.05e-06)]; 40 starts 250s
+ADV m=3 d=3 t=0.6667 stmt=O1 mode=prodphi: max gap -2.890e-09 (from B0-B3-B3-B0~1); top3 [('B0-B3-B3-B0~1', -2.89e-09), ('Z-G-Z-G~0', -4.36e-09), ('nprod0', -7.41e-09)]; 38 starts 59s
+ADV m=5 d=2 t=0.6667 stmt=O1 mode=prodphi: max gap -5.692e-09 (from nprod0); top3 [('nprod0', -5.69e-09), ('Z-e1-Z-W~1', -1.05e-06), ('Z-B0-B0-Z~1', -4.42e-06)]; 38 starts 115s

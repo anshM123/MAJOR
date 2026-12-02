@@ -49,7 +49,7 @@ Adversarial confirmation of the proved statements (bug check):
 
 | statement | m=2 (d=2) | m=3 (d=2) | other | label |
 |---|---|---|---|---|
-| (O1) | (agentOVR −7e−10) | (agentOVR −2e−9) | symmetric qubits: m = 6 −3.4e−9, m = 8 −1.1e−8, m = 12 −4.2e−8, m = 16 −3.0e−7, m = 24 −8.8e−3 (not converged to the one-site point), m = 12 at t = 1/√2 −7.1e−8; prodphi in `batch8.out` | NUMERICAL |
+| (O1) | (agentOVR −7e−10) | (agentOVR −2e−9) | symmetric qubits: m = 6 −3.4e−9, m = 8 −1.1e−8, m = 12 −4.2e−8, m = 16 −3.0e−7, m = 24 −8.8e−3 (not converged to the one-site point), m = 12 at t = 1/√2 −7.1e−8, m = 20 at t = 1/√2 −1.3e−3; prodphi (φ's products): m = 4 −1.8e−9, m = 5 −5.7e−9, m = 4 at t = 1/√2 −5.3e−9, m = 3 (d=3) −2.9e−9 | NUMERICAL |
 | (Pk) \|Z\| ≤ B′_t + √(e₀₀e₁₁)/t | −1.4e−10 | −3.6e−10; −3.1e−10 at t = 1/√2 | −4.6e−10 (m=2, d=3) | NUMERICAL, stronger than (O1); tight on anchored GHZ |
 | (P1), general quadruples | **+0.2222** | | | **REFUTED**: φ₀=φ₁=χ₀=χ₁ = Bell pair, gap (1−β²)/4 = 2/9 exactly (chk_s4 [REF]) |
 | (P1), φ₀, χ₀ products (TPA) | −2.0e−11 | −4.5e−10 | m = 4: −1.2e−9; m = 2 (d=3): −1.7e−10 | NUMERICAL → CONJECTURE (TPA) |

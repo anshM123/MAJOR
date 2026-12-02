@@ -1,0 +1,4 @@
+round 0 tau_LP=None oracle min=-1.556e+01 s=[0. 0. 0. 0.]
+round 1 tau_LP=0.0 oracle min=-1.556e+01 s=[-200. -200. -200. -200.]
+round 2 tau_LP=0.0 oracle min=-5.349e-13 s=[-200. -200. -200.  200.]
+FINAL 3 3 s= [-200. -200. -200.  200.] tau= 0.0 oracle -5.348695096352163e-13

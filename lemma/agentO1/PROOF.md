@@ -224,7 +224,7 @@ cross energy.
 
 | statement | label |
 |---|---|
-| (O1) itself | NUMERICAL (my runs m = 2, 3 free; products m = 2..4 (d=2), m = 2 (d=3); symmetric qubit states m = 6, 8, 12 at t = 2/3; agentOVR m ≤ 6) |
+| (O1) itself | NUMERICAL (φ's products: m = 4, 5 at t = 2/3, m = 4 at t = 1/√2, m = 3 at d = 3; all products m = 2..4; symmetric qubit quadruples m = 6..24 at t = 2/3 and m = 12, 20 at t = 1/√2; agentOVR free m ≤ 6) |
 | (Pk) \|Z\| ≤ B′_t + √(e₀₀e₁₁)/t (stronger than O1, budget B′_t) | NUMERICAL (m = 2, 3 at t = 2/3 and 1/√2; m = 2 at d = 3); tight on anchored GHZ |
 | (P1) \|Z\| ≤ B′_t + √(e₀₀e₁₁) for general quadruples | **REFUTED**: φ₀ = φ₁ = χ₀ = χ₁ = Bell pair (m = 2), gap (1 − β²)/4 = 2/9 at t = 2/3 (exact) |
 | (P1) when φ₀ and χ₀ are products (φ₁, χ₁ arbitrary) — "TPA" | NUMERICAL (m = 2, 3, 4 at d = 2, m = 2 at d = 3); CONJECTURE |
