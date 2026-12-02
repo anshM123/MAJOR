@@ -447,3 +447,11 @@
 - **NUMERICAL:** MON d = 2 n ≤ 9, d = 3 n ≤ 5; max ratio always = GHZ±_m⊗product value, → 1 as n grows (0.99996 at n = 20) — a proof must be asymptotically sharp on GHZ planes. Conjecture M (operator star) holds d = 2, 3.
 - **REFUTED:** indefinite C (X = |000⟩⟨000| − |011⟩⟨011|: Φ1 = −20/9); rank 3; PPT-type certificate for M; Pauli-uncertainty + purity/shadow LP at n = 4 (certified A*, −35/162).
 - **Gap:** MON_{n,d} for rank-2 PSD planes with no product vector (n ≥ 4 at d = 2, n ≥ 3 at d ≥ 3).
+
+## S1 agent (agentS1/PROOF.md): THREE-STATE SPECTATOR LEMMA (S1) PROVED for all m, d, t ≤ 1/√2; Theorem 4 (one-sided product, one-site core) PROVED for all n (checks re-run by Claude: chk_s1, chk_ah1 reproduce exactly; Thms 2, 3, 4 read line by line)
+- **Theorem 2 (S1⁺):** |o| ≤ √(s_∅ν_∅) + (κ/2)(√(e₀e₁) + Re ŵ) ≤ B_ν + κ√(e₀e₁). Proof: polarise 4αβΠ_∅(χ₀⊗χ₁) = Π_∅(ψ₊ψ₊) − Π_∅(ψ₋ψ₋) (Π_∅F = Π_∅); triangle; SLT (ST_t form) ONCE on (φ, ψ₊) — exact quadratic energy keeps linear growth; AM–GM in α/β. Sharp at t = 1/√2 (F1-W).
+- **Cor 2.1:** AH_tw on all half-spectator frames, all n.
+- **Theorem 4 (PROVED, all n, d, t ≤ 1/√2):** U = (a₀⊗φ, a₁⊗φ) (one-site core c, any spectator φ), V ARBITRARY orthonormal frame (entangled across c|R in any way, using all d levels). g(A) ≥ −2t√(σ^U_{c}σ^V_{c}) ≥ −2tB_t. Proof: exact M-form expansion, AM–GM, Theorem 2 on (η₀₀, η₁₁), Π_∅(η₀₀η₁₁ − η₀₁η₁₀) = conj(det M)Π_∅D. Same with U ↔ V.
+- **Theorem 3:** pairing-averaged four-state bound (not (O1)).
+- **REFUTED:** linearised S1 (+0.20), linear-gain (+1.6e−4), (Kb) (+0.031).
+- **Remaining gap:** (O1) on orthogonal-site frames with φ₀ ≠ φ₁ AND χ₀ ≠ χ₁: t|⟨φ₀χ₁|G|φ₁χ₀⟩| ≤ tB_t + √(e(φ₀,χ₀)e(φ₁,χ₁)). Obstruction (Remark 3.1): product superpositions always produce both pairings → only the pairing average.
