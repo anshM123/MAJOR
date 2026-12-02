@@ -6,3 +6,12 @@ split d=3 K=2 mode=free   anchors=bell     ovl=None face=0: max LHS/RHS - 1 = -1
 split d=3 K=2 mode=ovl    anchors=bell     ovl=(0.5, 0.5) face=0: max LHS/RHS - 1 = -2.331e-15
 split d=3 K=2 mode=free   anchors=bell_eq  ovl=None face=0: max LHS/RHS - 1 = -2.109e-15
 split d=3 K=2 mode=free   anchors=ghz      ovl=None face=0: max LHS/RHS - 1 = -2.442e-15
+split d=3 K=2 mode=ovl    anchors=ghz      ovl=(0.4, 0.8) face=0: max LHS/RHS - 1 = -3.940e-01
+split d=3 K=2 mode=free   anchors=ghz_eq   ovl=None face=0: max LHS/RHS - 1 = -6.661e-16
+split d=3 K=2 mode=free   anchors=prodov   ovl=None face=0: max LHS/RHS - 1 = -6.661e-16
+split d=3 K=2 mode=ovl    anchors=prodov   ovl=(0.6, 0.6) face=0: max LHS/RHS - 1 = -1.887e-15
+split d=3 K=2 mode=free   anchors=ent_ov   ovl=None face=0: max LHS/RHS - 1 = -1.776e-15
+split d=3 K=2 mode=free   anchors=None     ovl=None face=1: max LHS/RHS - 1 = -1.293e-13
+split d=3 K=2 mode=free   anchors=bell     ovl=None face=2: max LHS/RHS - 1 = -8.882e-16
+split d=3 K=2 mode=nearu0 anchors=None     ovl=None face=0: max LHS/RHS - 1 = -3.477e-13
+== split d=3 K=2: worst (1 - max ratio) = +6.661e-16
