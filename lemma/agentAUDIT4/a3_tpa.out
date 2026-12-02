@@ -1,0 +1,13 @@
+== [VF] Lemma 2 vector-form identities ==
+max residual (Z=<chi1|v>, e11, piV_E, sum N_E = 1, N_E>=0, H>=0): 4.4e-16
+
+== [L1] Lemma 1 one-site certificate (explicit, incl. t < 1/2) ==
+{'res': '3.2e-12', 'perp': '9.6e-12', 'yb': '5.1e-07', 'w': '5.2e-07'}
+
+== [L3] Lemma 3 energy-Ptolemy: t (sum_y ||f_y ^ g_y||)^2 <= e(f,g), any ONB of H_R; adversarial ==
+m=2 d=2 t=0.300 max gap -1.66e-12
+m=2 d=2 t=0.667 max gap -2.23e-13
+m=2 d=2 t=1.000 max gap -2.16e-13
+m=2 d=3 t=0.300 max gap -2.51e-10
+m=2 d=3 t=0.667 max gap -7.58e-10
+m=2 d=3 t=1.000 max gap -2.58e-10

@@ -1,0 +1,79 @@
+== sanity: my library reproduces known refutations ==
+(P1) at Bell^4, m=2, t=2/3: gap 0.222222 (claimed 2/9=0.222222)
+(O1) at (|00>,|00>,Phi+,Phi+), t=1: gap 0.133975 (claimed 1-sqrt(3)/2=0.133975)
+m=1 anchored GHZ: |Z|=0.666667 B'=0.666667 (tight, both t)
+
+== [W] Lemma W (wedge Ptolemy), random + adversarial ==
+d=2 random max -2.86e-07, adversarial max 1.30e-15
+d=3 random max -5.51e-02, adversarial max -7.42e-14
+d=5 random max -4.25e-01, adversarial max -1.66e-13
+edge b=c: gap -1.5e+00
+
+== [P1-m1] Prop 1: every m=1 quadruple satisfies (P1), all t in (0,1] ==
+d=2 t=0.050 max (P1) gap -1.88e-13
+d=2 t=0.300 max (P1) gap -1.93e-13
+d=2 t=0.500 max (P1) gap -4.05e-15
+d=2 t=0.667 max (P1) gap -1.03e-12
+d=2 t=0.707 max (P1) gap -8.34e-14
+d=2 t=0.900 max (P1) gap -2.22e-14
+d=2 t=1.000 max (P1) gap -1.45e-14
+d=3 t=0.050 max (P1) gap -3.54e-12
+d=3 t=0.300 max (P1) gap -2.92e-12
+d=3 t=0.500 max (P1) gap -9.89e-13
+d=3 t=0.667 max (P1) gap -2.72e-13
+d=3 t=0.707 max (P1) gap -4.84e-12
+d=3 t=0.900 max (P1) gap -3.20e-12
+d=3 t=1.000 max (P1) gap -4.65e-12
+
+== [wl] weight lemma w_{k1} beta^{k2} <= w_{k1+k2}, exhaustive grid ==
+max violation 0.00e+00
+
+== [TP] Theorem P (all-product quadruples): adversarial (P1) ==
+m=2 d=2 t=0.300 max (P1) gap -1.89e-12
+m=2 d=2 t=0.500 max (P1) gap -1.42e-12
+m=2 d=2 t=0.667 max (P1) gap -5.67e-11
+m=2 d=2 t=0.707 max (P1) gap -3.59e-11
+m=2 d=2 t=1.000 max (P1) gap -4.07e-12
+m=3 d=2 t=0.300 max (P1) gap -6.03e-11
+m=3 d=2 t=0.500 max (P1) gap -9.67e-10
+m=3 d=2 t=0.667 max (P1) gap -1.80e-11
+m=3 d=2 t=0.707 max (P1) gap -1.85e-10
+m=3 d=2 t=1.000 max (P1) gap -4.52e-11
+m=2 d=3 t=0.300 max (P1) gap -2.12e-10
+m=2 d=3 t=0.500 max (P1) gap -2.59e-10
+m=2 d=3 t=0.667 max (P1) gap -9.96e-11
+m=2 d=3 t=0.707 max (P1) gap -7.43e-11
+m=2 d=3 t=1.000 max (P1) gap -7.86e-11
+
+== [PA] Prop A (phi0=chi0=z product; phi1, chi1 entangled): adversarial (P1) ==
+m=2 d=2 t=0.300 max (P1) gap -8.79e-02
+m=2 d=2 t=0.500 max (P1) gap -1.72e-03
+m=2 d=2 t=0.667 max (P1) gap -1.60e-11
+m=2 d=2 t=1.000 max (P1) gap -9.33e-11
+m=3 d=2 t=0.300 max (P1) gap -1.95e-01
+m=3 d=2 t=0.500 max (P1) gap -1.49e-02
+m=3 d=2 t=0.667 max (P1) gap -4.07e-10
+m=3 d=2 t=1.000 max (P1) gap -8.54e-08
+m=2 d=3 t=0.300 max (P1) gap -2.01e-01
+m=2 d=3 t=0.500 max (P1) gap -2.56e-02
+m=2 d=3 t=0.667 max (P1) gap -2.17e-10
+m=2 d=3 t=1.000 max (P1) gap -2.14e-10
+relabelled phi1=chi1=z, m=2 d=2 t=0.500 max gap -3.67e-07
+relabelled phi1=chi1=z, m=2 d=2 t=0.667 max gap -2.85e-12
+
+== [TT] Theorem T / Cor T: (O1)x(P1) and (P1)x(P1) on product cuts with entangled factors ==
+t=0.500 half-spectator(m=2) x one-site: max (O1) gap -1.64e-09
+t=0.500 anchored(m=2) x one-site: max (P1) gap -1.33e-04
+t=0.667 half-spectator(m=2) x one-site: max (O1) gap -6.22e-10
+t=0.667 anchored(m=2) x one-site: max (P1) gap -1.51e-09
+t=0.707 half-spectator(m=2) x one-site: max (O1) gap -8.42e-10
+t=0.707 anchored(m=2) x one-site: max (P1) gap -1.97e-05
+
+== [C],[S] Lemma C and Proposition S ==
+m=2 d=2 Lemma C: max |<A0|Pi0|A1>| - sqrt(piU0 piV0) = -4.15e-10 ; |<p|Pi0|q>| version -1.60e-10
+   Prop S t=0.30 max gap -7.49e-10
+   Prop S t=0.50 max gap -6.56e-10
+   Prop S t=0.67 max gap -5.31e-10
+   Prop S t=1.00 max gap -1.06e-09
+m=3 d=2 Lemma C: max |<A0|Pi0|A1>| - sqrt(piU0 piV0) = -2.22e-09 ; |<p|Pi0|q>| version -1.35e-09
+   Prop S t=0.30 max gap -6.92e-09

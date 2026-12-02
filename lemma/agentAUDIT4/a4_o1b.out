@@ -1,0 +1,22 @@
+== sanity: GHZ-type item 3 at m=1 is the one-site anchored-type frame; check a known tight point ==
+anchored GHZ m=2 t=2/3: P1 gap 0.00e+00
+
+== [M1] Corollary M.1 items 1-3 (chi's arbitrary), adversarial ==
+K=1 d=2 mode=eq   mR=1 m=2 t=0.100 Pk U-side max gap -3.41e-01
+K=1 d=2 mode=eq   mR=1 m=2 t=0.100 Pk V-side max gap -3.40e-01
+K=1 d=2 mode=eq   mR=1 m=2 t=0.300 Pk U-side max gap -2.00e-01
+K=1 d=2 mode=eq   mR=1 m=2 t=0.300 Pk V-side max gap -2.00e-01
+K=1 d=2 mode=eq   mR=1 m=2 t=0.500 Pk U-side max gap -1.69e-10
+K=1 d=2 mode=eq   mR=1 m=2 t=0.500 Pk V-side max gap -3.06e-09
+K=1 d=2 mode=eq   mR=1 m=2 t=0.667 Pk U-side max gap -9.22e-10
+K=1 d=2 mode=eq   mR=1 m=2 t=0.667 Pk V-side max gap -3.76e-10
+K=1 d=2 mode=eq   mR=1 m=2 t=0.707 Pk U-side max gap -2.78e-10
+K=1 d=2 mode=eq   mR=1 m=2 t=0.707 Pk V-side max gap -2.21e-10
+K=1 d=2 mode=eq   mR=2 m=3 t=0.300 Pk U-side max gap -2.00e-01
+K=1 d=2 mode=eq   mR=2 m=3 t=0.300 Pk V-side max gap -2.01e-01
+K=1 d=2 mode=eq   mR=2 m=3 t=0.667 Pk U-side max gap -4.00e-09
+K=1 d=2 mode=eq   mR=2 m=3 t=0.667 Pk V-side max gap -1.34e-05
+K=1 d=2 mode=eq   mR=2 m=3 t=0.707 Pk U-side max gap -6.72e-08
+K=1 d=2 mode=eq   mR=2 m=3 t=0.707 Pk V-side max gap -2.49e-04
+K=2 d=2 mode=eq   mR=1 m=3 t=0.300 Pk U-side max gap -1.61e-01
+K=2 d=2 mode=eq   mR=1 m=3 t=0.300 Pk V-side max gap -1.61e-01
