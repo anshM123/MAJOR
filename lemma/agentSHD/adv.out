@@ -30,3 +30,5 @@ T1 n=6 d=2 start=dicke seed=1: min Q/sqrt(SS') = -0.926471  (S=10.2606, S'=10.26
 T1 n=6 d=2 start=dicke seed=2: min Q/sqrt(SS') = -0.926471  (S=10.2606, S'=10.2606, Q=-9.5062)
 T1 n=6 d=2 start=wcore seed=1: min Q/sqrt(SS') = -0.926471  (S=10.2606, S'=10.2606, Q=-9.5062)
 T1 n=6 d=2 start=wcore seed=2: min Q/sqrt(SS') = -0.926471  (S=10.2606, S'=10.2606, Q=-9.5062)
+T1 n=7 d=2 start=rand seed=1: min Q/sqrt(SS') = -0.964888  (S=17.3256, S'=17.3258, Q=-16.7174)
+T1 n=7 d=2 start=rand seed=2: min Q/sqrt(SS') = -0.964879  (S=17.3270, S'=17.3268, Q=-16.7184)
