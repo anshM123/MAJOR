@@ -21,6 +21,9 @@ def Rfun(name, u0, u1, v0, v1, t=1.0):
     if name.startswith('Dc'):
         c = float(name[2:])
         return sum((c if len(K) == 3 else 1.0) * sqrtp(DU[K]) * sqrtp(DV[K]) for K in DU)
+    if name.startswith('Ds'):   # Ds01c0.5 : sum_{j in sites} D^j D^j + c D^ABC D^ABC
+        sites = [int(ch) for ch in name[2:name.index('c')]]; c = float(name[name.index('c')+1:])
+        return sum(sqrtp(DU[(j,)]) * sqrtp(DV[(j,)]) for j in sites) + c * sqrtp(DU[(0,1,2)]) * sqrtp(DV[(0,1,2)])
     if name == 'Dmix':   # max_j [ sum_{i!=j} D^i D^i + D^{j|rest} D^{j|rest} ]
         K3 = (0, 1, 2)
         vals = []

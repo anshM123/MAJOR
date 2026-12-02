@@ -2,3 +2,11 @@
    theta=0.3: 0.9999999878
    theta=0.6: 0.9999999970
    theta=1.0: 0.9999999983
+   theta=1.4: 0.9999998792
+ROBUST sep_t=2_3_DKt_d3: max ratio 0.9999999998 (theta=None)
+   theta=None: 0.9999999999
+   theta=0.3: 0.9999985948
+   theta=0.6: 0.9999999911
+   theta=1.0: 0.9999999976
+   theta=1.4: 0.9999998630
+ROBUST sep_T1_Dc0_d3: max ratio 0.9999999999 (theta=None)
