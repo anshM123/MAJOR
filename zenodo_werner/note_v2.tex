@@ -6,6 +6,7 @@
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
 \newtheorem{conjecture}[theorem]{Conjecture}
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
@@ -33,6 +34,7 @@ We show that the conjectured equality set has a normal Hessian bounded below uni
 Conditional on published computer-assisted few-copy certificates, we show $q_n(C)>0$ for all rank-two $C$ and all $n\le 10$.
 We also prove several obstructions: no positive combination of fixed-size block certificates reaches $n=11$; no single-site descent carrying finitely many invariants survives the product chain; and the natural perturbative tube argument fails uniformly in $n$.
 In version 2 we add a singular-value refinement: for every rank-two $C$ on two copies, $q_{2,s}(C)\ge(1-s)^2(\sigma_1^2+\sigma_2^2)-2s(1-s)\sigma_1\sigma_2$ ($s\le1/2$). We reduce the all-copy conjecture to one inequality $\mathrm{AH}_n$ between swap-sector cross terms. We prove $\mathrm{AH}_2$ and its family version in every local dimension, which yields all-$n$ results for structured anchors. We recast $\mathrm{AH}_n$ as a signed-concurrence inequality whose first-order part is entanglement monogamy (proved for qubit sites at every $n$).
+We introduce a $t$-weighted strengthening of $\mathrm{AH}_n$ and prove it for every $n$ on three new classes: frames that factorise across a cut (via a sharp spectator lemma valid exactly for $t\le1/\sqrt2$), frames whose ranges share a product vector, and frames that are one-sided products with a one-site core. For Hermitian rank-two $C$ we prove the sharp bound for every $n$ whenever the range contains a product vector. Every configuration found tight numerically is covered by these theorems.
 The general all-copy statement remains open.
 \end{abstract}
 
@@ -261,6 +263,62 @@ Every attempt to localise the budget fails on an explicit example where $\mathrm
 \end{itemize}
 At $n=3$ the $t=1$ endpoint is tight on an entangled family that defeats any proof ending in a site-wise Cauchy--Schwarz step. Numerically, site-wise budgets suffice at $t=2/3$ itself.
 
+\section{A $t$-weighted budget and new all-copy classes}\label{sec:tw}
+Write $\Pi_T=\bigotimes_{j\in T}P^a_j\otimes\bigotimes_{j\notin T}P^s_j$ for the two-copy swap-pattern projectors ($P^{s,a}_j$ the symmetric/antisymmetric projectors of site $j$), $\lambda=1+2t$, $\kappa=(1-t)/t$.
+For orthonormal frames $U,V$ let $a_U=(u_0\otimes u_1-u_1\otimes u_0)/\sqrt2$, $\sigma^U_K=\langle a_U|\Pi_K|a_U\rangle$ (so $\sum_{K\text{ odd}}\sigma^U_K=D_U^2$), and
+\[
+B_t=\sum_{K\ \mathrm{odd}}t^{|K|-1}\sqrt{\sigma^U_K\sigma^V_K}\ \le\ D_UD_V .
+\]
+Since $\sum_{S\neq\varnothing}t^{|S|}L_S=\sum_T(\lambda^{|T|}-1)\Pi_T$, the operators $Q_T=(U\otimes V)^\dagger\Pi_T(U\otimes V)$ form a $4\times4$ POVM and we consider
+\[
+(\mathrm{AH}^{\mathrm{tw}}_n)\quad g\Big(\sum_T(\lambda^{|T|}-1)Q_T\Big)\ge-2tB_t,
+\qquad
+(\mathrm{CGSL}^{\mathrm{tw}}_n)\quad \sum_{S\ne\varnothing}t^{|S|-1}g(P_S)\ge-2B_t .
+\]
+Both imply $\mathrm{SV}_n$ (Proposition~\ref{prop:chain}), and $\mathrm{CGSL}^{\mathrm{tw}}\Rightarrow\mathrm{AH}^{\mathrm{tw}}$ by superadditivity of $g$.
+Numerically both hold at $t=2/3$ for $n\le6$ (qubits) and $n=3$ (qutrits) under adversarial search.
+
+\begin{proposition}[threshold]
+For $u_k=\ket k\otimes W_m$, $v_k=\ket k\otimes\ket{0^m}$ the excess of $\mathrm{CGSL}^{\mathrm{tw}}$ is exactly $t-\sqrt{(m+1)/(2m)}$. Hence every budget diagonal in the patterns fails for some $n$ when $t>1/\sqrt2$, while $t=2/3<1/\sqrt2$ survives.
+\end{proposition}
+
+\begin{theorem}[spectator lemma]\label{thm:slt}
+Let $\phi,\chi$ be unit vectors on $(\mathbb C^d)^{\otimes m}$, $e=\langle\phi\chi|\widetilde E_m|\phi\chi\rangle$, $s_E=\langle\phi\phi|\Pi_E|\phi\phi\rangle$, $s'_E$ likewise for $\chi$. For every $m,d$ and $0<t\le1/\sqrt2$,
+\[
+\kappa\,e\ \ge\ 1-\sqrt{s_\varnothing s'_\varnothing}\ \ge\ 1-\sum_E t^{|E|}\sqrt{s_Es'_E}.
+\]
+The range $t\le1/\sqrt2$ is sharp.
+\end{theorem}
+\begin{proof}[Sketch]
+Let $X=|T|$ with $T$ distributed as $q_T=\langle\phi\chi|\Pi_T|\phi\chi\rangle$. Then $e=\mathbb E\lambda^X-1$; $\Pr(X\text{ odd})=(1-|\langle\phi|\chi\rangle|^2)/2\le\frac12$ because $\sum_T(-1)^{|T|}\Pi_T$ is the global swap; $\mathbb EX=\frac12\sum_j(1-\Tr\rho_j\rho'_j)$; and $\sqrt{s_\varnothing s'_\varnothing}\ge\max(\Pr(X=0),\sqrt{(1-\mathbb EX)_+})$ by Cauchy--Schwarz on reduced states and the parity fact $s_E=0$ for $|E|$ odd. The claim then follows from a one-variable lemma: for every law on $\{0,1,2,\dots\}$ with $\Pr(\text{odd})\le\frac12$, $\kappa(\mathbb E\lambda^X-1)\ge1-\max(p_0,\sqrt{(1-\mathbb EX)_+})$. This is proved by the convex minorant $\lambda^k-1\ge(\lambda-1)+(\lambda^2-\lambda)(k-1)$, which reduces it to two parameters and two concavity checks; both are equivalent to $t\le1/\sqrt2$.
+\end{proof}
+An exact inclusion--exclusion identity shows that on frames that are products across a common cut, $u_k=u^c_k\otimes\phi$, $v_k=v^c_k\otimes\chi$, the $t$-weighted statements are equivalent to the same statements for the core together with Theorem~\ref{thm:slt}. Hence:
+\begin{corollary}
+At $t=2/3$, $\mathrm{CGSL}^{\mathrm{tw}}_n$ and $\mathrm{AH}^{\mathrm{tw}}_n$ hold for every $n$ on (core)$\otimes$(arbitrary spectator pair), for one-site cores (any $d$), two-site cores ($d\le3$), GHZ cores, and iterates of these.
+\end{corollary}
+
+\begin{theorem}[common product anchor]\label{thm:anchor}
+If $\mathrm{span}\,U\cap\mathrm{span}\,V$ contains a product vector, then $\mathrm{CGSL}^{\mathrm{tw}}_n$ and $\mathrm{AH}^{\mathrm{tw}}_n$ hold for every $n$, every $d$ and every $t\in(0,1]$.
+\end{theorem}
+\begin{proof}[Sketch]
+Take $u_0=v_0=z$ a product vector. Since every $L_S$ annihilates $z\otimes z$, each $P_S$ has a zero row at $\ket{00}$. For such $P\succeq0$ one has exactly $g(P)=-2|P_{01,10}|$, via the identity $\langle m|P^\Gamma|m\rangle=\langle w|P|w\rangle+2\mathrm{Re}(c\,e^{2i\theta}\overline{\det M})$. In a product basis adapted to $z$ the cross entries are $(-1)^{|S|}\sum_{\mathrm{supp}\,x=S}\bar d_xc_x$, while $\sigma^U_K=\sum_x|c_x|^22^{1-|x|}[K\subseteq\mathrm{supp}\,x]$. Cauchy--Schwarz and $(1+t)^k-(1-t)^k\ge(2t)^k$ finish the proof.
+\end{proof}
+Equality holds on all single-excitation anchored frames with parallel site amplitudes, which include the one-site frames and the W-core $u=v=(\ket{0^n},\ket{W_n})$. Every frame found tight in numerical searches at $t=2/3$ is covered by Theorem~\ref{thm:slt} or Theorem~\ref{thm:anchor}.
+
+\begin{theorem}[one-sided products]\label{thm:onesided}
+Let $0<t\le1/\sqrt2$. If $U=(a_0\otimes\phi,\,a_1\otimes\phi)$ with $a_0\perp a_1$ on one site $c$ and $\phi$ arbitrary on the others, then $\mathrm{AH}^{\mathrm{tw}}_n$ holds for every orthonormal frame $V$, whatever its entanglement across $c|\bar c$. In fact $g\ge-2t\sqrt{\sigma^U_{\{c\}}\sigma^V_{\{c\}}}$. The same holds with $U$ and $V$ exchanged.
+\end{theorem}
+\begin{proof}[Sketch]
+The key input is a three-state spectator lemma: $|\langle\chi_0|\chi_1\rangle|\le\sqrt{s_\varnothing\nu_\varnothing}+\kappa\sqrt{e(\phi,\chi_0)e(\phi,\chi_1)}$, where $\nu$ is the pattern law of $\chi_0\otimes\chi_1$. It follows by writing $4\alpha\beta\,\Pi_\varnothing(\chi_0\otimes\chi_1)=\Pi_\varnothing(\psi_+\otimes\psi_+)-\Pi_\varnothing(\psi_-\otimes\psi_-)$ with $\psi_\pm=\alpha\chi_0\pm\beta\chi_1$, applying Theorem~\ref{thm:slt} once to $(\phi,\psi_+)$, and optimising $\alpha/\beta$. An exact expansion of $\langle\mathrm{vec}M|A^\Gamma|\mathrm{vec}M\rangle$ in the components $\eta_{k,i}$ of $V$ at site $c$, together with $\Pi_\varnothing(\eta_{00}\otimes\eta_{11}-\eta_{01}\otimes\eta_{10})=\overline{\det M}\,\Pi_\varnothing D$, reduces the theorem to that lemma.
+\end{proof}
+
+\paragraph{Hermitian operators.}
+For Hermitian rank-two $C$ the sharp statement $\mathrm{SV}_n$ is a sign condition $\sum_Tc(|T|)\Tr[\Pi_T(C\otimes C)]\ge0$ with explicit weights. For a product vector $\pi$ and any $w$ the cross term between $\pi\pi^\dagger$ and $ww^\dagger$ is $\sum_x|w_x|^2g(|\mathrm{supp}\,x|)$ with $g$ of definite sign. Consequently \emph{$\mathrm{SV}_n$ holds for every $n$ and every Hermitian rank-two $C$ whose range contains a product vector}; this includes GHZ-type and $\ket{0^n}\pm\ket{W_n}$ planes, which are entangled across every cut. For positive $C$, averaging over one measured site gives the reduction $\mathrm T1_{n-1}\wedge\mathrm{MON}_n\Rightarrow\mathrm T1_n$, where $\mathrm{MON}_n$ is one explicit pattern inequality; at $n=3$ it is the star inequality, which is proved.
+
+\paragraph{Qubit first order.} For three-qubit frames with $U=V$ the sector values have the closed form $g(P_{\{j\}})=2F(\rho_{jL},\tilde\rho_{jL})-4\Tr\rho_{jL}\tilde\rho_{jL}$ (Bell-diagonal normal form and a Klein-group linear programme). Combined with a new four-qubit identity $\sum_{j}e_2(Y_j)=\frac34H^2$, $H=\psi^T\sigma_y^{\otimes4}\psi$, this proves the first-order part of $\mathrm{CGSL}_3$ with independent optimisers in every sector, for all such frames.
+
+All results in this section were independently re-derived and audited, with fresh numerics and adversarial searches for counterexamples.
+
 \section{Obstructions}
 \begin{proposition}[block certificates stop at $n=10$]
 Expand operators on $(\mathbb C^3\otimes\mathbb C^3)^{\otimes n}$ in products of $P=\ket\Omega\bra\Omega/3$ and $I-P$. Let $g_0$ be the coefficient of $(I-P)^{\otimes n}$ and $g_1$ the total coefficient of terms with exactly one factor $P$.
@@ -283,6 +341,8 @@ In the exact chart $C=[I;tE][I/\sqrt2+tA,\;tB]$ we have $q-\mu_n\|C\|^2=t^2Q_2+t
 Other routes that fail, each with an explicit exact counterexample: sharp one-site or bounded-block descent; the shifted Schur invariant in general (it fails at $n=21$, and its Schmidt-rank-two restriction fails at $n=30$); fixed convex relaxations; and product-test domination of sector weights (for GHZ$_n$ the competing masses are of order $(5/3)^n$ while the margin is $O(1)$).
 
 \section{Status}
+In terms of Section~\ref{sec:tw}, the open case is: frames whose spans share no product vector, which do not factorise across any cut, and which are not one-sided products. The smallest open instance is the four-state inequality $t|\langle\phi_0\chi_1|G|\phi_1\chi_0\rangle|\le tB_t+\sqrt{e(\phi_0,\chi_0)e(\phi_1,\chi_1)}$ ($G=\widetilde E+I$), which covers frames with orthogonal supports at one site; it holds numerically up to six spectator sites. For positive $C$ the open case is the single inequality $\mathrm{MON}_n$ on planes containing no product vector; numerically the worst planes are always GHZ$_m\otimes$product, which are covered.
+
 Combining the results, the remaining open case is: rank-two operators whose planes are locally full on both sides at more than five sites, outside the classes of Theorem~\ref{thm:classes}, for $n\ge11$.
 Extensive searches (tensor-power families to $n=512$, Dicke planes to $n=20$, two-excitation ranges to $n=16$, distance-constrained searches to $n=8$) found no violation of Conjecture~\ref{conj}. Every minimising sequence converges to $\mathcal M_n$.
 In the form \eqref{eq:twocopy}, the missing ingredient is a non-linear inequality, valid for all $n$, by which the three logical-symmetric terms dominate the antisymmetric vector $\Phi_a$.
