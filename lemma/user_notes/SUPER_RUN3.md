@@ -37,3 +37,11 @@
 - All n: the structured classes.
 - n ≳ 20: Haar-typical planes.
 - Gap: non-typical planes at n ≥ 11.
+
+## FO_n follow-up (interim report from the super agent)
+- On the slice (Tr_J C = 0 for |J| ≥ 2), FO_n holds at ANY rank for n ≥ 3.
+  - This is immediate: ‖Tr_j C‖² = 3Σ_{J∋j} m_J, and the slice kills every m_J with |J| ≥ 2. So Σ_j‖Tr_jC‖² = 3·m_{clicks=1} ≤ 3‖C‖² ≤ n‖C‖².
+  - So slice-FO_n carries no content. The real slice statement is the single-click endpoint Σ_j‖Tr_jC‖² ≤ 2‖C‖².
+- The agent has an exact product-free rank-2 slice example that saturates that stronger bound.
+- It is now testing a nonlinear bound on orthogonal range/co-range planes.
+- **Our analysis:** FO_n cannot break the block-method cap. In the P/(I−P) sector basis, FO_n has g₀ = n and g₁ = n(n − 3); its worst member is FO₂, with ratio 1, while the cap needs ratio n/5.
