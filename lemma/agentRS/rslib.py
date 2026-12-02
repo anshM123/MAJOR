@@ -53,3 +53,40 @@ def t_rs(p, w=1.0):
         tau=(T**2).sum(); corr=0.25*(Cp-Cm)**2
         tot = tot + tau + w*corr; parts.append((tau.item(),corr.item()))
     return tot, parts
+
+# ---- sector value g_j (copied from agentFOS/fos.py, agentT23 convention)
+Jyy = np.kron(Y, Y)
+def gval_P(P):
+    P = (P + P.conj().T) / 2
+    w, Q = np.linalg.eigh(P)
+    sq = Q @ np.diag(np.sqrt(np.clip(w, 0, None))) @ Q.conj().T
+    R = sq @ Jyy @ P.conj() @ Jyy @ sq
+    r = np.sort(np.sqrt(np.clip(np.linalg.eigvalsh((R + R.conj().T) / 2), 0, None)))[::-1]
+    return r[1] + r[2] + r[3] - r[0]
+def Pj(U, V, j):
+    def red(x, y):
+        X = np.moveaxis(x.reshape(2, 2, 2), j, 0).reshape(2, 4); Yy = np.moveaxis(y.reshape(2, 2, 2), j, 0).reshape(2, 4)
+        return X @ Yy.conj().T
+    P = np.zeros((4, 4), dtype=complex)
+    for k in range(2):
+        for l in range(2):
+            for k2 in range(2):
+                for l2 in range(2):
+                    a = np.vdot(U[k], U[k2]) * np.vdot(V[l], V[l2])
+                    b = np.trace(red(U[k2], U[k]) @ red(V[l2], V[l]))
+                    P[2 * k + l, 2 * k2 + l2] = a - b
+    return P
+def comps(psi):
+    m=[]
+    for j in range(3):
+        R=Rmat(psi,j); m.append(np.sum(R[1:,1:]**2)-np.sum(R[1:,0]**2))
+    D=[(3+m[j]-m[(j+1)%3]-m[(j+2)%3])/8 for j in range(3)]; X=(sum(m)-1)/8
+    return np.sqrt(np.clip(D,0,None)), np.sqrt(max(X,0)), np.array(m)
+def wootters_lams(rho):
+    """sqrt eigenvalues of rho*rho_tilde, descending (rho 4x4, ordering (j,L))"""
+    rt = Jyy @ rho.conj() @ Jyy
+    ev = np.linalg.eigvals(rho @ rt)
+    return np.sort(np.sqrt(np.clip(ev.real, 0, None)))[::-1]
+def rand_frame(rng):
+    Z = rng.standard_normal((8, 2)) + 1j * rng.standard_normal((8, 2)); Q, _ = np.linalg.qr(Z)
+    return [Q[:, 0], Q[:, 1]]

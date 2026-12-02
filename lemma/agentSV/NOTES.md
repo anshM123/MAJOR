@@ -383,3 +383,14 @@
 - **CONJECTURE:** SL_t for all m ⟺ t ≤ 1/√2. Supported for m ≤ 5 and Dicke spectators to m = 64. Proving it would settle the product-cut case at t = 2/3 for every n.
 - **REFUTED:** per-component additive split (GHZ₃ −9.2).
 - **Open:** case (E) again; plus SL_t for m > 8.
+
+## RS agent (agentRS/PROOF.md): REFINED STAR INEQUALITY PROVED (checks re-run by Claude: sympy identity exact; all slacks ≥ 0)
+- **Proof:**
+  - per-site fidelity identity τ_j + ¼(C₊ − C₋)² = m_j + 1 − F(θρ⁺, ρ⁻);
+  - data processing to remove the basis;
+  - the Wootters form ‖τ̂_j‖₁²;
+  - a split into Frobenius + 2e₂ (second compound);
+  - **a NEW 4-qubit invariant identity Σ_{j∈ABC} e₂(Y_j) = ¾H², H = ψᵀσ_y^{⊗4}ψ** (sympy-exact).
+- **Stronger, basis-free form QI:** Σ_jF(ρ_jL, ρ̃_jL) ≥ 1 + 2|H|². Tight on GHZ, onesite, F2, W/flip.
+- **Corollaries:** FO♯(U,U) given (D1) (still numerical). Closed form g_j(U,U) = 2F − 4Tr(ρρ̃).
+- **Open:** FO♯ for u ≠ v. The identity needs four equal copies; with copies (U,V,U,V) a polarised version is needed. GEOM per-site conjecture holds numerically; summing it fails (−0.498).

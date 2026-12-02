@@ -1,0 +1,2 @@
+Tr Y_j = H for j=A,B,C: OK
+sum_j Tr(Y_j^2) - (3/2) H^2  expands to: 0

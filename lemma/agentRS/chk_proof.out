@@ -1,0 +1,8 @@
+GHZ                      |H|^2=1.0000  sum_j F(rho,rho~)=3.0000  QI slack=-4.441e-16  RS(random q) slack=1.332e-15
+onesite                  |H|^2=0.0000  sum_j F(rho,rho~)=1.0000  QI slack=-4.441e-16  RS(random q) slack=1.332e-15
+F2                       |H|^2=1.0000  sum_j F(rho,rho~)=3.0000  QI slack=0.000e+00  RS(random q) slack=0.000e+00
+tightfam(|x>_B chi_x)    |H|^2=0.1570  sum_j F(rho,rho~)=2.5858  QI slack=1.272e+00  RS(random q) slack=1.293e+00
+W/flip                   |H|^2=1.0000  sum_j F(rho,rho~)=3.0000  QI slack=-8.882e-16  RS(random q) slack=0.000e+00
+W/000                    |H|^2=0.0000  sum_j F(rho,rho~)=1.0000  QI slack=0.000e+00  RS(random q) slack=8.334e-02
+max identity errors: {'S1': 4.44e-16, 'S2': 9.51e-16, 'S4': 5.04e-09, 'S5': 1.25e-08, 'S6b': 4.44e-16, 'S6d_tr': 1.24e-16, 'S6d': 2.02e-16}
+min slacks (must be >= 0): {'S4': -1.25e-08, 'S6c': 0.0, 'QI': -8.88e-16, 'RS': 0.0}
