@@ -20,3 +20,20 @@
 
 ## Gap (restated)
 - |c|² ≤ (a − μ)(b − μ) for SVD-frame dyads P_i = u_i v_i†. This is equivalent to the target, so it is not progress.
+
+## Follow-up
+- **Source.** Tomar Proposition 8.1 (qutrit-specific): q₄(4979/10000, C) ≥ 0 and q₅(47/100, C) ≥ 0 for rank ≤ 2. Theorem 1.4 gives the qutrit interval α ≥ −0.47. The FLAG above is resolved. The verifier was replayed (495 PSD blocks); the moment argument itself was not audited.
+- **Stronger ten-copy result [proved given inputs; two exact checks].** q_{10, 8029/20000}(C) ≥ ‖C‖²/50000 for every rank-2 C. Note 8029/20000 = 0.40145 > 0.4.
+- **The block method caps at n = 10 [proved].**
+  - The positive-sum cone preserves g₁ + βg₀ ≥ 0 in Bell-count sectors.
+  - The best budget from the inputs is β* = 220603345/105879331 ≈ 2.0835.
+  - W_{2/5}^{⊗n} has g₀ = 1 and g₁ = −n/5, so it lies outside the cone for n ≥ 11.
+  - Bootstrapping inside the same cone cannot enlarge β.
+- **Rank-2 positivity is not tensor-stable in general.** A = I − Ω/2 and B = Ω/3 give A⊗B = −1/18 on a product vector.
+- **What would suffice:** a recurrence m_{n+10} ≥ λm_n with λ > 0. Not available.
+
+## Coverage now
+- n ≤ 10: ALL rank-2 planes, q > 0. Conditional on Tomar Prop 8.1 plus the three-copy endpoint.
+- All n: the structured classes.
+- n ≳ 20: Haar-typical planes.
+- Gap: non-typical planes at n ≥ 11.
