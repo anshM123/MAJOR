@@ -1,0 +1,21 @@
+== Theorem 2: (S1+) <= (S1e) <= (S1) gaps (must be <= 0) on random / structured triples ==
+  max gaps (S1+, S1e, S1) = [-0.00222724 -0.0024511  -0.0024511 ];  ordering violation +0.00e+00;  (star) chain violation +1.22e-14
+== adversarial: maximise (S1+) gap ==
+  d=2 m=1: t=2/3 max S1+ gap -6.218e-11;  t=1/sqrt2 -1.222e-11
+  d=2 m=2: t=2/3 max S1+ gap -5.550e-10;  t=1/sqrt2 -1.254e-10
+  d=2 m=3: t=2/3 max S1+ gap -2.007e-10;  t=1/sqrt2 -3.957e-10
+  d=2 m=4: t=2/3 max S1+ gap -3.014e-10;  t=1/sqrt2 -3.009e-10
+  d=3 m=1: t=2/3 max S1+ gap -1.291e-10;  t=1/sqrt2 -6.196e-11
+  d=3 m=2: t=2/3 max S1+ gap -4.765e-10;  t=1/sqrt2 -1.701e-09
+  sharpness: (|0^m>,W,W) t=0.75 m=6: S1 gap -0.0138, predicted -0.0138
+  sharpness: (|0^m>,W,W) t=0.75 m=8: S1 gap +0.0000, predicted +0.0000
+  sharpness: (|0^m>,W,W) t=0.75 m=10: S1 gap +0.0084, predicted +0.0084
+== Theorem 4: M-expansion identity and g(A) >= -2t sqrt(sig^U_c sig^V_c) ==
+  identity err 2.84e-14;  min [g(A) + 2t sqrt(sig_c sig_c)] = +1.547e-01;  min AH_tw slack (both orders) +2.188e-01
+== adversarial Theorem 4: minimise g(A) + 2t sqrt(sig^U_c sig^V_c) over phi, V ==
+  d=2 m=1: t=2/3 min +3.000e-06;  t=1/sqrt2 min +1.431e-05
+  d=2 m=2: t=2/3 min +7.680e-06;  t=1/sqrt2 min +6.225e-06
+  d=3 m=1: t=2/3 min +1.845e-05;  t=1/sqrt2 min +2.648e-05
+  d=2 m=3: t=2/3 min +1.248e-05;  t=1/sqrt2 min +1.128e-05
+== Corollary 2.1: half-spectator frames, direct AH_tw slack ==
+  min AH_tw slack +1.669e-01

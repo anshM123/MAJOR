@@ -1,0 +1,9 @@
+ADV m=3 d=2 t=0.6667 stmt=P1 mode=prodall: max gap -5.395e-11 (from nprod1); top3 [('nprod1', -5.4e-11), ('Z-G-Z-G~1', -6e-11), ('Z-G-Z-G~0', -1.03e-10)]; 40 starts 238s
+ADV m=3 d=2 t=0.6667 stmt=S4w mode=free: max gap -1.328e-10 (from fs_O1_m3_d2.npy~); top3 [('fs_O1_m3_d2.npy~', -1.33e-10), ('fs_S_m3_d2.npy', -2.03e-10), ('fs_O1_m3_d2.npy', -3.72e-10)]; 48 starts 256s
+ADV m=2 d=3 t=0.6667 stmt=S4w mode=free: max gap -1.772e-10 (from fs_S_m2_d3.npy); top3 [('fs_S_m2_d3.npy', -1.77e-10), ('fs_S_m2_d3.npy~', -2.06e-10), ('Z-W-G-G-~1', -2.93e-10)]; 46 starts 91s
+ADV m=4 d=2 t=0.7071 stmt=P1 mode=prodall: max gap -1.089e-11 (from nprod0); top3 [('nprod0', -1.09e-11), ('B0-B3-B3-B0~0', -5.99e-11), ('nprod1', -6.07e-11)]; 40 starts 436s
+ADV m=2 d=3 t=0.6667 stmt=P1 mode=prodall: max gap -1.351e-11 (from nprod0); top3 [('nprod0', -1.35e-11), ('e1-Z-Z-W~0', -1.92e-11), ('nprod1', -3.25e-11)]; 40 starts 110s
+ADV m=4 d=2 t=0.6667 stmt=S4w mode=prodphi: max gap -1.207e-09 (from Z-e1-Z-W~0); top3 [('Z-e1-Z-W~0', -1.21e-09), ('Z-Z-W-W~0', -7.03e-06), ('nprod0', -7.39e-06)]; 38 starts 430s
+ADV m=5 d=2 t=0.6667 stmt=P1 mode=prodall: max gap -1.877e-10 (from nprod0); top3 [('nprod0', -1.88e-10), ('W-Z-Z-W~0', -1.14e-09), ('B0-B1-B0-B1~0', -2.99e-09)]; 38 starts 621s
+ADV m=3 d=3 t=0.6667 stmt=P1 mode=prodall: max gap -8.269e-12 (from nprod0); top3 [('nprod0', -8.27e-12), ('Z-B0-B0-Z~0', -1.91e-08), ('Z-G--G-Z~1', -2.77e-06)]; 38 starts 136s
+ADV m=6 d=2 t=0.6667 stmt=P1 mode=prodall: max gap -1.587e-11 (from nprod0); top3 [('nprod0', -1.59e-11), ('Z-W-G-G-~0', -1.32e-09), ('Z-D2-Z-D2~0', -1.81e-06)]; 38 starts 632s

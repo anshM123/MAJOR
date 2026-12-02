@@ -1,0 +1,22 @@
+== SLT at d=4 (m=1,2): random + adversarial ST gap ==
+  random max -1.104e-01;  adversarial m=1 -9.275e-14, m=2 -1.195e-08
+== Dicke-pair scan at m = 8 (qubits), t = 1/sqrt2: max SL gap over all (D_k, D_l) and GHZ variants ==
+  max SL gap +0.00000 at (0, 0)   (|0^8>,W_8) value t - sqrt(9/16) = -0.04289
+== Lemma R fine LP near the equality points (t = 1/sqrt2) ==
+  min margin +1.110e-16 (0 = tight, attained at p=(1/2,1/2,0) and p=(1-1/sqrt2,1/2,1/sqrt2-1/2))
+  law [0.5 0.5 0. ]: L - R = +1.11e-16
+  law [0.2929 0.5    0.2071]: L - R = +3.33e-16
+== OVR Prop 2: g(A) = 2 min_{orthonormal bases} (sqrt(ab) - |z|) ==
+  min over random bases [CE value - g(A)] = +2.570e-02 (>=0);  |min CE - g(A)| = 3.1e-15
+== CGSL_2(t) with sitewise budget at d = 3 (2-site core input to SLT Cor 2) ==
+  t=0.6667: d=3 min CGSL_2 slack +1.341e-03;  d=2 +4.907e-03
+  t=0.7071: d=3 min CGSL_2 slack +1.346e-03;  d=2 +5.866e-02
+  t=1.0000: d=3 min CGSL_2 slack +1.408e-04;  d=2 +4.568e-02
+== S1 edge cases ==
+  o=0                             : S1+ gap -8.955e-01
+  chi1 = e^{i.3} chi0 (n_-=0)     : S1+ gap -4.848e-01
+  e0=0 (phi=chi0 product)         : S1+ gap -3.979e-01
+  all equal product               : S1+ gap +0.000e+00
+  phi product, chi0,chi1 = GHZ+-  : S1+ gap -1.530e+00
+== control: AH_tw on random GENERIC frames (outside all proved classes) ==
+  min AH_tw slack (random generic) +3.595e+00

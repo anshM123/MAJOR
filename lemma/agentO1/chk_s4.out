@@ -1,0 +1,7 @@
+[C]  max (|c0| - sqrt(piU0 piV0), |<p|Pi0|q>| - sqrt(piU0 piV0)) = -8.33e-04 (<= 0)   (450 quadruples)
+[S1] max |identity error| = 2.9e-15
+[S2] max (||(1-Pi0)Psi+||^2 - <Psi+|Ahat|Psi+>/(2t)) = +6.66e-16 (<= 0)
+[S]  max slack violation of Proposition S (both forms) = -1.17e-08 (<= 0)
+[Sk] t <= 1/2: max (|o| - sqrt(piU0 piV0) - kappa sqrt(e00 e11)) = -1.12e-02 (<= 0)
+[REF] AQ1 at m=1, phi0=chi0=|0>, phi1=chi1=|1>, t=2/3: gap = +0.166667 (exact t - 1/2 = +0.166667); O1 gap there = -0.2222
+[REF] P1 at phi0=phi1=chi0=chi1=Bell (m=2), t=2/3: gap = +0.222222 (exact (1-beta^2)/4 = +0.222222); O1 gap there = -0.2778

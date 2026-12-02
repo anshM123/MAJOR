@@ -1,0 +1,14 @@
+== (i) g_w vs direct inf ==
+max |g_w - g_direct| over 25 random PSD (rank 1..4): 2.3977128371655e-07
+I4 2.0 2.000000000000056
+|00><00| 0.0 3.74814020169203e-16
+2 singlet -1.9999999999999993 -1.9999999999998728
+== (ii)/(iii) P_S two ways, Prop 0 ==
+d=2 n=3: P_S two ways 2.2e-16; sumQ=I 8.9e-16; minEig Q_T -1.5e-17; altsum=Fdir 1.5e-16; =(O(x)O^dag)SWAP 1.5e-16; (c) 0.0e+00; (d) 4.4e-16
+   sigma^U: sum over odd K = 1.0  even-K mass 1.0000000000000002
+d=3 n=2: P_S two ways 2.2e-16; sumQ=I 2.2e-16; minEig Q_T 3.6e-02; altsum=Fdir 2.2e-16; =(O(x)O^dag)SWAP 2.2e-16; (c) 0.0e+00; (d) 4.4e-16
+   sigma^U: sum over odd K = 1.0000000000000002  even-K mass 1.0
+d=2 n=4: P_S two ways 2.2e-16; sumQ=I 2.2e-16; minEig Q_T -2.6e-18; altsum=Fdir 1.4e-16; =(O(x)O^dag)SWAP 1.4e-16; (c) 0.0e+00; (d) 8.9e-16
+   sigma^U: sum over odd K = 0.9999999999999998  even-K mass 1.0
+== (iv) LU invariance & superadditivity of g ==
+LU invariance err 1.1250556042341486e-11  min [g(P+R)-g(P)-g(R)] = 1.278566519624932 (should be >= 0)

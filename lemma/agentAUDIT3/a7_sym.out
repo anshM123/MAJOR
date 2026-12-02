@@ -1,0 +1,11 @@
+h1 = 2 - 2*t  h2 = -4*(t - 1)*(t + 1)  D = -2*(t - 1)*(2*t + 1)  rho = -(2*t - 1)/(2*(t - 1)*(2*t + 1))
+d rho/dt numerator: 4*t**2 - 4*t + 3   denominator: 2*(t - 1)**2*(2*t + 1)**2
+rho(1/sqrt2) - (1 - 1/sqrt2) = 0
+G(1/2) = -t + sqrt(2)/2  (claimed 1/sqrt2 - t)
+s*(1/sqrt2) = sqrt(2)/2 ; (1+rho)s* at 1/sqrt2 = -1/2 + sqrt(2)
+TWB Thm A identity residual: 0
+OVR [A5] odd-subset sum identity: OK k=1..7
+SHD thinning closed forms m=1..8: True
+SHD Sp shift identities: True
+SHD Sp: (1-t) lam^2 - 1 = -t*(4*t**2 - 3)  root check at sqrt3/2: 0
+POL Klein: sum Q = s^2 and w_n + w_M = Q_k + Q_l: True ; Q0 - Q1 = m0**2 - 2*m0*m1 + m1**2 + m2**2 - 2*m2*m3 + m3**2

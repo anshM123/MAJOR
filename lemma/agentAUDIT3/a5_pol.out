@@ -1,0 +1,18 @@
+== Theorem 1(b): g(P_j(U,U)) [Wootters] vs 2F - 4 Tr rho rho~  (all sites j) ==
+  GHZ      : ranks [np.int64(2), np.int64(2), np.int64(2)]  errors ['+0.0e+00', '+0.0e+00', '+0.0e+00']
+  onesite  : ranks [np.int64(1), np.int64(2), np.int64(2)]  errors ['-1.6e-15', '+0.0e+00', '+0.0e+00']
+  Wcore    : ranks [np.int64(2), np.int64(2), np.int64(2)]  errors ['-4.4e-16', '-4.4e-16', '-4.4e-16']
+  D1D2     : ranks [np.int64(3), np.int64(3), np.int64(3)]  errors ['-2.2e-16', '-2.2e-16', '-2.2e-16']
+  prod-prod: ranks [np.int64(2), np.int64(2), np.int64(2)]  errors ['+0.0e+00', '+0.0e+00', '+0.0e+00']
+  Bell-x   : ranks [np.int64(2), np.int64(2), np.int64(2)]  errors ['+0.0e+00', '+0.0e+00', '+0.0e+00']
+  0^3,GHZ- : ranks [np.int64(3), np.int64(2), np.int64(3)]  errors ['+0.0e+00', '+2.2e-16', '+0.0e+00']
+  max error: named 1.6e-15, 200 random 2.0e-13, 120 rank-deficient(rho_0L rank 1..3) 7.3e-08
+== Lemma 0: g(P_j(U,V)) [Wootters] vs inf_{A in SL2} [2Tr rho^A - 4Tr(rho^A sigma)] (direct optimisation) ==
+  max |g - inf(rho_U, sigma_V)| = 2.2e-08;  max |g - inf(rho_V, sigma_U)| = 3.0e-08  (optimiser tol ~1e-6)
+== Theorem 1(a): h(rho) = 1/2 (sum lam)^2 - sum lam^2 for full-rank GENERAL rho (marginal not I/2); >= for singular ==
+  full rank: max |h_num - formula| = 1.6e-09;  singular (rank 1-3): min (h_num - formula) = -1.1e-08
+== Klein-group LP (Steps 3-4): Bell-diagonal rho', random A in SL2 ==
+  identity Tr[rho'^A R] = sum x_m w_m err 3.6e-15;  min (value - w_0) over 300 (mu, A) = +1.00e-05 (>=0);  Bell basis check 2.2e-16
+== Theorem 2: split identity (S) and MID beta_j = g_j(U,V) - (g_j(U,U)+g_j(V,V))/2 >= 0 ==
+  (S) relative err 1.8e-15;  min beta_j over 300 random/structured pairs = +3.248e-02
+  adversarial min beta_0 (8 starts) = +4.113e-11

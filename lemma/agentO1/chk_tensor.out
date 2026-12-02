@@ -1,0 +1,6 @@
+[id] max |sum_E beta^|E| 2^-s - t^s| = 1.1e-16
+[A]  anchored quadruples (392): max P1 gap = -1.69e-03 (<= 0)
+[mult] max multiplicativity error (Z, 1+e00, 1+e11, B') = 5.4e-09   (1134 product-cut pairs)
+[w]  max (B_1 B'_2 - B) = +4.12e-09 (<= 0)
+[T]  O1(Q1) & P1(Q2): max chain violation = +5.15e-08 (<= 0), max O1 gap of Q1(x)Q2 = -2.45e-02 (<= 0)
+[TP] P1(Q1) & P1(Q2): max P1 gap of Q1(x)Q2 = -2.41e-02 (<= 0)

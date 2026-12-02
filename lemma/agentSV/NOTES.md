@@ -463,3 +463,8 @@
 - **NUMERICAL:** all ascents (d = 2 n ≤ 7, d = 3 n ≤ 5) end at GHZ_m⊗product (max r = 7/9, 7/9, 259/285, 63/68, 55/57 for n = 3..7). Outside-class critical points are all saddles (Dicke pairs + non-symmetric ones at n = 4); their ascent directions lead to class P. Local SLOCC second-order conditions cannot force the class (Dicke saddles are SLOCC-local maxima).
 - **AH_tw:** local-max form REFUTED at n = 2 (continuum of non-anchored local maxima at R′ = 5/6, Bell value); n = 3, 4 ascents end anchored.
 - **Gap:** GM_n (global, non-local argument needed).
+
+## AUDIT3 VERDICT (agentAUDIT3/AUDIT.md): all five new all-n items PROVED (independent library, hand re-derivation, adversarial search)
+- PROVED: SLT Thm 1 + Lemma R + Cor 2 (with TWB Thms A, B, C; LP over laws: margin 0 for t ≤ 1/√2, negative at 0.72); OVR Prop 0, Lemma 1, Thm 1, Cor 2; S1 Thm 2, Thm 4, Cor 2.1; SHD pattern identity, thinning, Theorem P, Theorem Sp; POL Thm 1 and Thm 2 (MID).
+- Fixable presentation gap: POL Thm 1(b) extension to rank-deficient frames — use continuity of Wootters g(P_j) and of 2F − 4Trρρ̃ in the frame + density of full-rank frames. The (D1)/O = I attainment statements still rest on the FOS/RS route (not re-audited).
+- Scope notes: SLT Cor 2 two-site cores only d ≤ 3 (as stated); OVR ⊇ SHD Thm P via the chain, not literally; SHD Φ_c ⟺ SV_n only at t = 2/3.

@@ -1,0 +1,63 @@
+== 1. pattern identity e = E lam^X - 1 (direct L_Q), steps S2..S8 ==
+{'id': 1.7763568394002505e-15, 'S2': -0.0037527947756180735, 'S3': 6.661338147750939e-16, 'S4': -0.0023940785437096546, 'S5': 1.9984014443252818e-15, 'S6': 3.885780586188048e-16, 'S8': -0.0037527947756185176} (all should be <= ~1e-15; id/S5/S6 are |errors|)
+== 2. Lemma R: min over laws (LP) of L - min(R1,R2), grid over (p0, mu) ==
+t=0.3000: min_(p0,mu) [L_min - R] = +0.000e+00 at p0=1.000 mu=0.000
+t=0.5000: min_(p0,mu) [L_min - R] = +0.000e+00 at p0=1.000 mu=0.000
+t=0.6000: min_(p0,mu) [L_min - R] = +0.000e+00 at p0=1.000 mu=0.000
+t=0.6667: min_(p0,mu) [L_min - R] = +0.000e+00 at p0=1.000 mu=0.000
+t=0.7000: min_(p0,mu) [L_min - R] = +0.000e+00 at p0=1.000 mu=0.000
+t=0.7071: min_(p0,mu) [L_min - R] = +0.000e+00 at p0=1.000 mu=0.000
+t=0.7200: min_(p0,mu) [L_min - R] = -1.999e-02 at p0=0.300 mu=0.906
+t=0.7500: min_(p0,mu) [L_min - R] = -8.600e-02 at p0=0.300 mu=0.906
+== 3. SL_t / ST_t on families (gap must be <= 0 for t <= 1/sqrt2) ==
+  (|0^m>,W_m) m=1 t=0.6667: SL gap -0.33333 ST gap -0.33333  predicted t-sqrt((m+1)/2m)=-0.33333
+  (|0^m>,W_m) m=1 t=0.7071: SL gap -0.29289 ST gap -0.29289  predicted t-sqrt((m+1)/2m)=-0.29289
+  (|0^m>,W_m) m=1 t=0.7500: SL gap -0.25000 ST gap -0.25000  predicted t-sqrt((m+1)/2m)=-0.25000
+  (|0^m>,W_m) m=2 t=0.6667: SL gap -0.19936 ST gap -0.19936  predicted t-sqrt((m+1)/2m)=-0.19936
+  (|0^m>,W_m) m=2 t=0.7071: SL gap -0.15892 ST gap -0.15892  predicted t-sqrt((m+1)/2m)=-0.15892
+  (|0^m>,W_m) m=2 t=0.7500: SL gap -0.11603 ST gap -0.11603  predicted t-sqrt((m+1)/2m)=-0.11603
+  (|0^m>,W_m) m=3 t=0.6667: SL gap -0.14983 ST gap -0.14983  predicted t-sqrt((m+1)/2m)=-0.14983
+  (|0^m>,W_m) m=3 t=0.7071: SL gap -0.10939 ST gap -0.10939  predicted t-sqrt((m+1)/2m)=-0.10939
+  (|0^m>,W_m) m=3 t=0.7500: SL gap -0.06650 ST gap -0.06650  predicted t-sqrt((m+1)/2m)=-0.06650
+  (|0^m>,W_m) m=4 t=0.6667: SL gap -0.12390 ST gap -0.12390  predicted t-sqrt((m+1)/2m)=-0.12390
+  (|0^m>,W_m) m=4 t=0.7071: SL gap -0.08346 ST gap -0.08346  predicted t-sqrt((m+1)/2m)=-0.08346
+  (|0^m>,W_m) m=4 t=0.7500: SL gap -0.04057 ST gap -0.04057  predicted t-sqrt((m+1)/2m)=-0.04057
+  (|0^m>,W_m) m=5 t=0.6667: SL gap -0.10793 ST gap -0.10793  predicted t-sqrt((m+1)/2m)=-0.10793
+  (|0^m>,W_m) m=5 t=0.7071: SL gap -0.06749 ST gap -0.06749  predicted t-sqrt((m+1)/2m)=-0.06749
+  (|0^m>,W_m) m=5 t=0.7500: SL gap -0.02460 ST gap -0.02460  predicted t-sqrt((m+1)/2m)=-0.02460
+  (|0^m>,W_m) m=6 t=0.6667: SL gap -0.09710 ST gap -0.09710  predicted t-sqrt((m+1)/2m)=-0.09710
+  (|0^m>,W_m) m=6 t=0.7071: SL gap -0.05666 ST gap -0.05666  predicted t-sqrt((m+1)/2m)=-0.05666
+  (|0^m>,W_m) m=6 t=0.7500: SL gap -0.01376 ST gap -0.01376  predicted t-sqrt((m+1)/2m)=-0.01376
+  (|0^m>,W_m) m=7 t=0.6667: SL gap -0.08926 ST gap -0.08926  predicted t-sqrt((m+1)/2m)=-0.08926
+  (|0^m>,W_m) m=7 t=0.7071: SL gap -0.04882 ST gap -0.04882  predicted t-sqrt((m+1)/2m)=-0.04882
+  (|0^m>,W_m) m=7 t=0.7500: SL gap -0.00593 ST gap -0.00593  predicted t-sqrt((m+1)/2m)=-0.00593
+  (|0^m>,W_m) m=8 t=0.6667: SL gap -0.08333 ST gap -0.08333  predicted t-sqrt((m+1)/2m)=-0.08333
+  (|0^m>,W_m) m=8 t=0.7071: SL gap -0.04289 ST gap -0.04289  predicted t-sqrt((m+1)/2m)=-0.04289
+  (|0^m>,W_m) m=8 t=0.7500: SL gap +0.00000 ST gap +0.00000  predicted t-sqrt((m+1)/2m)=+0.00000
+  max gap over Dicke/GHZ/W families, t in {.5,2/3,1/sqrt2}: -0.04289321881345193
+== 4. adversarial: maximise ST gap (stronger than SL) over (phi,chi) ==
+  d=2 m=1 t=0.6667: max ST gap = -2.554e-15   (|<phi|chi>|=1.000)
+  d=2 m=1 t=0.7071: max ST gap = +3.810e-17   (|<phi|chi>|=1.000)
+  d=2 m=2 t=0.6667: max ST gap = -7.522e-12   (|<phi|chi>|=1.000)
+  d=2 m=2 t=0.7071: max ST gap = -8.191e-11   (|<phi|chi>|=1.000)
+  d=2 m=3 t=0.6667: max ST gap = -5.303e-11   (|<phi|chi>|=1.000)
+  d=2 m=3 t=0.7071: max ST gap = -5.225e-10   (|<phi|chi>|=1.000)
+  d=2 m=4 t=0.6667: max ST gap = -6.425e-10   (|<phi|chi>|=1.000)
+  d=2 m=4 t=0.7071: max ST gap = -2.602e-10   (|<phi|chi>|=1.000)
+  d=2 m=5 t=0.6667: max ST gap = -4.057e-10   (|<phi|chi>|=1.000)
+  d=2 m=5 t=0.7071: max ST gap = -2.777e-08   (|<phi|chi>|=1.000)
+  d=3 m=1 t=0.6667: max ST gap = -5.218e-15   (|<phi|chi>|=1.000)
+  d=3 m=1 t=0.7071: max ST gap = -2.043e-14   (|<phi|chi>|=1.000)
+  d=3 m=2 t=0.6667: max ST gap = -1.491e-10   (|<phi|chi>|=1.000)
+  d=3 m=2 t=0.7071: max ST gap = -6.750e-11   (|<phi|chi>|=1.000)
+  d=3 m=3 t=0.6667: max ST gap = -1.797e-09   (|<phi|chi>|=1.000)
+  d=3 m=3 t=0.7071: max ST gap = -3.339e-09   (|<phi|chi>|=1.000)
+  control d=2 m=3 t=0.75: max ST gap = -4.800e-10 (>0 expected only for large m; m<=8 bounded by TWB C)
+  control d=2 m=4 t=0.75: max ST gap = -1.801e-08 (>0 expected only for large m; m<=8 bounded by TWB C)
+== 5. TWB Thm B (t<=1/2) and Thm C (t<=3/4, m<=4d/(d-1)) chains on random pairs ==
+  max SL gap at t=1/2: -0.31619648241362475   at t=3/4 (m in range): -0.1348577364334041
+== 6. TWB Thm A identity and SLT Cor 2 (product-cut frames), direct CGSL_tw / AH_tw ==
+  identity errors (F, B, full identity): 3.52e-08; min CGSL_tw slack +1.669e-01; min AH_tw slack +1.669e-01; necessity (excess==SL gap) err 1.8e-08
+  adversarial: min CGSL_tw slack over (2-site qubit core) x (2-qubit spectator), t=1/sqrt2 and 2/3
+   t=0.6667: d=2 nc=1 m=3: +4.888e-01;  d=2 nc=2 m=2: +5.111e-03
+   t=0.7071: d=2 nc=1 m=3: +2.989e-01;  d=2 nc=2 m=2: +2.509e-02
