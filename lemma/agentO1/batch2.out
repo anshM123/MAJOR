@@ -1,0 +1,6 @@
+ADV m=2 d=2 t=0.6667 stmt=S4e mode=free: max gap -1.055e-10 (from fs_Osplit_m2_d2.npy~); top3 [('fs_Osplit_m2_d2.npy~', -1.05e-10), ('fs_O1_m2_d2.npy', -1.57e-10), ('fs_S_m2_d2.npy', -2.15e-10)]; 50 starts 134s
+ADV m=2 d=2 t=0.6667 stmt=S4w mode=free: max gap -8.072e-11 (from fs_O1_m2_d2.npy~); top3 [('fs_O1_m2_d2.npy~', -8.07e-11), ('fs_S_m2_d2.npy', -8.96e-11), ('fs_O1p_m2_d2.npy~', -1.8e-10)]; 48 starts 184s
+ADV m=2 d=2 t=0.6667 stmt=AQh mode=free: max gap +4.444e-01 (from Z-W-W-Z~0); top3 [('Z-W-W-Z~0', 0.444), ('fs_S30p_m2_d2.npy~', 0.444), ('Z-W-W-Z~1', 0.444)]; 50 starts 149s
+ADV m=2 d=2 t=0.6667 stmt=AQ1 mode=free: max gap +1.667e-01 (from Z-B0-B0-Z~1); top3 [('Z-B0-B0-Z~1', 0.167), ('fs_S30p_m2_d2.npy~', 0.167), ('fs_S_m2_d2.npy~', 0.167)]; 50 starts 377s
+ADV m=3 d=2 t=0.6667 stmt=S4e mode=free: max gap -1.558e-10 (from fs_S_m3_d2.npy~); top3 [('fs_S_m3_d2.npy~', -1.56e-10), ('fs_S_m3_d2.npy', -1.58e-10), ('e1-Z-Z-W~1', -2.98e-10)]; 48 starts 276s
+ADV m=3 d=2 t=0.6667 stmt=AQ1 mode=free: max gap +1.667e-01 (from Z-B0-B0-Z~1); top3 [('Z-B0-B0-Z~1', 0.167), ('W-D2-W-D2~1', 0.167), ('W-D2-W-D2~0', 0.167)]; 48 starts 296s

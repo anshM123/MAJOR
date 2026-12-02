@@ -1,0 +1,12 @@
+ADV m=2 d=2 t=0.6667 stmt=S4 mode=free: max gap -1.012e-10 (from fs_S_m2_d2.npy); top3 [('fs_S_m2_d2.npy', -1.01e-10), ('fs_O1_m2_d2.npy~', -1.68e-10), ('fs_O1_m2_d2.npy', -2.09e-10)]; 50 starts 212s
+ADV m=2 d=2 t=0.6667 stmt=S4p mode=free: max gap -7.913e-11 (from fs_O1p_m2_d2.npy~); top3 [('fs_O1p_m2_d2.npy~', -7.91e-11), ('Z-G--G-Z~0', -1.15e-10), ('fs_O1_m2_d2.npy', -1.55e-10)]; 50 starts 293s
+ADV m=2 d=2 t=0.6667 stmt=CG mode=free: max gap -1.695e-10 (from fs_S_m2_d2.npy); top3 [('fs_S_m2_d2.npy', -1.69e-10), ('fs_O1p_m2_d2.npy~', -4.47e-10), ('fs_O1_m2_d2.npy', -6.11e-10)]; 50 starts 375s
+ADV m=2 d=2 t=0.6667 stmt=AQ mode=free: max gap -8.768e-12 (from fs_S_m2_d2.npy); top3 [('fs_S_m2_d2.npy', -8.77e-12), ('fs_O1p_m2_d2.npy~', -3.4e-11), ('Z-G--G-Z~1', -3.76e-11)]; 50 starts 413s
+ADV m=3 d=2 t=0.6667 stmt=S4 mode=free: max gap -2.190e-10 (from fs_S_m3_d2.npy); top3 [('fs_S_m3_d2.npy', -2.19e-10), ('Z-G-Z-G~1', -2.98e-10), ('fs_O1p_m3_d2.npy~', -4e-10)]; 48 starts 318s
+ADV m=3 d=2 t=0.6667 stmt=S4p mode=free: max gap -1.621e-10 (from fs_S_m3_d2.npy); top3 [('fs_S_m3_d2.npy', -1.62e-10), ('Z-B0-B0-Z~0', -1.81e-10), ('Z-G--G-Z~0', -3.05e-10)]; 48 starts 537s
+ADV m=3 d=2 t=0.6667 stmt=S4 mode=prodphi: max gap -2.745e-10 (from B0-B3-B3-B0~1); top3 [('B0-B3-B3-B0~1', -2.75e-10), ('Z-Z-W-W~0', -3.87e-10), ('Z-B0-B0-Z~0', -4.2e-10)]; 40 starts 337s
+ADV m=3 d=2 t=0.6667 stmt=CG mode=free: max gap -5.485e-10 (from fs_S_m3_d2.npy); top3 [('fs_S_m3_d2.npy', -5.48e-10), ('fs_O1_m3_d2.npy~', -5.91e-10), ('Z-G--G-Z~1', -7.36e-10)]; 48 starts 564s
+ADV m=3 d=2 t=0.6667 stmt=AQ mode=free: max gap -2.864e-11 (from fs_S_m3_d2.npy); top3 [('fs_S_m3_d2.npy', -2.86e-11), ('fs_O1_m3_d2.npy', -4.35e-11), ('fs_O1p_m3_d2.npy', -6.4e-11)]; 48 starts 531s
+ADV m=2 d=2 t=0.6667 stmt=Osplit mode=free: max gap -1.271e-10 (from fs_S_m2_d2.npy); top3 [('fs_S_m2_d2.npy', -1.27e-10), ('fs_O1p_m2_d2.npy~', -3.73e-10), ('Z-Z-W-W~0', -4.5e-10)]; 50 starts 276s
+ADV m=3 d=2 t=0.6667 stmt=CG mode=prodphi: max gap -1.013e-09 (from Z-G-Z-G~1); top3 [('Z-G-Z-G~1', -1.01e-09), ('Z-Z-W-W~1', -1.32e-09), ('nprod1', -1.46e-09)]; 40 starts 378s
+ADV m=3 d=2 t=0.6667 stmt=S4p mode=prodphi: max gap -1.380e-09 (from Z-Z-W-W~0); top3 [('Z-Z-W-W~0', -1.38e-09), ('nprod1', -2.02e-09), ('W-D2-W-D2~0', -2.69e-09)]; 40 starts 501s

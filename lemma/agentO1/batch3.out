@@ -1,0 +1,2 @@
+ADV m=2 d=2 t=0.6667 stmt=O1 mode=prodall: max gap -8.195e-10 (from rand5); top3 [('rand5', -8.19e-10), ('nprod2', -9.87e-10), ('nprod5', -1.13e-09)]; 48 starts 259s
+ADV m=3 d=2 t=0.6667 stmt=O1 mode=prodall: max gap -8.084e-10 (from Z-Z-W-W~0); top3 [('Z-Z-W-W~0', -8.08e-10), ('nprod3', -9.62e-10), ('nprod0', -1e-09)]; 48 starts 445s
