@@ -1,0 +1,10 @@
+[PT] max|Z - <A0|H|A1>| = 3.0e-16 ; max|e00 - (<A0|H|A0>-1)| = 1.8e-15   (25 instances, m<=3, d=2,3)
+[PL] max|Z - sum_C t^|C| Y_C| = 2.6e-16  (complex qubit instances)
+[TL] complex example: piU = [0.4565 0.1992 0.2703 0.074 ]  law(conj phi0, phi1) = [0.5839 0.1956 0.1883 0.0322]
+     real example: max diff = 0.0e+00
+[REF-Y] phi=Psi+, chi=Phi+, t=2/3: Z=1.666667 Y_0=0.555556 Y_rest=1.111111 B'=0.777778 sqrt(ee)=0.666667
+        exact: Z = 5/3, Y_0 = 5/9, Y_rest = 10/9, e00 = e11 = 2/3; |Y_rest| - sqrt(ee)/t = 1/9 > 0, so even c = 0 fails
+[REF-t1] half-spectator (|00>,|00>,Phi+,Phi+) t=1.0000: (O1) gap +0.133975
+[REF-t1] half-spectator (|00>,|00>,Phi+,Phi+) t=0.9900: (O1) gap +0.117834
+[REF-t1] half-spectator (|00>,|00>,Phi+,Phi+) t=0.6667: (O1) gap -0.206980
+[NU] product U-pair: max|Z - <Y|N|X>|, |1+e00-|X|^2|, |1+e11-|Y|^2| = 3.1e-15  (15 instances, m<=3, d=2)

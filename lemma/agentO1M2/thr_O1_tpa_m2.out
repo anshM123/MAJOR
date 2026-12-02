@@ -1,0 +1,15 @@
+t=0.950000 maxgap=-9.153e-10
+t=0.975000 maxgap=-6.578e-11
+t=0.987500 maxgap=-2.715e-09
+t=0.993750 maxgap=-1.331e-11
+t=0.996875 maxgap=-1.461e-10
+t=0.998437 maxgap=-7.979e-10
+t=0.999219 maxgap=1.398e-03
+t=0.998828 maxgap=2.546e-04
+t=0.998633 maxgap=-1.407e-10
+t=0.998730 maxgap=-1.196e-08
+t=0.998779 maxgap=1.119e-04
+t=0.998755 maxgap=4.047e-05
+t=0.998743 maxgap=4.784e-06
+t=0.998737 maxgap=-1.517e-09
+THRESHOLD m=2 d=2 mode=tpa stat=O1: t* in [0.998737,0.998743]

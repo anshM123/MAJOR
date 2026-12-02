@@ -1,0 +1,15 @@
+t=0.830000 maxgap=1.952e-04
+t=0.815000 maxgap=-1.326e-11
+t=0.822500 maxgap=-1.843e-14
+t=0.826250 maxgap=4.376e-05
+t=0.824375 maxgap=8.636e-06
+t=0.823438 maxgap=1.212e-06
+t=0.822969 maxgap=3.330e-08
+t=0.822734 maxgap=-6.078e-14
+t=0.822852 maxgap=-2.724e-13
+t=0.822910 maxgap=4.584e-09
+t=0.822881 maxgap=1.095e-10
+t=0.822896 maxgap=1.527e-09
+t=0.822888 maxgap=6.095e-10
+t=0.822892 maxgap=9.798e-10
+THRESHOLD m=2 d=2 mode=real stat=O1: t* in [0.822892,0.822896]

@@ -1,0 +1,31 @@
+# agentO1B adversarial logs (L-BFGS via autograd; blib.adv / advM.py). gap > 0 = violation. Commands: python3 -I run1.py / run2.py / run3.py / advM.py
+## bug checks of Corollary M.1 (advM.py k mR d t stmt base nrand)
+advM k=2 mR=0 d=2 base=none t=1.0000 P1: max gap -1.459e-10 (12 starts, 8s)
+advM k=3 mR=0 d=2 base=none t=1.0000 P1: max gap -1.036e-09 (8 starts, 13s)
+advM k=1 mR=1 d=2 base=one t=1.0000 P1: max gap -1.685e-11 (12 starts, 7s)
+advM k=2 mR=1 d=2 base=one t=0.6667 P1: max gap -2.387e-05 (8 starts, 21s)
+advM k=1 mR=1 d=2 base=eq t=0.6667 Pk: max gap -4.970e-10 (12 starts, 19s)
+advM k=1 mR=2 d=2 base=eq t=0.7071 Pk: max gap -2.111e-09 (8 starts, 30s)
+advM k=2 mR=1 d=2 base=eq t=0.6667 Pk: max gap -5.012e-08 (8 starts, 33s)
+advM k=1 mR=1 d=3 base=eq t=0.6667 Pk: max gap -8.032e-08 (6 starts, 12s)
+## real qubit quadruples (mode real)
+O1 real m=2 d=2 t=0.6667: max gap -2.677e-10 from Z-W-W-Z~1
+Pk real m=2 d=2 t=0.6667: max gap -1.936e-10 from nz1
+P1 real m=2 d=2 t=0.6667: max gap +2.222e-01 from Z-B0-B0-Z~1   (Bell refutation of P1, agentO1)
+## Plucker split (run2.py): Y1(c): |Y_0| <= B' + c sqrt(ee);  Yr(c): |sum_{C!=0} t^|C| Y_C| <= c sqrt(ee)   (real, m=2, t=2/3)
+Y1 c=0.5 : max gap +3.333e-01
+Y1 c=0.75: max gap +1.667e-01
+Y1 c=1.0 : max gap -1.508e-12
+Yr c=0.5 : max gap +8.889e-01
+Yr c=0.75: max gap +6.111e-01
+Yr c=1.0 : max gap +4.444e-01   (exact instance Psi+,Psi+,Phi+,Phi+: chk_R [REF-Y])
+## CONJECTURE P (mode prodphi: phi0, phi1 products, chi's free)
+Pk prodphi m=2 d=2 t=0.6667: max gap -2.521e-08 from B0-B0-B0-B0~1
+Pk prodphi m=3 d=2 t=0.6667: max gap -1.025e-08 from e1-Z-Z-W~0
+Pk prodphi m=4 d=2 t=0.6667: max gap -2.061e-07 from Z-W-G-G-~0
+Pk prodphi m=2 d=3 t=0.6667: max gap -4.975e-06 from Z-D2-Z-D2~0
+Pk prodphi m=3 d=2 t=0.7071: max gap -5.448e-08 from B0-B3-B3-B0~1
+Pk prodphi m=2 d=2 t=0.9000: max gap +3.397e-02 from rand2
+Pk prodphi m=2 d=2 t=1.0000: max gap +1.340e-01 from Z-1-Z-1~0
+O1 prodphi m=2 d=2 t=1.0000: max gap +1.340e-01 from Z-1-Z-1~0
+O1 prodphi m=3 d=2 t=1.0000: max gap +2.094e-01 from Z-G-Z-G~0

@@ -64,19 +64,21 @@ THE OBSTRUCTION (understand this before choosing a method)
 - For REAL qubit states the Plücker identity is multilinear. Each sector term t^{|S|}⟨p|L_S|q⟩ then expands into 4-cycle tensor networks φ₀–χ₀–χ₁–φ₁, with complementary bonds on F ⊆ S. For complex states Z is antilinear in φ₀ and χ₁ while the contractions are bilinear, and this expansion breaks.
 - F1-W (φ₀ = φ₁ = W_m, χ₀ = χ₁ = |0^m⟩, embedded) is asymptotically tight at t = 1/√2. So any proof must contain the SLT bound, and must fail for t > 1/√2.
 
-CRUCIAL NEW FACT: (O1) IS FALSE AT t = 1
-- Counterexample (verified independently): m = 2, d = 2, real vectors, basis |00⟩,|01⟩,|10⟩,|11⟩, with c = (cos 1.18, sin 1.18):
-  - φ₀ = |00⟩
-  - χ₀ = c⊗c
-  - φ₁ ∝ (1, −0.36, −0.36, 0.33)
-  - χ₁ ∝ (−0.13, 0.05, 0.05, 1)
-- (O1) gap: +3.53e−3 at t = 1, −0.025 at t = 0.99, −0.577 at t = 2/3. The threshold is t* ≈ 0.98.
-- It persists for every m ≥ 2 (pad all four states with |0⟩) and at d = 3. The plain AH budget (D_UD_V = 1 instead of B_t) still holds there.
-- So ANY mechanism valid for all t ∈ (0,1] cannot prove (O1). This includes Lemma W, tensor stability, the energy–Ptolemy lemma and all-t Plücker identities.
-- A proof must exploit t < 1 essentially, e.g. the (1/t − 1)√(e₀₀e₁₁) slack, or the κ = (1−t)/t structure of SLT, which is sharp at 1/√2 anyway.
-- Test every candidate at t = 1 too: if it holds at t = 1 in general, it is too strong.
-- Also proved, for all t: TPA (i.e. (P1)) when φ₀ and χ₀ are products and φ₁ or χ₁ is a product across blocks with at most one non-anchored site each (a_j ∦ c_j). The energy–Ptolemy lemma t(Σ_y‖f_y∧g_y‖)² ≤ e(f,g) holds for f, g ∈ C^d⊗H_R and any orthonormal basis {y} of H_R.
-- Smallest open case: m = 2, with φ₀ and χ₀ products rotated at both sites and both φ₁ and χ₁ entangled.
+ABOUT t = 1 AND WHY ALL-t ARGUMENTS CANNOT WORK
+- (O1) fails for t close to 1. This was already implied by the known thresholds:
+  - At t = 1, κ = 0 and (O1) reduces to B ≥ 1, which fails on every entangled half-spectator. Example: φ₀ = φ₁ = |00⟩, χ₀ = χ₁ = Φ⁺ gives gap +0.134 at t = 1, −0.0099 at t = 0.9, −0.207 at t = 2/3.
+  - Pattern-diagonal budgets fail for t > 0.8229 at n = 3, and for t > 1/√2 as n → ∞ (F1-W).
+- The stronger form (P1), with energy coefficient 1, also fails near t = 1 INSIDE the class "φ₀, χ₀ products" (TPA), even though that class excludes half-spectators.
+  - Counterexample (m = 2, d = 2, real; c = (cos 1.18, sin 1.18)): φ₀ = |00⟩, χ₀ = c⊗c, φ₁ ∝ (1, −0.36, −0.36, 0.33), χ₁ ∝ (−0.13, 0.05, 0.05, 1).
+  - Gap: +3.5e−3 at t = 1, −0.025 at t = 0.99, −0.58 at t = 2/3.
+- So the all-t (P1)-type mechanisms (Lemma W, tensor stability, energy–Ptolemy) cannot close (O1). A proof must exploit t < 1, as the κ-mechanism of SLT does (sharp at 1/√2). Test candidates at t = 1 too.
+- MORE PROVED CLASSES, all t ≤ 1/√2, any m, d, with χ's arbitrary:
+  - (P1) when φ₀ and χ₀ are products and φ₁ or χ₁ is a product across blocks with at most one non-anchored site each.
+  - Energy–Ptolemy: t(Σ_y‖f_y∧g_y‖)² ≤ e(f,g).
+  - Orthogonal-flip lifting: if (φ′₀, φ′₁) satisfies (Pk) against every V-pair, so does (z₀⊗φ′₀, z₁⊗φ′₁), where z₀ = ⊗a_j and z₁ = ⊗b_j with a_j ⊥ b_j. Hence (O1) holds for φ_k = z_k⊗φ′ with φ′ arbitrary.
+- SMALLEST UNCOVERED FAMILY: a product U-pair (φ₀, φ₁ products) with intermediate overlaps 0 < |⟨a_j|b_j⟩| < 1 at two or more sites, and V entangled. It is numerically true for t ≤ 1/√2.
+  - The obstruction: Z couples the zero-energy amplitude to singly-energetic ones with weight (1+t)c_js_j, which only the budget can pay.
+  - But the budget is bilinear in (χ₀, χ₁) while Z is sesquilinear. The same mismatch breaks complex Plücker: the network's U/V bonds see law(φ̄₀⊗φ₁), not π^U.
 
 REFUTED (exact; do not retry)
 - (P1) for general quadruples: all four states equal to a Bell pair (m = 2) gives gap (1−β²)/4 = 2/9.
