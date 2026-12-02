@@ -1,0 +1,11 @@
+GHZ_n at t = 2/3: numeric vs closed form  (excess > 0 means the split FAILS on GHZ_n)
+  n=3: true -0.4167  level/parity +4.5833  tail +1.9167  lin +0.2500   |numeric - closed form| = 2.1e-15
+  n=4: true -0.4259  level/parity +9.3519  tail +3.9074  lin -0.4259   |numeric - closed form| = 1.3e-15
+  n=5: true -0.4051  level/parity +17.1875  tail +7.1134  lin -0.2384   |numeric - closed form| = 3.8e-15
+  n=6: true -0.3706  level/parity +30.1479  tail +12.3578  lin -0.3706   |numeric - closed form| = 1.1e-14
+  n=7: true -0.3308  level/parity +51.6651  tail +21.0149  lin -0.2892   |numeric - closed form| = 2.1e-14
+  n=8: true -0.2903  level/parity +87.4573  tail +35.3736  lin -0.2903   |numeric - closed form| = 1.4e-14
+[R1] max |numeric - closed form| over n = 3..8: 2.1e-14
+[R2] GHZ_3, t = 2/3 exact: g(Phi) = -4/9, g(R) = -28/27, B_t = 31/36, lin excess = 10/9 - 31/36 = 1/4; remainder vs its own budget: g(R) + 2t*t^2*sigma_123 = -28/27 + 4/27 = -8/9
+      numeric: lin 0.250000000000 (1/4 = 0.25), gR -1.037037037037 (-28/27 = -1.037037037037), B 0.861111111111 (31/36 = 0.861111111111)
+[C1] max |g(A) - 2 min_bases (sqrt(ab) - |z|)| over 12 frames = 5.6e-15

@@ -1,0 +1,10 @@
+ADV n=3 d=2 t=0.6667 mode=linF cls=gen: max -2.8588e-09 (from recomb); top3 [('recomb', -0.0), ('rand0', -0.0), ('F1-GHZ', -0.0)]; 19 starts, 18s
+ADV n=4 d=2 t=0.6667 mode=linF cls=gen: max +1.4737e-08 (from F4-GHZ); top3 [('F4-GHZ', 0.0), ('F2-GHZ', 0.0), ('F4-Bell', -0.0)]; 21 starts, 50s
+ADV n=5 d=2 t=0.6667 mode=linF cls=gen: max +7.2272e-09 (from F2-W); top3 [('F2-W', 0.0), ('F2-BB2', -0.0), ('onesite', -0.0)]; 30 starts, 86s
+ADV n=3 d=3 t=0.6667 mode=linF cls=gen: max +8.1266e-09 (from F1-Wfull); top3 [('F1-Wfull', 0.0), ('F4-Bell', 0.0), ('F2-GHZ', 0.0)]; 19 starts, 13s
+ADV n=3 d=2 t=0.6667 mode=linR cls=gen: max +7.7778e-01 (from recomb); top3 [('recomb', 0.777778), ('F1-Wfull', 0.777778), ('F1-GHZ', 0.777778)]; 19 starts, 4s
+ADV n=4 d=2 t=0.6667 mode=linR cls=gen: max +1.6852e+00 (from F4-GHZ); top3 [('F4-GHZ', 1.685185), ('onesite', 1.685185), ('GHZ', 1.685185)]; 21 starts, 14s
+ADV n=5 d=2 t=0.6667 mode=linR cls=gen: max +2.5370e+00 (from F1-GHZ); top3 [('F1-GHZ', 2.537037), ('F4-GHZ', 2.537037), ('F2-BB', 2.537037)]; 30 starts, 145s
+ADV n=3 d=3 t=0.6667 mode=linR cls=gen: max +8.8889e-01 (from F2-GHZ); top3 [('F2-GHZ', 0.888889), ('F2-W', 0.888889), ('F2-Bell', 0.888889)]; 19 starts, 12s
+ADV n=3 d=2 t=0.6667 mode=lin cls=gen: max +2.5000e-01 (from rand1); top3 [('rand1', 0.25), ('rand2', 0.25), ('F4-GHZ', 0.25)]; 19 starts, 73s
+ADV n=4 d=2 t=0.6667 mode=lin cls=gen: max +2.3981e-01 (from GHZ2x0); top3 [('GHZ2x0', 0.239814), ('Bell(x)0', 0.237052), ('rand1', 0.20573)]; 21 starts, 103s

@@ -1,0 +1,22 @@
+[L1]   min over 4000 random P>=0 with P|00>=0 of g(P)+2|P_01,10| = -4.62e-13  (>= 0 up to round-off)
+[L1eq] max |g(P) + 2|P_01,10||                                  = 1.35e-06  (equality)
+[L1id] max |<m|P^G|m> - <w|P|w> - 2Re(c e^(2i th) conj det M)|   = 3.41e-13
+anchored frames tested: 45 (n=2..6 d=2, n=2..4 d=3; random local bases, dense and sparse u1,v1), t in [0.3, 0.5, 0.667, 0.707, 0.9, 1.0]
+[A1]  max |row/col 00 of P_S|                                   = 2.22e-15
+[A2]  max |(P_S)_01,10 - (-1)^|S| sum_(supp x=S) conj(d_x) c_x|  = 1.04e-15
+[A3]  max |sigma^U_K - sum_(x: K in supp x) |c_x|^2 2^(1-|x|)|    = 6.66e-16
+[A4]  min (sum_S t^(|S|-1) g(P_S) + 2 sum_x |c_x d_x| t^(|x|-1)) = +0.00e+00   (>= 0)
+[A4]  min (g(A)/t + 2 sum_x |c_x d_x| t^(|x|-1))                 = -1.33e-15   (>= 0)
+[A5]  min (B_t - Bx, Bx - sum_x|c d|t^(|x|-1))                   = -5.55e-16   (>= 0)
+[T1]  min CGSL_tw slack  F + 2B_t                                 = +0.00e+00   (>= 0)
+[T1]  min AH_tw slack    g(A)/t + 2B_t                            = -1.78e-15   (>= 0)
+[A5b] min_(t in [0,1], 1<=k<40) (1+t)^k-(1-t)^k-(2t)^k            = -2.22e-16   (>= 0)
+[A6]  n=3 Wcore    t=0.500: F+2B=+0.00e+00  t=0.667: F+2B=+0.00e+00  t=1.000: F+2B=+0.00e+00
+[A6]  n=3 onesite  t=0.500: F+2B=+2.22e-16  t=0.667: F+2B=+2.22e-16  t=1.000: F+2B=+2.22e-16
+[A6]  n=3 GHZ      t=0.500: F+2B=+1.12e+00  t=0.667: F+2B=+8.33e-01  t=1.000: F+2B=+2.22e-16
+[A6]  n=5 Wcore    t=0.500: F+2B=+8.88e-16  t=0.667: F+2B=+8.88e-16  t=1.000: F+2B=+4.44e-16
+[A6]  n=5 onesite  t=0.500: F+2B=+2.22e-16  t=0.667: F+2B=+2.22e-16  t=1.000: F+2B=+2.22e-16
+[A6]  n=5 GHZ      t=0.500: F+2B=+8.20e-01  t=0.667: F+2B=+8.10e-01  t=1.000: F+2B=+2.22e-16
+[A6]  n=7 Wcore    t=0.500: F+2B=+4.44e-16  t=0.667: F+2B=+4.44e-16  t=1.000: F+2B=+4.44e-16
+[A6]  n=7 onesite  t=0.500: F+2B=+2.22e-16  t=0.667: F+2B=+2.22e-16  t=1.000: F+2B=+2.22e-16
+[A6]  n=7 GHZ      t=0.500: F+2B=+5.02e-01  t=0.667: F+2B=+6.62e-01  t=1.000: F+2B=+2.22e-16

@@ -1,0 +1,5 @@
+[C2] anchored core (2..4 sites) (x) random spectator (1..3 sites), t=2/3, 24 frames: min CGSL_tw slack +6.10e-01, min AH_tw slack +1.61e+00  (>= 0)
+[P4a] max |row/col 00 of A_Z| on random K1 frames            = 3.55e-15
+[P4b] max |(A_Z)_01,10 + t sum_f <phi chi_f|G|phi_f chi>|      = 1.78e-16
+[P4c] K1 chain excess  -(g(A_Y) - 2|(A_Z)_01,10|)/(2t) - B_t, max on 25 random K1 frames = -1.198e+00  (NUMERICAL, <= 0)
+[P5] O1 frames (120, of which 73 with g(A) < 0): A is an X-state and min(g(A),0) = min(2 sqrt(a b) - 2|z|, 0): max error 9.55e-15

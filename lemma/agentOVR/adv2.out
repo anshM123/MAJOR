@@ -1,0 +1,3 @@
+ADV n=3 d=3 t=0.6667 mode=K1Yz cls=K1: max -1.4854e-07 (from F1-Bell); top3 [('F1-Bell', -0.0), ('Bell(x)0', -0.0), ('F1-Wfull', -0.0)]; 19 starts, 46s
+ADV n=5 d=2 t=0.6667 mode=K1Yz cls=K1: max -1.6939e-08 (from F4-Bell); top3 [('F4-Bell', -0.0), ('F4-BB2', -0.0), ('F4-GHZ', -0.0)]; 30 starts, 330s
+ADV n=4 d=2 t=0.7000 mode=K1Yz cls=K1: max -9.9112e-08 (from F4-Bell); top3 [('F4-Bell', -0.0), ('Bell(x)0', -0.0), ('F4-W', -1e-06)]; 21 starts, 125s
