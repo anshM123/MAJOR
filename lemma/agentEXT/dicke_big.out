@@ -1,0 +1,7 @@
+n= 3: max Dicke-pair r = 0.750000 at (D1,D2);  max_m r_GHZ(m) = 0.777778 (m=3)
+n= 4: max Dicke-pair r = 0.694365 at (D1,D2);  max_m r_GHZ(m) = 0.777778 (m=3)
+n= 5: max Dicke-pair r = 0.814815 at (D2,D3);  max_m r_GHZ(m) = 0.908772 (m=5)
+n= 6: max Dicke-pair r = 0.810372 at (D2,D3);  max_m r_GHZ(m) = 0.926471 (m=6)
+n= 7: max Dicke-pair r = 0.859915 at (D3,D4);  max_m r_GHZ(m) = 0.964912 (m=7)
+n= 8: max Dicke-pair r = 0.864676 at (D4,D5);  max_m r_GHZ(m) = 0.975905 (m=8)
+n= 9: max Dicke-pair r = 0.890756 at (D4,D5);  max_m r_GHZ(m) = 0.986952 (m=9)

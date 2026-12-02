@@ -1,0 +1,12 @@
+ah2_n2_d2_s1_1.npy: R' = 0.833333333333  Hessian eigenvalues: max +1.60e-09, #>1e-6: 0, #|.|<1e-6: 20, min -6.111;  eps(U,V) = 5.067e-03
+ah2_n2_d2_s1_2.npy: R' = 0.833333333333  Hessian eigenvalues: max +5.14e-11, #>1e-6: 0, #|.|<1e-6: 20, min -5.676;  eps(U,V) = 5.119e-01
+ah2_n2_d2_s1_4.npy: R' = 0.833333333333  Hessian eigenvalues: max +1.95e-10, #>1e-6: 0, #|.|<1e-6: 20, min -6.107;  eps(U,V) = 1.764e-01
+ah2_n2_d2_s1_5.npy: R' = 0.833333333333  Hessian eigenvalues: max +7.77e-11, #>1e-6: 0, #|.|<1e-6: 20, min -6.110;  eps(U,V) = 2.416e-02
+ah2_n2_d2_s1_6.npy: R' = 0.833333333333  Hessian eigenvalues: max +3.99e-11, #>1e-6: 0, #|.|<1e-6: 20, min -6.058;  eps(U,V) = 1.906e-01
+ah2_n2_d3_s1_0.npy: R' = 0.833333333333  Hessian eigenvalues: max +3.80e-10, #>1e-6: 0, #|.|<1e-6: 28, min -6.088;  eps(U,V) = 1.140e-01
+ah2_n2_d3_s1_1.npy: R' = 0.833333333333  Hessian eigenvalues: max +1.39e-09, #>1e-6: 0, #|.|<1e-6: 28, min -5.867;  eps(U,V) = 3.076e-01
+ah2_n2_d3_s1_2.npy: R' = 0.833333333333  Hessian eigenvalues: max +3.14e-09, #>1e-6: 0, #|.|<1e-6: 28, min -5.996;  eps(U,V) = 2.233e-01
+ah2_n2_d3_s1_4.npy: R' = 0.833333333333  Hessian eigenvalues: max +3.26e-09, #>1e-6: 0, #|.|<1e-6: 28, min -6.101;  eps(U,V) = 1.170e-01
+ah2_n2_d3_s1_5.npy: R' = 0.833333333333  Hessian eigenvalues: max +2.21e-09, #>1e-6: 0, #|.|<1e-6: 28, min -6.099;  eps(U,V) = 2.575e-01
+ah2_n2_d3_s1_7.npy: R' = 0.833333333333  Hessian eigenvalues: max +1.00e-08, #>1e-6: 0, #|.|<1e-6: 28, min -6.109;  eps(U,V) = 4.967e-01
+ah2_n2_d3_s1_8.npy: R' = 0.833333333333  Hessian eigenvalues: max +7.10e-09, #>1e-6: 0, #|.|<1e-6: 28, min -6.089;  eps(U,V) = 3.095e-01

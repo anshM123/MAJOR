@@ -1,0 +1,6 @@
+n=3 (D1,D2): r = 0.75000000; max over 120 random finite SLOCC moves of r(gU) - r(U) = -5.63e-04; local max over the orbit from g=1: +5.55e-16
+n=4 (D1,D2): r = 0.69436507; max over 120 random finite SLOCC moves of r(gU) - r(U) = -3.90e-04; local max over the orbit from g=1: +1.33e-15
+n=5 (D2,D3): r = 0.81481481; max over 120 random finite SLOCC moves of r(gU) - r(U) = -1.04e-03; local max over the orbit from g=1: -2.16e-07
+n=5 (D1,D2): r = 0.67840053; max over 120 random finite SLOCC moves of r(gU) - r(U) = -2.82e-04; local max over the orbit from g=1: -1.04e-10
+n=6 (D2,D3): r = 0.81037207; max over 120 random finite SLOCC moves of r(gU) - r(U) = -4.34e-04; local max over the orbit from g=1: -2.00e-05
+n=6 (D3,D4): r = 0.81037207; max over 120 random finite SLOCC moves of r(gU) - r(U) = -9.49e-04; local max over the orbit from g=1: -4.73e-07

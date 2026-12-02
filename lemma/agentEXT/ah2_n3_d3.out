@@ -1,0 +1,12 @@
+# AH_tw basis-form ratio R' , n=3 d=3 t=0.6667 seed=1
+  0 R'=+0.876033058 |g|=1.2e-08 eps=4.33e-15 cut=0 Bt=0.86111 a=1.6667 b=1.6667 |z|=1.9630 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (29s)
+  1 R'=+0.876033058 |g|=4.1e-09 eps=0.00e+00 cut=0 Bt=0.86111 a=1.6667 b=1.6667 |z|=1.9630 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (42s)
+  2 R'=+0.876033058 |g|=3.7e-09 eps=0.00e+00 cut=0 Bt=0.86111 a=1.6667 b=1.6667 |z|=1.9630 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (49s)
+  3 R'=+0.876033058 |g|=1.3e-08 eps=1.67e-15 cut=0 Bt=0.86111 a=1.6667 b=1.6667 |z|=1.9630 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (47s)
+  4 R'=+0.876033058 |g|=1.6e-08 eps=0.00e+00 cut=0 Bt=0.86111 a=1.6667 b=1.6667 |z|=1.9630 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (45s)
+  5 R'=+0.876033058 |g|=9.5e-09 eps=2.78e-16 cut=0 Bt=0.86111 a=1.6667 b=1.6667 |z|=1.9630 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (49s)
+  6 R'=+0.876033058 |g|=1.1e-08 eps=1.28e-15 cut=0 Bt=0.86111 a=1.6667 b=1.6667 |z|=1.9630 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (38s)
+  7 R'=+0.876033058 |g|=6.7e-09 eps=1.17e-15 cut=0 Bt=0.86111 a=1.6667 b=1.6667 |z|=1.9630 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (51s)
+  8 R'=+0.876033058 |g|=2.7e-08 eps=1.55e-15 cut=0 Bt=0.86111 a=1.6667 b=1.6667 |z|=1.9630 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (27s)
+  9 R'=+0.876033058 |g|=2.2e-08 eps=9.55e-15 cut=0 Bt=0.86111 a=1.6667 b=1.6667 |z|=1.9630 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (48s)
+# summary: {'ANCH': 10, 'CUT': 0, 'OUT': 0}  max = 0.8760330578512405

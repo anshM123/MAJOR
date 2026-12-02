@@ -1,0 +1,9 @@
+n=3 d=2 eps=1e-01:  sup r near (pi, W-type) = +0.18317   sup r near one-site frame = +0.66667
+n=3 d=2 eps=1e-02:  sup r near (pi, W-type) = +0.01859   sup r near one-site frame = +0.66667
+n=3 d=2 eps=1e-03:  sup r near (pi, W-type) = +0.00186   sup r near one-site frame = +0.66667
+n=4 d=2 eps=1e-01:  sup r near (pi, W-type) = +0.20306   sup r near one-site frame = +0.66667
+n=4 d=2 eps=1e-02:  sup r near (pi, W-type) = +0.02086   sup r near one-site frame = +0.66667
+n=4 d=2 eps=1e-03:  sup r near (pi, W-type) = +0.00207   sup r near one-site frame = +0.66667
+n=3 d=3 eps=1e-01:  sup r near (pi, W-type) = +0.18317   sup r near one-site frame = +0.66667
+n=3 d=3 eps=1e-02:  sup r near (pi, W-type) = +0.01857   sup r near one-site frame = +0.66667
+n=3 d=3 eps=1e-03:  sup r near (pi, W-type) = +0.00169   sup r near one-site frame = +0.66667

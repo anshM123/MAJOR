@@ -1,0 +1,7 @@
+# AH_tw basis-form ratio R' , n=4 d=2 t=0.6667 seed=1
+  0 R'=+0.924092409 |g|=5.5e-09 eps=0.00e+00 cut=0 Bt=0.72222 a=3.2593 b=3.2593 |z|=3.4568 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (28s)
+  1 R'=+0.924092409 |g|=1.0e-08 eps=3.55e-15 cut=0 Bt=0.72222 a=3.2593 b=3.2593 |z|=3.4568 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (19s)
+  2 R'=+0.924092409 |g|=1.3e-08 eps=3.33e-16 cut=0 Bt=0.72222 a=3.2593 b=3.2593 |z|=3.4568 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (22s)
+  3 R'=+0.924092409 |g|=8.8e-09 eps=8.88e-16 cut=0 Bt=0.72222 a=3.2593 b=3.2593 |z|=3.4568 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (23s)
+  4 R'=+0.924092409 |g|=1.9e-08 eps=8.88e-16 cut=0 Bt=0.72222 a=3.2593 b=3.2593 |z|=3.4568 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (23s)
+# summary: {'ANCH': 5, 'CUT': 0, 'OUT': 0}  max = 0.9240924092409242

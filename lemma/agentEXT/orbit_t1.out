@@ -1,0 +1,7 @@
+C0: N(C)=0.6641  orbit inf N=-1.990e-15  cond(g_j)=['8.6e+08', '2.7e+00', '2.2e+07']  eig=0.992,7.81e-03 eps(limit plane)=0.0e+00 spect=2
+C1: N(C)=0.7165  orbit inf N=-1.871e-15  cond(g_j)=['3.2e+07', '3.1e+08', '5.6e+00']  eig=0.990,1.03e-02 eps(limit plane)=0.0e+00 spect=2
+C2: N(C)=0.9032  orbit inf N=-1.427e-15  cond(g_j)=['2.7e+10', '2.2e+01', '3.9e+09']  eig=1.000,6.51e-05 eps(limit plane)=0.0e+00 spect=2
+C0: N(C)=1.3452  orbit inf N=-2.870e-15  cond(g_j)=['2.6e+00', '3.4e+07', '1.1e+08', '4.8e+06']  eig=0.999,6.66e-04 eps(limit plane)=2.6e-15 spect=3
+C1: N(C)=1.2522  orbit inf N=-1.767e-15  cond(g_j)=['9.7e+08', '5.4e+07', '9.1e+06', '5.1e+00']  eig=0.999,9.54e-04 eps(limit plane)=6.3e-16 spect=3
+C0: N(C)=1.2229  orbit inf N=-1.953e-15  cond(g_j)=['1.2e+02', '1.2e+09', '3.4e+08']  eig=0.935,6.47e-02 eps(limit plane)=0.0e+00 spect=2
+C1: N(C)=1.1390  orbit inf N=-1.512e-15  cond(g_j)=['1.2e+08', '4.0e+07', '6.3e+06']  eig=0.998,1.56e-03 eps(limit plane)=1.2e-15 spect=2

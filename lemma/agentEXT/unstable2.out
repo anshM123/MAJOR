@@ -1,0 +1,8 @@
+endpoint of ascent along eig +0.5188: r=0.7508974970 |grad|=7.2e-10 #ascent dirs=3 top=+3.690e-02 eps=1.5e-03 spect=0 class=OUT
+    kick 0: ascent ends at r=0.7777777778  eps=4.1e-15 spect=1 class=P
+    kick 1: ascent ends at r=0.7777777778  eps=2.1e-15 spect=1 class=P
+    kick 2: ascent ends at r=0.7777777778  eps=1.7e-15 spect=1 class=P
+endpoint of ascent along eig +0.0705: r=0.6947284766 |grad|=5.8e-09 #ascent dirs=4 top=+5.238e-01 eps=1.4e+00 spect=0 class=OUT
+    kick 0: ascent ends at r=0.7777777778  eps=0.0e+00 spect=1 class=P
+    kick 1: ascent ends at r=0.7777777778  eps=2.7e-15 spect=1 class=P
+    kick 2: ascent ends at r=0.7777777778  eps=6.7e-15 spect=1 class=P

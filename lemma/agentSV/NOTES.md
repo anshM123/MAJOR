@@ -455,3 +455,11 @@
 - **Theorem 3:** pairing-averaged four-state bound (not (O1)).
 - **REFUTED:** linearised S1 (+0.20), linear-gain (+1.6e−4), (Kb) (+0.031).
 - **Remaining gap:** (O1) on orthogonal-site frames with φ₀ ≠ φ₁ AND χ₀ ≠ χ₁: t|⟨φ₀χ₁|G|φ₁χ₀⟩| ≤ tB_t + √(e(φ₀,χ₀)e(φ₁,χ₁)). Obstruction (Remark 3.1): product superpositions always produce both pairings → only the pairing average.
+
+## EXT agent (agentEXT/PROOF.md): minimiser-structure route — reduction PROVED, strong form REFUTED (checks re-run by Claude: chk_ext reproduces exactly)
+- **Theorem R (PROVED, all n ≥ 3, all d):** with r(U) = −Q/√(SS′) (T1 ⟺ r ≤ 1), r is singular only when u₀ or u₁ is product; limsup there ≤ t = 2/3 (sharp: one-site-core⊗spectator); sup r ≥ 7/9 (GHZ₃⊗0), so the max is at an interior critical point. Hence **T1_n ⟸ T1_{<n} ∧ GM_n**, GM_n: some global maximiser of r lies in class P (product vector in span) or SPEC.
+- **PROVED:** every GHZ_m⊗product frame and every Dicke pair (D_k, D_l) is an exact critical point of r. **REFUTED:** "every critical point with r > 0 lies in P ∪ SPEC" — (W₃, W̄₃) = (D₁,D₂) at n = 3, r = 3/4, no product vector (max overlap 3/4).
+- **PROVED (qubit SLOCC calculus):** Φ1(gCg†) = Φ1_{n−1}(Tr_j[(g†g⊗1)C]) + det(g†g)Δ_j(C), Δ_j(gCg†) = |det g|²Δ_j(C); if T1_{n−1} and Δ_j(C) ≥ 0 at some qubit site then T1_n on the whole GL(2)_j orbit. Singlet form Φ1 = Σ_{|S|≥2}(−1)^{|S|}((1+t)^{|S|}−1−t)Tr(C_SC̃_S).
+- **NUMERICAL:** all ascents (d = 2 n ≤ 7, d = 3 n ≤ 5) end at GHZ_m⊗product (max r = 7/9, 7/9, 259/285, 63/68, 55/57 for n = 3..7). Outside-class critical points are all saddles (Dicke pairs + non-symmetric ones at n = 4); their ascent directions lead to class P. Local SLOCC second-order conditions cannot force the class (Dicke saddles are SLOCC-local maxima).
+- **AH_tw:** local-max form REFUTED at n = 2 (continuum of non-anchored local maxima at R′ = 5/6, Bell value); n = 3, 4 ascents end anchored.
+- **Gap:** GM_n (global, non-local argument needed).

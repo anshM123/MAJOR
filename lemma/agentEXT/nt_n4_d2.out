@@ -1,2 +1,4 @@
-# n=4 d=2 seed=1
-  0 k= 5 r=+0.7510095718 |g|=9.2e-13 index(asc/0/desc)=2/18/44 eps=1.712e-03 1-po=3.733e-04 spect=0 S=3.20598 S2=3.20598 class=OUT (68s)
+# n=4 d=2 seed=2
+  0 k= 5 r=+0.7510095718 |g|=7.7e-14 index(asc/0/desc)=2/18/44 eps=1.712e-03 1-po=3.733e-04 spect=0 S=3.20598 S2=3.20598 class=OUT (157s)
+  1 no convergence (|g|=9.3e-01, r=+0.55897)
+  2 no convergence (|g|=9.5e-01, r=+0.15453)

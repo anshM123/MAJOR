@@ -1,0 +1,20 @@
+n=3 (D1,D2): r=0.750000, ascent eig +0.2500 sign +1 -> r_end = 0.77777778, eps_end = 0.0e+00, spect = 0, class P
+n=3 (D1,D2): r=0.750000, ascent eig +0.2500 sign -1 -> r_end = 0.77777778, eps_end = 0.0e+00, spect = 0, class P
+n=3 (D1,D2): r=0.750000, ascent eig +0.2500 sign +1 -> r_end = 0.77777778, eps_end = 0.0e+00, spect = 0, class P
+n=3 (D1,D2): r=0.750000, ascent eig +0.2500 sign -1 -> r_end = 0.77777778, eps_end = 0.0e+00, spect = 0, class P
+n=4 (D1,D2): r=0.694365, ascent eig +0.5188 sign +1 -> r_end = 0.75089750, eps_end = 1.5e-03, spect = 0, class OUT
+n=4 (D1,D2): r=0.694365, ascent eig +0.5188 sign -1 -> r_end = 0.75089750, eps_end = 1.5e-03, spect = 0, class OUT
+n=4 (D1,D2): r=0.694365, ascent eig +0.5188 sign +1 -> r_end = 0.75089750, eps_end = 1.5e-03, spect = 0, class OUT
+n=4 (D1,D2): r=0.694365, ascent eig +0.5188 sign -1 -> r_end = 0.75089750, eps_end = 1.5e-03, spect = 0, class OUT
+n=4 (D1,D2): r=0.694365, ascent eig +0.0705 sign +1 -> r_end = 0.75000000, eps_end = 9.3e-01, spect = 1, class SPEC
+n=4 (D1,D2): r=0.694365, ascent eig +0.0705 sign -1 -> r_end = 0.75000000, eps_end = 9.3e-01, spect = 1, class SPEC
+n=4 (D1,D2): r=0.694365, ascent eig +0.0705 sign +1 -> r_end = 0.75000000, eps_end = 9.3e-01, spect = 1, class SPEC
+n=4 (D1,D2): r=0.694365, ascent eig +0.0705 sign -1 -> r_end = 0.75000000, eps_end = 9.3e-01, spect = 1, class SPEC
+n=4 saddle 0.751010: r=0.751010, ascent eig +0.0556 sign +1 -> r_end = 0.77777778, eps_end = 1.4e-15, spect = 1, class P
+n=4 saddle 0.751010: r=0.751010, ascent eig +0.0556 sign -1 -> r_end = 0.77777778, eps_end = 0.0e+00, spect = 1, class P
+n=4 saddle 0.751010: r=0.751010, ascent eig +0.0556 sign +1 -> r_end = 0.77777778, eps_end = 6.7e-16, spect = 1, class P
+n=4 saddle 0.751010: r=0.751010, ascent eig +0.0556 sign -1 -> r_end = 0.77777778, eps_end = 1.4e-15, spect = 1, class P
+n=5 (D2,D3): r=0.814815, ascent eig +0.6032 sign +1 -> r_end = 0.90877193, eps_end = 0.0e+00, spect = 0, class P
+n=5 (D2,D3): r=0.814815, ascent eig +0.6032 sign -1 -> r_end = 0.90877193, eps_end = 0.0e+00, spect = 0, class P
+n=5 (D2,D3): r=0.814815, ascent eig +0.6032 sign +1 -> r_end = 0.90877193, eps_end = 1.6e-15, spect = 0, class P
+n=5 (D2,D3): r=0.814815, ascent eig +0.6032 sign -1 -> r_end = 0.90877193, eps_end = 1.3e-15, spect = 0, class P

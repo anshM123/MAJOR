@@ -1,0 +1,17 @@
+# AH_tw basis-form ratio R' , n=2 d=3 t=0.6667 seed=1
+  0 R'=+0.833333333 |g|=6.4e-10 eps=1.14e-01 cut=0 Bt=1.00000 a=0.6667 b=0.6667 |z|=1.1111 cos(spanU,spanV)=0.9912,0.8260 class=OUT (51s)
+  1 R'=+0.833333333 |g|=2.8e-09 eps=3.08e-01 cut=0 Bt=1.00000 a=0.6667 b=0.6667 |z|=1.1111 cos(spanU,spanV)=0.9965,0.4363 class=OUT (43s)
+  2 R'=+0.833333333 |g|=5.0e-09 eps=2.23e-01 cut=0 Bt=1.00000 a=0.6667 b=0.6667 |z|=1.1111 cos(spanU,spanV)=0.9951,0.6184 class=OUT (16s)
+  3 R'=+0.999679314 |g|=2.8e-02 eps=0.00e+00 cut=0 Bt=0.99997 a=0.0339 b=-0.0000 |z|=0.6664 cos(spanU,spanV)=1.0000,0.9985 class=ANCH (96s)
+  4 R'=+0.833333333 |g|=6.2e-09 eps=1.17e-01 cut=0 Bt=1.00000 a=0.6667 b=0.6667 |z|=1.1111 cos(spanU,spanV)=0.9607,0.8537 class=OUT (25s)
+  5 R'=+0.833333333 |g|=4.5e-09 eps=2.58e-01 cut=0 Bt=1.00000 a=0.6667 b=0.6667 |z|=1.1111 cos(spanU,spanV)=0.8445,0.7205 class=OUT (15s)
+  6 R'=+1.000000000 |g|=9.0e-06 eps=0.00e+00 cut=1 Bt=1.00000 a=-0.0000 b=0.0000 |z|=0.6667 cos(spanU,spanV)=1.0000,1.0000 class=ANCH (46s)
+  7 R'=+0.833333333 |g|=1.6e-08 eps=4.97e-01 cut=0 Bt=1.00000 a=0.6667 b=0.6667 |z|=1.1111 cos(spanU,spanV)=0.5306,0.4792 class=OUT (30s)
+  8 R'=+0.833333333 |g|=1.1e-08 eps=3.10e-01 cut=0 Bt=1.00000 a=0.6667 b=0.6667 |z|=1.1111 cos(spanU,spanV)=0.8156,0.6451 class=OUT (23s)
+  9 R'=+0.833333333 |g|=1.0e-09 eps=4.50e-02 cut=0 Bt=1.00000 a=0.6667 b=0.6667 |z|=1.1111 cos(spanU,spanV)=0.9767,0.9546 class=OUT (19s)
+ 10 R'=+0.999693020 |g|=4.0e-02 eps=0.00e+00 cut=0 Bt=0.99998 a=0.0437 b=-0.0000 |z|=0.6665 cos(spanU,spanV)=1.0000,0.9996 class=ANCH (63s)
+ 11 R'=+0.833333333 |g|=8.1e-10 eps=4.60e-01 cut=0 Bt=1.00000 a=0.6667 b=0.6667 |z|=1.1111 cos(spanU,spanV)=0.9535,0.0958 class=OUT (9s)
+ 12 R'=+0.833333333 |g|=1.2e-08 eps=4.29e-01 cut=0 Bt=1.00000 a=0.6667 b=0.6667 |z|=1.1111 cos(spanU,spanV)=0.9224,0.2263 class=OUT (32s)
+ 13 R'=+0.833333333 |g|=7.9e-09 eps=3.60e-01 cut=0 Bt=1.00000 a=0.6667 b=0.6667 |z|=1.1111 cos(spanU,spanV)=0.9950,0.3138 class=OUT (40s)
+ 14 R'=+0.833333333 |g|=1.7e-09 eps=3.14e-01 cut=0 Bt=1.00000 a=0.6667 b=0.6667 |z|=1.1111 cos(spanU,spanV)=0.8836,0.5601 class=OUT (40s)
+# summary: {'ANCH': 3, 'CUT': 0, 'OUT': 12}  max = 0.9999999999787051
