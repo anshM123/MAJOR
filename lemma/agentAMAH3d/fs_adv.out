@@ -1,0 +1,11 @@
+FS K 4 c 0.25 min rel slack -6.276e-16
+FS K 1 c 0.25 min rel slack -7.834e-16
+FS K 1 c 0.25 min rel slack -1.844e-15
+FF mode 1 K 2 min rel slack 0.000e+00
+FF mode 1 K 3 min rel slack 1.247e-16
+# earlier runs (same scripts, recorded from session):
+FS K 1 c 0.25 min rel slack -1.893e-15   (fs.py 1 6 1)
+FS K 2 c 0.25 min rel slack -1.200e-16   (fs.py 2 6 2)
+FS K 3 c 0.25 min rel slack -6.621e-16   (fs.py 3 6 7)
+FS K 2 c 0.30 min rel slack -2.000e-01   (fs.py 2 4 3 0.3)  -> constant 1/4 cannot be raised to 0.3
+FF mode 1 K 1 min rel slack -1.602e-15   (ff.py 1 6 1 1)

@@ -1,0 +1,12 @@
+   theta=None: 1.0717426381
+   theta=0.3: 1.0110543626
+   theta=0.6: 1.0334157157
+   theta=1.0: 1.0587232669
+   theta=1.4: 1.0700263344
+ROBUST ah_t=1_DK_d2: max ratio 1.0717426381 (theta=None)
+   theta=None: 1.0717671920
+   theta=0.3: 1.0108546469
+   theta=0.6: 1.0334318518
+   theta=1.0: 1.0587586427
+   theta=1.4: 1.0705571361
+ROBUST ah_T2_DK_d2: max ratio 1.0717671920 (theta=None)

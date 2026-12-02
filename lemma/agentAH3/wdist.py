@@ -16,17 +16,18 @@ def comps(C,n,d):
             M=np.moveaxis(Mj,(0,1),(j,n+j))
         out[R]=M
     return out
-rng=np.random.default_rng(0)
-for n,d in [(3,2),(3,3),(2,3)]:
-    X=[rc(rng,(d,)*n) for _ in range(2)]; Y=[rc(rng,(d,)*n) for _ in range(2)]
-    C=sum(np.outer(X[k].reshape(-1),Y[k].reshape(-1).conj()) for k in range(2))
-    cs=comps(C,n,d); cR={R:np.sum(abs(v)**2) for R,v in cs.items()}
-    print(n,d,'recon err',np.abs(sum(cs.values()).reshape(C.shape)-C).max())
-    ea=ell_all(X,Y)
-    print('  max err ell formula',max(abs(ea[S]-sum((1-d)**len(set(S)-set(R))*cR[R] for R in cR)) for S in ea))
-# max (D^ABC)^2/D^2 over decomposable, d=2
-from scipy.optimize import minimize
-def f(p):
-    x0=(p[:8]+1j*p[8:16]).reshape(2,2,2); x1=(p[16:24]+1j*p[24:]).reshape(2,2,2)
-    Dc=Dcomp(x0,x1); return -Dc[(0,1,2)]/wedge2(x0,x1)
-best=max(-minimize(f,rng.standard_normal(32)).fun for _ in range(20)); print('max D^ABC^2/D^2 (d=2):',best)
+if __name__=='__main__':
+    rng=np.random.default_rng(0)
+    for n,d in [(3,2),(3,3),(2,3)]:
+        X=[rc(rng,(d,)*n) for _ in range(2)]; Y=[rc(rng,(d,)*n) for _ in range(2)]
+        C=sum(np.outer(X[k].reshape(-1),Y[k].reshape(-1).conj()) for k in range(2))
+        cs=comps(C,n,d); cR={R:np.sum(abs(v)**2) for R,v in cs.items()}
+        print(n,d,'recon err',np.abs(sum(cs.values()).reshape(C.shape)-C).max())
+        ea=ell_all(X,Y)
+        print('  max err ell formula',max(abs(ea[S]-sum((1-d)**len(set(S)-set(R))*cR[R] for R in cR)) for S in ea))
+    # max (D^ABC)^2/D^2 over decomposable, d=2
+    from scipy.optimize import minimize
+    def f(p):
+        x0=(p[:8]+1j*p[8:16]).reshape(2,2,2); x1=(p[16:24]+1j*p[24:]).reshape(2,2,2)
+        Dc=Dcomp(x0,x1); return -Dc[(0,1,2)]/wedge2(x0,x1)
+    best=max(-minimize(f,rng.standard_normal(32)).fun for _ in range(20)); print('max D^ABC^2/D^2 (d=2):',best)

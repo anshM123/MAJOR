@@ -1,0 +1,17 @@
+(a) |Mhat| = 4|N| entrywise                      max rel err 2.93e-16
+(a) Mhat = D1 (4N) D2, D_i = diag(+-1)           max rel err 4.05e-16
+(a2) <Su(.),Sv(.)> = 4Tr(X Q(T))                 max rel err 2.37e-16
+(a3) <Su(b,r),Sv(b,r)> = 4 x_r^T T e_b           max rel err 1.42e-16
+(a4) <Su(.),Sv(b,r)> = 4Tr(XQ(T))                max rel err 2.04e-16
+(d) Q(T_.)=L Y0 L^-1                             max rel err 2.28e-16
+(d2) Tr(J Q(T_.)) = Tr(Jc Y)                     max rel err 1.37e-15
+(c) sum_c |Q(T_c)_ij|^2 = |Lf_i|^2 |f_i^* L y|^2 max rel err 9.83e-16
+(c2) (ZH)_ij = <v_hat, (L^-1 f_j,0)>             max rel err 8.52e-16
+equal norms |Lf_i|=|L^-1 f_j|                    max rel err 3.55e-15
+(b) sum_c |d(T_c)|^2 = |Jc y|^2                  max rel err 5.67e-16
+(b2) d(T_c) = -h_c^T Jc y                        max rel err 3.02e-16
+(e) T g_c = Q(T) f_c, g_c=e^T f_c                max rel err 0.00e+00
+traceless Q(sym)                                 max rel err 0.00e+00
+(f) cov: ||Z||_1                                 max rel err 4.56e-15
+(f) cov: ||Mhat||_1                              max rel err 2.13e-13
+(f) cov: D,E                                     max rel err 1.84e-14

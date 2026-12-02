@@ -1,0 +1,7 @@
+split d=4 K 1 seed bell min rel slack 2.820e-14
+split d=4 K 1 seed prod min rel slack -1.149e-13
+split d=4 K 1 seed overlap min rel slack -8.480e-14
+split d=4 K 1 seed free min rel slack 5.951e-14
+split d=4 K 2 seed bell min rel slack -1.775e-13
+split d=4 K 2 seed overlap min rel slack 1.482e-14
+split d=4 K 2 seed free min rel slack 3.750e-12

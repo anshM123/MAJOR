@@ -1,0 +1,12 @@
+   theta None max -8.692e-11
+   theta 0.3 max -1.960e-09
+   theta 0.6 max -1.888e-09
+   theta 1.0 max -6.930e-10
+   theta 1.4 max -7.995e-10
+DIFF T1 Dc-3 d=2: max normalised excess -8.692e-11 (theta None)
+   theta None max -1.828e-09
+   theta 0.3 max -5.390e-09
+   theta 0.6 max -1.829e-09
+   theta 1.0 max -5.908e-10
+   theta 1.4 max -1.409e-09
+DIFF T1 Dc-3 d=3: max normalised excess -5.908e-10 (theta 1.0)

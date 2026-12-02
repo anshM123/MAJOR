@@ -1,0 +1,16 @@
+FS           min +4.009e-02  max +7.095e-01
+pinch        min +1.660e-01  max +6.828e-01
+ZA_decomp    min +0.000e+00  max +1.177e-15
+DA_decomp    min +0.000e+00  max +3.997e-16
+CS_A         min +1.281e-02  max +1.056e-01
+A_side       min +5.298e-01  max +8.105e-01
+B_side       min +5.626e-01  max +7.785e-01
+ZAB_decomp   min +4.611e-16  max +1.561e-15
+EAB_decomp   min +2.345e-13  max +5.684e-12
+mu_identity  min +5.058e-16  max +3.087e-15
+AB_block     min +5.270e-06  max +8.765e-02
+AB           min +9.153e-01  max +9.806e-01
+mu<=corr     min +6.434e-04  max +4.664e-01
+split        min +9.032e-01  max +9.789e-01
+AMAH1        min +9.032e-01  max +9.793e-01
+DA2+DB2=D2   min +0.000e+00  max +8.634e-15

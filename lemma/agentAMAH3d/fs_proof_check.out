@@ -1,0 +1,9 @@
+realise      min 0.000e+00  max 1.896e-14
+target_eq    min 0.000e+00  max 1.203e-15
+traceless    min 0.000e+00  max 4.002e-11
+Dcost_id     min 0.000e+00  max 2.210e-15
+Dbudget_gap  min -3.817e-12  max 8.988e-01
+Ebudget_gap  min 6.242e-10  max 9.679e-01
+yslot_gap    min -2.304e-12  max 1.454e-16
+final_gap    min 2.595e-04  max 9.635e-01
+chain_gap    min 2.686e-04  max 1.190e+03

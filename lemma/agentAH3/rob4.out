@@ -1,2 +1,12 @@
    theta=None: 0.9999999999
    theta=0.3: 0.9999999973
+   theta=0.6: 0.9999999979
+   theta=1.0: 0.9999999985
+   theta=1.4: 0.9999999993
+ROBUST sep_S0_1_Ds01c0_d2: max ratio 0.9999999999 (theta=None)
+   theta=None: 0.9999999998
+   theta=0.3: 0.9999999864
+   theta=0.6: 0.9999999980
+   theta=1.0: 0.9999999956
+   theta=1.4: 0.9999999983
+ROBUST sep_S0_1_Ds01c0_d3: max ratio 0.9999999998 (theta=None)

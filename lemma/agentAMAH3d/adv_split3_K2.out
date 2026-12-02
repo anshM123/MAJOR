@@ -1,0 +1,43 @@
+split d=3 K 2 seed bell min rel slack -4.097e-16
+split d=3 K 2 seed prod min rel slack -2.111e-15
+Traceback (most recent call last):
+  File "/home/user/MAJOR/lemma/agentAMAH3d/adv_split3.py", line 32, in <module>
+    v,x=minimize(f,x0,iters=500); best=min(best,v)
+        ~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentAMAH3d/lib.py", line 20, in minimize
+    with torch.no_grad(): return fun(x).item(), x.detach().clone()
+                                 ~~~^^^
+  File "/home/user/MAJOR/lemma/agentAMAH3d/adv_split3.py", line 14, in f
+    lhs=sum(nuc(torch.stack([torch.stack([Z[k][l][s] for l in range(K)]) for k in range(K)])) for s in range(3))
+  File "/home/user/MAJOR/lemma/agentAMAH3d/adv_split3.py", line 14, in <genexpr>
+    lhs=sum(nuc(torch.stack([torch.stack([Z[k][l][s] for l in range(K)]) for k in range(K)])) for s in range(3))
+            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentAMAH3d/lib.py", line 11, in nuc
+    def nuc(M): return torch.linalg.svdvals(M+1e-13*torch.eye(M.shape[0],dtype=M.dtype)).sum()
+                       ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch._C._LinAlgError: linalg.svd: The algorithm failed to converge because the input matrix contained non-finite values.
+Traceback (most recent call last):
+  File "/home/user/MAJOR/lemma/agentAMAH3d/adv_split3.py", line 32, in <module>
+    v,x=minimize(f,x0,iters=500); best=min(best,v)
+        ~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentAMAH3d/lib.py", line 20, in minimize
+    with torch.no_grad(): return fun(x).item(), x.detach().clone()
+                                 ~~~^^^
+  File "/home/user/MAJOR/lemma/agentAMAH3d/adv_split3.py", line 14, in f
+    lhs=sum(nuc(torch.stack([torch.stack([Z[k][l][s] for l in range(K)]) for k in range(K)])) for s in range(3))
+  File "/home/user/MAJOR/lemma/agentAMAH3d/adv_split3.py", line 14, in <genexpr>
+    lhs=sum(nuc(torch.stack([torch.stack([Z[k][l][s] for l in range(K)]) for k in range(K)])) for s in range(3))
+            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentAMAH3d/lib.py", line 11, in nuc
+    def nuc(M): return torch.linalg.svdvals(M+1e-13*torch.eye(M.shape[0],dtype=M.dtype)).sum()
+                       ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch._C._LinAlgError: linalg.svd: The algorithm failed to converge because the input matrix contained non-finite values.
+split d=3 K 2 seed free min rel slack 1.684e-16
+split d=3 K 2 seed overlap min rel slack -5.843e-14
+split d=3 K 2 seed spect min rel slack 1.582e-11
+split d=3 K 2 seed near min rel slack -9.607e-14
+split d=3 K 3 seed bell min rel slack -1.857e-13
+split d=3 K 3 seed prod min rel slack -1.356e-13
+split d=3 K 3 seed overlap min rel slack -1.268e-13
+split d=3 K 3 seed spect min rel slack 4.877e-06
+split d=3 K 3 seed free min rel slack -3.215e-13

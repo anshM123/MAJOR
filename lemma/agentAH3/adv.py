@@ -14,6 +14,9 @@ def make_stat(name, n):
         t = float(eval(name[2:])); return wt(n, t), t
     if name.startswith('T'):
         k = int(name[1:]); return {S: float(len(S) <= k) for S in subsets(n) if S}, 1.0
+    if name.startswith('L'):   # level weights L<a>,<b>,<c> for |S|=1,2,3
+        a = [float(eval(x)) for x in name[1:].split(',')]
+        return {S: a[len(S)-1] for S in subsets(n) if S}, 1.0
     if name.startswith('S'):   # single sectors listed, e.g. S0 -> only sector (0,)
         sec = [tuple(int(c) for c in part) for part in name[1:].split('_')]
         return {S: float(S in sec) for S in subsets(n) if S}, 1.0

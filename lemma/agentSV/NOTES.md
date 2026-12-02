@@ -209,3 +209,16 @@
   - Exact four-index identity for Γ.
 - **PROVED FALSE:** the two-site pattern extension of Ptolemy (100/81 > 11/9).
 - So block decompositions must keep cross-block cancellations; positive-part or absolute block bounds are dead.
+
+## AMAH3d agent: AMAH₂ CLAIMED PROVED for all d, all K, all t ∈ [0,1] (agentAMAH3d/PROOF.md)
+- The Schmidt obstruction is bypassed: the AB term is bounded over ALL plane-pair blocks by the per-block d = 2 argument, and a new lemma pays every block's correction at once.
+- **Theorem 1 (FS):** a family P1× at (2, d_B) with a correction covering every B-plane: ‖Z_A‖₁ + ¼‖𝕄̂‖₁ ≤ D^A D^A + √(E₀E₁).
+  - Uses the normal form U₀ = [I 0], V₀ = [Λ 0], the receiver basis g_c = εᵀf_c, a new D-cost identity, and an orthogonal energy-slot identity.
+- **Theorem 2:** the strong split form Σ_S‖Z_S‖₁ ≤ D^AD^A + D^BD^B + Σ_S√(E^S₀E^S₁) ≤ D_UD_V + √(e₀E₁), all d_A, d_B, K.
+- **Corollary:** AMAH₂(t), all t ∈ [0,1], all d, all K. K = 1 gives AH₂ for ALL d (previously only d ≤ 3).
+- **Claude re-ran** lemmas_check.py, fs_proof_check.py and amah3_check.py: every gap ≥ 0 (roundoff ≥ −2e−13), identities exact.
+- **Consequences, if the audit passes:**
+  - Theorem A becomes unconditional for anchors (arbitrary 2-site core)⊗(common product), at every n.
+  - Theorems B and OVL with AMAH₂ give AMAH₃ for anchors with an orthogonal / common-line / small-overlap site.
+  - The generic case (E) remains open.
+- Independent audit launched: agentAUDIT2.

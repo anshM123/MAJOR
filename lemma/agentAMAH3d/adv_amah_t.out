@@ -1,0 +1,3 @@
+AMAH2(t) d=3 K=3 t=0.667 min rel slack 4.116e-11
+AMAH2(t) d=3 K=3 t=1.000 min rel slack 9.267e-16
+AMAH2(t) d=3 K=2 t=0.300 min rel slack 2.044e-16
