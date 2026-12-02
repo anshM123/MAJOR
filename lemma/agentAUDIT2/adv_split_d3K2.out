@@ -1,0 +1,8 @@
+split d=3 K=2 mode=free   anchors=None     ovl=None face=0: max LHS/RHS - 1 = -4.996e-15
+split d=3 K=2 mode=ovl    anchors=None     ovl=(0.3, 0.6) face=0: max LHS/RHS - 1 = -1.887e-15
+split d=3 K=2 mode=ovl    anchors=None     ovl=(0.7, 0.2) face=0: max LHS/RHS - 1 = -1.665e-15
+split d=3 K=2 mode=ovl    anchors=None     ovl=(0.9, 0.9) face=0: max LHS/RHS - 1 = -2.442e-15
+split d=3 K=2 mode=free   anchors=bell     ovl=None face=0: max LHS/RHS - 1 = -1.110e-15
+split d=3 K=2 mode=ovl    anchors=bell     ovl=(0.5, 0.5) face=0: max LHS/RHS - 1 = -2.331e-15
+split d=3 K=2 mode=free   anchors=bell_eq  ovl=None face=0: max LHS/RHS - 1 = -2.109e-15
+split d=3 K=2 mode=free   anchors=ghz      ovl=None face=0: max LHS/RHS - 1 = -2.442e-15

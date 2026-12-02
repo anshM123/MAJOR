@@ -235,3 +235,4 @@
 - **REFUTED:** parity-pattern matching (slack √3/2 − 1); the coarse-parity ancilla bound (slack tb(1/2 − t)).
 - **PROVED:** CGSL/AH for all n when the supports are orthogonal on all but one site (saturated by the recombination family).
 - Forwarded to the running AH3 agent.
+- **Claude: g is concave and homogeneous** (an infimum of linear functionals), hence SUPERADDITIVE: g(P+Q) ≥ g(P) + g(Q) (verified 400/400). So Σ_S g(P_S) ≤ g(Σ_S P_S), and the "single compression of Ẽ" shortcut runs the wrong way. A CGSL proof must use correlations between the P_S directly.

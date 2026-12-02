@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/user/MAJOR/lemma/agentAUDIT2/t5_adv.py", line 81, in <module>
+    rat, gap, p = maximize(fun, npar, x0=x0, iters=300)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentAUDIT2/adv.py", line 49, in maximize
+    l, r = fun(p)
+           ~~~^^^
+  File "/home/user/MAJOR/lemma/agentAUDIT2/t5_adv.py", line 51, in fun
+    _, l, r = amah_terms(u0, us, v0, vs, t); return l, r
+              ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/user/MAJOR/lemma/agentAUDIT2/core.py", line 66, in amah_terms
+    lhs_t = sum(w[S] * tnorm(Z[S]) for S in SETS)
+  File "/home/user/MAJOR/lemma/agentAUDIT2/core.py", line 66, in <genexpr>
+    lhs_t = sum(w[S] * tnorm(Z[S]) for S in SETS)
+                       ~~~~~^^^^^^
+  File "/home/user/MAJOR/lemma/agentAUDIT2/core.py", line 58, in tnorm
+    return torch.linalg.svdvals(M).sum()
+           ~~~~~~~~~~~~~~~~~~~~^^^
+torch._C._LinAlgError: linalg.svd: The algorithm failed to converge because the input matrix contained non-finite values.
