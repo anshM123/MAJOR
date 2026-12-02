@@ -55,6 +55,19 @@ def quantities(ph, m, d, t):
     B0 = torch.sqrt(torch.clamp(piU[0], min=0) * torch.clamp(piV[0], min=0) + 1e-300)
     extra = dict(S2=ov - B0 - sq(Rp, Rq), S2B=ov - B - sq(Rp, Rq), Rp=Rp, Rq=Rq,
                  LRp=kap * e01 - Rp, LRq=kap * e10 - Rq)
+    # one-sided (phi0 = phi1 = phi := p0): S1 and S3
+    sp = slt.walsh(xR(p0, p0, m, d), m); s0 = slt.walsh(xR(c0, c0, m, d), m); s1 = slt.walsh(xR(c1, c1, m, d), m)
+    nu = slt.walsh(xR(c0, c1, m, d), m)
+    ev = torch.tensor([t ** k if k % 2 == 0 else 0.0 for k in pc])
+    Bnu = (ev * sq(sp, nu)).sum(); B0s = (ev * sq(sp, s0)).sum(); B1s = (ev * sq(sp, s1)).sum()
+    ovc = torch.abs(torch.vdot(c0.reshape(-1), c1.reshape(-1)))
+    ee0, ee1 = en(p0, c0), en(p0, c1)
+    extra['S1'] = ovc - Bnu - kap * sq(ee0, ee1)
+    extra['S3'] = ovc - Bnu - sq(1 - B0s, 1 - B1s)
+    r0 = lambda a, b: torch.sqrt(torch.clamp(a[0], min=0) * torch.clamp(b[0], min=0) + 1e-300)
+    extra['S30p'] = ovc - torch.sqrt(torch.clamp(nu[0], min=1e-300)) - sq(1 - torch.sqrt(torch.clamp(s0[0], min=1e-300)), 1 - torch.sqrt(torch.clamp(s1[0], min=1e-300)))
+    extra['S30'] = ovc - r0(sp, nu) - sq(1 - r0(sp, s0), 1 - r0(sp, s1))
+    extra['Osplit'] = t * ov + t * torch.abs(Z - torch.vdot(p0.reshape(-1), p1.reshape(-1)) * torch.vdot(c1.reshape(-1), c0.reshape(-1))) - t * B - sq(e00, e11)
     return dict(**extra, O1=t * torch.abs(Z) - t * B - sq(e00, e11), O1p=t * torch.abs(Z) - t * B - sq(e01, e10),
                 S=ov - B - kap * sq(e01, e10), B=B, Z=Z)
 

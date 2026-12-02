@@ -1,0 +1,6 @@
+[F1] max |B_t(frame) - B(fourstate)|, |A_01,10 + t<p|G|q>| = 2.2e-15
+[F2] max |AH_tw excess - (O1 gap)/t| (frames with g(A)<0)    = 2.4e-15
+[F3] min (kappa e_pq - R_pq) (agentSLT Lemma R on the cross pairs) = +3.0e-03  (>= 0)
+[F4] max (O1p gap - t * S gap)                                  = -2.7e-02  (<= 0, so S => O1p)
+[F5] half-spectator: max (O1 gap - t * S1 gap) = -4.3e-03  (<= 0, so S1 => AH_tw on half-spectator frames)
+[F6] counterexample (m=4, phi = |0000>, chi0, chi1 in cx_S30_m4.npy): S30 gap +0.0322, S3 gap +0.0322 (> 0: REFUTED);  S1 gap -0.9192, O1 gap -1.0051 (< 0: AH holds)

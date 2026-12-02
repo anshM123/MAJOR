@@ -8,3 +8,13 @@ ADV n=5 d=2 t=0.6667 mode=linR cls=gen: max +2.5370e+00 (from F1-GHZ); top3 [('F
 ADV n=3 d=3 t=0.6667 mode=linR cls=gen: max +8.8889e-01 (from F2-GHZ); top3 [('F2-GHZ', 0.888889), ('F2-W', 0.888889), ('F2-Bell', 0.888889)]; 19 starts, 12s
 ADV n=3 d=2 t=0.6667 mode=lin cls=gen: max +2.5000e-01 (from rand1); top3 [('rand1', 0.25), ('rand2', 0.25), ('F4-GHZ', 0.25)]; 19 starts, 73s
 ADV n=4 d=2 t=0.6667 mode=lin cls=gen: max +2.3981e-01 (from GHZ2x0); top3 [('GHZ2x0', 0.239814), ('Bell(x)0', 0.237052), ('rand1', 0.20573)]; 21 starts, 103s
+ADV n=5 d=2 t=0.6667 mode=lin cls=gen: max +2.5000e-01 (from GHZ3xF4); top3 [('GHZ3xF4', 0.25), ('GHZ3x0', 0.249899), ('Bell(x)0', 0.224664)]; 30 starts, 263s
+ADV n=3 d=3 t=0.6667 mode=lin cls=gen: max +2.4998e-01 (from GHZ); top3 [('GHZ', 0.249975), ('F4-Bell', 0.24995), ('rand1', 0.249949)]; 19 starts, 46s
+ADV n=3 d=2 t=0.6667 mode=tail cls=gen: max +1.9167e+00 (from F4-GHZ); top3 [('F4-GHZ', 1.916667), ('F2-Bell', 1.916667), ('F1-GHZ', 1.916667)]; 19 starts, 9s
+ADV n=4 d=2 t=0.6667 mode=tail cls=gen: max +3.9074e+00 (from GHZ); top3 [('GHZ', 3.907407), ('F2-Bell', 3.907407), ('F2-GHZ', 3.907407)]; 21 starts, 18s
+ADV n=5 d=2 t=0.6667 mode=tail cls=gen: max +7.1134e+00 (from GHZ); top3 [('GHZ', 7.113426), ('GHZ3xF4', 7.113426), ('F2-BB2', 7.113426)]; 30 starts, 32s
+ADV n=3 d=3 t=0.6667 mode=tail cls=gen: max +1.9167e+00 (from F2-GHZ); top3 [('F2-GHZ', 1.916666), ('Wcore', 1.916666), ('F2-Bell', 1.916661)]; 19 starts, 16s
+ADV n=3 d=2 t=0.6667 mode=true cls=gen: max +1.2230e-08 (from F1-GHZ); top3 [('F1-GHZ', 0.0), ('F2-Bell', 0.0), ('F1-Bell', 0.0)]; 19 starts, 15s
+ADV n=4 d=2 t=0.6667 mode=true cls=gen: max +2.1744e-09 (from F1-W); top3 [('F1-W', 0.0), ('F4-W', -0.0), ('F1-Bell', -0.0)]; 21 starts, 50s
+ADV n=5 d=2 t=0.6667 mode=true cls=gen: max +8.3069e-09 (from F4-BB); top3 [('F4-BB', 0.0), ('F2-W', 0.0), ('onesite', -0.0)]; 30 starts, 151s
+ADV n=3 d=3 t=0.6667 mode=true cls=gen: max +4.2110e-09 (from F1-W); top3 [('F1-W', 0.0), ('onesite', 0.0), ('F2-Bell', -0.0)]; 19 starts, 40s

@@ -20,3 +20,4 @@ anchored frames tested: 45 (n=2..6 d=2, n=2..4 d=3; random local bases, dense an
 [A6]  n=7 Wcore    t=0.500: F+2B=+4.44e-16  t=0.667: F+2B=+4.44e-16  t=1.000: F+2B=+4.44e-16
 [A6]  n=7 onesite  t=0.500: F+2B=+2.22e-16  t=0.667: F+2B=+2.22e-16  t=1.000: F+2B=+2.22e-16
 [A6]  n=7 GHZ      t=0.500: F+2B=+5.02e-01  t=0.667: F+2B=+6.62e-01  t=1.000: F+2B=+2.22e-16
+[A7]  single-excitation anchored frames with parallel site amplitudes (d=2,3): max |F + 2B_t| = 2.4e-08 (CGSL_tw equality); max |AH slack - 2t(sum_j |c_j||d_j| - |<v1|u1>|)| = 1.8e-15

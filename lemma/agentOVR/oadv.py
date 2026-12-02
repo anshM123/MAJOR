@@ -31,6 +31,12 @@ def objective(Q, sU, sV, n, t, mode):
     w1 = np.where(pc == 1, 1.0, 0.0); w3 = np.where((pc % 2 == 1) & (pc >= 3), t ** (pc - 1.0), 0.0)
     sq = torch.sqrt(torch.clamp(sU, min=0) * torch.clamp(sV, min=0) + 1e-300)
     B1 = (torch.tensor(w1) * sq).sum(); B3 = (torch.tensor(w3) * sq).sum()
+    if mode == 'schur':
+        A = ovr.Aop(Q, n, t); a = A[0, 0].real
+        v = A[:, 0]
+        Pp = A - torch.outer(v, v.conj()) / a
+        Cv = 2 * torch.abs(v[0] * v[3] - v[1] * v[2]) / a
+        return -(-Cv - 2 * torch.abs(Pp[1, 2])) / (2 * t) - B
     if mode in ('K1Y', 'K1Yz'):
         pcR = torch.tensor(ovr.popcount(n) - np.array([T & 1 for T in range(1 << n)]))
         AY = ((lam ** pcR - 1.0).to(ovr.CT)[:, None, None] * Q).sum(0)
@@ -61,6 +67,8 @@ def build(p, n, d, cls):
     if cls == 'anch':
         e0 = torch.zeros(D, dtype=ovr.CT); e0[0] = 1
         u0 = e0; v0 = e0
+    elif cls == 'cA':
+        u0 = z[0] / torch.linalg.norm(z[0]); v0 = u0
     elif cls == 'K1':
         Dr = D // d
         phi = z[0][:Dr]; chi = z[2][:Dr]

@@ -115,3 +115,29 @@ for n in [3, 5, 7]:
             F = sum(t ** (len(S) - 1) * ovr.gval(P[S].numpy()) for S in twb.nonempty(n))
             row.append(f't={t:.3f}: F+2B={F + 2 * ovr.Bt(sU, sV, n, t):+.2e}')
         print(f'[A6]  n={n} {nm:8s} ' + '  '.join(row))
+
+# equality manifold (A7): single-excitation anchored frames u = (|0^n>, u1), v = (|0^n>, v1), u1 = sum_{j,a} c_{j,a}|a at j>,
+# v1 = sum_{j,a} mu_j c_{j,a}|a at j>  (site-j amplitude vectors parallel; mu_j arbitrary complex): CGSL_tw is an EQUALITY
+# at every t; AH_tw slack = 2t( sum_j ||c_j|| ||d_j|| - |<v1|u1>| ).
+wc = 0; wa = 0
+for n, d in [(3, 2), (4, 2), (6, 2), (3, 3), (4, 3)]:
+    for trial in range(4):
+        D = d ** n; u1 = np.zeros(D, complex); v1 = np.zeros(D, complex)
+        for j in range(n):
+            mu = rng.standard_normal() + 1j * rng.standard_normal()
+            for a in range(1, d):
+                x = [0] * n; x[j] = a; i = np.ravel_multi_index(x, (d,) * n)
+                u1[i] = rng.standard_normal() + 1j * rng.standard_normal(); v1[i] = mu * u1[i]
+        u1 /= np.linalg.norm(u1); v1 /= np.linalg.norm(v1); e0 = np.zeros(D, complex); e0[0] = 1
+        U, V = twb.frame_np(e0, u1, e0, v1, n, d); P, DU, DV = twb.fast(U, V, n)
+        Q, sU, sV = [x.numpy() for x in ovr.law_t(U, V, n)]
+        cn = [np.linalg.norm([u1[np.ravel_multi_index([a if k == j else 0 for k in range(n)], (d,) * n)] for a in range(1, d)]) for j in range(n)]
+        dn = [np.linalg.norm([v1[np.ravel_multi_index([a if k == j else 0 for k in range(n)], (d,) * n)] for a in range(1, d)]) for j in range(n)]
+        for t in [0.3, 2 / 3, 0.9]:
+            B = ovr.Bt(sU, sV, n, t)
+            F = sum(t ** (len(S) - 1) * ovr.gval(P[S].numpy()) for S in twb.nonempty(n))
+            wc = max(wc, abs(F + 2 * B))
+            gA = ovr.gval(ovr.Aop(Q, n, t))
+            wa = max(wa, abs((gA + 2 * t * B) - 2 * t * (np.dot(cn, dn) - abs(np.vdot(v1, u1)))))
+print(f'[A7]  single-excitation anchored frames with parallel site amplitudes (d=2,3): max |F + 2B_t| = {wc:.1e} (CGSL_tw equality);'
+      f' max |AH slack - 2t(sum_j |c_j||d_j| - |<v1|u1>|)| = {wa:.1e}')

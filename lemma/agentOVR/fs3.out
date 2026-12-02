@@ -1,0 +1,3 @@
+FOURSTATE m=3 d=2 t=0.6667 stmt=O1p: max gap -1.7499e-09 (from slt); top3 [('slt', -0.0), ('nprod2', -0.0), ('nprod1', -0.0)]; 9 starts 17s
+FOURSTATE m=4 d=2 t=0.6667 stmt=O1p: max gap -1.0908e-09 (from anch); top3 [('anch', -0.0), ('nprod2', -0.0), ('nprod0', -0.0)]; 9 starts 41s
+FOURSTATE m=3 d=2 t=0.6667 stmt=O1: max gap -1.5078e-09 (from nprod2); top3 [('nprod2', -0.0), ('mix', -0.0), ('nprod3', -0.0)]; 11 starts 40s

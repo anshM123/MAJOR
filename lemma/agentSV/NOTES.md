@@ -427,3 +427,13 @@
 - **NUMERICAL:** no violation of T1/T2/T3 (d = 2, n ≤ 7; d = 3, n ≤ 4); worst ratio = GHZ_m⊗product closed form (< 1). MON holds numerically d = 2 n ≤ 7, d = 3 n = 3, 4.
 - **REFUTED:** rank 3 (I₃/3⊗Φ₃: T1 = −40/243); down-monogamy ([[5,1,3]]: −5/64); up-neighbour; fixed-site induction step (Φ⁺⊗I/2: −5/27); MON route for T2 (GHZ₃⊗|0⟩: −5/18); weight-enumerator LP relaxations (−0.370).
 - **Open:** T1 for all n ⟸ MON_{n,d}; T2 on 2-planes with no product vector and no spectator (case (E)).
+
+## OVR agent (agentOVR/PROOF.md): COMMON-PRODUCT-ANCHOR THEOREM for all n; operator-valued Lemma R splits REFUTED (checks re-run by Claude: 5 chk_*.py reproduce exactly; Lemma 1 and Theorem 1 read line by line)
+- **Reformulation (PROVED):** Q_T = (U⊗V)†Π_T(U⊗V) is a 4×4 POVM; Σ(−1)^{|T|}Q_T = (O⊗O†)SWAP, O_kl = ⟨u_k|v_l⟩; AH_tw ⟺ g(Σ_T(λ^{|T|}−1)Q_T) ≥ −2tB_t. Basis form g(A) = 2 min_bases(√(ab) − |z|).
+- **Lemma 1 (PROVED):** P ⪰ 0, P|00⟩ = 0 ⇒ g(P) = −2|P_{01,10}| exactly.
+- **Theorem 1 (PROVED, all n, d, t ∈ (0,1]):** if span U ∩ span V contains a product vector, CGSL_tw(t) and AH_tw(t) hold, with closed forms g(P_S) = −2|Σ_{supp x=S} d̄_xc_x|, g(A) = −2|Σ_x d̄_xc_x(−t)^{|x|}|; budget via Cauchy–Schwarz + (1+t)^k − (1−t)^k ≥ (2t)^k. Equality manifold: single-excitation anchored frames with parallel site amplitudes (⊇ W-core, one-site). Every frame found tight at t = 2/3 is now covered by a proof (anchored: here; F1-W: SLT). Generalises the zero-excess boundary; contains SHD Theorem P (U = V).
+- **Corollary 2 (PROVED):** anchored core of any size ⊗ any spectator pair, t ≤ 1/√2.
+- **REFUTED:** level/parity/tail splits (GHZ_n, exponential closed forms); linear-minorant Loewner split (GHZ₃ excess +1/4; remainder fails own budget, recombination +7/9); Schur split; Π_∅^C⊗Â split. Reason: GHZ's (−2t)ⁿ cancellation runs across levels.
+- **NUMERICAL reductions:** K1 class chain; orthogonal-site class ⟺ four-state inequality (O1) (m = 2..6); half-spectator frames ⟸ three-state SL_t (S1): |⟨χ₀|χ₁⟩| ≤ B_ν + κ√(e(φ,χ₀)e(φ,χ₁)) (m ≤ 6). Reducing (S1) to purities REFUTED (m = 4, gap +0.032, cx_S30_m4.npy).
+- **Pairing obstruction:** Lemma R + CS controls the cross entry only against the same pair's energies; AH needs the complementary pair (u₀v₀, u₁v₁).
+- **Remaining gap (energy-floor transfer):** |⟨u₀v₁|Â|u₁v₀⟩| ≤ tB_t + √(⟨u₀v₀|Â|u₀v₀⟩⟨u₁v₁|Â|u₁v₁⟩) for frames with no common product vector and no common product cut. Smallest instances: (S1), then (O1), then K1.

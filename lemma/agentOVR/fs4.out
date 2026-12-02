@@ -1,0 +1,7 @@
+FOURSTATE m=4 d=2 t=0.6667 stmt=S1: max gap -2.3125e-10 (from nprod3); top3 [('nprod3', -0.0), ('anch', -0.0), ('nprod1', -0.0)]; 11 starts 14s
+FOURSTATE m=5 d=2 t=0.6667 stmt=S1: max gap -1.8917e-09 (from mix); top3 [('mix', -0.0), ('nprod1', -0.0), ('nprod2', -0.0)]; 11 starts 36s
+FOURSTATE m=6 d=2 t=0.6667 stmt=S1: max gap -2.2365e-09 (from anch); top3 [('anch', -0.0), ('mix', -0.0), ('nprod2', -0.0)]; 11 starts 132s
+FOURSTATE m=2 d=3 t=0.6667 stmt=S1: max gap -1.1430e-10 (from anch); top3 [('anch', -0.0), ('mix', -0.0), ('nprod2', -0.0)]; 11 starts 1s
+FOURSTATE m=3 d=3 t=0.6667 stmt=S1: max gap -4.8948e-10 (from anch); top3 [('anch', -0.0), ('mix', -0.0), ('nprod1', -0.0)]; 11 starts 7s
+FOURSTATE m=4 d=2 t=0.7071 stmt=S1: max gap -2.1541e-09 (from nprod1); top3 [('nprod1', -0.0), ('nprod0', -0.0), ('anch', -0.0)]; 11 starts 12s
+FOURSTATE m=3 d=2 t=0.6667 stmt=S3: max gap -7.5619e-12 (from slt); top3 [('slt', -0.0), ('anch', -0.0), ('nprod2', -0.0)]; 15 starts 2s
