@@ -22,6 +22,15 @@ def f(p):
     return (R-L)/R
 best=9
 for s in range(starts):
-    val,x=minimize(f,rng.standard_normal(4*D+4*K*D),iters=500)
-    best=min(best,val)
+    val,xx=minimize(f,rng.standard_normal(4*D+4*K*D),iters=500)
+    if val<best: best=val; x=xx
 print('AMAH-l1 m',m,'K',K,'min rel slack %.3e'%best)
+if len(sys.argv)>5:
+    p=x
+    u0=cvec(p[:2*D]); v0=cvec(p[2*D:4*D])
+    us=[torch.complex(p[4*D+2*k*D:4*D+2*k*D+D],p[4*D+2*k*D+D:4*D+2*k*D+2*D]) for k in range(K)]
+    o=4*D+2*K*D
+    vs=[torch.complex(p[o+2*k*D:o+2*k*D+D],p[o+2*k*D+D:o+2*k*D+2*D]) for k in range(K)]
+    np.set_printoptions(precision=3,suppress=True)
+    print('u0',u0.detach().numpy(),'v0',v0.detach().numpy())
+    for k in range(K): print('u%d'%k,us[k].detach().numpy(),'v%d'%k,vs[k].detach().numpy())
