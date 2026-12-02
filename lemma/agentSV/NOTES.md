@@ -72,3 +72,12 @@
 - **Numerical:** full qutrit adversarial searches at n = 2, 3, 4 with fixed nonzero overlap angles: min AH slack ~1e−14 (tight, no violation). Corrected n = 5 projector: AH slack exactly 740/729.
 - **Remaining:** inequality (11), the coupled one-site-cut step with recombination.
 - **Structural hint (Claude):** the two-copy space splits into blocks labelled by per-site unordered letter pairs {x_j, y_j}. A block with k differing sites is (C²)^{⊗k}, on which F_j acts as σ_x on qubit j, so L_S|_block = Π_{j∈S}(I − X_j). Recombination = mixing within a block. NR codes are those whose blocks meet the support in a single pair.
+
+## Round 4: the blockwise budget is REFUTED (the block structure itself is confirmed)
+- **PROVED:** a block with k differing sites is (C²)^{⊗k}, with M_β = ⊗[(1+t)I − tX_j] − I and (M_β)_{εη} = (1+t)^{k−d}(−t)^d − δ.
+- **PROVED FALSE:** |Z_β| ≤ √(e_{0β}e_{1β}) + d_β with Σ_β d_β ≤ tD_UD_V.
+  - Family: u₀ = |0ⁿ⟩, u₁ = |0^{n−1}1⟩, v₀ = |1^{n−1}0⟩, v₁ = |1ⁿ⟩, all product vectors.
+  - The crossed term sits in the all-differing block, Z = −t(1+t)^{n−1}, while every block has √(e_{0β}e_{1β}) = 0.
+  - So the needed Σd_β grows like t(1+t)^{n−1}. AH still holds there, with slack (1−t)[(1+t)^{n−1} − 1].
+- **Missing budget:** the global Cauchy–Schwarz gap Γ = √(e₀e₁) − Σ_β√(e_{0β}e_{1β}). Any block proof must transfer diagonal budget between blocks. A possible coupled target is Σd_β ≤ tD_UD_V + Γ.
+- **Also checked here:** the crossed-energy Cauchy–Schwarz route (√(e₀₁e₁₀) in place of √(e₀₀e₁₁)) fails on 4.1: 16/9 > 4/3.
