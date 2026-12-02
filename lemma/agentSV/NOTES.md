@@ -114,3 +114,14 @@
   - independent phases per sector (u₀ = v₀ = |00⟩, u₁ = v₁ = |11⟩: −10/9);
   - any fixed split of ζ_AB between the sites (needs a cross-site budget, by −1/2);
   - the slice/frame route to P1 for general tensors.
+
+## LIFT agent: general inductive step (agentLIFT/RESULTS.md, PROOF.md)
+- **PROVED, Theorem B (orthogonal-site lifting).** Given AH_{n−1} for the slice anchors and H_{n−1}: AH_n holds for all u₁, v₁ whenever the anchors' marginals at some site c have orthogonal supports (⟺ Tr_c(|v₀⟩⟨u₀|) = 0). The anchors can be entangled.
+  - Uses an energy lemma, e₁ ≥ (1+t)ε₁ + t(P − Q)². It needs t ≤ 1/√2 and is tight.
+- **AMAH (mixed family strengthening):** for a family (u^k, v^k), Σ_k Σ_S|z_S| ≤ t√(Σ‖u₀∧u^k‖²)√(Σ‖v₀∧v^k‖²) + √(e₀·Σ_{k,l}e(u^k,v^l)).
+  - PROVED at one site (any dimension).
+  - NUMERICAL at n = 2 (tight) and n = 3 (relative slack ≥ 0.08).
+- **PROVED, Theorem A (spectator lifting):** AMAH on m-site anchors ⇒ AH_n for (anchor)⊗(common product), with u₁, v₁ arbitrary.
+- **PROVED, Theorem C (unconditional, all n):** AH and AMAH hold for anchors (core)⊗(product) with cores of ≤ 3 sites built by the orthogonal-site rule. The core can contain a GHZ on letters {0,1}.
+- **Remaining local case:** an "overlap site" where the anchor supports overlap without coinciding: u₀ = a⊗α, v₀ = b⊗β with 0 < |⟨a,b⟩| < 1. The exact inequality is in RESULTS §4. Conjectured route: a hybrid energy lemma, giving AMAH_{n−1} ⇒ AMAH_n.
+- **Refuted:** splitting superposed anchors; orthogonal site as two AMAH slices; AH slice-by-slice at a spectator; extreme-point reduction for non-orthogonal anchors; sector-wise splitting at the overlap site (fails by up to 5%).
