@@ -1,2 +1,10 @@
 E n=4 start 0 slack=0.040999  Q=0.7098 minQij=1.0043 flow=0.2648
 E n=4 start 1 slack=0.142485  Q=0.7588 minQij=0.8993 flow=0.5283
+E n=4 start 2 slack=0.160372  Q=0.7491 minQij=0.8441 flow=0.6015
+E n=4 start 3 slack=0.076121  Q=0.7699 minQij=1.0542 flow=0.3064
+E WORST 0.04099916236412987
+A n=4 start 0 slack=0.771555  Q=0.9751 minQij=0.8195 flow=0.7716
+A n=4 start 1 slack=2.623584  Q=2.8901 minQij=1.5829 flow=2.6236
+A n=4 start 2 slack=0.936568  Q=1.0841 minQij=0.8724 flow=0.9366
+A n=4 start 3 slack=1.641632  Q=1.4417 minQij=0.9537 flow=1.6416
+A WORST 0.7715550323129641
