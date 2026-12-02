@@ -64,6 +64,20 @@ THE OBSTRUCTION (understand this before choosing a method)
 - For REAL qubit states the Plücker identity is multilinear. Each sector term t^{|S|}⟨p|L_S|q⟩ then expands into 4-cycle tensor networks φ₀–χ₀–χ₁–φ₁, with complementary bonds on F ⊆ S. For complex states Z is antilinear in φ₀ and χ₁ while the contractions are bilinear, and this expansion breaks.
 - F1-W (φ₀ = φ₁ = W_m, χ₀ = χ₁ = |0^m⟩, embedded) is asymptotically tight at t = 1/√2. So any proof must contain the SLT bound, and must fail for t > 1/√2.
 
+CRUCIAL NEW FACT: (O1) IS FALSE AT t = 1
+- Counterexample (verified independently): m = 2, d = 2, real vectors, basis |00⟩,|01⟩,|10⟩,|11⟩, with c = (cos 1.18, sin 1.18):
+  - φ₀ = |00⟩
+  - χ₀ = c⊗c
+  - φ₁ ∝ (1, −0.36, −0.36, 0.33)
+  - χ₁ ∝ (−0.13, 0.05, 0.05, 1)
+- (O1) gap: +3.53e−3 at t = 1, −0.025 at t = 0.99, −0.577 at t = 2/3. The threshold is t* ≈ 0.98.
+- It persists for every m ≥ 2 (pad all four states with |0⟩) and at d = 3. The plain AH budget (D_UD_V = 1 instead of B_t) still holds there.
+- So ANY mechanism valid for all t ∈ (0,1] cannot prove (O1). This includes Lemma W, tensor stability, the energy–Ptolemy lemma and all-t Plücker identities.
+- A proof must exploit t < 1 essentially, e.g. the (1/t − 1)√(e₀₀e₁₁) slack, or the κ = (1−t)/t structure of SLT, which is sharp at 1/√2 anyway.
+- Test every candidate at t = 1 too: if it holds at t = 1 in general, it is too strong.
+- Also proved, for all t: TPA (i.e. (P1)) when φ₀ and χ₀ are products and φ₁ or χ₁ is a product across blocks with at most one non-anchored site each (a_j ∦ c_j). The energy–Ptolemy lemma t(Σ_y‖f_y∧g_y‖)² ≤ e(f,g) holds for f, g ∈ C^d⊗H_R and any orthonormal basis {y} of H_R.
+- Smallest open case: m = 2, with φ₀ and χ₀ products rotated at both sites and both φ₁ and χ₁ entangled.
+
 REFUTED (exact; do not retry)
 - (P1) for general quadruples: all four states equal to a Bell pair (m = 2) gives gap (1−β²)/4 = 2/9.
 - Splitting (O1) into overlap + cross energy, i.e. |⟨p|Â|q⟩| ≤ (B_t − √(π^U_∅π^V_∅)) + c·√(e₀₀e₁₁) with c = 1 or 1/(2t). At m = 1 with φ₀ = χ₀ = |0⟩ and φ₁ = χ₁ = |1⟩ the gap is t − ½.
