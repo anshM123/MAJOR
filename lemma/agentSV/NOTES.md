@@ -247,3 +247,22 @@
   - Theorem A with m = 2: AH_n for anchors (arbitrary 2-site core)⊗(common product), all n.
   - Theorems B and OVL with AMAH₂: the n = 3 step for anchors with an orthogonal / common-line / small-overlap site.
 - **Open:** case (E) / CGSL for generic anchors.
+
+## AH3 agent (agentAH3/RESULTS.md, PROOF.md): AH₃ NOT proved; the method does not reach t = 1
+- **PROVED:**
+  - AH₃(t)/t is quadratic in t with an indefinite t² coefficient. The minimal vertex set is the truncations T₁, T₂, T₃, i.e. the Bernstein G₁, G₂, G₃.
+  - Weight formula: ℓ_S(C) = Σ_R (1−d)^{|S∖R|}‖C_R‖².
+  - Top-sector bound at d = 2 for all n.
+  - Twirled Ptolemy holds for single-site patterns only.
+- **Exact families:**
+  - F1 (u_k = |k⟩⊗φ_BC, v_k = |k⟩⊗b): AH₃(1) is TIGHT, and every component-wise budget fails for t > √3/2. **The P1/P1×/GSL template cannot prove G₃ = CGSL₃(1).**
+  - F2: single-site P1 ratio is 4/3.
+  - F3: forces c ≥ −3.
+- **NUMERICAL:**
+  - At t = 2/3, sitewise budgets work, even without a D^{ABC} term.
+  - G₁ holds in the sharp form FO♯: Σ_j δ_j ≤ Σ_j D^jD^j − 3D^{ABC}D^{ABC}. Here −3 is sharp.
+  - G₂ holds with sitewise budgets (weaker evidence).
+  - G₃ holds only with the full D_UD_V.
+  - Two-site version holds; one-site fails.
+- **Key reduction:** FO♯ in the u = v, no-phase case ⟺ the **4-qubit monogamy inequality Σ_{j∈{A,B,C}} ‖T_{jL}‖² ≤ 3** for pure states (T_{jL} = 2-qubit correlation matrix with the logical qubit L). Numerically max = 3. Possibly KNOWN in the literature (correlation-complementarity / Bell-monogamy).
+- **Recommended:** skip Bernstein (it needs G₃). Prove G₁/FO♯ multi-site (via monogamy), then attack CGSL₃(2/3) directly.

@@ -1,0 +1,2 @@
+CGSL t=2/3 R=Dc0 d=3 n=3: max excess (valid iff <=0) -7.930e-07
+CGSL T1 R=Dc-3 d=3 n=3: max excess (valid iff <=0) -1.209e-07

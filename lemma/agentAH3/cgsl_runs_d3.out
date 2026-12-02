@@ -1,2 +1,3 @@
 CGSL L1,1/2,0 R=Dc0 d=3 n=3: max excess (valid iff <=0) -1.495e-06
 CGSL L1,1/2,0 R=DK d=3 n=3: max excess (valid iff <=0) -2.265e-06
+CGSL T3 R=DK d=3 n=3: max excess (valid iff <=0) 1.834e-01
