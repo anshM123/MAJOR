@@ -100,3 +100,17 @@
 - **Numerical:** 120 frames per n, n = 2, 3, 4. All steps pass, tight at ~1e−8.
 - **CORRECTION (Claude):** SUPER_PROMPT_SV.md wrongly listed "AH holds at n = 1, 2" as proved. Only AH₁ and H₂ (from SV₂) are proved. AH₂ is NUMERICAL only (adversarial min slack ~1e−9). So the m = 2 lifting is CONDITIONAL on AH₂.
 - **Next:** (a) prove AH₂, a finite two-qutrit problem, perhaps by the SV₂ technique; (b) drop the orthogonality p_j ⊥ q_j; (c) try the extreme-point mixed-marginal trick for entangled anchors.
+
+## AH₂ overnight agent (agentAH2/RESULTS.md, PROOF.md)
+- **PROVED: AH₂(t) is affine in t** after the rank-one/phase reformulation, ℓ_A + ℓ_B + t·ℓ_AB ≥ −2σ₁σ₂ with ℓ_S(C) = Σ_{K⊆S}(−1)^{|K|}‖Tr_K C‖² and C_S = A + λ_S B. So AH₂(0) and AH₂(1) together give all t ∈ [0,1].
+- **PROVED: P1, a one-site Ptolemy inequality with an ancilla, in any dimensions.** Equivalently ‖Tr_A C‖² ≤ ‖C‖² + 2D^A_U D^A_V for rank 2. Proof: logical register, compression to d_A = 2, von Neumann, then a Takagi/Uhlmann decomposition for mixed states.
+- **PROVED: AH₂(0)** (first order), from P1 at both sites plus Cauchy–Schwarz.
+- **Remaining: AH₂(1), the "phased L1":**
+  ‖Tr₁C₁‖² + ‖Tr₂C₂‖² + ‖Tr₁C₃‖² + ‖Tr₂C₃‖² ≤ ‖C₁‖² + ‖C₂‖² + ‖C₃‖² + |TrC₃|² + 2σ₁σ₂.
+  - It is numerically tight (~1e−9) at d = 2, 2×3, 3, 4. With C₁ = C₂ = C₃ it reduces to the proved L1.
+  - AH₂(t) FAILS for t > 1.
+  - Stronger (II′), also numerically tight: Σ|ζ| ≤ D^A D^A + D^B D^B + Σ_S √(E^S₀E^S₁).
+- **Refuted:**
+  - independent phases per sector (u₀ = v₀ = |00⟩, u₁ = v₁ = |11⟩: −10/9);
+  - any fixed split of ζ_AB between the sites (needs a cross-site budget, by −1/2);
+  - the slice/frame route to P1 for general tensors.
