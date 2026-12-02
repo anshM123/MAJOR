@@ -1,0 +1,52 @@
+[ID1] (5/3)^n (q_n(C) - (3/5)^n(a^2+b^2-4ab/3)) = sum_T c1(|T|) p_T : max error 6.7e-15  (n,d) in (3,2),(4,2),(5,2),(3,3),(4,3)
+[ID2] p = a^2 s + b^2 s' + 2ab q (aggregated laws): max error 4.4e-16;  sum_odd p = ab: err 7.8e-16;  q(odd) = 1/2: err 5.6e-16
+[ID3] c1(k) - c2(k) = 2t - 2t^k >= 0 (odd), = 0 (even), exact for k<=40: True  =>  T2 implies T1
+[ID4] c(0)=c(1)=0 for T1,T2 (exact): True;  c(even)=lam^k-1>=0 for T1,T2,T3 (k<=40 exact): True
+[ID5] random frame n=4: S=2.6170 S'=1.7612 Q=+0.4335; min over a+b=1 of a^2S+b^2S'+2abQ = +1.2592; Q+sqrt(SS') = +2.5804
+[THIN1] closed forms (exact, m<=40): g2(m) = (-t)^m + ((1+t)^m-(1-t)^m)/2^m [m>=1], g1(m) = t+(-t)^m, g3(m) = (-t)^m - t, all g(0)=0: True
+[THIN2] signs (exact, m<=60): g2>=0 True, g1>=0 True, g3<=0 True;  g2(1)=g1(1)=0,0
+[THIN3] g2(m) >= 0 also for t in {1/10, 1/2, 9/10, 1}, m <= 40 (superadditivity (a+b)^m >= a^m + b^m, a=1-t, b=2t)
+[THIN4] cross term Phi(pi,w) = sum_x |w_x|^2 g(#excited(x)) for product pi, random w (T1,T2,T3; (n,d) up to (5,2),(4,3)): max error 5.7e-14
+[P1] random C = g pi pi^+ + w w^+ with pi product ((n,d) up to (7,2),(4,3)): min normalised T1 +6.258e-01, T2 +6.250e-01, T3 (C = g pi pi^+ - w w^+) +6.025e-01
+[P2] chain Phi_T2(C) - Phi_T2(ww^+) = 2 g Phi(pi,w) >= 0: min normalised +2.488e-03;  rank-drop lemma C - pi pi^+/<pi|C^+|pi> is rank-1 PSD: max defect 4.7e-14
+[P3] adversarial min over (product pi, w) of Phi_T2/(TrC)^2, n=4 d=2: +6.368e-06
+[P3] adversarial min over (product pi, w) of Phi_T2/(TrC)^2, n=5 d=2: +1.093e-05
+[P3] adversarial min over (product pi, w) of Phi_T2/(TrC)^2, n=3 d=3: +1.237e-06
+[P4] Phi_T2 on random separable states of rank 2..8 ((3,2),(4,2),(3,3)): min normalised +6.552e-02 (>=0, Corollary P)
+[SP1] identity Phi_T2(C_c (x) phi phi^+) = E lam^M Phi_c + (E lam^M - 1)||C_c||^2 - 2E(lam^M - t^M) O_t : max error 4.4e-15
+[SP2] h(m) = (1-t)lam^m - 1 + t^(m+1) >= 0 for even m<=40 (exact, t=2/3): True; Phi - E lam^M Phi_c >= 0: min +1.615e-02
+[SP3] core facts: 2-site Phi_c = c(2) p_12 (c(0)=c(1)=0); 3-qubit star P_2 - 3P_3 >= 0 on 200 random rank-2: min +6.258e-02 (proved in agentT23 Cor 4')
+[Q1] qubit Pauli form K_n(rho) = sum_P ((1-t)/2)^#I ((1+t)/2)^#sigma (Tr P rho)^2 = sum_T (-lam)^|T| p_T: 0.6193664281 vs 0.6193664281
+[IND1] Phi1_n(rho) = Phi1_(n-1)(A) + Phi1_(n-1)(B) + 2 step  (split of last qubit): 1.0492604533 vs 1.0492604533
+[IND2] average over sites j and Haar bases of 2*step = sum_T c1(|T|)(n+2|T|)/(3n) p_T : 0.6925575754 vs 0.6925575754
+[IND3] E_U sum_a (U|a><a|U^+)^{(x)2} = (I+F)/3 = (2/3)P^s  (Haar 2-design), hence RHS of MON = (2/(3n)) sum_T (n-|T|) c1(|T|) p_T  [algebra]
+[REF1] rank-3 qutrit C = I_3/3 (x) |Phi_3><Phi_3|: P_k = [0.444444 0.222222 0.222222 0.111111]; T2 = -0.246914 (exact -20/81 = -0.246914); T1 form = -0.164609 (-40/243 = -0.164609)  => rank 2 is needed
+[REF2] [[5,1,3]] code projector (rank 2): P_k = [0.28125  0.234375 0.46875  0.       0.       0.015625]; Down at T=[5]: sum_j p_([5]-j) - 5 p_[5] = -0.078125 (= -5/64); T2 value +1.0224 >= 0
+[REF3] Up fails: C = (|000><000|+|111><111|)/2 (x) |0><0|: p_123 = 0.062500 (=1/16) > p_1234 = 0.000000
+[REF4] fixed-site induction step fails: rho = Phi+ (x) I/2, split on site 3 (any basis): step = -0.185185 (= -5/27); best site/basis step = +0.092593
+[REF5] lambda_min of the cross operator Omega_pi (n=4, T2): product +0.0000, W_4 -1.8056, GHZ+_4 -2.7778, Bell(x)00 -0.8333  (the product lemma does not extend to entangled pi)
+[REF6] n=3 LP over qubit weight enumerators (A,B,shadow >=0, odd mass <= 1/4, purity ratio): min T1 = -0.3704; with split enumerators of the L-purification: -0.3704  (true min = 0: LP bounds are insufficient)
+[REF7] MON_3 is not LP-implied either: LP min -2.9630 (numerical true min 0)
+[GHZ] T1: closed form r(5) = 0.908772 vs direct 0.908772; r(m), m=3..12: [0.7778, 0.75, 0.9088, 0.9265, 0.9649, 0.9759, 0.987, 0.9917, 0.9952, 0.9971] (all < 1)
+[GHZ] T2: closed form r(5) = 0.953947 vs direct 0.953947; r(m), m=3..12: [0.8333, 0.8036, 0.9539, 0.9588, 0.9873, 0.9907, 0.9966, 0.9978, 0.9991, 0.9995] (all < 1)
+[ADV] T1 n=3 d=2: adversarial min Q/sqrt(SS') = -0.777778;  -max_(m<=n) r_GHZ(m) = -0.777778  (violation iff < -1)
+[ADV] T1 n=3 d=3: adversarial min Q/sqrt(SS') = -0.777778;  -max_(m<=n) r_GHZ(m) = -0.777778  (violation iff < -1)
+[ADV] T1 n=4 d=2: adversarial min Q/sqrt(SS') = -0.777778;  -max_(m<=n) r_GHZ(m) = -0.777778  (violation iff < -1)
+[ADV] T1 n=4 d=3: adversarial min Q/sqrt(SS') = -0.777778;  -max_(m<=n) r_GHZ(m) = -0.777778  (violation iff < -1)
+[ADV] T1 n=5 d=2: adversarial min Q/sqrt(SS') = -0.908772;  -max_(m<=n) r_GHZ(m) = -0.908772  (violation iff < -1)
+[ADV] T1 n=6 d=2: adversarial min Q/sqrt(SS') = -0.926471;  -max_(m<=n) r_GHZ(m) = -0.926471  (violation iff < -1)
+[ADV] T1 n=7 d=2: adversarial min Q/sqrt(SS') = -0.964912;  -max_(m<=n) r_GHZ(m) = -0.964912  (violation iff < -1)
+[ADV] T2 n=3 d=2: adversarial min Q/sqrt(SS') = -0.833333;  -max_(m<=n) r_GHZ(m) = -0.833333  (violation iff < -1)
+[ADV] T2 n=3 d=3: adversarial min Q/sqrt(SS') = -0.833333;  -max_(m<=n) r_GHZ(m) = -0.833333  (violation iff < -1)
+[ADV] T2 n=4 d=2: adversarial min Q/sqrt(SS') = -0.833333;  -max_(m<=n) r_GHZ(m) = -0.833333  (violation iff < -1)
+[ADV] T2 n=4 d=3: adversarial min Q/sqrt(SS') = -0.833333;  -max_(m<=n) r_GHZ(m) = -0.833333  (violation iff < -1)
+[ADV] T2 n=5 d=2: adversarial min Q/sqrt(SS') = -0.953947;  -max_(m<=n) r_GHZ(m) = -0.953947  (violation iff < -1)
+[ADV] T2 n=6 d=2: adversarial min Q/sqrt(SS') = -0.958807;  -max_(m<=n) r_GHZ(m) = -0.958807  (violation iff < -1)
+[ADV] T2 n=7 d=2: adversarial min Q/sqrt(SS') = -0.987275;  -max_(m<=n) r_GHZ(m) = -0.987275  (violation iff < -1)
+[MON1] Phi1_n(C) - E_(site j, basis from a complete MUB set = 2-design) sum_a Phi1_(n-1)(<a|C|a>_j) = sum_T c1(|T|)((d-1)n+2|T|)/((d+1)n) p_T : max error 2.3e-13 ((4,2),(3,3))
+[MON2] C = GHZ_3 (x) |0><0| / normalised, n=4 d=2: T1-MON sum c1 (n+2k) P_k = +0.185185 (= +5/27); T2-MON = -0.277778 (= -5/18): the MON route works for T1 only
+[MON3] n=3, d=2: T1-MON = (280/9)(P_2 - 3P_3) identically (max deviation on 20 random 5.7e-14), so MON_3 = star inequality (agentT23 Cor 4')
+[MON4] adversarial min of T1-MON_(n,d)/(TrC)^2 over rank-2 PSD C, n=4 d=2: +1.963e-09
+[MON4] adversarial min of T1-MON_(n,d)/(TrC)^2 over rank-2 PSD C, n=5 d=2: +2.760e-08
+[MON4] adversarial min of T1-MON_(n,d)/(TrC)^2 over rank-2 PSD C, n=3 d=3: +1.827e-08
+[SP4] Theorem Sp: Phi_c1(C) = E lam^M Phi_c1(C_c) + (E lam^M - 1)(||C_c||^2 - 2t s1 s2) [PSD] err 2.2e-15;  same for c3 with C_c = aP0 - bP1 err 1.3e-15

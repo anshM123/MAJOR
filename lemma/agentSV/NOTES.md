@@ -417,3 +417,13 @@
 - **Prop 3 (PROVED, sympy):** polarised 4-qubit identities, e.g. Σ_jTr(Y_U^jY_V^j) = ½H_UH_V − 4det N.
 - **REFUTED:** MIDX (U = (|000⟩,|011⟩), V = (|000⟩,|101⟩): exc(UV) = 1 < 2); DIST; local per-site lemmas; summed GEOM in D-form; bilinear e₂ chain.
 - **Open (FO♯ u ≠ v):** Σβ_j + ½[exc(U,U)+exc(V,V)] ≥ R(U,V).
+
+## SHD agent (agentSHD/PROOF.md): Hermitian rank-2 C — Theorem P (product vector in range) PROVED for all n; PSD case reduced to MON (checks re-run by Claude: chk.py reproduces chk.out exactly; §1–4 read line by line)
+- **Pattern form (PROVED):** (5/3)^n[q_n(C) − (3/5)^n(α²+β²−(4/3)αβ)] = Φ_{c1}(C) := Σ_T c1(|T|)p_T, c1(k) = (−1)^k(λ^k−1) + 2t[k odd] (λ = 7/3, t = 2/3). So SV_n for PSD C ⟺ Φ_{c1} ≥ 0 (T1). Hermitian indefinite: SV_n ⟺ Φ_{c3} ≥ 0 (T3). TWB Prop F = Φ_{c2} ≥ 0 (T2) ⇒ T1.
+- **Thinning lemma (PROVED):** for a product π and any w, Φ_c(ππ†, ww†) = Σ_x|w_x|² g_c(#excited(x)) with g1 = t + (−t)^m ≥ 0, g2 ≥ 0, g3 = (−t)^m − t ≤ 0.
+- **Theorem P (PROVED, all n, d, t ∈ [0,1]):** if range(C) of a Hermitian rank-2 C contains a product vector, then SV_n holds (PSD: T1 and T2; indefinite: T3). Rank-drop C = γππ† ± ww†. Covers GHZ±, W-core, |0ⁿ⟩ ± W (entangled across every cut). All numerically extremal frames lie in this class. Also Φ_{c1,c2} ≥ 0 on all separable operators (any rank).
+- **Theorem Sp (PROVED):** C = C_c⊗φφ† ⇒ Φ(C) ≥ E[λ^M]Φ(C_c) (T1 all t ≤ 1, T2 t ≤ √3/2, T3).
+- **Reduction (PROVED, any d):** averaging over a random site + 2-design basis: Φ1_n(C) − EΣ_aΦ1_{n−1}(⟨a|C|a⟩_j) = Σ_T c1(|T|)((d−1)n + 2|T|)/((d+1)n) p_T. Hence **T1_{n−1} ∧ MON_{n,d} ⇒ T1_n**, MON_{n,d}: Σ_T c1(|T|)((d−1)n+2|T|)p_T ≥ 0. MON_{3,2} = star inequality (proved).
+- **NUMERICAL:** no violation of T1/T2/T3 (d = 2, n ≤ 7; d = 3, n ≤ 4); worst ratio = GHZ_m⊗product closed form (< 1). MON holds numerically d = 2 n ≤ 7, d = 3 n = 3, 4.
+- **REFUTED:** rank 3 (I₃/3⊗Φ₃: T1 = −40/243); down-monogamy ([[5,1,3]]: −5/64); up-neighbour; fixed-site induction step (Φ⁺⊗I/2: −5/27); MON route for T2 (GHZ₃⊗|0⟩: −5/18); weight-enumerator LP relaxations (−0.370).
+- **Open:** T1 for all n ⟸ MON_{n,d}; T2 on 2-planes with no product vector and no spectator (case (E)).

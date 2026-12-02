@@ -1,0 +1,41 @@
+n=3 d=2 GHZ                          T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=3 d=2 GHZpm                        T1: r=+0.7778 min=+0.1852  T2: r=+0.8333 min=+0.1389  T3: r=-1.5778 min=+1.6667
+n=3 d=2 Wcore                        T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=3 d=2 W,Dicke2                     T1: r=+0.7500 min=+0.1852  T2: r=+0.8125 min=+0.1389  T3: r=-1.6500 min=+1.4815
+n=3 d=2 Dicke0,n                     T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=3 d=2 GHZ+W,D2+GHZ- (no product)   T1: r=-0.1455 min=+0.8677  T2: r=-0.1320 min=+0.8575  T3: r=-0.7337 min=+1.3103
+n=3 d=2 random                       T1: r=-0.4868 min=+0.9791  T2: r=-0.4860 min=+0.9786  T3: r=-0.5256 min=+1.0046
+n=4 d=2 GHZ                          T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=4 d=2 GHZpm                        T1: r=+0.7500 min=+0.4321  T2: r=+0.8036 min=+0.3395  T3: r=-1.1357 min=+3.4568
+n=4 d=2 Wcore                        T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=4 d=2 W,Dicke2                     T1: r=+0.6944 min=+0.3529  T2: r=+0.7522 min=+0.2864  T3: r=-1.2499 min=+1.6667
+n=4 d=2 Dicke0,n                     T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=4 d=2 Bell+^k,Bell-^k              T1: r=-0.3214 min=+2.2840  T2: r=-0.3214 min=+2.2840  T3: r=-0.0643 min=+1.8395
+n=4 d=2 Bell+^k,Psi+^k               T1: r=-0.3214 min=+2.2840  T2: r=-0.3214 min=+2.2840  T3: r=-0.0643 min=+1.8395
+n=4 d=2 GHZ+W,D2+GHZ- (no product)   T1: r=-0.2348 min=+1.9898  T2: r=-0.2293 min=+1.9810  T3: r=-0.1788 min=+1.8996
+n=4 d=2 random                       T1: r=-0.1902 min=+1.3977  T2: r=-0.1749 min=+1.3797  T3: r=-0.3771 min=+1.6169
+n=5 d=2 GHZ                          T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=5 d=2 GHZpm                        T1: r=+0.9088 min=+0.2675  T2: r=+0.9539 min=+0.1350  T3: r=-1.1361 min=+5.8642
+n=5 d=2 Wcore                        T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=5 d=2 W,Dicke2                     T1: r=+0.6784 min=+0.4400  T2: r=+0.7349 min=+0.3634  T3: r=-1.1307 min=+1.7778
+n=5 d=2 Dicke0,n                     T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=5 d=2 GHZ+W,D2+GHZ- (no product)   T1: r=-0.0605 min=+2.6913  T2: r=-0.0480 min=+2.6596  T3: r=-0.2015 min=+3.0476
+n=5 d=2 random                       T1: r=-0.1544 min=+1.8356  T2: r=-0.1319 min=+1.7998  T3: r=-0.2649 min=+2.0114
+n=6 d=2 GHZ                          T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=6 d=2 GHZpm                        T1: r=+0.9265 min=+0.3772  T2: r=+0.9588 min=+0.2113  T3: r=-1.0564 min=+10.2606
+n=6 d=2 Wcore                        T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=6 d=2 W,Dicke2                     T1: r=+0.6708 min=+0.4940  T2: r=+0.7267 min=+0.4113  T3: r=-1.0733 min=+1.8519
+n=6 d=2 Dicke0,n                     T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=6 d=2 Bell+^k,Bell-^k              T1: r=-0.0440 min=+4.3896  T2: r=-0.0330 min=+4.3433  T3: r=-0.1145 min=+4.6859
+n=6 d=2 Bell+^k,Psi+^k               T1: r=-0.0440 min=+4.3896  T2: r=-0.0330 min=+4.3433  T3: r=-0.1145 min=+4.6859
+n=6 d=2 GHZ+W,D2+GHZ- (no product)   T1: r=-0.0483 min=+3.7883  T2: r=-0.0338 min=+3.7376  T3: r=-0.1305 min=+4.0732
+n=6 d=2 random                       T1: r=-0.1563 min=+2.5668  T2: r=-0.1343 min=+2.5181  T3: r=-0.1439 min=+2.5394
+n=7 d=2 GHZ                          T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=7 d=2 GHZpm                        T1: r=+0.9649 min=+0.3041  T2: r=+0.9873 min=+0.1103  T3: r=-1.0418 min=+17.3320
+n=7 d=2 Wcore                        T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=7 d=2 W,Dicke2                     T1: r=+0.6664 min=+0.5309  T2: r=+0.7219 min=+0.4443  T3: r=-1.0396 min=+1.9048
+n=7 d=2 Dicke0,n                     T1: r=+nan min=+0.0000  T2: r=+nan min=+0.0000  T3: r=+nan min=+0.0000
+n=7 d=2 GHZ+W,D2+GHZ- (no product)   T1: r=+0.0050 min=+4.7338  T2: r=+0.0190 min=+4.6721  T3: r=-0.1328 min=+5.3144
+n=7 d=2 random                       T1: r=-0.0736 min=+3.5387  T2: r=-0.0521 min=+3.4680  T3: r=-0.1287 min=+3.7205
+n=3 d=3 cyclic code (1 at i, 2 at i+1) T1: r=+0.3333  T2: r=+0.3750  T3: r=-0.9333
+n=4 d=3 cyclic code (1 at i, 2 at i+1) T1: r=+0.3273  T2: r=+0.3682  T3: r=-0.7200
