@@ -24,3 +24,9 @@
   - n = 2: 12 starts give min gap ≈ 4e−10. Gap = 0 at MANY non-equality points (R/μ ≈ 1.4–1.67), so (PT) is tight on a large set.
   - Families at n = 2, 3 (frame.py): equality (tight), tilted (tight), GHZ±, random, the ua† + vb† killer, C₁₀, GSCI. All satisfy it.
 - **Dead variant:** "some frame has dir ≥ −2μ‖C‖²" is FALSE at the tilted spectator.
+
+## Update (same day)
+- **T8 (T ≤ 8q) is FALSE from n = 5.** GHZ_n⁺ has T/q = (rⁿ + 1)/(rⁿ + (−s)ⁿ) = 8 (n = 3), 7.28 (n = 4), 15.96 (n = 5). It is too lossy because it averages over twist directions.
+- **PT′ (λ_min(G) ≤ 5q) is FALSE.** The super agent has an exact n = 7 qubit-supported rank-2 operator with q(C_J) − 5q − (31/50)D_J > N/5000 for EVERY swap J. Its integer certificate covers the whole sphere of swap axes. The operator satisfies the Werner bound (q/N ≈ 0.061 vs μ₇ ≈ 0.0093).
+- **Swap symmetrisation identity (super agent, PROVED).** q(C) + q(C_J) = 2[q(C₊) + q(C₋)] ≥ 2rⁿN, where C_± = (C ± C_J)/2 have rank ≤ 1. So q(C_J) ≤ 5q + θD_J with θ < 2 would suffice; θ ≤ 31/50 is refuted, and θ = 2 is equivalent to the target.
+- **PT (5q ≥ λ₂ + λ₃ − λ₁) is still ALIVE.** GHZ_n^± satisfies it comfortably for n ≤ 7 (slack ≥ 4μ). Running adversarial searches on qubits at n = 4, 5 (ptq.py).
