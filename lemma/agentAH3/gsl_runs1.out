@@ -1,0 +1,4 @@
+GSL t=2/3 R=DK d=2 mode=sl: max ratio 0.9999999946
+GSL t=1 R=DD d=2 mode=sl: max ratio 0.9999999972
+GSL T1 R=DK d=2 mode=sl: max ratio 0.9999999976
+GSL T1 R=DD d=2 mode=sl: max ratio 0.9999999968

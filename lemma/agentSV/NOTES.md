@@ -192,3 +192,11 @@
 - **REFUTED:** nine natural chains (R1–R9), including the adaptive GL(2) decomposition (1.125).
 - **NUMERICAL:** case-(E) anchors at n = 2, 3 have relative slack ≥ 5.8%; there is no violation.
 - **CONJECTURE:** case (E) cannot be reduced by single-site peeling to product-type hypotheses. It needs either rank-2 cross-paired objects in the induction, or a GLOBAL argument (extend the affine-in-t / GSL′ method, or a dual certificate).
+
+## MX agent (agentMX/PROOF.md, RESULTS.md); proof checks re-run by Claude, all ≥ 0
+- **PROVED:** (MX) for all K, via pinching plus a rank-2 trace-norm ≤ √2·Frobenius bound (no convex roof).
+- **PROVED:** FP1 for ALL anchors, all d_A, d_B and K, in the strong trace-norm form, via the general normal form U₀ = I, V₀ = Λ and an exact identity verified in sympy. Hence AMAH₂(0) for every d and K.
+- **Correction to agentAMAH2:** its √p normal form was not general.
+- **PROVED at d = 2:** family P1×, the family AB lemma (Z_AB has rank one), and therefore AMAH₂(1). With affinity, AMAH₂(t) holds for all t ∈ [0,1] at qubit sites, all K.
+- **NUMERICAL:** AMAH₂(1) at d = 3 (K = 2, 3, min slack ~0). The two-point construction does not extend to families (ratio 1.044).
+- **Open:** AMAH₂(1) at d = 3. It needs a family AB argument, because Ξ gains a Λ²(C^{1+K}) index.

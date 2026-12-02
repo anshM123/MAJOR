@@ -1,0 +1,2 @@
+split d=3 K 3 min rel slack 0.000e+00
+family P1x (2,3) mode 1 K 3 min rel slack -1.245e-16
