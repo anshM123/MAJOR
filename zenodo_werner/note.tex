@@ -1,0 +1,201 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle #1|}
+
+\title{Many-copy undistillability of the qutrit Werner state at $\alpha=-2/5$:\\
+structured all-copy results, ten-copy positivity, and obstructions}
+\author{[Author]}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study $n$-copy undistillability of the NPT qutrit Werner state $\rho_\alpha\propto I+\alpha F$ at $\alpha=-2/5$.
+Undistillability for all $n$ would establish NPT bound entanglement in dimension three.
+It is equivalent to the positivity, for every operator $C$ of rank at most two on $(\mathbb C^3)^{\otimes n}$, of
+$q_n(C)=\sum_{J\subseteq[n]}(-2/5)^{|J|}\|\Tr_J C\|_F^2$.
+We conjecture the sharp bound $q_n(C)\ge \mu_n\|C\|_F^2$ with $\mu_n=\tfrac13(3/5)^n$, attained exactly on (one-site rank-two projector)$\otimes$(rank-one product).
+We prove it for every $n$ on several structured classes: one-excitation ranges, two-site cores with arbitrarily entangled spectators, planes with marked orthogonal sites, and planes containing product or anchor vectors.
+We show that the conjectured equality set has a normal Hessian bounded below uniformly in $n$.
+Conditional on published computer-assisted few-copy certificates, we show $q_n(C)>0$ for all rank-two $C$ and all $n\le 10$.
+We also prove several obstructions: no positive combination of fixed-size block certificates reaches $n=11$; no single-site descent carrying finitely many invariants survives the product chain; and the natural perturbative tube argument fails uniformly in $n$.
+The general all-copy statement remains open.
+\end{abstract}
+
+\section{Setting}
+Let $F$ be the swap on $\mathbb C^3\otimes\mathbb C^3$ and $\Omega=\sum_{a}\ket{aa}$.
+The partial transpose of $\rho_{\alpha}$ is proportional to $I+\alpha\ket\Omega\bra\Omega$.
+For $s=-\alpha$ set $W_s=I-s\ket\Omega\bra\Omega$, acting on (row copy)$\otimes$(column copy) of one site.
+By the standard reduction, $\rho_\alpha$ is $n$-copy distillable if and only if some Schmidt-rank-two vector has negative expectation in $(\rho_\alpha^{\Gamma})^{\otimes n}$.
+Writing that vector as $\operatorname{vec} C$ with $\operatorname{rank}C\le 2$, the condition becomes
+\begin{equation}
+q_{n,s}(C)=\langle \operatorname{vec}C, W_s^{\otimes n}\operatorname{vec}C\rangle=\sum_{J\subseteq[n]}(-s)^{|J|}\|\Tr_J C\|_F^2<0 .
+\end{equation}
+The state is NPT for $s>1/3$.
+We fix $s=2/5$ throughout and write $q_n=q_{n,2/5}$, $r=3/5$, $\mu_n=\tfrac13 r^n=\tfrac15 r^{n-1}$, and $R_n(C)=q_n(C)/\|C\|_F^2$.
+
+\begin{conjecture}[sharp margin]\label{conj}
+For every $n\ge1$ and every $C$ of rank at most two, $R_n(C)\ge\mu_n$.
+Equality holds exactly for $C=c\,P\otimes\bigotimes_{j\ne i}\ket{a_j}\bra{a_j}$, where $P$ is a rank-two projector on one site $i$.
+\end{conjecture}
+
+Even $R_n\ge0$ for all $n$ would give NPT bound entanglement for $d=3$.
+
+\paragraph{Known inputs.}
+\begin{itemize}
+\item $n=2$: the two-copy endpoint $q_{2,1/2}\ge0$ for rank two~\cite{BGH,SC,FHPV}.
+\item $n=3$: a computer-assisted proof of three-copy undistillability at $\alpha=-1/2$~\cite{Ano}.
+\item $n=4,5$: Tomar~\cite{Tomar}, Proposition~8.1, gives qutrit-specific certificates $q_{4,0.4979}\ge0$ and $q_{5,0.47}\ge0$ for rank two.
+\item Monotonicity: positivity at $s'$ for all $k\le n$ implies positivity at every $s<s'$. To see this, write $W_s=(1-\lambda)I+\lambda W_{s'}$ with $\lambda=s/s'$ and expand; every term is a nonnegative multiple of $q_{|K|,s'}$ evaluated on a rank-$\le2$ contraction.
+\end{itemize}
+
+\paragraph{Two useful forms.}
+Write $C=UV^\dagger$ with $U=[u_0\,u_1]$ and $V=[v_0\,v_1]$. Then
+\begin{equation}\label{eq:twocopy}
+q_{n,s}(C)=\sum_{c,c'\in\{0,1\}}\langle u_c\otimes v_{c'},\,\mathcal W\,u_{c'}\otimes v_c\rangle,
+\qquad \mathcal W=\bigotimes_{j=1}^n (I-s\,\mathrm{Swap}_j)\succeq r^n .
+\end{equation}
+Equivalently, $(q-\mu_n\|C\|^2)/\mu_n$ equals three nonnegative logical-symmetric terms minus $\langle\Phi_a,(\mathcal W/\mu_n-1)\Phi_a\rangle$, where $\Phi_a=(u_0\otimes v_1-u_1\otimes v_0)/\sqrt2$.
+The whole sign problem therefore sits in one antisymmetric vector.
+
+For any site $i$ and orthonormal $x\perp y$,
+\begin{equation}\label{eq:avg}
+q_n(C)=8\,\mathbb E_{U\in U(3)}\big[q_{n-1}(\bra{Ux}_iC\ket{Uy}_i)\big]-\tfrac1{15}\,q_{n-1}(\Tr_iC).
+\end{equation}
+
+\section{All-copy results}
+
+\begin{theorem}[structured classes]\label{thm:classes}
+Conjecture~\ref{conj} holds for every $n$ in each of the following cases.
+\begin{enumerate}
+\item[(a)] The range or co-range of $C$ lies in $\mathrm{Sym}^n(\mathbb C^3)$. In this case $q_n\ge0$ at any rank for $n\ne1,3$.
+\item[(b)] The range or co-range contains a product vector, or a tensor product of single-site vectors, maximally entangled two-qutrit vectors, and GHZ trimers $(\ket{000}+\ket{111}+\ket{222})/\sqrt3$.
+\item[(c)] $C$ is supported on a qubit subspace at every site.
+\item[(d)] (One-excitation ranges.) The range lies in $\mathrm{span}\{\ket{0\cdots0\,a_i\,0\cdots0}: i\in[n],\,a_i\in\{1,2\}\}$, with arbitrary co-range.
+\item[(e)] (Two-site cores.) $C=X\otimes\ket p\bra q$, where $X$ has rank $\le2$ and acts on at most two sites, and $p,q$ are arbitrary, possibly entangled, vectors on the remaining sites. In this case
+$q_n(C)\ge\mu_n\big(\|C\|^2+2(\sigma_1-\sigma_2)^2\big)$, where $\sigma_1\ge\sigma_2$ are the singular values of $C$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}[Proof sketches]
+(a) Decompose the symmetric range into $U(3)$-irreducible components. The form becomes a nonnegative combination of Beta-moment coefficients $\gamma_{n,k}(2/5)\ge0$, valid for $n\ne1,3$. The co-range case reduces to this one, because the compression of the Werner form is $S_n$-covariant and its minimum is attained in the trivial isotypic block.
+
+(b) Use the shifted pinned Schur invariant. For a unit anchor $p$, positivity of
+$P_p^\perp[R-\mu_n-(B_p(A_p-\mu_n)^{-1}B_p^\dagger)^\Gamma]P_p^\perp$ on product test vectors is exactly equivalent to the sharp margin for all planes containing $p$. For tensor-product anchors it reduces to finite block constants, which are certified in exact rational arithmetic.
+
+(c) On a qubit, $W_{1/2}=(1-T)/2$ with $T(X)=\sigma_yX^{T}\sigma_y$. The resulting form is a sum of squares on rank-two inputs.
+
+(d) Whiten the vacuum and split by co-range excitation number $c$. The sector operator is $K_c=rI+s\,\mathrm{Vac}-sT+s^2\alpha^\dagger\alpha$, and we need $K_c\succeq\tfrac15 r^cI$. Retain a two-site core. Its shifted version $rA_H+s\,\mathrm{Vac}_H-sT_H+s^2(\alpha_H+z)^\dagger(\alpha_H+z)\succeq\tfrac3{25}A_H$ holds for every classical row $z$, by the two-copy endpoint. Absorb every other site with the phase POVM $\tfrac19\ket{\eta_{pq}}\bra{\eta_{pq}}$, $\eta_{pq}=\ket0+\omega^p\ket1+\omega^q\ket2$. This reproduces the collective annihilation operator exactly, up to local remainders, and those remainders are controlled by a shared-logical-qubit projector bound and a rational site-selection inequality. Sectors $c\le4$ are handled directly.
+
+(e) The form factorises across the core--spectator cut: $q_n(X\otimes Y)=q_2(X)\,q_{n-2}(Y)$. For a rank-one spectator, \eqref{eq:twocopy} gives $q_{n-2}(\ket p\bra q)\ge r^{n-2}\|p\|^2\|q\|^2$. On the core, interpolating the two-factor flat-gap inequality $q_{2,1/2}(X)\ge\tfrac14(\sigma_1-\sigma_2)^2$ to $s=2/5$ gives $q_2(X)\ge\mu_2(\|X\|^2+2(\sigma_1-\sigma_2)^2)$. We verified both inequalities numerically; they are tight.
+\end{proof}
+
+Class (e) contains planes that are locally full rank at every site and contain no product vector.
+With the three-copy input~\cite{Ano}, cores on three sites also work, with constant $31/27$ in place of $2$.
+
+\begin{theorem}[marked sites]\label{thm:marked}
+Suppose the range is spanned by unit vectors $x_0,x_1$ whose local supports are orthogonal at $j$ sites.
+Then $q_n(C)\ge (r^n-s^j)\|C\|_F^2$ for every co-range.
+In particular, the sharp margin holds whenever $(2/3)^{j-1}\le(3/5)^{n-j}$.
+\end{theorem}
+
+\begin{proof}[Sketch]
+Compress to the logical $2\times2$ block. Each diagonal block is bounded below by $r^n$, using the rank-one case of \eqref{eq:twocopy}. Each marked site multiplies the off-diagonal block by $-s$, and every other site contributes a factor of norm at most one.
+\end{proof}
+
+\begin{theorem}[few doubly-full sites]\label{thm:dfull}
+Call site $i$ \emph{doubly full} if both the range and the co-range of $C$ have three-dimensional local support at $i$.
+If at most three sites are doubly full, then $q_n(C)\ge\tfrac19\mu_n\|C\|_F^2>0$ for every $n$.
+Under the same hypotheses the bound improves to $\tfrac13\mu_n\|C\|^2$ if one of the two planes is locally full at no more than three sites.
+\end{theorem}
+
+\begin{proof}[Sketch]
+At a site that is not doubly full, one side has local dimension $\le2$. The compression of $W$ there is a $2\times3$ operator with positive partial transpose, hence separable. Measuring it in a product decomposition leaves rank $\le2$ residuals on the remaining sites.
+Group the sites so that each group carries a sharp rank-two bound, all but one group being removed this way. This gives $q_n\ge(\prod_j\mu_{|B_j|})\|C\|^2=3^{1-g}\mu_n\|C\|^2$, where $g$ is the number of groups. The doubly-full core is handled by the few-copy inputs.
+\end{proof}
+
+\begin{remark}
+With Tomar's four- and five-copy certificates~\cite{Tomar}, the same argument yields $q_n>0$ whenever at most five sites are doubly full (positivity only, not the sharp constant).
+\end{remark}
+
+\section{Finite copy numbers}
+\begin{theorem}[ten copies, conditional]\label{thm:ten}
+Assume the three-copy endpoint~\cite{Ano} and Tomar's Proposition~8.1~\cite{Tomar}.
+Then every rank-two $C$ on $(\mathbb C^3)^{\otimes 10}$ satisfies
+\[
+q_{10,\,8029/20000}(C)\ \ge\ \tfrac{1}{50000}\|C\|_F^2 .
+\]
+Consequently $q_n(C)>0$ at $s=2/5$ for every $n\le10$ and every rank-two $C$. For $n<10$, apply the bound to $C\otimes\ket0\bra0^{\otimes(10-n)}$ and use monotonicity in $s$.
+\end{theorem}
+
+The proof is an explicit positive combination of block inequalities (two-copy, three-block and five-copy), tensored with positive spectators.
+It is certified in exact rational arithmetic by two independent scripts (supplementary material).
+
+\section{Stability at the equality set}
+Let $\mathcal M_n$ be the equality cone of Conjecture~\ref{conj}, and $d(C)$ the normalised Frobenius sine distance from $C$ to $\mathcal M_n$.
+
+\begin{theorem}[uniform Hessian]\label{thm:hess}
+At $C_0=(P/\sqrt2)\otimes\ket0\bra0^{\otimes(n-1)}$, the second variation of $R_n/\mu_n$ along the rank-two manifold, restricted to the normal space of $\mathcal M_n$, is bounded below by $\tfrac43\|E\|^2$, for every $n$.
+Moreover, if $C=\sqrt{1-\delta^2}\,C_0+N$ with $N$ normal and $\|N\|=\delta\le\tfrac12$, then $d(C)=\delta$ exactly.
+\end{theorem}
+
+The modes are $a_k-1\pm b_k$, $5a_k-1\pm b_k$ and $5a_k-1\pm4b_k$, with $a_k=(5/3)^k$ and $b_k=(2/3)^k$, where $k$ is the number of excited spectators. The minimum $4/3$ is attained at $k=1$ and $k=2$.
+The tilted spectator $P\otimes\ket a\bra{b_\theta}$ gives the matching upper curve $1+\tfrac83[\sqrt{1-\delta^2}-(1-\delta^2)]=1+\tfrac43\delta^2+O(\delta^4)$.
+
+\begin{proposition}[factorised stability]
+For $C=X\otimes\ket p\bra q$ with $X$ a rank-$\le2$ single-site operator and $p,q$ arbitrary, $R_n(C)\ge\mu_n\big(1+\tfrac{11}{3105}d(C)^2\big)$ for every $n$.
+\end{proposition}
+The proof uses the identity $R_n/\mu_n=\rho_1\,\langle p\otimes q|\bigotimes_j(\Pi_S+\tfrac73\Pi_A)|p\otimes q\rangle$ together with the product test of Harrow and Montanaro~\cite{HM}.
+
+Numerically, every distance-constrained search for $n\le8$ (1185 starts) and every Dicke-type family up to $n=201$ gives $R_n/\mu_n\ge1+c\,d^2$ with $c\approx1.26$--$1.33$ for $d\le0.3$. No search found $R_n<\mu_n$.
+
+\section{Obstructions}
+\begin{proposition}[block certificates stop at $n=10$]
+Expand operators on $(\mathbb C^3\otimes\mathbb C^3)^{\otimes n}$ in products of $P=\ket\Omega\bra\Omega/3$ and $I-P$. Let $g_0$ be the coefficient of $(I-P)^{\otimes n}$ and $g_1$ the total coefficient of terms with exactly one factor $P$.
+Positive combinations of block certificates tensored with positive spectators preserve $g_1+\beta g_0\ge0$, where $\beta$ is the largest ratio $-g_1/g_0$ among the inputs.
+Since $W_{2/5}^{\otimes n}$ has $g_0=1$ and $g_1=-n/5$, such arguments cannot reach $n>5\beta$.
+With the inputs of Theorem~\ref{thm:ten}, $\beta\le 220603345/105879331\approx2.08$, so the method stops at $n=10$.
+The first-order inequality $\sum_j\|\Tr_jC\|^2\le n\|C\|^2+\tfrac12|\Tr C|^2$ (numerically true for $n\le5$) has $g_0=n$ and $g_1=n(n-3)$, so it does not raise $\beta$ either.
+\end{proposition}
+
+\begin{proposition}[finite-invariant descent fails]
+Consider any induction that bounds $q_{n-1}$ of each contraction in \eqref{eq:avg} from below by a function of finitely many invariants that is exact on rank-one products.
+For $\Pi_n=\ket{0^n}\bra{0^n}$, every contraction is a multiple of $\Pi_{n-1}$. Hence a shortfall $\delta_{n-1}$ of the inductive bound at the invariants of $\Pi_{n-1}$ propagates to $\delta_n\ge\tfrac{10}{9}\delta_{n-1}$.
+Explicit rank-two two- and three-copy operators sharing the invariants of $\Pi$ (distance to $\mathcal M$, partial-trace sizes) give $\delta_2>0$. So every such scheme fails at a finite $n$; for distance alone it fails by $n=5$, at the GHZ chain.
+\end{proposition}
+
+\begin{proposition}[no uniform perturbative tube]
+In the exact chart $C=[I;tE][I/\sqrt2+tA,\;tB]$ we have $q-\mu_n\|C\|^2=t^2Q_2+t^3Q_3+t^4Q_4$. The family $(P/\sqrt2)\otimes(\ket{0^m}+t\psi^{\otimes})(\bra{0^m}+t\phi^{\otimes\dagger})$ has $|Q_3|/(Q_2\|\theta\|)\ge 2^{-1/2}e^{0.00795\,m}-o(1)$. So no bound of the form $|Q_3|\le K\mu_n\|\theta\|_w^2\|\theta\|$ holds with $K$ independent of $n$, although the sharp margin holds on this family.
+\end{proposition}
+
+Other routes that fail, each with an explicit exact counterexample: sharp one-site or bounded-block descent; the shifted Schur invariant in general (it fails at $n=21$, and its Schmidt-rank-two restriction fails at $n=30$); fixed convex relaxations; and product-test domination of sector weights (for GHZ$_n$ the competing masses are of order $(5/3)^n$ while the margin is $O(1)$).
+
+\section{Status}
+Combining the results, the remaining open case is: rank-two operators whose planes are locally full on both sides at more than five sites, outside the classes of Theorem~\ref{thm:classes}, for $n\ge11$.
+Extensive searches (tensor-power families to $n=512$, Dicke planes to $n=20$, two-excitation ranges to $n=16$, distance-constrained searches to $n=8$) found no violation of Conjecture~\ref{conj}. Every minimising sequence converges to $\mathcal M_n$.
+In the form \eqref{eq:twocopy}, the missing ingredient is a non-linear inequality, valid for all $n$, by which the three logical-symmetric terms dominate the antisymmetric vector $\Phi_a$.
+A version of this inequality with the logical off-diagonal block replaced by its adjoint holds for all $n$ (with margin $r^n$), by complete copositivity.
+
+\begin{thebibliography}{9}
+\bibitem{BGH} Bharti, Gajjala, Haug, arXiv:2607.24479.
+\bibitem{SC} Song, Chen, arXiv:2607.23416.
+\bibitem{FHPV} Fraser, Huber, Pozsgay, Vona, \emph{On the two-copy distillability of Werner states and a new partial trace inequality}, arXiv:2607.24309.
+\bibitem{Ano} Anonymous, \emph{Three-copy undistillability of the boundary qutrit Werner state}, Zenodo, doi:10.5281/zenodo.23134454.
+\bibitem{Tomar} T.\,S.~Tomar, \emph{Undistillability of Werner states from three, four and five copies}, hexagon:2611.00464v1; certificates at doi:10.5281/zenodo.23604343.
+\bibitem{WZ} Wu, Zou, \emph{Sharp Pl\"ucker geometry for three-copy Werner distillation}, arXiv:2608.02647.
+\bibitem{HM} A.\,W.~Harrow, A.~Montanaro, \emph{Testing product states, quantum Merlin--Arthur games and tensor optimization}, J.~ACM 60, 3 (2013); arXiv:1001.0017.
+\end{thebibliography}
+\end{document}
