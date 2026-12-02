@@ -1,0 +1,3 @@
+ADV m=2 d=2 t=0.6667 stmt=P1 mode=prodchi0: max gap -2.033e-11 (from W-D2-W-D2~1); top3 [('W-D2-W-D2~1', -2.03e-11), ('Z-e1-Z-W~0', -9.23e-11), ('Z-e1-Z-W~1', -9.47e-11)]; 40 starts 37s
+ADV m=2 d=2 t=0.6667 stmt=P1 mode=free: max gap +2.222e-01 (from fs_S_m2_d2.npy~); top3 [('fs_S_m2_d2.npy~', 0.222), ('fs_S30p_m2_d2.npy', 0.222), ('B0-B1-B0-B1~1', 0.222)]; 48 starts 27s
+ADV m=2 d=3 t=0.6667 stmt=Pk mode=free: max gap -4.562e-10 (from fs_S_m2_d3.npy); top3 [('fs_S_m2_d3.npy', -4.56e-10), ('fs_Osplit_m2_d3.npy', -5.82e-10), ('fs_O1_m2_d3.npy', -9.27e-10)]; 46 starts 70s

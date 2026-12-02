@@ -1,0 +1,8 @@
+[W]  wedge Ptolemy: max (LHS - RHS) over 16000 random + 240 optimised 4-tuples (d=2..5) = +3.55e-14  (<= 0)
+[Wd] decomposition identities max error 9.7e-15;  max(|v1|-|a^b|, |v2|-|a^c|) = +3.21e-13 (<= 0)
+[Z]  max |prod_j(O_j + tW_j) - Z|, |prod(1+e^k_j)-1 - e_kk| = 4.1e-14   (576 instances, m=1..6 d=2, m=2,3 d=3, 6 values of t)
+[S]  max (u v - (sigma - alpha)) per site = -1.51e-09 (<= 0)
+[Bw] max_k,t ((2t-1)_+^k - w_k) = +0.00e+00 (<= 0);  [B] max (prod(sigma+(2t-1)_+ alpha) - B_t) = +2.55e-15 (<= 0)
+[E]  max (prod(1+eps_j) - 1 - sqrt(E0 E1)) = +1.67e-16 (<= 0)
+[P1] max (|Z| - prod(sigma+(2t-1)_+alpha) - sqrt(e00 e11)) = -7.28e-03 (<= 0)
+[O1] max O1 gap t|Z| - tB_t - sqrt(e00 e11) = -8.88e-03 (<= 0)

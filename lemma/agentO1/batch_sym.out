@@ -1,1 +1,2 @@
 SYM m=8 t=0.6667: max O1 gap -1.096e-08 (from Z-W-G-G-~1); top3 [('Z-W-G-G-~1', -1.1e-08), ('Z-W-W-Z~1', -1.32e-08), ('coh0', -6.44e-08)]; 34 starts 425s
+SYM m=12 t=0.6667: max O1 gap -4.219e-08 (from nprod1); top3 [('nprod1', -4.22e-08), ('Z-G--G-Z~1', -4.55e-08), ('G-G--G--G~0', -5.09e-08)]; 34 starts 990s

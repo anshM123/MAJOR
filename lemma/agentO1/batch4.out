@@ -1,2 +1,4 @@
 ADV m=2 d=2 t=0.6667 stmt=P1 mode=prodall: max gap -2.841e-12 (from G-G--G--G~0); top3 [('G-G--G--G~0', -2.84e-12), ('nprod1', -3.79e-12), ('Z-W-W-Z~0', -5.06e-12)]; 42 starts 136s
 ADV m=2 d=2 t=0.6667 stmt=Pk mode=free: max gap -1.374e-10 (from fs_S_m2_d2.npy); top3 [('fs_S_m2_d2.npy', -1.37e-10), ('fs_S30p_m2_d2.npy~', -2.71e-10), ('fs_O1_m2_d2.npy', -3.64e-10)]; 50 starts 219s
+ADV m=3 d=2 t=0.6667 stmt=Pk mode=prodphi: max gap -7.761e-09 (from nprod0); top3 [('nprod0', -7.76e-09), ('Z-W-W-Z~1', -9.83e-05), ('nprod1', -0.000134)]; 40 starts 232s
+ADV m=3 d=2 t=0.6667 stmt=Pk mode=free: max gap -3.569e-10 (from fs_S_m3_d2.npy); top3 [('fs_S_m3_d2.npy', -3.57e-10), ('fs_O1_m3_d2.npy', -1.45e-09), ('fs_O1p_m3_d2.npy', -1.58e-09)]; 48 starts 163s
