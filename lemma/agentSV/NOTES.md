@@ -25,3 +25,17 @@
 ## Why the descent no-go does not directly kill SV
 - SV is exact on every rank-one operator (q ≥ ρ‖C‖² is a theorem). So there is no shortfall at the product chain, which is what killed finite-parameter descent.
 - The remaining obstruction to descent is still the trace term q_{n−1}(Tr_i C), which has rank up to 6.
+
+## CE-tensorisation round (chat, 2 Dec)
+- **NUMERICAL:** CE survives 140 optimisation starts at n = 2, 3, 4 and all the families. For GHZ the slack is exactly 2/3 − (2/3)ⁿ.
+- **PROVED FALSE: the ordinary PSD matrix lift (MCE).** At n = 2 the off-diagonal correction must have norm ≥ 14/9 > 2/3. For general n it needs norm ≥ (2/3)ⁿ + (2/3)(5/3)^{n−1}, growing exponentially.
+- **PROVED: exact cut expansion (CUT).** e_a = B_a + (2/3)d_a and z = z_B + (2/3)w_B, with slice differences D^{ij}_{ab} = u_{a,i}⊗v_{b,j} − u_{a,j}⊗v_{b,i}.
+  - The separate budget |w_B| ≤ 1 − A_UA_V + √(d₀d₁) is FALSE (P⊗|0⟩⟨1|).
+- **CONJECTURE (TC):** |z_B| + (2/3)|w_B| ≤ 2/3 + √((B₀ + (2/3)d₀)(B₁ + (2/3)d₁)). It passes 140 starts, 300 random frames, and 10⁴ two-product-span frames up to n = 50.
+- **PROVED FALSE: abstract closure.** Scalar CE + positive excess + swap symmetry does NOT propagate. An artificial remainder H_B = I + M R^Γ (M = 42) gives Δ = −4/9. The physical H gives Δ = 40/81 on the same frames.
+  - The physical excess annihilates p⊗p for sitewise product p; the artificial one does not. Any induction must use this.
+- **PROVED: spectator propagation (S).** Appending common spectators p, q (arbitrarily entangled inside their block) gives Δ_AB ≥ hΔ_A + (h − 1)/3.
+- **PROVED: CE at n = 2 for normal C** (v_a = u_a up to phase, entangled allowed).
+  - Uses the double-antisymmetric lemma ⟨χ|P_A⊗P_A|χ⟩ ≤ 1/2 for Schmidt rank ≤ 2, which gives q_{2,1}(C) ≥ −2σ₁σ₂.
+  - Consequence: q_{2,2/5} ≥ (9/25)N − (12/25)σ₁σ₂, which is SV₂ for normal C.
+- **Gap:** inequality (*) / TC for vectors entangled across the cut, using the physical H_B.
