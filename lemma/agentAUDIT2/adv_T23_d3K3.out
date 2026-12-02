@@ -1,19 +1,17 @@
-Traceback (most recent call last):
-  File "/home/user/MAJOR/lemma/agentAUDIT2/t5_adv.py", line 81, in <module>
-    rat, gap, p = maximize(fun, npar, x0=x0, iters=300)
-                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/user/MAJOR/lemma/agentAUDIT2/adv.py", line 49, in maximize
-    l, r = fun(p)
-           ~~~^^^
-  File "/home/user/MAJOR/lemma/agentAUDIT2/t5_adv.py", line 51, in fun
-    _, l, r = amah_terms(u0, us, v0, vs, t); return l, r
-              ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
-  File "/home/user/MAJOR/lemma/agentAUDIT2/core.py", line 66, in amah_terms
-    lhs_t = sum(w[S] * tnorm(Z[S]) for S in SETS)
-  File "/home/user/MAJOR/lemma/agentAUDIT2/core.py", line 66, in <genexpr>
-    lhs_t = sum(w[S] * tnorm(Z[S]) for S in SETS)
-                       ~~~~~^^^^^^
-  File "/home/user/MAJOR/lemma/agentAUDIT2/core.py", line 58, in tnorm
-    return torch.linalg.svdvals(M).sum()
-           ~~~~~~~~~~~~~~~~~~~~^^^
-torch._C._LinAlgError: linalg.svd: The algorithm failed to converge because the input matrix contained non-finite values.
+T0.6666666666666666 d=3 K=3 mode=free   anchors=None     ovl=None face=0: max LHS/RHS - 1 = -4.845e-12
+T0.6666666666666666 d=3 K=3 mode=ovl    anchors=None     ovl=(0.3, 0.6) face=0: max LHS/RHS - 1 = -6.399e-04
+T0.6666666666666666 d=3 K=3 mode=ovl    anchors=None     ovl=(0.7, 0.2) face=0: max LHS/RHS - 1 = -9.234e-04
+T0.6666666666666666 d=3 K=3 mode=ovl    anchors=None     ovl=(0.9, 0.9) face=0: max LHS/RHS - 1 = -8.544e-13
+T0.6666666666666666 d=3 K=3 mode=free   anchors=bell     ovl=None face=0: max LHS/RHS - 1 = -1.443e-15
+T0.6666666666666666 d=3 K=3 mode=ovl    anchors=bell     ovl=(0.5, 0.5) face=0: max LHS/RHS - 1 = -1.970e-01
+T0.6666666666666666 d=3 K=3 mode=free   anchors=bell_eq  ovl=None face=0: max LHS/RHS - 1 = -5.218e-15
+T0.6666666666666666 d=3 K=3 mode=free   anchors=ghz      ovl=None face=0: max LHS/RHS - 1 = -1.776e-15
+T0.6666666666666666 d=3 K=3 mode=ovl    anchors=ghz      ovl=(0.4, 0.8) face=0: max LHS/RHS - 1 = -4.335e-01
+T0.6666666666666666 d=3 K=3 mode=free   anchors=ghz_eq   ovl=None face=0: max LHS/RHS - 1 = -2.331e-15
+T0.6666666666666666 d=3 K=3 mode=free   anchors=prodov   ovl=None face=0: max LHS/RHS - 1 = -5.691e-08
+T0.6666666666666666 d=3 K=3 mode=ovl    anchors=prodov   ovl=(0.6, 0.6) face=0: max LHS/RHS - 1 = -6.751e-02
+T0.6666666666666666 d=3 K=3 mode=free   anchors=ent_ov   ovl=None face=0: max LHS/RHS - 1 = -2.887e-15
+T0.6666666666666666 d=3 K=3 mode=free   anchors=None     ovl=None face=1: max LHS/RHS - 1 = -1.188e-14
+T0.6666666666666666 d=3 K=3 mode=free   anchors=bell     ovl=None face=2: max LHS/RHS - 1 = -2.998e-15
+T0.6666666666666666 d=3 K=3 mode=nearu0 anchors=None     ovl=None face=0: max LHS/RHS - 1 = -7.935e-12
+== T0.6666666666666666 d=3 K=3: worst (1 - max ratio) = +1.443e-15

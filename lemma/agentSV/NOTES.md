@@ -236,3 +236,14 @@
 - **PROVED:** CGSL/AH for all n when the supports are orthogonal on all but one site (saturated by the recombination family).
 - Forwarded to the running AH3 agent.
 - **Claude: g is concave and homogeneous** (an infimum of linear functionals), hence SUPERADDITIVE: g(P+Q) ≥ g(P) + g(Q) (verified 400/400). So Σ_S g(P_S) ≤ g(Σ_S P_S), and the "single compression of Ẽ" shortcut runs the wrong way. A CGSL proof must use correlations between the P_S directly.
+
+## AUDIT2 VERDICT (agentAUDIT2/AUDIT.md): AMAH₂(t) is PROVED for all t ∈ [0,1], all d_A, d_B ≥ 2 and all K (trace-norm form)
+- No mathematical error found.
+- The (N4) sign split, Lemma 1.3, agentMX Lemma 2.3 and μ = (τ+σ)/4 are now proved symbolically.
+- The dependencies (affinity in t; AMAH₂(0)) are confirmed. Adversarial searches give max ratio ≤ 1 + 1e−15.
+- **K = 1 gives AH₂ for ALL local dimensions.**
+- It fits Theorem A exactly. Remaining gaps are presentation only.
+- **Consequences, now unconditional:**
+  - Theorem A with m = 2: AH_n for anchors (arbitrary 2-site core)⊗(common product), all n.
+  - Theorems B and OVL with AMAH₂: the n = 3 step for anchors with an orthogonal / common-line / small-overlap site.
+- **Open:** case (E) / CGSL for generic anchors.

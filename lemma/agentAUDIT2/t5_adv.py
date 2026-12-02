@@ -40,6 +40,14 @@ def make_fun(obj, d, K, anc, mode, cc, face):
             u0n, v0n = unit(u0), unit(v0)
             us = [cc[0] * u0n + math.sqrt(1 - cc[0] ** 2) * unit(perp(u, u0n)) for u in us]
             vs = [cc[1] * v0n + math.sqrt(1 - cc[1] ** 2) * unit(perp(v, v0n)) for v in vs]
+        if mode == 'oo':  # fixed overlaps AND orthonormal perpendicular parts: family rank = K forced
+            u0n, v0n = unit(u0), unit(v0)
+            Wu = torch.linalg.qr(torch.stack([perp(u, u0n).flatten() for u in us], 1))[0]
+            Wu = torch.linalg.qr(Wu - u0n.flatten()[:, None] * (u0n.flatten().conj() @ Wu)[None, :])[0]
+            Wv = torch.linalg.qr(torch.stack([perp(v, v0n).flatten() for v in vs], 1))[0]
+            Wv = torch.linalg.qr(Wv - v0n.flatten()[:, None] * (v0n.flatten().conj() @ Wv)[None, :])[0]
+            us = [cc[0] * u0n + math.sqrt(1 - cc[0] ** 2) * Wu[:, k].reshape(d, d) for k in range(K)]
+            vs = [cc[1] * v0n + math.sqrt(1 - cc[1] ** 2) * Wv[:, k].reshape(d, d) for k in range(K)]
         if face:  # family member 0 is exactly the anchor (face u^1 = u0, v^1 = v0)
             us[0] = u0; vs[0] = v0 if face == 2 else vs[0]
         if obj == 'split':
@@ -58,17 +66,20 @@ def make_fun(obj, d, K, anc, mode, cc, face):
     return fun, npar
 
 if __name__ == '__main__':
+    ONLY = os.environ.get('ONLY')
     obj = sys.argv[1]; d = int(sys.argv[2]); K = int(sys.argv[3]); nseeds = int(sys.argv[4]) if len(sys.argv) > 4 else 3
     g = torch.Generator().manual_seed(1000 * d + 10 * K + len(obj))
     configs = [('free', None, None, 0), ('ovl', None, (0.3, 0.6), 0), ('ovl', None, (0.7, 0.2), 0), ('ovl', None, (0.9, 0.9), 0),
                ('free', 'bell', None, 0), ('ovl', 'bell', (0.5, 0.5), 0), ('free', 'bell_eq', None, 0), ('free', 'ghz', None, 0),
                ('ovl', 'ghz', (0.4, 0.8), 0), ('free', 'ghz_eq', None, 0), ('free', 'prodov', None, 0), ('ovl', 'prodov', (0.6, 0.6), 0),
-               ('free', 'ent_ov', None, 0), ('free', None, None, 1), ('free', 'bell', None, 2), ('nearu0', None, None, 0)]
+               ('free', 'ent_ov', None, 0), ('oo', None, (0.3, 0.6), 0), ('oo', None, (0.9, 0.9), 0), ('oo', None, (0.0, 0.0), 0),
+               ('oo', 'bell', (0.5, 0.5), 0), ('oo', 'prodov', (0.6, 0.6), 0), ('oo', 'ghz', (0.2, 0.2), 0), ('oo', 'ent_ov', (0.7, 0.4), 0), ('free', None, None, 1), ('free', 'bell', None, 2), ('nearu0', None, None, 0)]
     overall = 1e9
     for mode, an, cc, face in configs:
         if face and K == 1: continue
+        if ONLY and mode != ONLY: continue
         anc = anchors_named(an, d, g) if an else None
-        fun, npar = make_fun(obj, d, K, anc, 'ovl' if mode == 'ovl' else 'free', cc, face)
+        fun, npar = make_fun(obj, d, K, anc, mode if mode in ('ovl', 'oo') else 'free', cc, face)
         best = -1
         for s in range(nseeds):
             x0 = torch.randn(npar, generator=g)

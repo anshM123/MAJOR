@@ -32,19 +32,26 @@ def nparams(dA, dB, K, anchors=None):
     return 2 * dA * dB * (2 * K + (0 if anchors is not None else 2))
 
 def maximize(fun, npar, x0=None, iters=300, gen=None):
-    """maximize ratio fun(p) = (lhs, rhs) -> lhs/rhs. returns best ratio and params"""
+    """maximize fun(p) = (lhs, rhs) -> lhs/rhs with L-BFGS; keeps the best finite point seen.
+    returns (best ratio, rhs-lhs at best, params). Best point is re-evaluated without grad."""
     p = (x0.clone() if x0 is not None else torch.randn(npar, generator=gen)).requires_grad_(True)
     opt = torch.optim.LBFGS([p], lr=0.5, max_iter=iters, line_search_fn='strong_wolfe', tolerance_grad=1e-12, tolerance_change=1e-15)
+    best = {'r': -1.0, 'p': p.detach().clone()}
     def closure():
         opt.zero_grad()
         l, r = fun(p)
-        loss = -(l / (r + 1e-14))
+        rat = l / (r + 1e-14)
+        if torch.isfinite(rat) and rat.item() > best['r']:
+            best['r'] = rat.item(); best['p'] = p.detach().clone()
+        loss = -rat
         loss.backward()
+        if not torch.isfinite(p.grad).all():
+            p.grad = torch.nan_to_num(p.grad, nan=0.0, posinf=0.0, neginf=0.0)
         return loss
     try:
         opt.step(closure)
-    except Exception as ex:
+    except Exception:
         pass
     with torch.no_grad():
-        l, r = fun(p)
-    return (l / r).item(), (r - l).item(), p.detach()
+        l, r = fun(best['p'])
+    return (l / r).item(), (r - l).item(), best['p']

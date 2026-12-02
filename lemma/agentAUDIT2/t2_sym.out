@@ -1,0 +1,12 @@
+--- (N4): Mhat = D1 (4 N) D2 entrywise, m = 1, 2 ---
+m=1: every entry = +-4N: True; sign pattern factorises (D1,D2): True; perp-perp planes zero: True
+   sign table {'*|*': 1, '*|(0, 0)': 1, '*|(1, 0)': -1, '(0, 0)|*': 1, '(0, 0)|(0, 0)': 1, '(0, 0)|(1, 0)': -1, '(1, 0)|*': -1, '(1, 0)|(0, 0)': -1, '(1, 0)|(1, 0)': 1}
+m=2: every entry = +-4N: True; sign pattern factorises (D1,D2): True; perp-perp planes zero: True
+   sign table 
+--- MX Lemma 2.3 (D-cost identity) as polynomial identity in (Z, H) with det H = 1 ---
+MX Lemma 2.3 residual: 0
+--- FS Lemma 1.3 per-y step: 1/2|y|^2 - 2Re(conj(eta) a1 conj(a2)) = 1/2 |Lam^-1 J Lam y|^2 ---
+residual 0
+--- mu = (tau + sigma)/4 at (2,2), generic matrices (det-beta identity) ---
+mu - (tau+sigma)/4 = 0
+--- zeta_AB = conj(w(u0,v)) w(u,v0) and E^AB = |w|^2 at (2,2) are checked numerically in t3_num.py ---

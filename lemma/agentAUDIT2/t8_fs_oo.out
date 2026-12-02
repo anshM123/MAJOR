@@ -1,0 +1,20 @@
+FS oo dB=3 K=2 ovl=(0.3, 0.6): max ratio - 1 = -5.551e-16
+FS oo dB=3 K=2 ovl=(0.0, 0.0): max ratio - 1 = -6.661e-16
+FS oo dB=3 K=2 ovl=(0.8, 0.5): max ratio - 1 = -1.110e-15
+FS oo dB=3 K=2 ovl=(0.95, 0.95): max ratio - 1 = -8.882e-16
+FS near-u0 seeds dB=3 K=2: max ratio - 1 = -2.331e-15
+FS oo dB=3 K=3 ovl=(0.3, 0.6): max ratio - 1 = -3.109e-15
+FS oo dB=3 K=3 ovl=(0.0, 0.0): max ratio - 1 = -9.992e-16
+FS oo dB=3 K=3 ovl=(0.8, 0.5): max ratio - 1 = -5.524e-03
+FS oo dB=3 K=3 ovl=(0.95, 0.95): max ratio - 1 = -2.331e-15
+FS near-u0 seeds dB=3 K=3: max ratio - 1 = -4.330e-15
+FS oo dB=4 K=2 ovl=(0.3, 0.6): max ratio - 1 = -1.443e-15
+FS oo dB=4 K=2 ovl=(0.0, 0.0): max ratio - 1 = -1.110e-16
+FS oo dB=4 K=2 ovl=(0.8, 0.5): max ratio - 1 = -5.568e-05
+FS oo dB=4 K=2 ovl=(0.95, 0.95): max ratio - 1 = -9.992e-16
+FS near-u0 seeds dB=4 K=2: max ratio - 1 = -6.661e-16
+FS oo dB=5 K=2 ovl=(0.3, 0.6): max ratio - 1 = -1.776e-15
+FS oo dB=5 K=2 ovl=(0.0, 0.0): max ratio - 1 = +0.000e+00
+FS oo dB=5 K=2 ovl=(0.8, 0.5): max ratio - 1 = -4.441e-16
+FS oo dB=5 K=2 ovl=(0.95, 0.95): max ratio - 1 = -2.220e-16
+FS near-u0 seeds dB=5 K=2: max ratio - 1 = -1.110e-15

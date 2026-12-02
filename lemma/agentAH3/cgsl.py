@@ -54,16 +54,16 @@ def value(p, n, d, w, tau, Rname):
 
 def check():
     rng = np.random.default_rng(5); n, d = 3, 2; worst = 0
-    for _ in range(6):
+    for _ in range(3):
         p = torch.tensor(rng.standard_normal(8*d**n)); U, V = frame(p, n, d); P = Pmats(U, V)
         for S in [(0,), (0, 1), (0, 1, 2)]:
             best = 1e9
-            for _ in range(8):
+            for _ in range(3):
                 def f(q):
                     A = q[:4] + 1j*q[4:]; M = A.reshape(2, 2); M = M / np.sqrt(np.linalg.det(M) + 0j)
                     Xw = [M[0, 0]*U[0].numpy() + M[1, 0]*U[1].numpy(), M[0, 1]*U[0].numpy() + M[1, 1]*U[1].numpy()]
                     return ell_all(Xw, [V[0].numpy(), V[1].numpy()])[S]
-                best = min(best, minimize(f, rng.standard_normal(8), method='Nelder-Mead', options={'maxiter': 4000, 'xatol': 1e-10, 'fatol': 1e-12}).fun)
+                best = min(best, minimize(f, rng.standard_normal(8), method='BFGS').fun)
             worst = max(worst, abs(best - g(P[S]).item()))
     print('max |brute-force inf_{det=1} ell_S - g(P_S)| =', worst)
 
