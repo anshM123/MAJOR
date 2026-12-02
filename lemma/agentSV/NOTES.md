@@ -437,3 +437,13 @@
 - **NUMERICAL reductions:** K1 class chain; orthogonal-site class ⟺ four-state inequality (O1) (m = 2..6); half-spectator frames ⟸ three-state SL_t (S1): |⟨χ₀|χ₁⟩| ≤ B_ν + κ√(e(φ,χ₀)e(φ,χ₁)) (m ≤ 6). Reducing (S1) to purities REFUTED (m = 4, gap +0.032, cx_S30_m4.npy).
 - **Pairing obstruction:** Lemma R + CS controls the cross entry only against the same pair's energies; AH needs the complementary pair (u₀v₀, u₁v₁).
 - **Remaining gap (energy-floor transfer):** |⟨u₀v₁|Â|u₁v₀⟩| ≤ tB_t + √(⟨u₀v₀|Â|u₀v₀⟩⟨u₁v₁|Â|u₁v₁⟩) for frames with no common product vector and no common product cut. Smallest instances: (S1), then (O1), then K1.
+
+## MON agent (agentMON/PROOF.md): PSD rank-2 case NOT closed; gap = MON on planes with no product vector (checks re-run by Claude: chk, thinmon, ghzratio, lpref reproduce exactly)
+- **PROVED (all n, d):** Theorem P_MON (product vector in range ⇒ MON ≥ 0; thinning weights g_w(m) = (d−1)n(t+(−t)^m) + m(t − λ(−t)^{m−1}) ≥ 0).
+- **PROVED:** one-site block identity Φ1_n(C) = Σ_aΦ1(C_aa) − tΣ_{a≠c}B(C_aa,C_cc) + (1+t)Σ_{a≠c}B(C_ac,C_ca) + 4t(1+t)p_{j|rest}; the obstruction is −tΣB(C_aa,C_cc).
+- **PROVED (qubit site):** p_T(gCg†) = |det g|²p_T(C) for T ∋ j; along the diagonal SLOCC orbit Φ1 = (αy² + γy + β)/y; T1_n ⟺ GM step Φ1(C) ≥ (√Φ1(C₀₀) − √Φ1(C₁₁))². No fixed-site fixed-basis step is weaker than T1 itself.
+- **PROVED:** Haar-compression transfer: E p_T(QCQ) = κ_a^{|T|}κ_s^{n−|T|}p_T(C) (κ_a = 2/(d(d−1)), κ_s = 6/(d(d+1))) — qubit pattern inequalities transfer to qudits damped by ((d+1)/(3(d−1)))^{|T|}.
+- **n = 3:** T1_3 = (40/9)(P₂ − (7/3)P₃); STAR_d ⇒ T1_3, MON_3. Weak qudit star P₂ ≥ ((d+1)/(d−1))P₃ PROVED; qutrits need 7/3, have 2.
+- **NUMERICAL:** MON d = 2 n ≤ 9, d = 3 n ≤ 5; max ratio always = GHZ±_m⊗product value, → 1 as n grows (0.99996 at n = 20) — a proof must be asymptotically sharp on GHZ planes. Conjecture M (operator star) holds d = 2, 3.
+- **REFUTED:** indefinite C (X = |000⟩⟨000| − |011⟩⟨011|: Φ1 = −20/9); rank 3; PPT-type certificate for M; Pauli-uncertainty + purity/shadow LP at n = 4 (certified A*, −35/162).
+- **Gap:** MON_{n,d} for rank-2 PSD planes with no product vector (n ≥ 4 at d = 2, n ≥ 3 at d ≥ 3).

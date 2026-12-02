@@ -1,0 +1,12 @@
+[BLK] Phi1_n(C) = sum_a Phi1(C_aa) - t sum_(a!=c) B(C_aa,C_cc) + (1+t) sum_(a!=c) B(C_ac,C_ca) + 4t(1+t) p_(j|rest): max error 1.8e-12 ((n,d) = (3,2),(4,2),(3,3), random site and basis)
+[SL2] d_j = 2: p_T(gCg^+) = |det g|^2 p_T(C) for every T containing j, any g in GL(2) at site j: max error 2.0e-12
+[GM] g = diag(y^1/4, y^-1/4) at a qubit site: Phi1(gCg^+) = (alpha y^2 + gamma y + beta)/y with alpha, beta = branch Phi1, gamma orbit-invariant: max error 3.6e-12
+[STARALG] c1 = (0,0,40/9,-280/27): True;  T1_3 = (40/9)(P2 - (7/3)P3): True;  MON_(3,d) = (40/9)[(3d+1)P2 - (7/3)(3d+3)P3] >= (80/9)(d-2)P3 >= 0 under STAR, d=2..199: True
+[PUR] P2 - 3P3 = (1/4) sum_k [Tr rho_k^2 + Tr rho_L^2 - 2 Tr rho_kL^2] (Tr C = 1, Psi purification with qubit L): max error 2.2e-16 (d = 2, 3)
+[COMP1] E[Q (x) Q] = a 1 + b F for a Haar-random rank-2 projector Q on C^d: a = (4d-2)/(d(d^2-1)), b = (2d-4)/(d(d^2-1)); kappa_a = a-b = 2/(d(d-1)), kappa_s = a+b = 6/(d(d+1)) (exact, d=2..11): True
+[COMP2] Monte Carlo (d=3, n=3, 6000 samples): max |E p_T(compressed) - kappa_a^|T| kappa_s^(3-|T|) p_T| = 8.0e-05 (scale max p_T = 4.12e-01; MC noise ~ 1e-3 relative)
+[COMP3] transfer of the qubit star: P2 >= ((d+1)/(d-1)) P3 on (C^d)^3, rank 2 (PROVED); random sanity d=3,4: min normalised slack +2.513e-01 >= 0
+[REF1] X = |000><000| - |011><011| (indefinite rank 2): P2 - 3P3 = -0.5000 (= -1/2), Phi1 = -2.2222 (= -20/9): PSD is essential
+[REF2] C = 1_3/3 (x) Phi_3 (rank 3, d = 3): P2 - 3P3 = -0.11111 (= -1/9), MON_(3,3) = -3.95062 < 0, T1_3 = -0.16461 < 0: rank 2 essential for STAR and MON
+[REF3] G = P^s_L N - 3 P^a_L (N-1) has eigenvalues [-6, -3, 0, 1, 2, 3] (not PSD) and g(empty, L sym) = 0 while every Gamma-image of a twirled PSD B is > 0 there: no decomposable (PPT-type) certificate exists
+[PMON] MON(pi pi^+, w w^+) = sum_x |w_x|^2 g_w(#excited x) (thinning with MON weights): max error 5.7e-13;  MON >= 0 on random product-vector planes: min normalised value +4.447e+00;  g_w >= 0 for all m <= n proved in thinmon.out

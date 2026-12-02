@@ -1,0 +1,22 @@
+star P2-3P3 d=2 rank=2: adversarial min = +8.745e-10
+star P2-3P3 d=3 rank=2: adversarial min = +1.332e-09
+star P2-3P3 d=3 rank=3: adversarial min = -1.111e-01
+star P2-3P3 d=4 rank=2: adversarial min = +2.827e-10
+sum_k D_k: d=2 dL=2 global rank 1: adversarial max = -5.3524e-10
+sum_k D_k: d=3 dL=2 global rank 1: adversarial max = -4.4628e-09
+sum_k D_k: d=3 dL=2 global rank 2: adversarial max = -3.7397e-07
+sum_k D_k: d=3 dL=2 global rank 6: adversarial max = -1.0695e-06
+sum_k D_k: d=3 dL=3 global rank 1: adversarial max = +4.4444e-01
+max_phi lambda_max(M(phi)), d=2: -5.7984e-10
+max_phi lambda_max(M(phi)), d=3: -2.3331e-09
+min over planes of lambda_min(star form on Herm(2)), d=2: -5.0000e-01
+min over planes of lambda_min(star form on Herm(2)), d=3: -5.0000e-01
+m=2 (site dim 4) obj=star families=2648: LP min = -5.001411e-01
+  CG 0: LP -5.001411e-01  best family weight 1.03002
+  CG 1: LP -4.954995e-01  best family weight 1.02585
+  CG 2: LP -4.933152e-01  best family weight 1.03141
+  CG 3: LP -4.920407e-01  best family weight 1.00232
+  CG 4: LP -4.918785e-01  best family weight 1.00209
+  CG 5: LP -4.918088e-01  best family weight 1.00299
+  CG 6: LP -4.916339e-01  best family weight 1.00000
+coarse LP star, site dim 4, families 1027: min = -3.788265e-01 {(0, 0, 0, 0): np

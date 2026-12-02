@@ -1,0 +1,16 @@
+   best frame: S=7.068e+01 S2=7.068e+01 Q=-6.698e+01; min over a of F(a,1-a) = +1.852e+00
+MON n=5 d=2: max over frames of r = -Q/sqrt(SS') = 0.947598  (9 starts)
+   best frame: S=1.667e+01 S2=1.667e+01 Q=-1.556e+01; min over a of F(a,1-a) = +5.556e-01
+MON n=3 d=3: max over frames of r = -Q/sqrt(SS') = 0.933333  (9 starts)
+   best frame: S=7.654e+01 S2=7.654e+01 Q=-7.230e+01; min over a of F(a,1-a) = +2.119e+00
+MON n=6 d=2: max over frames of r = -Q/sqrt(SS') = 0.944624  (9 starts)
+   best frame: S=2.000e+01 S2=2.000e+01 Q=-1.815e+01; min over a of F(a,1-a) = +9.259e-01
+MON n=4 d=3: max over frames of r = -Q/sqrt(SS') = 0.907407  (6 starts)
+   best frame: S=2.921e+02 S2=2.921e+02 Q=-2.847e+02; min over a of F(a,1-a) = +3.745e+00
+MON n=7 d=2: max over frames of r = -Q/sqrt(SS') = 0.974363  (6 starts)
+   best frame: S=3.747e-01 S2=3.747e-01 Q=-3.747e-01; min over a of F(a,1-a) = +4.999e-12
+STAR n=3 d=3: max over frames of r = -Q/sqrt(SS') = 1.000000  (9 starts)
+   best frame: S=1.667e+00 S2=1.667e+00 Q=-1.296e+00; min over a of F(a,1-a) = +1.852e-01
+T1 n=4 d=3: max over frames of r = -Q/sqrt(SS') = 0.777778  (6 starts)
+   best frame: S=1.667e+00 S2=1.667e+00 Q=-1.296e+00; min over a of F(a,1-a) = +1.852e-01
+T1 n=3 d=3: max over frames of r = -Q/sqrt(SS') = 0.777778  (9 starts)

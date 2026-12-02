@@ -1,0 +1,27 @@
+checked 1080 triples (phi, chi0, chi1): m = 2..7 (d=2), m = 2,3 (d=3); t in [0.3, 0.5, 0.6667, 0.7, np.float64(0.7071)]
+[P2]  max |4ab Pi0(chi0 chi1) - Pi0(psi+psi+) + Pi0(psi-psi-)| (m<=4)       = 1.3e-15
+[P2]  max |Pi0(chi1 chi0) - Pi0(chi0 chi1)|  (Pi0 F = Pi0)                     = 1.4e-16
+[P3]  min (4ab sqrt(nu0) - n+ sqrt(s+0) + n- sqrt(s-0))                        = -6.66e-16  (>= 0)
+[P4]  min (sqrt(s0 s+0) - 1 + kappa e(phi,psi+))   [agentSLT ST_t]            = -4.22e-15  (>= 0)
+[P4]  max |n+ e(phi,psi+) - (a^2 e0 + b^2 e1 + 2ab Re w)|                     = 1.1e-13
+[P4w] max |w(pattern sum) - w(direct doubled-space G)|  (m<=4)                = 1.7e-15
+[P5]  min over a/b of slack in |o| <= sqrt(s0 nu0) + kappa(..)/(4ab)            = +6.15e-03  (>= 0)
+[P6]  min slack of (S1+) |o| <= sqrt(s0 nu0) + kappa/2 (sqrt(e0 e1) + Re w)    = +6.12e-03  (>= 0)
+[S1e] min slack of |o| <= sqrt(s0 nu0) + kappa sqrt(e0 e1)                     = +7.19e-03  (>= 0)
+[S1]  min slack of (S1) |o| <= B_nu + kappa sqrt(e0 e1)                        = +7.19e-03  (>= 0)
+[SH]  t=0.72 m= 4 phi=|0>, chi0=chi1=W: S1 gap -0.070569  predicted t - sqrt((m+1)/(2m)) = -0.070569
+[SH]  t=0.72 m= 6 phi=|0>, chi0=chi1=W: S1 gap -0.043763  predicted t - sqrt((m+1)/(2m)) = -0.043763
+[SH]  t=0.72 m= 8 phi=|0>, chi0=chi1=W: S1 gap -0.030000  predicted t - sqrt((m+1)/(2m)) = -0.030000
+[SH]  t=0.72 m=10 phi=|0>, chi0=chi1=W: S1 gap -0.021620  predicted t - sqrt((m+1)/(2m)) = -0.021620
+[SH]  t=0.75 m= 4 phi=|0>, chi0=chi1=W: S1 gap -0.040569  predicted t - sqrt((m+1)/(2m)) = -0.040569
+[SH]  t=0.75 m= 6 phi=|0>, chi0=chi1=W: S1 gap -0.013763  predicted t - sqrt((m+1)/(2m)) = -0.013763
+[SH]  t=0.75 m= 8 phi=|0>, chi0=chi1=W: S1 gap -0.000000  predicted t - sqrt((m+1)/(2m)) = +0.000000
+[SH]  t=0.75 m=10 phi=|0>, chi0=chi1=W: S1 gap +0.008380  predicted t - sqrt((m+1)/(2m)) = +0.008380
+[CX]  cx_S30_m4 (phi=|0000>): S30 gap +0.0322 (>0: refuted); S1 gap -0.9192; S1+ gap -0.7721 (<0: hold)
+[AH]  half-spectator frames (n = 3,4,5 at d=2; n = 3 at d=3; t = 1/2, 2/3, 1/sqrt2): max AH_tw excess = -4.95e-02 (<= 0)
+[AH]  max (O1 gap - t * S1 gap) = -1.38e-03 (<= 0: S1 => O1 => AH, agentOVR Prop 5.3)
+[REF] (S1R) Re(conj(o) sum_T (1-h_T) c_T)/|o| <= B_nu at phi=|000>, chi0/1 = sqrt(1/2+-..)|000> +- ..|111>: gap +0.2005 (>0: REFUTED); S1 gap -1.611
+[REF] (G) |c_0 + (2t-1) sum_|T|=1 c_T| <= sqrt(s0 nu0) at phi=|0000>, chi0=chi1=cos(0.2)|0000>+sin(0.2)|1111>: gap +2.84e-05 (>0: REFUTED)
+[REF] (G) |c_0 + (2t-1) sum_|T|=1 c_T| <= sqrt(s0 nu0) at phi=|0000>, chi0=chi1=cos(0.1)|0000>+sin(0.1)|1111>: gap +1.58e-04 (>0: REFUTED)
+[REF] (G) |c_0 + (2t-1) sum_|T|=1 c_T| <= sqrt(s0 nu0) at phi=|0000>, chi0=chi1=cos(0.05)|0000>+sin(0.05)|1111>: gap +4.90e-05 (>0: REFUTED)
+[REF] (Kb) s0 nu0 >= |o|^2 (1 - |<phi chi0|N|phi chi1>|) at cx_Kb_free_m4_d2.npy: gap +0.0312 (>0: REFUTED)
