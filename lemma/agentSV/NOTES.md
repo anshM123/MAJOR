@@ -324,3 +324,13 @@
   - branch-wise OV with optimised diagonal weights;
   - coordinate-plane POVMs (any proof must use non-basis directions).
 - **NUMERICAL:** near-pure adversarial normalised gap min +0.0043. Conjecture (Q): Σ_k w_k h(e_k) ≤ V for every rank-1 POVM.
+
+## TRI agent (agentTRI/RESULTS.md, PROOF.md): frustrated triangle NOT closed
+- **PROVED:**
+  - Lemma T: h(n) comes from a pencil τ(n) = Σ n_j M_j that is linear in n.
+  - Lemma FC (frame CAF bound): Σw h ≤ C_roof(σ)², giving the chain (OV3): C_roof² ≤ V ⇒ (Q) ⇒ (⋆). (OV3) is Osborne–Verstraete with a qutrit B.
+  - (OV3) for rank ≤ 2.
+  - A rank-3 normal form, with (⋆) when the b_i are orthonormal.
+- **NUMERICAL:** (P3*) sup_n[h(n)/(1−p(n)) + V₂(n)] ≥ Σ_c h(e_c) is V-free and implies (⋆). It holds on all tests (min margin +7.8e−5·T). (OV3) holds but is nearly tight near pure states.
+- **REFUTED:** superadditivity of √V (rigorous); the rotated forest bound; embedding into qubits; fixed bases; P3 without V₂; axis-restricted P3*.
+- **Assessment (Claude):** this sub-branch only feeds the qutrit FIRST-ORDER piece G₁. That piece is needed but not sufficient, so it is deprioritised in favour of the core (G₂/G₃ or direct t = 2/3).

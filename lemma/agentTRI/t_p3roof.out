@@ -1,0 +1,27 @@
+twoout_counter.npy         sumC2 0.1957527  Croof^2 0.1958063  supP3 0.1963801  (supP3-Croof^2)/T +2.917e-03
+starA_counter.npy          sumC2 0.1500341  Croof^2 0.1897660  supP3 0.3939096  (supP3-Croof^2)/T +4.193e-01
+plane_counter.npy          sumC2 0.8985818  Croof^2 0.8996216  supP3 0.9171430  (supP3-Croof^2)/T +1.768e-02
+np_3_1e-3.npy              sumC2 0.1957527  Croof^2 0.1958060  supP3 0.1963801  (supP3-Croof^2)/T +2.919e-03
+np3_3_6_1e-3.npy           sumC2 0.0001938  Croof^2 0.0001941  supP3 0.0001940  (supP3-Croof^2)/T -3.079e-04
+npT_3_9_1e-2.npy           sumC2 0.8834158  Croof^2 0.8834423  supP3 0.8834370  (supP3-Croof^2)/T -5.991e-06
+npT_4_9_1e-2.npy           sumC2 0.9559041  Croof^2 0.9560208  supP3 0.9559734  (supP3-Croof^2)/T -4.907e-05
+advP_np_3_eps0.01_s3.npy   sumC2 0.8603986  Croof^2 0.8606753  supP3 0.8623935  (supP3-Croof^2)/T +1.980e-03
+adv1_3_A_0.npy             sumC2 0.9807454  Croof^2 0.9810037  supP3 0.9814069  (supP3-Croof^2)/T +4.034e-04
+adv1_3_A_1.npy             sumC2 0.9683743  Croof^2 0.9688763  supP3 0.9701782  (supP3-Croof^2)/T +1.316e-03
+adv1_3_A_2.npy             sumC2 0.9437999  Croof^2 0.9445913  supP3 0.9457630  (supP3-Croof^2)/T +1.194e-03
+rand r=3                   sumC2 0.0306201  Croof^2 0.1476897  supP3 0.6777178  (supP3-Croof^2)/T +5.721e-01
+rand r=4                   sumC2 0.0739138  Croof^2 0.1829532  supP3 0.5391407  (supP3-Croof^2)/T +4.244e-01
+rand r=3                   sumC2 0.0140940  Croof^2 0.1254685  supP3 0.3745277  (supP3-Croof^2)/T +4.240e-01
+rand r=5                   sumC2 0.0265694  Croof^2 0.0566242  supP3 0.5414141  (supP3-Croof^2)/T +5.545e-01
+rand r=5                   sumC2 0.4193857  Croof^2 0.5116767  supP3 0.6756652  (supP3-Croof^2)/T +1.688e-01
+rand r=4                   sumC2 0.5923531  Croof^2 0.6142393  supP3 0.7148609  (supP3-Croof^2)/T +1.208e-01
+rand r=5                   sumC2 0.0015194  Croof^2 0.0236471  supP3 0.3365839  (supP3-Croof^2)/T +3.964e-01
+rand r=4                   sumC2 0.0005855  Croof^2 0.0125950  supP3 0.2885769  (supP3-Croof^2)/T +4.521e-01
+rand r=4                   sumC2 0.1581548  Croof^2 0.1997783  supP3 0.5535232  (supP3-Croof^2)/T +3.549e-01
+rand r=3                   sumC2 0.5759563  Croof^2 0.5866508  supP3 0.6256324  (supP3-Croof^2)/T +5.979e-02
+rand r=5                   sumC2 0.0337723  Croof^2 0.1298702  supP3 0.4851281  (supP3-Croof^2)/T +4.141e-01
+rand r=3                   sumC2 0.7425183  Croof^2 0.8046709  supP3 0.9218838  (supP3-Croof^2)/T +1.179e-01
+rand r=3                   sumC2 0.0157824  Croof^2 0.1014993  supP3 0.5802058  (supP3-Croof^2)/T +5.793e-01
+rand r=5                   sumC2 0.0067214  Croof^2 0.0172523  supP3 0.2246372  (supP3-Croof^2)/T +2.167e-01
+rand r=4                   sumC2 0.0349941  Croof^2 0.1267115  supP3 0.4401850  (supP3-Croof^2)/T +3.485e-01
+worst -0.0003078878118747229

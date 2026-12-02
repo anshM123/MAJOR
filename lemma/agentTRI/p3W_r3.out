@@ -1,0 +1,7 @@
+ start 0: init g 9.62506 -> final (supP3-sumC2)/(eps T) = 8.85828  sumC2 0.56430 T 0.96543  Cpl [np.float64(0.3842), np.float64(0.533), np.float64(0.3641)]
+ start 1: init g 4.00539 -> final (supP3-sumC2)/(eps T) = 3.58732  sumC2 0.15700 T 0.54814  Cpl [np.float64(0.2112), np.float64(0.3306), np.float64(0.0556)]
+ start 2: init g 3.20853 -> final (supP3-sumC2)/(eps T) = 3.39466  sumC2 0.66920 T 0.81232  Cpl [np.float64(0.3121), np.float64(0.3977), np.float64(0.6431)]
+ start 3: init g 15.95385 -> final (supP3-sumC2)/(eps T) = 14.84214  sumC2 0.07238 T 0.11409  Cpl [np.float64(0.0671), np.float64(0.2426), np.float64(0.0949)]
+ start 4: init g 27.67997 -> final (supP3-sumC2)/(eps T) = 26.79111  sumC2 0.02474 T 0.08625  Cpl [np.float64(0.1189), np.float64(0.0587), np.float64(0.0845)]
+ start 5: init g 16.12653 -> final (supP3-sumC2)/(eps T) = 18.43987  sumC2 0.14235 T 0.30264  Cpl [np.float64(0.283), np.float64(0.2182), np.float64(0.1211)]
+min 3.3946598109021218

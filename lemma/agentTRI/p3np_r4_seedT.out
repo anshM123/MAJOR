@@ -1,0 +1,4 @@
+ start 0: (supP3-sumC2)/(eps T) = 0.00627  sumC2 0.95591 T 0.96443  Cpl [np.float64(0.6538), np.float64(0.5895), np.float64(0.4253)]
+ start 1: (supP3-sumC2)/(eps T) = 0.08088  sumC2 0.97813 T 0.98479  Cpl [np.float64(0.6511), np.float64(0.6037), np.float64(0.4356)]
+ start 2: (supP3-sumC2)/(eps T) = 0.52883  sumC2 0.92282 T 0.93977  Cpl [np.float64(0.6105), np.float64(0.614), np.float64(0.4161)]
+min 0.006274985205210552

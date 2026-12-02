@@ -1,0 +1,7 @@
+Step T   (tau(n) = n.M is linear; Takagi values = Wootters lambdas of sigma_(n perp)): max err 2.0e-15
+Step B   (|m(y)| = C(y) = 2 sqrt det rho_L(y): err 8.0e-15;  C(P_(n perp) y) = |n.m(y)|: err 2.1e-14)
+Step R   (C(sigma_(n perp)) - sum_k |n.m_k| <= 0 over 300 decompositions): max -3.9e-03
+Step L2  (sum_j w_j h(e_j) - (sum_k C(y_k))^2 <= 0, random POVMs x decompositions): max -6.8e-02;  |frame trace of majorant - (sum C)^2| 4.4e-16
+Step OV2 (rank 2: Croof_found^2 - (T - C(rho_LC)^2) <= 0): max -8.8e-02;  |V_found - (T - C(rho_LC)^2)| max 1.6e-07
+Step P3  (pure sigma: P3(n) = T for every n): max err 1.1e-15
+Step N3  (rank-3 normal form: Takagi(c^T D c) = Takagi(tau(n)): rel err 8.4e-16;  b orthonormal: C_pi = 2|det(a_i,a_j)||<c_i,c_j>|: err 2.1e-14)

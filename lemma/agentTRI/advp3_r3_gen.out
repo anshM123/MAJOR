@@ -1,0 +1,6 @@
+s0 it0 g +4.306e-01  supP3 0.479881 sumC2 0.196134  Cpl [np.float64(0.1669), np.float64(0.2509), np.float64(0.3245)]
+s0 it50 g +1.578e-02  supP3 0.511526 sumC2 0.499090  Cpl [np.float64(0.1778), np.float64(0.2852), np.float64(0.6214)]
+s0 it100 g +3.781e-03  supP3 0.528261 sumC2 0.525158  Cpl [np.float64(0.1449), np.float64(0.2253), np.float64(0.6734)]
+s0 it150 g +1.858e-03  supP3 0.537054 sumC2 0.535508  Cpl [np.float64(0.134), np.float64(0.2055), np.float64(0.6894)]
+s0 it200 g +3.893e-03  supP3 0.547460 sumC2 0.544181  Cpl [np.float64(0.1293), np.float64(0.2032), np.float64(0.6973)]
+s0 it250 g +3.375e-03  supP3 0.557232 sumC2 0.554351  Cpl [np.float64(0.1266), np.float64(0.207), np.float64(0.7039)]
