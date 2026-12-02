@@ -1,0 +1,7 @@
+# n=3 d=2 seed=2
+  0 k= 2 r=+0.7500000000 |g|=6.2e-16 index(asc/0/desc)=2/14/16 eps=9.259e-01 1-po=2.500e-01 spect=0 S=1.48148 S2=1.48148 class=OUT (30s)
+  1 k= 3 r=+0.7777777778 |g|=4.5e-13 index(asc/0/desc)=0/13/19 eps=0.000e+00 1-po=-4.441e-16 spect=0 S=1.66667 S2=1.66667 class=P (26s)
+  2 no convergence (|g|=1.1e-01, r=+0.76989)
+  3 k= 5 r=+0.7777777778 |g|=1.4e-15 index(asc/0/desc)=0/13/19 eps=0.000e+00 1-po=-8.882e-16 spect=0 S=1.66667 S2=1.66667 class=P (27s)
+  4 k= 2 r=+0.7500000000 |g|=3.5e-15 index(asc/0/desc)=2/14/16 eps=9.259e-01 1-po=2.500e-01 spect=0 S=1.48148 S2=1.48148 class=OUT (27s)
+  5 k= 2 r=+0.7777777778 |g|=1.4e-14 index(asc/0/desc)=0/13/19 eps=0.000e+00 1-po=-6.661e-16 spect=0 S=1.66667 S2=1.66667 class=P (33s)

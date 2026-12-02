@@ -36,9 +36,13 @@ def nparams(n, d, nc, phimode):
     Dc, Dr, D = d ** nc, d ** (n - nc), d ** n
     return 2 * (2 * Dc + (Dr if phimode == 'free' else 0) + 2 * D)
 
+STRONG = False   # if True: compare with the single K = {core site} budget term (Theorem 4's strong form)
+
 def excess(x, n, d, t, nc, phimode):
     U, V = build(x, n, d, nc, phimode)
     Q, sU, sV = ovr.law_t(U, V, n)
+    if STRONG:   # core site = tensor axis 0 = bit 0 (mask 1)
+        return -ovr.gt(ovr.Aop(Q, n, t)) / (2 * t) - torch.sqrt(torch.clamp(sU[1], min=0) * torch.clamp(sV[1], min=0) + 1e-300)
     return -ovr.gt(ovr.Aop(Q, n, t)) / (2 * t) - ovr.Bt(sU, sV, n, t)
 
 def seeds(n, d, nc, phimode, rng, nrand):
@@ -86,7 +90,7 @@ def run(n, d, t, nc, phimode, nrand, seed, maxiter=300):
         res.append((nm, -r.fun))
         if -r.fun > best[0]: best = (-r.fun, r.x, nm)
     top = sorted(res, key=lambda a: -a[1])[:3]
-    print(f'AHS n={n} d={d} t={t:.4f} core={nc} phi={phimode}: max AH excess {best[0]:+.3e} (from {best[2]}); top3 '
+    print(f'AHS{"-strong" if STRONG else ""} n={n} d={d} t={t:.4f} core={nc} phi={phimode}: max AH excess {best[0]:+.3e} (from {best[2]}); top3 '
           f'{[(a, float("%.3g" % b)) for a, b in top]}; {len(res)} starts {time.time()-t0:.0f}s', flush=True)
     return best
 
@@ -94,5 +98,7 @@ if __name__ == '__main__':
     a = sys.argv
     n, d, t, nc, pm, nr, sd = int(a[1]), int(a[2]), float(eval(a[3])), int(a[4]), a[5], int(a[6]), int(a[7])
     mi = int(a[8]) if len(a) > 8 else 300
+    if 'strong' in a[9:]:
+        STRONG = True
     b = run(n, d, t, nc, pm, nr, sd, mi)
     if b[0] > 1e-7: np.save(os.path.join(HERE, f'cx_AHS_n{n}_d{d}_c{nc}_{pm}.npy'), b[1])

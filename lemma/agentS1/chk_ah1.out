@@ -1,0 +1,10 @@
+60 one-sided product frames (n = 2..5 at d = 2, n = 2,3 at d = 3; phi = |0>, random product, random; V random / half-spectator / near / entangled across c|R / F1-W), t = 1/2, 2/3, 1/sqrt2; 1080 random M, |det M| = 1
+[T4id] max |<vec M|A^G|vec M> - (eta formula)|                              = 5.7e-14
+[T4a]  min slack of the AM-GM / C-S step                                   = +7.18e-02  (>= 0)
+[T4b]  min slack of Theorem 2 (homogeneous) on (eta00, eta11)              = +1.48e-03  (>= 0)
+[T4c]  max |Pi0(eta00 eta11 - eta01 eta10) - conj(det M) Pi0 D|           = 2.6e-15
+[T4d]  max |sigma^V_c(law) - sum_i<i' |Pi0(..)|^2|, |sigma^U_c - s0|       = 6.7e-16, 8.9e-16
+[T4]   min (g(A) + 2t sqrt(s0)|Pi0 D|)                                     = +1.15e-02  (>= 0)
+[T4]   min (sqrt(sigma^U_c sigma^V_c) - sqrt(s0)|Pi0 D|)                   = -4.44e-16  (>= 0)
+[T4]   min (g(A)/(2t) + B_t)  = -(AH_tw excess)                            = +1.15e-02  (>= 0)
+[T3]   120 quadruples (m = 2,3,4 at d = 2; m = 2 at d = 3): min slack of the four-state inequality = +1.14e-02  (>= 0)

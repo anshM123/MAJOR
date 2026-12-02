@@ -1,0 +1,3 @@
+AHS-strong n=3 d=2 t=0.6667 core=1 phi=free: max AH excess +1.862e-08 (from hs_0W~0); top3 [('hs_0W~0', 1.86e-08), ('hs_WW~0', 1.76e-08), ('hs_WG~1', 1.54e-08)]; 38 starts 80s
+AHS-strong n=2 d=3 t=0.6667 core=1 phi=free: max AH excess +5.481e-09 (from hs_0G~1); top3 [('hs_0G~1', 5.48e-09), ('hs_GG~0', 4.62e-09), ('hs_GW~1', 6.17e-10)]; 24 starts 44s
+AHS-strong n=4 d=2 t=0.7071 core=1 phi=prod: max AH excess -5.146e-06 (from hs_BG~1); top3 [('hs_BG~1', -5.15e-06), ('hs_00~0', -6.18e-06), ('hs_WW~0', -7.32e-06)]; 36 starts 342s

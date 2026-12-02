@@ -1,0 +1,8 @@
+# AH_tw ratio, n=3 d=2 t=0.6667 seed=1
+  0 R=+0.99001894 |g|=3.1e-01 eps=0.00e+00 cut=0 Bt=0.9957 cos(U,V)=1.000,0.945 class=ANCH (85s)
+  1 R=+0.99997103 |g|=7.5e-02 eps=3.02e-14 cut=0 Bt=0.9998 cos(U,V)=1.000,1.000 class=ANCH (54s)
+  2 R=+0.99459981 |g|=2.4e-01 eps=0.00e+00 cut=0 Bt=0.9995 cos(U,V)=1.000,0.980 class=ANCH (83s)
+  3 R=+0.99631205 |g|=2.9e-01 eps=0.00e+00 cut=0 Bt=0.9911 cos(U,V)=1.000,0.985 class=ANCH (70s)
+  4 R=+0.99986888 |g|=6.9e-02 eps=2.50e-16 cut=0 Bt=1.0000 cos(U,V)=1.000,1.000 class=ANCH (120s)
+  5 R=+0.98185782 |g|=3.0e+00 eps=1.84e-16 cut=0 Bt=0.9860 cos(U,V)=1.000,0.937 class=ANCH (96s)
+  6 R=+0.99286134 |g|=1.9e-01 eps=0.00e+00 cut=0 Bt=0.9978 cos(U,V)=1.000,0.966 class=ANCH (201s)
