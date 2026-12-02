@@ -11,3 +11,6 @@ SYMSCAN m=3 t=0.9300: max P1 gap +3.7570e-08 theta=3.142
 SYMSCAN m=3 t=0.9000: max P1 gap +3.8923e-08 theta=3.142
 SYMSCAN m=3 t=0.8500: max P1 gap +3.9789e-08 theta=3.142
 SYMSCAN m=3 t=0.8000: max P1 gap +1.5231e-08 theta=3.142
+SYMSCAN m=3 t=0.7500: max P1 gap +2.7279e-08 theta=0.000
+SYMSCAN m=3 t=0.7071: max P1 gap +2.3511e-08 theta=0.000
+SYMSCAN m=3 t=0.6667: max P1 gap +1.7036e-08 theta=3.142
