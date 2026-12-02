@@ -140,8 +140,9 @@ def QX(p0, p1, c0, c1, m, d, t):
     T = isT(p0)
     def ph(x, y):
         o = (x.conj()*y).sum()
+        if not T: return y*np.exp(-1j*np.angle(o))
         a = o.abs()
-        return y*(o.conj()/(a+1e-300)) if T else y*np.exp(-1j*np.angle(o))
+        return y*(o.conj()/(a+1e-300))
     p1 = ph(p0, p1); c1 = ph(c0, c1)
     q = Q(p0, p1, c0, c1, m, d, t)
     oU = (p0.conj()*p1).sum().real; oV = (c0.conj()*c1).sum().real
@@ -164,4 +165,13 @@ def QX(p0, p1, c0, c1, m, d, t):
     q['gapAQ'] = absc - q['s00'] - 2*t*q['Bodd']                                         # (AQ)
     q['gapS4e'] = q['oU']*q['oV'] - q['sqpi0'] - kap*q['s00']
     q['gapS4'] = q['oU']*q['oV'] - q['B'] - kap*q['s00']
+    # c_empty = <A0|Pi_0|A1> = 2^-m sum_R <A0|F_R|A1> ; <A0|F_R|A1> = Z_R-part of relabelled quadruple: cross with chi0<->chi1
+    qa = Q(p0, p1, c1, c0, m, d, t)
+    cr = qa['cross']                     # <phi0 chi0|F_R|phi1 chi1> for each R
+    c0 = cr.sum()/2**m
+    q['c0'] = c0
+    absc0 = c0.abs() if T else abs(c0)
+    q['gapS4c'] = q['oU']*q['oV'] - absc0 - (q['Beven'] - q['sqpi0']) + (2*t-1)*q['Bodd'] - kap*q['s00']
+    q['gapS4c0'] = q['oU']*q['oV'] - absc0 + (2*t-1)*q['Bodd'] - kap*q['s00']
+    q['gapLC'] = absc0 - q['sqpi0']
     return q

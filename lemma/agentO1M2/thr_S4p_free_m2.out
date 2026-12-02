@@ -1,1 +1,15 @@
 t=0.775000 maxgap=-2.199e-13
+t=0.812500 maxgap=-1.106e-11
+t=0.831250 maxgap=3.246e-04
+t=0.821875 maxgap=-9.997e-12
+t=0.826563 maxgap=6.320e-05
+t=0.824219 maxgap=8.407e-06
+t=0.823047 maxgap=1.368e-07
+t=0.822461 maxgap=-1.858e-11
+t=0.822754 maxgap=-4.448e-11
+t=0.822900 maxgap=2.730e-09
+t=0.822827 maxgap=-1.882e-10
+t=0.822864 maxgap=-5.479e-11
+t=0.822882 maxgap=5.757e-11
+t=0.822891 maxgap=1.115e-09
+THRESHOLD m=2 d=2 mode=free stat=S4p: t* in [0.822882,0.822891]

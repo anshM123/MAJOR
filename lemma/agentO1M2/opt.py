@@ -27,7 +27,7 @@ def stat_fn(name):
     if name == 'O1': return lambda q, t: q['gap']
     if name == 'P1': return lambda q, t: q['gapP1']
     if name == 'Pk': return lambda q, t: q['gapPk']
-    if name in ('T3', 'Tri', 'C3', 'S4p', 'AQ', 'S4e', 'S4'):
+    if name in ('T3', 'Tri', 'C3', 'S4p', 'AQ', 'S4e', 'S4', 'S4c', 'S4c0', 'LC'):
         return lambda q, t: QXcache(q, t)['gap'+name]
     if name.startswith('O1R+'):   # region e01 e10 >= (1+eta) e00 e11 (penalised)
         eta = float(name[4:] or 0)
