@@ -1,0 +1,21 @@
+m=2 d=2 t=0.5000 mode=free stat=S4t best=-2.037e-11 brute_gap=-1.970e-11
+m=2 d=2 t=0.3000 mode=free stat=S4t best=-9.654e-15 brute_gap=-4.959e-15
+m=2 d=2 t=1.0000 mode=free stat=S4t best=1.464e-01 brute_gap=-1.296e+00
+t=0.775000 maxgap=3.395e-02
+t=0.737500 maxgap=1.520e-02
+t=0.718750 maxgap=5.822e-03
+t=0.709375 maxgap=1.134e-03
+t=0.704687 maxgap=-4.387e-10
+t=0.707031 maxgap=-7.182e-11
+t=0.708203 maxgap=5.481e-04
+t=0.707617 maxgap=2.552e-04
+t=0.707324 maxgap=1.087e-04
+t=0.707178 maxgap=3.545e-05
+t=0.707104 maxgap=-3.618e-11
+t=0.707141 maxgap=1.714e-05
+t=0.707123 maxgap=7.983e-06
+t=0.707114 maxgap=3.405e-06
+THRESHOLD m=2 d=2 mode=free stat=S4t: t* in [0.707104,0.707114]
+m=2 d=3 t=0.6667 mode=free stat=S4t best=-3.559e-10 brute_gap=-3.978e-09
+m=3 d=2 t=0.6667 mode=free stat=S4t best=2.614e-02 brute_gap=-4.419e-01
+m=3 d=2 t=0.7071 mode=free stat=S4t best=5.769e-02 brute_gap=-5.429e-01

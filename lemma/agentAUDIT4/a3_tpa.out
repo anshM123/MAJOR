@@ -12,3 +12,50 @@ m=2 d=3 t=0.300 max gap -2.51e-10
 m=2 d=3 t=0.667 max gap -7.58e-10
 m=2 d=3 t=1.000 max gap -2.58e-10
 m=3 d=2 t=0.300 max gap -1.83e-09
+m=3 d=2 t=0.667 max gap -8.63e-10
+m=3 d=2 t=1.000 max gap -3.35e-10
+
+== [T2] Theorem 2: phi0 = a x z, chi0 = c x z (z product), phi1, chi1 arbitrary: (P1) ==
+m=2 d=2 t=0.050 max (P1) gap -5.55e-10
+m=2 d=2 t=0.300 max (P1) gap -5.62e-12
+m=2 d=2 t=0.500 max (P1) gap -1.35e-04
+m=2 d=2 t=0.667 max (P1) gap -7.77e-11
+m=2 d=2 t=0.900 max (P1) gap -8.07e-11
+m=2 d=2 t=1.000 max (P1) gap -6.56e-11
+m=3 d=2 t=0.050 max (P1) gap -3.07e-09
+m=3 d=2 t=0.300 max (P1) gap -2.34e-05
+m=3 d=2 t=0.500 max (P1) gap -2.18e-03
+m=3 d=2 t=0.667 max (P1) gap -1.89e-03
+m=3 d=2 t=0.900 max (P1) gap -1.12e-05
+m=3 d=2 t=1.000 max (P1) gap -2.61e-04
+m=2 d=3 t=0.050 max (P1) gap -1.19e-09
+m=2 d=3 t=0.300 max (P1) gap -4.51e-09
+m=2 d=3 t=0.500 max (P1) gap -3.47e-05
+m=2 d=3 t=0.667 max (P1) gap -1.18e-03
+m=2 d=3 t=0.900 max (P1) gap -7.87e-04
+m=2 d=3 t=1.000 max (P1) gap -1.57e-03
+[S1] expansion residual 3.4e-16
+
+== [C11] Cor 1.1: phi0, phi1, chi0 products, chi1 arbitrary: (P1) ==
+m=2 d=2 t=0.300 max gap -8.05e-11
+m=2 d=2 t=0.500 max gap -2.49e-10
+m=2 d=2 t=0.667 max gap -3.21e-10
+m=2 d=2 t=1.000 max gap -2.87e-11
+m=3 d=2 t=0.300 max gap -7.65e-10
+m=3 d=2 t=0.500 max gap -6.29e-10
+m=3 d=2 t=0.667 max gap -4.00e-03
+m=3 d=2 t=1.000 max gap -1.56e-09
+m=2 d=3 t=0.300 max gap -2.75e-09
+m=2 d=3 t=0.500 max gap -4.80e-09
+m=2 d=3 t=0.667 max gap -2.42e-09
+m=2 d=3 t=1.000 max gap -1.33e-09
+
+== [C12] Cor 1.2: phi0 = phi x a, phi1 = phi x b, chi0 = chi x c (block A entangled), chi1 arbitrary: (O1) ==
+mA=1 d=2 t=0.500 max (O1) gap -6.94e-10 ; (Pk) gap -1.43e-04
+mA=1 d=2 t=0.667 max (O1) gap -1.17e-09 ; (Pk) gap -5.94e-06
+mA=1 d=2 t=0.707 max (O1) gap -2.33e-09 ; (Pk) gap -5.43e-09
+mA=2 d=2 t=0.500 max (O1) gap -2.74e-06 ; (Pk) gap -8.79e-06
+mA=2 d=2 t=0.667 max (O1) gap -8.20e-09 ; (Pk) gap -6.31e-07
+mA=2 d=2 t=0.707 max (O1) gap -1.16e-05 ; (Pk) gap -1.80e-09
+mA=1 d=3 t=0.500 max (O1) gap -1.52e-08 ; (Pk) gap -3.20e-03
+mA=1 d=3 t=0.667 max (O1) gap -1.58e-09 ; (Pk) gap -2.68e-03

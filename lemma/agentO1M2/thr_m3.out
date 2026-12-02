@@ -1,2 +1,30 @@
 t=0.765000 maxgap=-4.550e-13
 t=0.797500 maxgap=-6.068e-11
+t=0.813750 maxgap=-2.240e-10
+t=0.821875 maxgap=-1.726e-09
+t=0.825937 maxgap=7.777e-03
+t=0.823906 maxgap=6.084e-03
+t=0.822891 maxgap=5.258e-03
+t=0.822383 maxgap=4.837e-03
+t=0.822129 maxgap=4.627e-03
+t=0.822002 maxgap=4.522e-03
+t=0.821938 maxgap=4.469e-03
+t=0.821907 maxgap=4.443e-03
+t=0.821891 maxgap=4.430e-03
+t=0.821883 maxgap=4.423e-03
+THRESHOLD m=3 d=2 mode=free stat=O1: t* in [0.821875,0.821883]
+t=0.765000 maxgap=-2.998e-15
+t=0.797500 maxgap=-6.262e-13
+t=0.813750 maxgap=-8.278e-12
+t=0.821875 maxgap=4.419e-03
+t=0.817812 maxgap=1.076e-03
+t=0.815781 maxgap=-7.947e-10
+t=0.816797 maxgap=2.449e-04
+t=0.816289 maxgap=-9.793e-11
+t=0.816543 maxgap=3.754e-05
+t=0.816416 maxgap=-1.262e-10
+t=0.816479 maxgap=-1.152e-10
+t=0.816511 maxgap=1.162e-05
+t=0.816495 maxgap=-9.988e-11
+t=0.816503 maxgap=5.141e-06
+THRESHOLD m=3 d=2 mode=diag stat=O1: t* in [0.816495,0.816503]

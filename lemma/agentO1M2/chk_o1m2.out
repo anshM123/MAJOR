@@ -15,6 +15,11 @@
 [THR+] +2.149e-07  gap at t = t*+1e-3, eps = 1e-2 (> 0: violation)
 [THR-] -2.204e-07  gap at t = t*-1e-3, eps = 1e-2 (< 0)
 [THR1] +1.340e-01  gap at t = 1, eps = 1 (= 1 - sqrt(3)/2 = 0.133975)
+[THR3] -8.155e-04  F1-W m=3 (O1) gap at t=0.81550 (sqrt(2/3)=0.81650); S4p gap -1.00e-03
+[THR3] +8.175e-04  F1-W m=3 (O1) gap at t=0.81750 (sqrt(2/3)=0.81650); S4p gap 1.00e-03
+[THR3] +2.873e-03  F1-W m=3 (O1) gap at t=0.82000 (sqrt(2/3)=0.81650); S4p gap 3.50e-03
 [REF-C3] +1.111e-01  C3 (Thm3 bound + |c| in O1) at m=1 split, t=0.6667; exact t(t-1/2) = 0.1111
 [REF-C3] +1.464e-01  C3 (Thm3 bound + |c| in O1) at m=1 split, t=0.7071; exact t(t-1/2) = 0.1464
 [REF-S4c] +2.500e-01  S4c (sqrt(piU0 piV0) -> |<A0|Pi_0|A1>| in S4'), m=2, t=2/3 (saved point); S4' gap there -0.500
+[REF-S4t] +2.614e-02  S4t (signed budget sum_E (-t)^|E| sqrt(piU piV)) at best_S4t_free_m3_d2_t0.6667.npy; S4' gap -0.106, O1 gap -0.442 (brute -0.442)
+[REF-S4t] +5.769e-02  S4t (signed budget sum_E (-t)^|E| sqrt(piU piV)) at best_S4t_free_m3_d2_t0.7071.npy; S4' gap -0.084, O1 gap -0.543 (brute -0.543)

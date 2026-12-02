@@ -53,7 +53,7 @@ for d in (2, 3):
         for t in TS:
             q = QX(*v, 2, d, t)
             # D^A_U^2 = 2 piU_{A}, A = first site <-> bitmask 0b10 ; B <-> 0b01
-            DA = np.sqrt(2*q['piU'][2].real*2*q['piV'][2].real); DB = np.sqrt(2*q['piU'][1].real*2*q['piV'][1].real)
+            DA = np.sqrt(max(4*q['piU'][2].real*q['piV'][2].real, 0)); DB = np.sqrt(max(4*q['piU'][1].real*q['piV'][1].real, 0))
             mx = max(mx, abs(t*(DA+DB) - 2*t*q['Bodd']))
             mxg = max(mxg, q['gapAQ'])
 rep('AQid', mx, 'm=2: |t(D^A_U D^A_V + D^B_U D^B_V) - 2t B_odd|')
@@ -138,6 +138,11 @@ rep('THR-', thr_gap(ts-1e-3, 1e-2), 'gap at t = t*-1e-3, eps = 1e-2 (< 0)')
 rep('THR1', thr_gap(1.0, 1.0), 'gap at t = 1, eps = 1 (= 1 - sqrt(3)/2 = %.6f)' % (1-np.sqrt(3)/2))
 print(f"t* = (sqrt7-1)/2 = {ts:.7f}")
 
+# F1-W at m = 3: phi0=phi1=|000>, chi0=chi1=W_3 ; gap t - sqrt(2/3) up to positive factor; S4' fails too
+for t in (np.sqrt(2/3)-1e-3, np.sqrt(2/3)+1e-3, 0.82):
+    q = QX(ket('000'), ket('000'), wst(3), wst(3), 3, 2, t)
+    rep('THR3', q['gap'], 'F1-W m=3 (O1) gap at t=%.5f (sqrt(2/3)=%.5f); S4p gap %.2e' % (t, np.sqrt(2/3), q['gapS4p']))
+
 # ---------------------------------------------------------------- 6. refutations
 # C3 at m = 1 split: phi0=chi0=|0>, phi1=chi1=|1>
 for t in (2/3, SQ2):
@@ -146,4 +151,8 @@ for t in (2/3, SQ2):
 v = list(np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'best_S4c_free_m2_d2_t0.6667.npy')))
 q = QX(*v, 2, 2, 2/3)
 rep('REF-S4c', q['gapS4c'], "S4c (sqrt(piU0 piV0) -> |<A0|Pi_0|A1>| in S4'), m=2, t=2/3 (saved point); S4' gap there %.3f" % q['gapS4p'])
+for f, m, t in [('best_S4t_free_m3_d2_t0.6667.npy', 3, 2/3), ('best_S4t_free_m3_d2_t0.7071.npy', 3, 1/np.sqrt(2))]:
+    v = list(np.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), f)))
+    q = QX(*v, m, 2, t); b = brute(*v, m, 2, t)
+    rep('REF-S4t', q['gapS4t'], "S4t (signed budget sum_E (-t)^|E| sqrt(piU piV)) at %s; S4' gap %.3f, O1 gap %.3f (brute %.3f)" % (f, q['gapS4p'], q['gap'], b['gap']))
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'chk_o1m2.out'), 'w').write('\n'.join(out)+'\n')

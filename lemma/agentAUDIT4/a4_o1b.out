@@ -21,3 +21,80 @@ K=1 d=2 mode=eq   mR=2 m=3 t=0.707 Pk V-side max gap -2.49e-04
 K=2 d=2 mode=eq   mR=1 m=3 t=0.300 Pk U-side max gap -1.61e-01
 K=2 d=2 mode=eq   mR=1 m=3 t=0.300 Pk V-side max gap -1.61e-01
 K=2 d=2 mode=eq   mR=1 m=3 t=0.667 Pk U-side max gap -1.85e-06
+K=2 d=2 mode=eq   mR=1 m=3 t=0.667 Pk V-side max gap -1.01e-06
+K=2 d=2 mode=eq   mR=1 m=3 t=0.707 Pk U-side max gap -2.53e-08
+K=2 d=2 mode=eq   mR=1 m=3 t=0.707 Pk V-side max gap -1.62e-09
+K=1 d=3 mode=eq   mR=1 m=2 t=0.300 Pk U-side max gap -2.00e-01
+K=1 d=3 mode=eq   mR=1 m=2 t=0.300 Pk V-side max gap -2.00e-01
+K=1 d=3 mode=eq   mR=1 m=2 t=0.667 Pk U-side max gap -2.83e-09
+K=1 d=3 mode=eq   mR=1 m=2 t=0.667 Pk V-side max gap -9.99e-10
+K=1 d=3 mode=eq   mR=1 m=2 t=0.707 Pk U-side max gap -5.09e-09
+K=1 d=3 mode=eq   mR=1 m=2 t=0.707 Pk V-side max gap -7.51e-09
+K=1 d=2 mode=one  mR=1 m=2 t=0.500 P1 U-side max gap -1.35e-05
+K=1 d=2 mode=one  mR=1 m=2 t=0.500 P1 V-side max gap -3.72e-04
+K=1 d=2 mode=one  mR=1 m=2 t=0.667 P1 U-side max gap -2.53e-07
+K=1 d=2 mode=one  mR=1 m=2 t=0.667 P1 V-side max gap -2.64e-06
+K=1 d=2 mode=one  mR=1 m=2 t=0.900 P1 U-side max gap -7.25e-08
+K=1 d=2 mode=one  mR=1 m=2 t=0.900 P1 V-side max gap -3.19e-05
+K=1 d=2 mode=one  mR=1 m=2 t=1.000 P1 U-side max gap -2.07e-10
+K=1 d=2 mode=one  mR=1 m=2 t=1.000 P1 V-side max gap -3.98e-11
+K=2 d=2 mode=one  mR=1 m=3 t=0.500 P1 U-side max gap -2.70e-09
+K=2 d=2 mode=one  mR=1 m=3 t=0.500 P1 V-side max gap -1.66e-05
+K=2 d=2 mode=one  mR=1 m=3 t=0.667 P1 U-side max gap -1.86e-04
+K=2 d=2 mode=one  mR=1 m=3 t=0.667 P1 V-side max gap -1.55e-05
+K=2 d=2 mode=one  mR=1 m=3 t=1.000 P1 U-side max gap -8.32e-10
+K=2 d=2 mode=one  mR=1 m=3 t=1.000 P1 V-side max gap -3.20e-10
+K=1 d=3 mode=one  mR=1 m=2 t=0.500 P1 U-side max gap -3.42e-06
+K=1 d=3 mode=one  mR=1 m=2 t=0.500 P1 V-side max gap -1.12e-05
+K=1 d=3 mode=one  mR=1 m=2 t=1.000 P1 U-side max gap -4.22e-10
+K=1 d=3 mode=one  mR=1 m=2 t=1.000 P1 V-side max gap -3.22e-10
+K=1 d=2 mode=one  mR=1 m=2 t=0.050 Pk U-side max gap -2.48e-01
+K=1 d=2 mode=one  mR=1 m=2 t=0.050 Pk V-side max gap -2.48e-01
+K=1 d=2 mode=one  mR=1 m=2 t=0.200 Pk U-side max gap -2.13e-01
+K=1 d=2 mode=one  mR=1 m=2 t=0.200 Pk V-side max gap -2.11e-01
+K=1 d=2 mode=one  mR=1 m=2 t=0.400 Pk U-side max gap -9.01e-02
+K=1 d=2 mode=one  mR=1 m=2 t=0.400 Pk V-side max gap -9.00e-02
+K=1 d=2 mode=one  mR=1 m=2 t=1.000 Pk U-side max gap -5.51e-11
+K=1 d=2 mode=one  mR=1 m=2 t=1.000 Pk V-side max gap -2.96e-10
+K=2 d=2 mode=none mR=0 m=2 t=0.500 P1 U-side max gap -3.19e-10
+K=2 d=2 mode=none mR=0 m=2 t=0.500 P1 V-side max gap -3.82e-10
+K=2 d=2 mode=none mR=0 m=2 t=0.667 P1 U-side max gap -1.68e-10
+K=2 d=2 mode=none mR=0 m=2 t=0.667 P1 V-side max gap -1.24e-10
+K=2 d=2 mode=none mR=0 m=2 t=0.900 P1 U-side max gap -1.14e-10
+K=2 d=2 mode=none mR=0 m=2 t=0.900 P1 V-side max gap -7.96e-11
+K=2 d=2 mode=none mR=0 m=2 t=1.000 P1 U-side max gap -5.09e-10
+K=2 d=2 mode=none mR=0 m=2 t=1.000 P1 V-side max gap -5.70e-11
+K=3 d=2 mode=none mR=0 m=3 t=0.500 P1 U-side max gap -3.27e-09
+K=3 d=2 mode=none mR=0 m=3 t=0.500 P1 V-side max gap -1.38e-09
+K=3 d=2 mode=none mR=0 m=3 t=0.667 P1 U-side max gap -4.18e-10
+K=3 d=2 mode=none mR=0 m=3 t=0.667 P1 V-side max gap -1.52e-09
+K=3 d=2 mode=none mR=0 m=3 t=1.000 P1 U-side max gap -6.29e-10
+K=3 d=2 mode=none mR=0 m=3 t=1.000 P1 V-side max gap -1.02e-09
+K=2 d=3 mode=none mR=0 m=2 t=0.500 P1 U-side max gap -1.03e-09
+K=2 d=3 mode=none mR=0 m=2 t=0.500 P1 V-side max gap -2.86e-09
+K=2 d=3 mode=none mR=0 m=2 t=1.000 P1 U-side max gap -1.19e-09
+K=2 d=3 mode=none mR=0 m=2 t=1.000 P1 V-side max gap -6.44e-10
+K=2 d=2 mode=none mR=0 m=2 t=0.100 Pk U-side max gap -2.40e-01
+K=2 d=2 mode=none mR=0 m=2 t=0.100 Pk V-side max gap -2.40e-01
+K=2 d=2 mode=none mR=0 m=2 t=0.300 Pk U-side max gap -1.60e-01
+K=2 d=2 mode=none mR=0 m=2 t=0.300 Pk V-side max gap -1.60e-01
+
+== probe beyond the stated ranges (informational, not claims) ==
+K=2 d=2 mode=none mR=0 t=0.100 P1 max gap -2.40e-01
+K=2 d=2 mode=none mR=0 t=0.300 P1 max gap -1.60e-01
+K=2 d=2 mode=none mR=0 t=0.450 P1 max gap -4.75e-02
+K=1 d=2 mode=one  mR=1 t=0.300 P1 max gap -1.61e-01
+K=1 d=2 mode=one  mR=1 t=0.450 P1 max gap -4.76e-02
+K=1 d=2 mode=eq   mR=1 t=0.800 Pk max gap -4.62e-10
+K=1 d=2 mode=eq   mR=1 t=0.900 Pk max gap -2.71e-11
+K=1 d=2 mode=eq   mR=1 t=1.000 Pk max gap -8.40e-11
+K=1 d=2 mode=eq   mR=2 t=0.800 O1 max gap -1.60e-01
+K=1 d=2 mode=eq   mR=2 t=1.000 O1 max gap 1.34e-01
+
+== [MB1] Step 3 sector lower bound and Step 2 energy bounds, random chi's ==
+{'MB1': '-1.4e-03', 'ME0': '4.4e-16', 'ME1': '1.1e-15', 'MZ': '4.6e-16'} (MB1/ME*: max of lower-bound minus true value, must be <= 0)
+
+== [M2] Cor M.2: (item-1 quadruple, Pk) x (one-site quadruple, P1) -> (Pk) ==
+t=0.300 max (Pk) gap -1.54e-01
+t=0.667 max (Pk) gap -2.82e-08
+t=0.707 max (Pk) gap -8.06e-08

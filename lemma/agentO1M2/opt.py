@@ -29,6 +29,14 @@ def stat_fn(name):
     if name == 'Pk': return lambda q, t: q['gapPk']
     if name in ('T3', 'Tri', 'C3', 'S4p', 'AQ', 'S4e', 'S4', 'S4c', 'S4c0', 'LC', 'S4t', 'S4t0'):
         return lambda q, t: QXcache(q, t)['gap'+name]
+    if name == 'S4COV':   # coverage of S4' by proved bounds on o (Thm 3, Prop S)
+        def f(q, t):
+            qx = QXcache(q, t)
+            X = qx['Beven'] - (2*t-1)*qx['Bodd'] + (1-t)/t*qx['s00']
+            F1 = qx['T3'] - X
+            F2 = qx['sqpi0'] + (qx['s00'] + qx['a'].real)/(4*t) - X
+            return torch.minimum(F1, F2)
+        return f
     if name == 'MINCH':   # best proved chain at the point (coverage diagnostic), t <= 1/sqrt2
         def f(q, t):
             qx = QXcache(q, t)
