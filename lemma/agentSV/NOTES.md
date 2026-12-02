@@ -309,3 +309,18 @@
   - It fails without antisymmetry (−24).
   - Route: explicit dual certificates Z_S, starting at n = 2.
 - **Refuted:** Pauli-diagonal relaxation (−2.82); pattern-block pinching (−4.48); the merge inequality (−4); termwise pairing.
+
+## STAR agent (agentSTAR/RESULTS.md, PROOF.md): (⋆) proved except the "frustrated triangle"
+- **PROVED:**
+  - Exact identity T = F_B + F_C.
+  - (⋆) for rank σ ≤ 2.
+  - (⋆) for σ supported on L⊗F with dim F = 2; this is tight on a non-aligned family.
+  - Lemma K (filter branches see h(n) = C(σ_{n⊥})²).
+  - **Forest theorem (any d):** Σ_{π∈forest}C_π² ≤ V. So (⋆) holds whenever some plane has C_π = 0, and in general ΣC² ≤ min{(4/3)V, V + min_πC_π²}.
+  - Shift reduction: WLOG σ is singular.
+- **OPEN:** singular σ of rank 3–5 with ALL THREE plane compressions entangled (the frustrated triangle).
+- **REFUTED:**
+  - "two-outcome measurements suffice" (gap 5.6e−4);
+  - branch-wise OV with optimised diagonal weights;
+  - coordinate-plane POVMs (any proof must use non-basis directions).
+- **NUMERICAL:** near-pure adversarial normalised gap min +0.0043. Conjecture (Q): Σ_k w_k h(e_k) ≤ V for every rank-1 POVM.

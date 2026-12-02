@@ -1,0 +1,7 @@
+ start 0: objective -0.061424  sumC2 0.440650  V_A 0.440934  T 0.46089
+ start 1: objective 0.000182  sumC2 0.677026  V_A 0.677025  T 0.70434
+ start 2: objective 0.000009  sumC2 0.965401  V_A 0.965401  T 0.98794
+ start 3: objective 0.452319  sumC2 0.198543  V_A 0.197554  T 0.21875
+ start 4: objective 0.275695  sumC2 0.760384  V_A 0.758220  T 0.78517
+ start 5: objective -0.047776  sumC2 0.808452  V_A 0.808850  T 0.83426
+best objective 0.4523187567441843 (ratio mode: >1 violates; np mode: >0 violates)

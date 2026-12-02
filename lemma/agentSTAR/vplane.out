@@ -1,0 +1,19 @@
+/home/user/MAJOR/lemma/agentSTAR/vplane.py:29: RuntimeWarning: overflow encountered in exp
+  x = 1/(1+np.exp(-np.asarray(y)))  # x[0]=x_{01,0}, x[1]=x_{01,1}, x[2]=x_{02,2}
+/home/user/MAJOR/lemma/agentSTAR/vplane.py:26: RuntimeWarning: invalid value encountered in scalar divide
+  p, v = blM(steer(s, E, 3)); out += np.sum(v**2)/p
+adv3_2_2_0.npy   sumC2 0.764719  Vplane 0.789976  V2 0.785220
+adv3_2_2_1.npy   sumC2 0.959262  Vplane 0.959818  V2 0.959592
+adv3_2_2_2.npy   sumC2 0.838385  Vplane 0.851950  V2 0.843264
+adv3_2_2_3.npy   sumC2 0.859137  Vplane 0.916641  V2 0.911389
+adv3_2_2_4.npy   sumC2 0.680598  Vplane 0.730144  V2 0.688090
+adv3_2_2_5.npy   sumC2 0.492129  Vplane 0.606955  V2 0.572082
+adv3_2_2_6.npy   sumC2 0.915688  Vplane 0.933520  V2 0.917160
+adv3_2_2_7.npy   sumC2 0.688307  Vplane 0.688905  V2 0.688708
+adv1_3_A_0.npy   sumC2 0.980745  Vplane 0.981131  V2 0.981096
+adv1_3_A_1.npy   sumC2 0.968374  Vplane 0.970365  V2 0.969254
+adv1_3_A_2.npy   sumC2 0.943800  Vplane 0.944631  V2 0.944853
+adv1_3_A_3.npy   sumC2 0.835175  Vplane 0.838916  V2 0.838134
+pv_counter.npy   sumC2 0.243733  Vplane 0.551457  V2 0.546613
+np_3_1e-3.npy sumC2 0.195753  Vplane 0.195862  V2 0.195190
+np3_2_6_1e-3.npy sumC2 0.082120  Vplane 0.082120  V2 0.082120

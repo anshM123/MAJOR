@@ -1,0 +1,10 @@
+Step I   (T = F_B + F_C, 200 states r=1..6): max err 5.0e-16
+Step P1  (r=2): max[sumC2 - F_B] = -8.79e-02 (<=0), max[C(rho_LC)^2 - F_C] = -8.70e-02 (<=0), max[sumC2 - (T - C_LC^2)] = -1.69e-01 (<=0)
+Step P1b (r=2): [T - C_LC^2] - V_found in [1.9e-09, 3.5e-08]  (>= 0 up to optimiser error: V_found is a lower bound)
+Step P2  (sigma on L x F): max|sumC2 - C(sigma_F)^2| = 1.7e-15;  sum_pi|det F_pi|^2 - 1: 1.1e-15;  min[Vq - C^2] (OV) = -9.06e-14
+Step K   (kernel/filter formula): max error 3.4e-14
+Step F1  (forest weights, 3000 random forests d=3..7): max|vertex sum - 1| = 1.2e-07; max[m_a/x_b + m_b/x_a - 1] = 4.44e-16 (<=0)
+Step F2  (d=3, tree omitting min-C plane, 12 states): min[V_found - branching bound] = 2.7e-14 (>= -opt.err); min[sum Vq/p - sum C^2/p] = -5.5e-14; min[sum C^2/p (filtered) - sum_tree C_pi^2] = -9.4e-16; max|sum K^+K - I| = 5.6e-16
+Step F3  min[V_found - (sumC2 - min C^2)] = 2.33e-01 (>= 0)
+Step S   min[V_found - (h(e)/(1-p(e)) + V2(e))] = 1.91e-01 (>= -opt.err)
+Step L   V(shifted) - V(original) in [-4.1e-08, 1.0e-08] (= 0 up to optimiser error);  max midpoint-concavity defect of sumC2 = 4.7e-16 (<= 0 means convex)

@@ -1,0 +1,6 @@
+ start 0: objective -0.176265  sumC2 0.786381  V_plane 0.787798  T 0.80370
+ start 1: objective -0.006886  sumC2 0.674116  V_plane 0.674163  T 0.67943
+ start 2: objective -0.000924  sumC2 0.719097  V_plane 0.719104  T 0.72804
+ start 3: objective -0.139430  sumC2 0.906898  V_plane 0.908179  T 0.91857
+ start 4: objective 0.000437  sumC2 0.860399  V_plane 0.860395  T 0.86760
+best objective 0.0004372873868114306 (ratio mode: >1 violates; np mode: >0 violates)

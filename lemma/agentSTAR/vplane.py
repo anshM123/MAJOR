@@ -9,15 +9,17 @@ sx = np.array([[0, 1], [1, 0]]); syy = np.array([[0, -1j], [1j, 0]]); sz = np.di
 def blM(M): return np.real(np.trace(M)), np.array([2*M[0, 1].real, -2*M[0, 1].imag, (M[0, 0]-M[1, 1]).real])
 def steer(s, E, d):  # unnormalised L-state for POVM element E on B (d x d)
     R4 = s.reshape(2, d, 2, d); return np.einsum('lamb,ba->lm', R4, E)
-def Vq(s4, rng, starts=4):
-    """qubit-B V of unnormalised 4x4 (order L,B'), degree 2: Tr s * max_m [sum f] - |s|^2 via two-outcome projective"""
+PAU = [np.eye(2), sx, syy, sz]
+def Vq(s4, rng=None):
+    """qubit-B V of unnormalised 4x4 (order L,B'), degree 2, closed form:
+    tr^2 * lambda_max of the pencil ((T-ab^T)^T(T-ab^T), I-bb^T)  (two-outcome projective optimum, exact for qubit B)."""
+    from scipy.linalg import eigh
     tot = np.real(np.trace(s4))
     if tot < 1e-14: return 0.0
-    def f(x):
-        e = x[:2] + 1j*x[2:]; e = e/np.linalg.norm(e); E1 = np.outer(e, e.conj()); E2 = np.eye(2) - E1
-        (p1, s1), (p2, s2) = blM(steer(s4, E1, 2)), blM(steer(s4, E2, 2))
-        return -np.sum((p2*s1 - p1*s2)**2)/(p1*p2*(p1+p2) + 1e-300)
-    return -min(minimize(f, rng.standard_normal(4), method='BFGS').fun for _ in range(starts))
+    r = s4/tot; R = np.array([[np.real(np.trace(r @ np.kron(PAU[m], PAU[n]))) for n in range(4)] for m in range(4)])
+    a, b, T = R[1:, 0], R[0, 1:], R[1:, 1:]; A = (T - np.outer(a, b)); A = A.T @ A
+    Bm = np.eye(3) - np.outer(b, b) + 1e-13*np.eye(3)
+    return tot**2*eigh(A, Bm, eigvals_only=True)[-1]
 def Vcoarse(s, Es):
     tot = np.real(np.trace(s)); out = 0; S = blM(steer(s, np.eye(3), 3))[1]
     for E in Es:
