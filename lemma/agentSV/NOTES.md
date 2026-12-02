@@ -89,3 +89,7 @@
 - **Quantitative zero-excess geometry (PROVED):** there is a sitewise product p with (1 − |⟨p,u₀⟩|²) + (1 − |⟨p,v₀⟩|²) ≤ 3e₀ at t = 2/3, with the constant independent of n.
 - **Refuted:** Ptolemy with the full two-site excess in place of Δ (corners 00, 01, 11, 10: 16/9 > 4/3).
 - **Note:** for the plain target this class is already covered (the range contains a product vector). What is new is AH/SV and the s = 1/2 statement on it.
+- **Option 1 REFUTED, even including the global gap Γ (lower agent; numbers verified here in bellchk.py).**
+  - Frame: u₀ = v₁ = φ⁺, u₁ = v₀ = ψ⁺ at n = 2. Then e₀ = e₁ = 2/3, Γ = 0, z_S = (−1/3, −1/3, −4/9), Σ|z| = 10/9 in one block, which has no matched energy.
+  - Blockwise corrections need ≥ 10/9 > 2/3 + Γ. AH holds with slack 2/9.
+  - So diagonal energy must move between blocks even when Γ = 0. Any block-based proof needs a genuinely cross-block (Ptolemy-type) mechanism.
