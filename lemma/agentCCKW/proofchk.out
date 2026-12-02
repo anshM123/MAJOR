@@ -1,0 +1,12 @@
+=== Step N2 (Lambda^2 identity, n = 2): sum_pi Tr(rho^pi rho~^pi) over both sites == 4 det rho_L
+  max |identity error| = 7.77e-16;  max cCKW ratio (random, n=2) = 0.6867
+=== Step F (filter scaling): C((I x D) s (I x D)^dag) = |det D| C(s)
+  max error 7.29e-07
+=== Step W (weights): x_{ab,a} = m_b + m_a/2 gives m_a/x_b + m_b/x_a <= 4/3, closed form gap
+  max value 1.333333 (<= 4/3 = 1.333333);  closed-form gap error 4.2e-16;  vertex sums: x_(ab),a + x_(ac),a = m_b+m_c+m_a = 1
+=== Step OV (qubit B):  C^2(s) <= V(s) = T - R  for random 2x2 states (OV lemma)
+  max C^2 - V = -2.41e-10  (<= 0 expected)
+=== Step BR+main lemma: V(rho) >= sum_pi c_pi C_pi^2 >= (3/4) sum_pi C_pi^2, qutrit B, random + saved near-tight states
+  min [V - sum_pi V(sigma_pi)/p_pi] = 9.20e-02 (branching, >= 0)
+  min [sum_pi V(sigma_pi)/p_pi - sum_pi c_pi C_pi^2] = 7.46e-09 (OV per branch, >= 0)
+  min [V - (3/4) sum_pi C_pi^2] = 1.44e-01 (main lemma, >= 0)

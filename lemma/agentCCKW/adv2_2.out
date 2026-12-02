@@ -1,0 +1,5 @@
+ start 0: ratio Chat^2/V <= 0.999973  (Chat^2 0.9720, T 0.9943, eig [0.    0.002 0.008 0.991])
+ start 1: ratio Chat^2/V <= 0.999966  (Chat^2 0.9209, T 0.9953, eig [0.    0.005 0.03  0.965])
+ start 2: ratio Chat^2/V <= 0.999788  (Chat^2 0.9643, T 0.9944, eig [0.    0.001 0.013 0.986])
+ start 3: ratio Chat^2/V <= 0.000000  (Chat^2 0.0000, T 0.7093, eig [0.017 0.045 0.202 0.736])
+d=2 rank=4: max ratio <= 0.999973

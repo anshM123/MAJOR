@@ -1,0 +1,7 @@
+ start 0: F (diff or ratio) = 9.993e-01  (LHS 0.9725, T 0.9925)
+ start 1: F (diff or ratio) = 9.999e-01  (LHS 0.9917, T 0.9967)
+ start 2: F (diff or ratio) = 0.000e+00  (LHS 0.0000, T 0.9607)
+ start 3: F (diff or ratio) = 9.995e-01  (LHS 0.9721, T 0.9806)
+ start 4: F (diff or ratio) = 9.888e-01  (LHS 0.7652, T 0.9379)
+ start 5: F (diff or ratio) = 9.904e-01  (LHS 0.9397, T 0.9957)
+d=3 mode=A: max (LHS - V) = 9.999e-01

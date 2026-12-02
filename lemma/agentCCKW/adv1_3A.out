@@ -1,0 +1,7 @@
+ start 0: F = LHS - V = -5.043e-05  (LHS 0.0000, T 0.7707)
+ start 1: F = LHS - V = -5.271e-06  (LHS 0.0000, T 0.3230)
+ start 2: F = LHS - V = -2.474e-05  (LHS 0.0000, T 0.9095)
+ start 3: F = LHS - V = -1.523e-05  (LHS 0.0000, T 0.5567)
+ start 4: F = LHS - V = -3.777e-05  (LHS 0.0000, T 0.9431)
+ start 5: F = LHS - V = -5.201e-06  (LHS 0.0000, T 0.7725)
+d=3 mode=A: max (LHS - V) = -5.201e-06

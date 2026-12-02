@@ -1,0 +1,2 @@
+general-d gap: k*(k - 1)*(u - v)**2/((k + 1)*(k*u + v)*(k*v + u))
+d=3 gap: 2*(u - v)**2/(3*(u + 2*v)*(2*u + v))

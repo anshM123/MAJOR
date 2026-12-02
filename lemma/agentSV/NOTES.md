@@ -284,3 +284,14 @@
 - **CONJECTURE (d = 3), "compressed CKW":** Σ_jΣ_{planes π}C(ρ^π_jL)² ≤ 4det ρ_L. Exact at n = 1; numerically max 0.99998 (n = 2) and 0.99999997 (n = 3). It would give G₁ at d = 3 for all n.
 - **NUMERICAL:** all G_k and t ∈ {0.5, 2/3, 0.8} are tight with no violation (n = 3 for d = 2, 3; n = 4 for d = 2).
 - **REFUTED:** submodularity (c ≤ −2.83); negative-only sector bounds plus monogamy for G₂/G₃ (F1: −4 vs −1); pair uniform monogamy (numerically); CKW with a 4-tangle term (ratio 2). **G₂/G₃ need the positive ‖τ‖₁ parts.**
+
+## CCKW agent (agentCCKW/RESULTS.md, PROOF.md)
+- **PROVED:** compressed CKW at n = 2, exactly, for any local dimensions (antisymmetric-part bookkeeping).
+- **PROVED:** compressed CKW for all n up to a factor 4/3 (generally 2(d−1)/d), via:
+  - OV recast as a steering variance;
+  - a new branching inequality with weights Trσ/Trσ_o;
+  - plane filters.
+  - Corollary: G₁ at d = 3 for all n, but with −(8/3)D_UD_V instead of −2.
+- **Literature:** cCKW for a qubit is Ou–Fan–Fei "Corollary 3" (arXiv:0711.2865, PRA 78, 012311); only the tripartite case is proved there.
+- **Remaining one-step lemma (⋆), finite 2⊗3:** Σ_π C(ρ^π)² ≤ 4det ρ_L − τ_roof(ρ_LC) for every state on C²⊗C³. Numerically max 0.9999. Two-outcome projective measurements on B seem to suffice. (⋆) ⇒ cCKW for all n ⇒ G₁ = −2 at d = 3.
+- **Refuted:** the λ₁ replacement; (λ₁² − Σλ²)₊; summed per-plane OV; isometric reduction to qubits; the Theorem-A split for n ≥ 3.

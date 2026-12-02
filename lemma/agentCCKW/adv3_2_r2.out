@@ -1,0 +1,9 @@
+ start 0: ratio sumC2/V2 = 0.973892  eig [-0.    -0.     0.     0.     0.016  0.984]
+ start 1: ratio sumC2/V2 = 0.999656  eig [-0.    -0.    -0.     0.     0.003  0.997]
+ start 2: ratio sumC2/V2 = 0.994214  eig [-0.    -0.     0.     0.     0.027  0.973]
+ start 3: ratio sumC2/V2 = 0.942668  eig [-0.   -0.    0.    0.    0.02  0.98]
+ start 4: ratio sumC2/V2 = 0.989111  eig [-0.     0.     0.     0.     0.103  0.897]
+ start 5: ratio sumC2/V2 = 0.860242  eig [-0.    -0.     0.     0.     0.269  0.731]
+ start 6: ratio sumC2/V2 = 0.998395  eig [-0.    -0.     0.     0.     0.039  0.961]
+ start 7: ratio sumC2/V2 = 0.999418  eig [-0.    -0.     0.     0.     0.001  0.999]
+max ratio 0.9996558631159361
