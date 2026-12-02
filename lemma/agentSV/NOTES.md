@@ -93,3 +93,10 @@
   - Frame: u₀ = v₁ = φ⁺, u₁ = v₀ = ψ⁺ at n = 2. Then e₀ = e₁ = 2/3, Γ = 0, z_S = (−1/3, −1/3, −4/9), Σ|z| = 10/9 in one block, which has no matched energy.
   - Blockwise corrections need ≥ 10/9 > 2/3 + Γ. AH holds with slack 2/9.
   - So diagonal energy must move between blocks even when Γ = 0. Any block-based proof needs a genuinely cross-block (Ptolemy-type) mechanism.
+
+## Lifting theorem: orthogonal mismatches (lower agent, 2 Dec)
+- **PROVED (conditional on AH_m):** take anchors u₀ = p⊗w and v₀ = q⊗w, with w a common product on B and p, q products on an m-site block A with p_j ⊥ q_j at every site of A. If AH holds at m copies, then AH holds at every n ≥ m with u₁, v₁ ARBITRARY (entangled across the cut).
+- **Key tool, the mixed-marginal extension:** e_A = Tr[Ẽ_A(R⊗S)] is bilinear in the marginals R = Tr_B u₁u₁†, S = Tr_B v₁v₁†. On the convex sets with fixed ⟨p|R|p⟩ and ⟨q|S|q⟩, the extreme points have rank one. So pure-state AH on A gives the mixed-marginal inequality (3). This is the first way of handling entanglement across a cut via reduced states.
+- **Numerical:** 120 frames per n, n = 2, 3, 4. All steps pass, tight at ~1e−8.
+- **CORRECTION (Claude):** SUPER_PROMPT_SV.md wrongly listed "AH holds at n = 1, 2" as proved. Only AH₁ and H₂ (from SV₂) are proved. AH₂ is NUMERICAL only (adversarial min slack ~1e−9). So the m = 2 lifting is CONDITIONAL on AH₂.
+- **Next:** (a) prove AH₂, a finite two-qutrit problem, perhaps by the SV₂ technique; (b) drop the orthogonality p_j ⊥ q_j; (c) try the extreme-point mixed-marginal trick for entangled anchors.

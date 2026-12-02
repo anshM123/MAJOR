@@ -33,7 +33,7 @@ THE CHAIN (all PROVED except the boxed step)
 AH_n ⇒ H_n trivially, and AH_n ⇒ TC at every cut.
 
 PROVED FACTS ABOUT AH/H (use freely)
-- AH holds at n = 1, 2. Numerically AH and H hold, tight, at n = 2, 3: adversarial non-orthogonal searches give min slack ~1e−9. Tested on GHZ±, GSCI, C_k, a hard n = 5 projector, random frames, and n ≤ 50 for structured two-product spans.
+- AH is PROVED at n = 1 only; H is proved at n = 2 (from SV_2); AH_2 is NUMERICAL. Numerically AH and H hold, tight, at n = 2, 3: adversarial non-orthogonal searches give min slack ~1e−9. Tested on GHZ±, GSCI, C_k, a hard n = 5 projector, random frames, and n ≤ 50 for structured two-product spans.
 - Tensorisation: if all four vectors factor across blocks (u_a = ⊗_j u_{a,j}, etc.), with arbitrary entanglement inside blocks, then AH on each block ⇒ AH on the whole. Proof: with a_j = x_j y_j, d_j = sqrt(1−x_j²)sqrt(1−y_j²), b_j = sqrt(e_{0,j}e_{1,j}), use a_j + t·d_j ≤ 1, expand the products, and apply subset Cauchy–Schwarz twice.
 - Zero-excess boundary: if e0 = 0, then u0, v0 ∝ a common sitewise product vector p, and exactly z_S = ᾱγ(−t)^{|S|}⟨v_{1,S}, u_{1,S}⟩, where u_{1,S}, v_{1,S} are the excitation-pattern components relative to p. This proves AH for every n with u1, v1 arbitrarily entangled.
 - Spectator rule: appending common blocks p, q (entangled inside) gives Δ_AB ≥ hΔ_A + (h−1)/3, where h = ⟨pq|I+Ẽ|pq⟩.
