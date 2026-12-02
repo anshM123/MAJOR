@@ -81,3 +81,11 @@
   - So the needed Σd_β grows like t(1+t)^{n−1}. AH still holds there, with slack (1−t)[(1+t)^{n−1} − 1].
 - **Missing budget:** the global Cauchy–Schwarz gap Γ = √(e₀e₁) − Σ_β√(e_{0β}e_{1β}). Any block proof must transfer diagonal budget between blocks. A possible coupled target is Σd_β ≤ tD_UD_V + Γ.
 - **Also checked here:** the crossed-energy Cauchy–Schwarz route (√(e₀₁e₁₀) in place of √(e₀₀e₁₁)) fails on 4.1: 16/9 > 4/3.
+
+## Other agent: one-mismatch theorem (2 Dec)
+- **PROVED (all n, any local dimension, 0 < t ≤ 1):** AH holds when u₀ = a⊗p and v₀ = c⊗p, with p a common sitewise product on n−1 sites and a, c arbitrary on one site. Here u₁, v₁ are arbitrary and entangled, and e₀ = t(1 − |⟨a,c⟩|²) can be > 0.
+  - Consequence: q_{n,s}(C) ≥ (1−s)ⁿ(‖C‖² − (2s/(1−s))σ₁σ₂) on that class for s ≤ 1/2. So q_{n,1/2} ≥ 2^{−n}(σ₁ − σ₂)² there.
+- **Tool:** a Ptolemy inequality for Δ(R,S) = √(TrR·TrS − Tr RS) on PSD matrices. It gives a JOINT pattern budget (Σ_T Δ(R_T,S_T))² ≤ δ₁ + δ_B. This is the first cross-pattern budget-sharing device that works.
+- **Quantitative zero-excess geometry (PROVED):** there is a sitewise product p with (1 − |⟨p,u₀⟩|²) + (1 − |⟨p,v₀⟩|²) ≤ 3e₀ at t = 2/3, with the constant independent of n.
+- **Refuted:** Ptolemy with the full two-site excess in place of Δ (corners 00, 01, 11, 10: 16/9 > 4/3).
+- **Note:** for the plain target this class is already covered (the range contains a product vector). What is new is AH/SV and the s = 1/2 statement on it.
