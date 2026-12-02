@@ -1,0 +1,14 @@
+PT n=4 start 0 slack/mu=0.77232 R/mu=3.3330
+PT n=4 start 1 slack/mu=0.00000 R/mu=3.7820
+PT n=4 start 2 slack/mu=1.99029 R/mu=3.9148
+PT n=4 start 3 slack/mu=0.00000 R/mu=2.5929
+PT n=4 start 4 slack/mu=0.29230 R/mu=3.3679
+PT n=4 start 5 slack/mu=0.33675 R/mu=3.4144
+PT WORST 2.749758736502347e-09
+PTp n=4 start 0 slack/mu=0.04729 R/mu=3.4926
+PTp n=4 start 1 slack/mu=0.00000 R/mu=2.4245
+PTp n=4 start 2 slack/mu=0.00005 R/mu=3.4622
+PTp n=4 start 3 slack/mu=0.05714 R/mu=3.2748
+PTp n=4 start 4 slack/mu=0.00000 R/mu=3.3183
+PTp n=4 start 5 slack/mu=0.00000 R/mu=3.0944
+PTp WORST 8.088081850887594e-09
