@@ -168,3 +168,15 @@
 - **IMPORTANT GAP, case (E):** the anchor has Schmidt rank ≥ 2 at c with non-orthogonal supports (φ⁺ vs |00⟩, φ⁺ vs φ⁺, GHZ vs |0…0⟩). Local unitaries and Schmidt reduction cannot reduce it to the three proved cases. **Generic anchors are case (E) at EVERY site, so this is the generic core, not an edge case.**
   - The exact sector formula for one-sided (E) is derived. Conjectured route: an OVL chain with an inert-ancilla "matrix-anchor" AMAH.
 - (The note in OVL RESULTS that "AH₂ remains open" predates the audit: AH₂ at d = 3 is now PROVED.)
+
+## AMAH2 agent (agentAMAH2/RESULTS.md, PROOF.md)
+- AMAH₂ is a CONJECTURE: numerically tight, no violation, for K = 2, 3, 6, 9 and t ∈ {0.3, 2/3, 1}.
+- **PROVED:**
+  - AMAH₂(t) for t ∈ [0,1] ⟺ the endpoints t = 0 and t = 1.
+  - NO inert-ancilla dilation reduces AMAH to AH (cross terms are rank-one and sector-independent).
+  - Averaging AH₂ over superpositions reaches at most a 1/√K fraction.
+  - Weak AMAH₂ with constant K/m_K (π/2 at K = 2).
+  - AMAH₂(0) ⟸ FP1 (family P1). FP1 reduces to 2×2 and a normal form; at p₀ = p₁ it is equivalent to the matrix inequality (MX).
+  - Weak FP1 (full wedge D in place of D^A).
+  - P1's Wootters roof step is FALSE for families (K = 3 counterexample), so P1's proof does not lift.
+- **Remaining:** (MX)/FP1 for AMAH₂(0), and the family phased L1 for AMAH₂(1). K = 3 suffices for the n = 3 step.

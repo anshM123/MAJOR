@@ -1,0 +1,40 @@
+t 2/3 K 6 mode free starts 5 min rel slack -1.077e-14
+  at min: lhs 0.597981 rhs 0.597981 DU 0.7081 DV 0.5146 e0 0.1254 E1 0.3050
+t 2/3 K 6 mode free starts 5 min rel slack 1.547e-05
+  at min: lhs 0.612309 rhs 0.612318 DU 0.9711 DV 0.8687 e0 0.0000 E1 0.1695
+t 2/3 K 6 mode bell starts 4 min rel slack 1.989e-01
+  at min: lhs 0.981366 rhs 1.225001 DU 0.7081 DV 0.7081 e0 0.6667 E1 0.8504
+t 2/3 K 6 mode prodov starts 4 min rel slack 6.736e-02
+  at min: lhs 0.934787 rhs 1.002299 DU 0.7081 DV 0.3188 e0 1.2500 E1 0.3760
+t 2/3 K 6 mode bell3 starts 4 min rel slack 2.367e-01
+  at min: lhs 0.442032 rhs 0.579131 DU 0.8687 DV 0.8687 e0 1.0370 E1 0.0000
+t 1 K 6 mode free starts 5 min rel slack 1.929e-16
+  at min: lhs 2.301640 rhs 2.301640 DU 0.7081 DV 0.5146 e0 1.6111 E1 1.7896
+t 1 K 6 mode free starts 5 min rel slack -2.206e-16
+  at min: lhs 2.013173 rhs 2.013173 DU 0.9711 DV 0.8687 e0 1.0719 E1 1.1180
+t 1 K 6 mode bell starts 4 min rel slack 1.383e-15
+  at min: lhs 1.124220 rhs 1.124220 DU 0.7081 DV 0.7081 e0 1.0000 E1 0.1732
+t 1 K 6 mode prodov starts 4 min rel slack 2.078e-02
+  at min: lhs 1.578987 rhs 1.612491 DU 0.7081 DV 0.3188 e0 2.0625 E1 0.6272
+t 1 K 6 mode bell3 starts 4 min rel slack 8.622e-02
+  at min: lhs 0.793795 rhs 0.868697 DU 0.8687 DV 0.8687 e0 1.6667 E1 0.0000
+t 2/3 K 9 mode free starts 5 min rel slack -1.507e-14
+  at min: lhs 0.582010 rhs 0.582010 DU 0.7081 DV 0.5146 e0 0.0672 E1 0.4800
+t 2/3 K 9 mode free starts 5 min rel slack 5.965e-05
+  at min: lhs 0.612282 rhs 0.612318 DU 0.9711 DV 0.8687 e0 -0.0000 E1 0.1772
+t 2/3 K 9 mode bell starts 4 min rel slack 1.989e-01
+  at min: lhs 0.981366 rhs 1.225001 DU 0.7081 DV 0.7081 e0 0.6667 E1 0.8504
+t 2/3 K 9 mode prodov starts 4 min rel slack 6.736e-02
+  at min: lhs 0.934787 rhs 1.002299 DU 0.7081 DV 0.3188 e0 1.2500 E1 0.3760
+t 2/3 K 9 mode bell3 starts 4 min rel slack 2.461e-01
+  at min: lhs 0.552557 rhs 0.732887 DU 0.8687 DV 0.8687 e0 1.0370 E1 0.0228
+t 1 K 9 mode free starts 5 min rel slack 5.761e-16
+  at min: lhs 2.312525 rhs 2.312525 DU 0.7081 DV 0.5146 e0 1.6312 E1 1.7903
+t 1 K 9 mode free starts 5 min rel slack 2.224e-16
+  at min: lhs 1.997186 rhs 1.997186 DU 0.9711 DV 0.8687 e0 1.0188 E1 1.1422
+t 1 K 9 mode bell starts 4 min rel slack 2.370e-15
+  at min: lhs 1.124220 rhs 1.124220 DU 0.7081 DV 0.7081 e0 1.0000 E1 0.1732
+t 1 K 9 mode prodov starts 4 min rel slack 2.078e-02
+  at min: lhs 1.578987 rhs 1.612491 DU 0.7081 DV 0.3188 e0 2.0625 E1 0.6272
+t 1 K 9 mode bell3 starts 4 min rel slack 8.632e-02
+  at min: lhs 0.793710 rhs 0.868697 DU 0.8687 DV 0.8687 e0 1.6667 E1 0.0000

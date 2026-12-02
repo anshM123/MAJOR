@@ -55,4 +55,3 @@ for s in range(starts):
 print('t',targ,'K',K,'mode',mode,'starts',starts,'min rel slack %.3e'%best)
 lhs,rhs,DU,DV,e0,E1=parts(bx)
 print('  at min: lhs %.6f rhs %.6f DU %.4f DV %.4f e0 %.4f E1 %.4f'%(lhs,rhs,DU,DV,e0,E1))
-torch.save(bx,'/home/user/MAJOR/lemma/agentAMAH2/adv_%s_%d_%s.pt'%(targ.replace('/','_'),K,mode))
