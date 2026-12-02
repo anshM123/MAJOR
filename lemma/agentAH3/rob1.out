@@ -6,3 +6,4 @@
 ROBUST sep_t=2_3_DKt_d2: max ratio 0.9999999998 (theta=None)
 ROBUST sep_t=0.75_DKt_d2: max ratio 0.9999999996 (theta=None)
 ROBUST sep_t=0.8_DKt_d2: max ratio 0.9999999999 (theta=None)
+ROBUST sep_t=0.85_DKt_d2: max ratio 1.0026652750 (theta=1.4)
