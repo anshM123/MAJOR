@@ -1,0 +1,5 @@
+ADV n=3 d=2 t=0.3000 form=CGSL budget=tw: max excess -5.498e-08 (from F1-Bell); top3 [('F1-Bell', -0.0), ('F4-GHZ', -2e-06), ('F1-GHZ', -1e-05)]; 22 starts, 126s
+ADV n=3 d=2 t=0.5000 form=CGSL budget=tw: max excess -2.100e-07 (from onesite); top3 [('onesite', -0.0), ('F1-GHZ', -1e-06), ('F1-Bell', -2e-06)]; 22 starts, 132s
+ADV n=4 d=2 t=0.5000 form=CGSL budget=tw: max excess -1.685e-07 (from F1-GHZ); top3 [('F1-GHZ', -0.0), ('onesite', -0.0), ('F1-Bell', -2e-06)]; 22 starts, 202s
+ADV n=3 d=2 t=0.6667 form=AH budget=tw: max excess +4.635e-09 (from F1-GHZ); top3 [('F1-GHZ', 0.0), ('F4-W', -0.0), ('F2-W', -0.0)]; 22 starts, 83s
+ADV n=4 d=2 t=0.6667 form=SEP budget=tw: max excess -1.328e-09 (from F4-W); top3 [('F4-W', -0.0), ('onesite', -0.0), ('F4-GHZ', -0.0)]; 22 starts, 144s

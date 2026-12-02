@@ -369,3 +369,17 @@
 - **NUMERICAL:** general FO♯ min excess −3e−15, tight on all binding families.
 - **Refuted shortcuts:** first-order bound on local-Bloch terms; per-site split; (τ, |a|)-only scalar bounds.
 - **NEXT:** prove RS, a single-state 4-qubit monogamy, then its bilinear form.
+
+## TWB agent (agentTWB/RESULTS.md, PROOF.md): t-weighted component budget
+- **Statement:** Σ_S t^{|S|−1}g(P_S) ≥ −2B_t, with B_t = Σ_{K odd} t^{|K|−1}D^K_UD^K_V ≤ D_UD_V. It implies CGSL and AH.
+- **NUMERICAL at t = 2/3:** holds for n = 3–6 (adversarial max excess ≤ ~0), and for structured families up to n = 10. The only tight frames are one-site frames and the new W-core u = v = (|0ⁿ⟩, |W_n⟩).
+- **PROVED: GHZ_n passes for all n and t.**
+- **PROVED: the threshold.** F1-W (u_k = |k⟩W_m, v_k = |k⟩|0^m⟩) has excess t − √((m+1)/(2m)). So every component-diagonal budget fails for t > √(n/(2(n−1))) → 1/√2.
+  - t = 3/4 fails from n = 10.
+  - **t = 2/3 < 1/√2 survives for all n** (excess → −0.040).
+- **PROVED: spectator reduction.** On product-cut frames the statement ⟺ core statement + the two-state spectator lemma SL_t: (1−t)e/t ≥ 1 − Σ_E t^{|E|}√(s_Es′_E).
+  - SL_t is proved for t ≤ ½ (any m, d) and for t ≤ ¾ with m ≤ 4d/(d−1).
+  - Hence at t = 2/3 it holds for (core ≤ 2 sites)⊗(spectator ≤ 8 qubits).
+- **CONJECTURE:** SL_t for all m ⟺ t ≤ 1/√2. Supported for m ≤ 5 and Dicke spectators to m = 64. Proving it would settle the product-cut case at t = 2/3 for every n.
+- **REFUTED:** per-component additive split (GHZ₃ −9.2).
+- **Open:** case (E) again; plus SL_t for m > 8.

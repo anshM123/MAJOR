@@ -3,3 +3,4 @@ ADV n=3 d=2 t=0.8200 form=CGSL budget=tw: max excess -1.091e-06 (from F4-GHZ); t
 ADV n=3 d=2 t=0.8300 form=CGSL budget=tw: max excess +2.224e-04 (from F1-GHZ); top3 [('F1-GHZ', 0.000222), ('F1-Bell', 0.000214), ('F4-W', 0.00013)]; 21 starts, 74s
 ADV n=3 d=3 t=0.8000 form=CGSL budget=tw: max excess -6.167e-07 (from F4-W); top3 [('F4-W', -1e-06), ('recomb', -1e-06), ('F1-Bell', -1e-06)]; 22 starts, 80s
 ADV n=4 d=2 t=0.8000 form=CGSL budget=tw: max excess -2.873e-07 (from F2-W); top3 [('F2-W', -0.0), ('F2-GHZ', -1e-06), ('recomb', -3e-06)]; 24 starts, 384s
+ADV n=4 d=2 t=0.8100 form=CGSL budget=tw: max excess -4.266e-07 (from F1-GHZ); top3 [('F1-GHZ', -0.0), ('F2-Bell', -1e-06), ('F2-GHZ', -2e-06)]; 23 starts, 355s

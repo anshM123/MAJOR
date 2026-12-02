@@ -2,3 +2,5 @@ SL m=2 d=2 t=0.8200: max gap -6.0452e-10
 SL m=3 d=2 t=0.8100: max gap -2.3251e-09
 SL m=4 d=2 t=0.7850: max gap -6.0709e-10
 SL m=2 d=3 t=0.8200: max gap -8.3682e-10
+SL m=5 d=2 t=0.7650: max gap -8.1742e-10
+SL m=5 d=2 t=0.7000: max gap -4.8655e-10
